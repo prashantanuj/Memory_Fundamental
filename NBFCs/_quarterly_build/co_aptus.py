@@ -1,0 +1,117 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qbuild import Sheet, old_commentary, old_vals
+from blocks import add_mix, growth, stage_section, bs_section, car_section
+
+PATH = "D:/AI Work/NBFCs/Aptus Value Housing Finance Ltd/Financial Model/Aptus Value Housing Finance - Financial Model.xlsx"
+O = old_vals("Aptus Value Housing Finance Ltd")
+S = Sheet("QUARTERLY TREND - APTUS VALUE HOUSING FINANCE (consolidated incl. Aptus Finance India, Ind AS) - detailed", "(Rs Cr unless stated; company reports in Rs Cr)")
+
+S.section("1. INCOME STATEMENT")
+S.inp("int_inc", "Interest income (latest deck basis, incl. interest strip)", [475, 483, 508, 529, 548], fmt="n0")
+S.inp("da", "Net gain on derecognition of financial instruments (DA upfront)", [26, 39, 28, 29, 30], fmt="n0")
+S.inp("fee", "Fee & other income", [29, 31, 33, 36, 32], fmt="n0")
+S.inp("rnd", "Rounding / other (deck shows whole Rs Cr; ties to total income in earlier build)",
+      ["=%s-(475+26+29)" % O["Total Income"][0], "=%s-(483+39+31)" % O["Total Income"][1], "=%s-(508+28+33)" % O["Total Income"][2], "=%s-(529+29+36)" % O["Total Income"][3], "=%s-(548+30+32)" % O["Total Income"][4]], fmt="n2")
+S.calc("ti", "Total income", "=[int_inc]+[da]+[fee]+[rnd]", hl=True)
+S.inp("fin", "Finance cost", O["Finance Cost"])
+S.calc("nti", "Net total income / 'net income margin' (NTI)", "=[ti]-[fin]", hl=True)
+S.calc("int_nii", "Memo: net interest income (interest income - finance cost)", "=[int_inc]-[fin]", bold=True)
+S.inp("opex", "Operating expenses (Q3FY26 incl. Rs 3.85 Cr Labour-Codes past-service cost)", O["Operating Expenses"])
+S.calc("ppop", "Pre-provision operating profit (PPOP)", "=[nti]-[opex]", hl=True)
+S.inp("cc", "Credit cost (impairment)", O["Credit Cost (impairment)"])
+S.calc("pbt", "Profit before tax", "=[ppop]-[cc]", hl=True)
+S.inp("tax", "Provision for tax", O["Tax Expense"])
+S.calc("pat", "Profit after tax (PAT)", "=[pbt]-[tax]", hl=True)
+S.inp("pat_rep", "PAT as reported (check)", O["Profit After Tax"])
+S.calc("pat_chk", "Check: computed PAT - reported PAT (rounding only)", "=ROUND([pat]-[pat_rep],1)", fmt="n1")
+S.inp("eps", "EPS - basic (Rs, not annualised)", O["EPS - Basic (Rs)"], fmt="n2")
+growth(S, [("int_inc", "Interest income"), ("nti", "Net total income"), ("opex", "Operating expenses"), ("ppop", "PPOP"), ("pat", "PAT")])
+S.calc("c2i", "Cost-to-income (opex / NTI)", "=[opex]/[nti]", fmt="p1", bold=True)
+S.calc("opex_aum", "Opex / average AUM (annualised)", "=[opex]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF")
+S.calc("cc_aum", "Credit cost / average AUM (annualised)", "=[cc]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF")
+S.calc("taxr", "Effective tax rate", "=[tax]/[pbt]", fmt="p1")
+S.calc("da_nti", "DA gain as % of NTI", "=[da]/[nti]", fmt="p1")
+S.calc("fee_nti", "Fee & other income as % of NTI", "=[fee]/[nti]", fmt="p1")
+S.note("P&L income split is on the latest (Q4FY26 / Q1FY27 deck) basis, which re-presents ~Rs 15-19 Cr/qtr of DA interest strip from 'net gain on derecognition' into 'interest income'. Totals (finance cost, opex, credit cost, PBT, PAT) are as reported.")
+
+S.section("2. AUM, DISBURSEMENT & BUSINESS")
+S.inp("aum", "Total AUM (period-end)", [11267, 11767, 12330, 13107, 13648], fmt="n0", hl=True)
+S.qoq("aum_q", "AUM - QoQ %", "aum")
+S.yoy("aum_y", "AUM - YoY % (Q1FY27 vs Q1FY26)", "aum")
+S.calc("onbook", "On-book gross loan book (Stage 1+2+3)", "=[s_tot]", fmt="n0", bold=True)
+S.calc("offbook", "Off-book (assigned) portfolio = AUM - on-book", "=[aum]-[onbook]", fmt="n0", bold=True)
+S.calc("off_pct", "Off-book as % of AUM", "=[offbook]/[aum]", fmt="p1", indent=1)
+S.inp("disb", "Disbursements (quarter)", [775, 963, 1030, 1242, 1053], fmt="n0")
+S.qoq("disb_q", "Disbursements - QoQ %", "disb")
+S.yoy("disb_y", "Disbursements - YoY %", "disb")
+S.calc("disb_aum", "Disbursement / opening AUM (quarterly)", "=[disb]/[aum@p]", fmt="p1", cols="CDEF")
+S.inp("cust", "Customers ('000)", [165, 172, 179, 188, 193], fmt="n0")
+S.calc("aum_cust", "Average AUM per customer (Rs lakh)", "=[aum]*0.1/[cust]", fmt="n2")
+S.qoq("cust_q", "Customers - QoQ %", "cust")
+
+S.section("3. YIELD, COST OF FUNDS, SPREAD & RETURNS")
+S.inp("yld", "Portfolio yield", [0.174, 0.173, 0.172, 0.171, 0.171], fmt="p1")
+S.inp("cob", "Cost of borrowings", [0.086, 0.084, 0.083, 0.081, 0.080], fmt="p1")
+S.calc("spr", "Spread (yield - cost of borrowings)", "=[yld]-[cob]", fmt="p1", hl=True)
+S.inp("spr_rep", "Spread as reported (deck, rounded)", [0.087, 0.089, 0.089, 0.090, 0.090], fmt="p1")
+S.bps("yld_b", "Yield - QoQ change", "yld")
+S.bps("cob_b", "Cost of borrowings - QoQ change", "cob")
+S.calc("roe_c", "RoE - computed (PAT x4 / average net worth)", "=[pat]*4/(([nw]+[nw@p])/2)", fmt="p1", cols="CDEF")
+S.calc("roa_c", "RoA - computed (PAT x4 / average total assets)", "=[pat]*4/(([ta]+[ta@p])/2)", fmt="p2", cols="CDEF")
+S.inp("roa_rep", "RoA as reported (deck snapshot; Q1FY26, Q1FY27)", [0.079, "n.d.", 0.079, "n.d.", 0.078], fmt="p1")
+S.inp("roe_rep", "RoE as reported (deck snapshot)", [0.201, "n.d.", 0.202, "n.d.", 0.204], fmt="p1")
+
+S.section("4. BORROWINGS & FUNDING MIX")
+S.calc("borr", "Borrowings (balance sheet)", "=[b_borr]", fmt="n0", hl=True)
+S.qoq("borr_q", "Borrowings - QoQ %", "borr")
+S.inp("m_tl", "Mix - term loans (banks/FIs) (% of funding)", [0.516, 0.557, 0.591, 0.576, 0.599], fmt="p1")
+S.inp("m_sec", "Mix - securitisation / direct assignment", [0.207, 0.187, 0.175, 0.192, 0.176], fmt="p1")
+S.inp("m_nhb", "Mix - NHB refinance", [0.138, 0.126, 0.111, 0.086, 0.082], fmt="p1")
+S.inp("m_ncd", "Mix - NCDs", [0.139, 0.130, 0.123, 0.146, 0.143], fmt="p1")
+S.calc("m_tot", "Total mix (check ~100%)", "=[m_tl]+[m_sec]+[m_nhb]+[m_ncd]", fmt="p1")
+S.inp("tenor", "Average tenor of borrowings (months)", [80.1, 80.1, 80.0, 80.1, 80.1], fmt="n1")
+S.calc("de", "Borrowings / net worth (x)", "=[borr]/[nw]", fmt="x2", hl=True)
+S.calc("b_aum", "Borrowings / AUM", "=[borr]/[aum]", fmt="p1")
+S.calc("int_cost_ann", "Finance cost / average borrowings (annualised)", "=[fin]*4/(([borr]+[borr@p])/2)", fmt="p2", cols="CDEF")
+S.note("Funding-mix pie charts (sources of funds %); Q1FY27 deck: PTC 9.6% + DA 8.0% within securitisation 17.6%. NHB vs NCD slices assigned by label proximity and trend; chart rounding means totals may not sum to exactly 100%.")
+
+S.section("5. ASSET QUALITY - STAGE-WISE (Ind AS) & ECL")
+stage_section(S, [("s1", "Stage 1", [10370.0, 10689.1, 11028.4, 11633.7, 11819.0]), ("s2", "Stage 2", [550.6, 546.6, 579.7, 581.3, 656.5]), ("s3", "Stage 3 (GNPA)", [164.8, 176.9, 184.4, 189.1, 215.3])],
+              [("e1", "ECL - Stage 1", [30.1, 32.1, 33.1, 34.9, 27.9]), ("e2", "ECL - Stage 2", [42.9, 41.2, 41.8, 45.0, 48.5]), ("e3", "ECL - Stage 3", [41.2, 44.2, 46.1, 47.3, 53.8])], fmt="n1")
+S.sub("Reported asset-quality ratios (deck)")
+S.inp("gnpa_rep", "GNPA % (as reported, consolidated)", [0.0149, 0.0155, 0.0156, 0.0152, 0.0170], fmt="p2")
+S.inp("nnpa_rep", "NNPA % (as reported)", [0.0112, 0.0117, 0.0118, 0.0115, 0.0129], fmt="p2")
+S.inp("dpd30", "30+ DPD %", [0.0645, 0.0634, 0.0648, 0.0621, 0.0687], fmt="p2")
+S.inp("coll", "Collection efficiency %", [0.9912, 0.9936, 0.9910, 1.0050, 0.9852], fmt="p2")
+S.bps("gnpa_b", "GNPA - QoQ change", "gnpa_rep")
+
+S.section("6. BALANCE SHEET (consolidated, period-end)")
+bs_section(S,
+           [("b_sc", "Share capital", [100, 100, 100, 100, 100]), ("b_res", "Reserves & surplus", [4315, 4557, 4697, 4960, 5098])],
+           [("b_borr", "Borrowings", [7101, 7284, 7515, 7874, 8236]), ("b_ol", "Other liabilities & provisions", [77, 83, 85, 110, 127])],
+           [("loans", "Loan assets", ["=11592-9-594-69-47", 11243, 11612, 12207, 12586]), ("a_fa", "Fixed assets", [9, 9, 9, 9, 10]), ("a_liq", "Liquid assets (bank FDs / MFs etc.)", [594, 563, 490, 557, 676]), ("a_fin", "Financial assets", [69, 102, 163, 202, 242]), ("a_nfa", "Non-financial assets", [47, 105, 121, 69, 47])],
+           div=None, fmt="n0")
+S.note("Jun-25 loan assets shown as balancing figure (Rs 10,873 Cr) - the Q1FY27 deck's Jun-25 column prints 10,824 and does not foot to total assets of Rs 11,592 Cr.")
+S.calc("liq", "Liquid assets as % of total assets", "=[a_liq]/[ta]", fmt="p1")
+S.calc("loans_q", "Loan assets - QoQ %", "=[loans]/[loans@p]-1", fmt="g1", cols="CDEF", indent=1)
+S.calc("bvps", "Book value per share (Rs; share capital Rs 100 Cr at FV Rs 2 = 50 Cr shares)", "=[nw]/50", fmt="n1", bold=True)
+
+car_section(S, tot=[0.700, 0.692, 0.705, 0.710, 0.700])
+S.note("CRAR is on a standalone (Aptus Value Housing Finance) regulatory basis as per the deck snapshot.")
+
+S.section("8. NETWORK & PRODUCTIVITY")
+S.inp("br", "Branches (period-end)", [301, 321, 335, 339, 372], fmt="n0")
+S.calc("br_add", "Net branch additions in quarter", "=[br]-[br@p]", fmt="n0", cols="CDEF")
+S.inp("emp", "Employees", [3429, 3717, 3857, 3807, 4094], fmt="n0")
+S.calc("aum_br", "AUM per branch (Rs Cr)", "=[aum]/[br]", fmt="n1")
+S.calc("aum_emp", "AUM per employee (Rs Cr)", "=[aum]/[emp]", fmt="n2")
+S.calc("emp_br", "Employees per branch", "=[emp]/[br]", fmt="n1")
+S.calc("cust_br", "Customers per branch ('000)", "=[cust]/[br]", fmt="n2")
+
+add_mix(S, "Aptus")
+S.note("Source: Q1FY26-Q1FY27 investor presentations (snapshot, consolidated P&L and balance sheet, ECL provisioning, yield/CoB/spread, asset-quality and funding-mix pages). Q1FY27 deck is image-only - values read from the slides.")
+
+if __name__ == "__main__":
+    last, errs = S.write(PATH, carry_note=old_commentary(PATH))
+    print("rows to", last, "errors:", errs)

@@ -1,0 +1,12 @@
+Row2: A2=[=+'P&L BS'!A2]->ICICI Pru Life
+Row4: B4=[=+'P&L BS'!B4]->FY14 | C4=[=+'P&L BS'!C4]->FY15 | D4=[=+'P&L BS'!D4]->FY16 | E4=[=+'P&L BS'!E4]->FY17 | F4=[=+'P&L BS'!F4]->FY18 | G4=[=+'P&L BS'!G4]->FY19 | H4=[=+'P&L BS'!H4]->FY20E | I4=[=+'P&L BS'!I4]->FY21E
+Row6: A6='Available Assets in Policyholders’ Funds (adjusted value of Assets as mentioned in Form IRDA-Assets-AA)' | B6=748883.116 | C6=932957.961 | D6=966347.98 | E6=1152955.173 | F6=1310171.588 | G6=1517199.343
+Row7: A7='Liabilities (reserves as mentioned in Form HG)' | B7=[=+'P&L BS'!B154]->740779.201 | C7=[=+'P&L BS'!C154]->920340.233 | D7=[=+'P&L BS'!D154]->955495.047 | E7=[=+'P&L BS'!E154]->1130470.597 | F7=[=+'P&L BS'!F154]->1284945.569 | G7=[=+'P&L BS'!G154]->1494975.354
+Row8: A8='Other Liabilities (other liabilities in respect of Policyholders’ Fund as mentioned in Balance Sheet)' | B8=3063.524 | C8=7342.838 | D8=4233.8 | E8=16456.677 | F8=16475.16 | G8=11967.385
+Row10: A10='Excess in Policyholders’ Funds ' | B10=[=+B6-B7-B8]->5040.391000000038 | C10=[=+C6-C7-C8]->5274.890000000003 | D10=[=+D6-D7-D8]->6619.132999999961 | E10=[=+E6-E7-E8]->6027.898999999885 | F10=[=+F6-F7-F8]->8750.859000000088 | G10=[=+G6-G7-G8]->10256.60400000006
+Row12: A12='Available Assets in Shareholders’ Funds (adjusted value of Assets as mentioned in Form IRDA-Assets-AA)' | B12=58081.878 | C12=61802.307 | D12=67625.117 | E12=69243.221 | F12=78818.898 | G12=88293.816
+Row13: A13='Other Liabilities (other liabilities in respect of Shareholders’ Funds as mentioned in Balance Sheet)' | B13=16650.081 | C13=14216.437 | D13=17778.072 | E13=11905.545 | F13=18000.809 | G13=24673.887
+Row15: A15='Excess in Shareholders’ Funds' | B15=[=+B12-B13]->41431.797 | C15=[=+C12-C13]->47585.87 | D15=[=+D12-D13]->49847.045 | E15=[=+E12-E13]->57337.67600000001 | F15=[=+F12-F13]->60818.089 | G15=[=+G12-G13]->63619.929000000004
+Row17: A17='Total Available Solvency Margin [ASM]' | B17=[=+B10+B15]->46472.18800000004 | C17=[=+C10+C15]->52860.76000000001 | D17=[=+D10+D15]->56466.177999999956 | E17=[=+E10+E15]->63365.574999999895 | F17=[=+F10+F15]->69568.94800000009 | G17=[=+G10+G15]->73876.53300000007
+Row19: A19='Total Required Solvency Margin [RSM]' | B19=12481.4 | C19=15688.927 | D19=17647.571 | E19=22573.111 | F19=27552.696 | G19=34377.96
+Row21: A21='Solvency Ratio (Total ASM/Total RSM)' | B21=[=+B17/B19]->3.723315333215828 | C21=[=+C17/C19]->3.3693037133769574 | D21=[=+D17/D19]->3.1996572219485593 | E21=[=+E17/E19]->2.807126363751983 | F21=[=+F17/F19]->2.5249415882932142 | G21=[=+G17/G19]->2.148950461283918

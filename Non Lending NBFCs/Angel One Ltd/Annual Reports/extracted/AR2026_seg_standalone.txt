@@ -1,0 +1,208 @@
+
+===== PDF PAGE 144 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+47 FAIR VALUE MEASUREMENT
+A Financial instruments by category:
+(H in million)
+Particulars FVOCI FVTPL Amortised Cost
+As at 31 March, 2026
+Financial assets (other than investment in subsidiaries)*
+Cash and cash equivalents - - 1,015.25
+Bank balance other than cash and cash equivalents - - 1,63,410.71
+Trade receivables - - 4,191.73
+Loans - - 51,281.17
+Investments - 0.00 -
+Other financial assets - - 8,119.88
+Total financial assets - 0.00 2,28,018.74
+Financial liabilities
+Trade payables - - 91,700.11
+Debt securities - - 29,528.07
+Borrowings (other than debt securities) - - 49,262.54
+Lease liabilities - - 585.00
+Other financial liabilities - - 4,808.81
+Total financial liabilities - - 1,75,884.53
+As at 31 March, 2025
+Financial assets (other than investment in subsidiaries)*
+Cash and cash equivalents - - 5,900.28
+Bank balance other than cash and cash equivalents - - 1,09,615.68
+Trade receivables - - 2,936.07
+Loans - - 36,987.75
+Investments - 0.00 -
+Other financial assets - - 1,938.82
+Total financial assets - 0.00 1,57,378.60
+Financial liabilities
+Trade payables - - 73,169.18
+Debt securities - - 8,743.25
+Borrowings (other than debt securities) - - 25,085.05
+Lease liabilities - - 259.08
+Other financial liabilities - - 3,922.04
+Total financial liabilities - - 1,11,178.60
+*Investment in subsidiaries are measured at cost as at 31 March, 2026 and 31 March, 2025.
+B Fair value hierarchy
+The following is the hierarchy for determining and disclosing the fair value of financial instruments by valuation technique:
+Level 1 - Quoted prices (unadjusted) in active markets for identical assets or liabilities.
+Level 2 - Inputs other than quoted prices included within Level 1 that are observable for the asset or liability, either directly (i.e.
+as prices) or indirectly (i.e. derived from prices).
+Level 3 - Inputs for the assets or liabilities that are not based on observable market data (unobservable inputs).
+282 ANGEL ONE LIMITED
+===== PDF PAGE 144 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 283
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+The following table presents fair value hierarchy of assets and liabilities measured at fair value on a recurring basis:
+(H in million)
+Particulars Level 1 Level 2 Level 3 Total
+As at 31 March, 2026
+Financial assets Measured at fair value through profit or loss*
+Investment in equity instruments - - 0.00 0.00
+As at 31 March, 2025
+Financial assets Measured at fair value through profit or loss*
+Investment in equity instruments - - 0.00 0.00
+The carrying amount of cash and bank balances, trade receivables, loans, trade payables, borrowings and other receivables and
+payables are considered to be the same as their fair values due to their short term nature. The fair values of borrowings (lease
+liability) and security deposits were calculated based on cash flows discounted using a current lending rate. They are classified as
+level 3 fair values in the fair value hierarchy due to the inclusion of unobservable inputs including own and counterparty credit risk.
+*Valuation techniques used to determine fair value
+Specific valuation techniques used to value financial instruments includes investment in equity investment valued at quoted
+closing price on stock exchange / other basis based on materiality.
+48 FINANCIAL RISK MANAGEMENT OBJECTIVES AND POLICIES
+The Company is exposed to various financial risks. These risks are categorised into market risk, credit risk and liquidity risk. The
+Company's risk management is coordinated by the Board of Directors and focuses on securing long term and short term cash flows.
+The Company does not engage in trading of financial assets for speculative purposes.
+(A) Market risk
+Market risk is the risk that the fair value of future cash flows of a financial instrument will fluctuate because of changes in market
+prices. Market risk comprises following types of risk: interest rate risk and currency risk. Financial instruments affected by market
+risk include borrowings.
+(i) Interest rate risk
+Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in
+market interest rates. The Company is exposed to interest rate risk arising mainly from borrowings with floating interest rates.
+The Company is exposed to interest rate risk because the cash flows associated with floating rate borrowings will fluctuate
+with changes in interest rates. The Company manages the interest rate risks by maintaining a debt portfolio comprising a mix
+of fixed and floating rate borrowings.
+At the reporting date, the interest profile of the Company’s borrowings is as follows:
+(H in million)
+As at 31 March, 2026 As at 31 March, 2025
+Exposure to interest rate risk % of Total borrowings % of Total
+(J in million) including debt (J in million) borrowings including
+securities debt securities
+Fixed rate borrowings including debt securities 68,759.01 87% 11,758.75 35%
+Variable rate borrowings 10,000.04 13% 22,010.95 65%
+Total borrowings including debt securities 78,759.05 100% 33,769.70 100%
+===== PDF PAGE 145 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Interest rate sensitivity
+The following table demonstrates the sensitivity to a reasonably possible change in interest rates on that portion of loans and
+borrowings. With all other variables held constant, the Company’s profit before tax is affected through the impact on floating
+rate borrowings, as follows:
+(H in million)
+Effect on profit
+Particulars
+before tax
+As at 31 March, 2026
+Increase by 50 basis points (50.00)
+Decrease by 50 basis points 50.00
+As at 31 March, 2025
+Increase by 50 basis points (110.05)
+Decrease by 50 basis points 110.05
+(ii) Foreign currency risk
+Foreign currency risk is the risk that the fair value for future cash flows of a financial instrument will fluctuate because of
+changes in foreign exchange rates. As at each reporting date, the Company does not have significant exposure in foreign
+currency, therefore it is not exposed to currency risk.
+(B) Credit risk
+Credit risk is the risk that the Company will incur a loss because its customers or counterparties fail to discharge their
+contractual obligation. The Company manages and controls credit risk by setting limits on the amount of risk it is willing to
+accept for individual counterparties, and by monitoring exposures in relations to such limits.
+The maximum exposure to credit risk for each class of financial instruments is the carrying amount of that class of financial
+instruments presented in the financial statements. The Company’s major classes of financial assets are cash and cash
+equivalents, loans, term deposits, trade receivables and security deposits.
+Cash and cash equivalents and term deposits with banks are considered to have negligible risk or nil risk, as they are maintained
+with high rated banks / financial institutions as approved by the Board of directors. Security deposits are kept with stock
+exchanges for meeting minimum base capital requirements. These deposits do not have any credit risk.
+The management has established accounts receivable policy under which customer accounts are regularly monitored. The
+Company has a dedicated risk management team, which monitors the positions, exposures and margins on a continuous basis.
+Expected credit loss
+A) Trade receivables
+The Company applies the Ind AS 109 simplified approach to measure expected credit losses which uses a lifetime expected
+loss allowance (ECL) for all trade receivables.
+The application of simplified approach does not require the Company to track changes in credit risk. Rather, it recognises
+impairment loss allowance based on lifetime ECLs at each reporting date, right from its initial recognition.
+To measure the expected credit losses, trade receivables have been grouped based on shared credit risk characteristics
+as follow:
+• Receivable from Brokerage (Secured by collaterals mainly in form of Securities of listed Company)
+• Receivable from Exchange (Unsecured)
+• Receivable from Depository (Secured by collaterals mainly in form of Securities of listed Company)
+• Receivable from Distribution Operations (Unsecured)
+284 ANGEL ONE LIMITED
+===== PDF PAGE 145 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 285
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Receivable from exchange (unsecured) : There are no historical loss incurred in respect of receivable from exchange. Entire
+exposure/receivable as at each reporting period is received and settled within 7 days from reporting period. Therefore, no
+ECL is recognised in respect of receivable from exchange.
+Receivable from brokerage and depository: Company has large number of customer base with shared credit risk
+characteristics. As per policy of the Company, trade receivable to the extent not covered by collateral (i.e. unsecured trade
+receivable) is considered as default and are fully written off as bad debt against respective trade receivables and the amount
+of loss is recognised in the statement of profit and loss. Subsequent recoveries of amounts previously written off are credited
+to the income statement as bad debts recovered. Trade receivable of the Company are of short duration with credit period
+ranging up to maximum 30 days. In case of delay in collection, the Company has right to charges interest (commonly referred
+as delayed payment charges) on overdue amount for the overdue period. However, in case of receivable from depository,
+the Company doesn’t have right to charge interest. Though credit period given to customer in respect of receivable from
+depository is very short, generally there is significant delay in ultimate collection. The Company has computed expected
+credit loss due to significant delay in collection. Incremental borrowing rate is considered as effective interest rate on these
+trade receivable for the purpose of computing time value loss.
+Receivable from distribution operations (unsecured) : For receivables from distribution operations (unsecured), the Company
+applies an ageing-based provisioning matrix to compute ECL, with IPO distribution receivables and other commission/fees
+receivables provisioned at rates ranging from Nil to 100% depending on their ageing and recoverability. These ECL rates
+reflect the Company’s historical experience and are reviewed at each reporting date.
+(H in million)
+As at As at Particulars
+31 March, 2026 31 March, 2025
+Trade receivables
+Not due 577.68 996.73
+Past due 1-30 days 3,524.71 1,811.62
+Past due 31-60 days 6.91 8.21
+Past due 61-90 days 3.76 4.76
+Past due more than 90 days 87.88 123.61
+Loss allowances (9.21) (8.86)
+Carrying amount 4,191.73 2,936.07
+Movements in the allowances for impairment in respect of trade receivables is as follows:
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Opening provision 8.86 10.12
+Creation / (utilisation) during the year 0.35 (1.26)
+Closing provision 9.21 8.86
+B) Margin trading facilities:
+In accordance with Ind AS 109, the Company applies expected credit loss model (ECL) for measurement and recognition of
+impairment loss. The expected credit loss is a product of exposure at default (EAD), probability of default (PD) and loss given
+default (LGD). The financial assets have been segmented into three stages based on the risk profiles, primarily based on
+past due.
+Company has large number of customer base with shared credit risk characteristics. Margin trading facilities are secured by
+collaterals. As per policy of the Company, margin trading facilities to the extent covered by collateral and servicing interest
+on a regular basis is not considered as due/default. Accounts becoming due/default are fully written off as bad debt against
+respective receivables and the amount of loss is recognised in the Statement of Profit and Loss. Subsequent recoveries of
+amounts previously written off are credited to the Statement of Profit and Loss as bad debts recovered.

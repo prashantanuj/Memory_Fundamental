@@ -1,0 +1,1089 @@
+=== Summary ===
+2: =+'P&L BS'!A2
+4: Summary of financial statements (₹ mn)
+5: POLICY HOLDER A/C 
+6: Gross premium income 
+7:  Net premium income 
+8:  Income from investments (Net) 
+9:  Other income 
+10:  Contribution from Shareholder to Policyholder Account
+11: Income on Unclaimed amount Policyholder
+12:  total income 
+13:  Commissions 
+14:  Brokerage 
+15:  Operating expenses related to insurance business
+16:  Service tax/GST charge on linked charges
+17:  Provision for tax 
+18:  Provision for diminution in the value of investments (net)
+19:  Provisions (other than taxation) - Others
+20:  Total expenses 
+21:  Payment to policyholders 
+22:  Increase in actuarial liability 
+23: Provision for Linked Liabilities
+24:  Surplus/(Deficit) from operations 
+26: SHAREHOLER A/C
+27:  Total income under Shareholders' Account
+28:  Profit/(loss) before tax
+29:  Provisions for tax 
+30:  Profit/(loss) after tax 
+31:  Profit/(loss) carried to Balance Sheet 
+33: Shareholders' Account 
+34: Total income under Shareholders Account 
+35: Total expenses under Shareholder's Account 
+36:  Profit /(loss) before tax
+37: Provisions for tax 
+38:  Profit/ (loss) after tax 
+39:  Profit /(loss) carried to Balance sheet 
+41: MISCELLANEOUS 
+42:  (A) Policyholders account: 
+43: Total funds 
+44: Total Investments 
+45: Yield on investments (%)(Investment income/((Opening investments + Closing investments)/2)
+47: (B) Shareholders account : 
+48: Total funds 
+49: Total Investments 
+50: Yield on investments (%)
+52: Yield on total investments
+53: Paid up equity capital 
+54: Net worth 
+55:  Total Assets 
+56:  Earnings per share 
+57: Basic earnings per share (`) 
+58: Diluted earnings per share (`) 
+59:  Book value per share (`) 
+63:  Accounting ratios
+64:  New business premium income growth (segment-wise) 
+65: Participating Life 
+66: Participating Pension 
+67: Non Participating 
+68: Non Participating Variable 
+69: Non Participating Variable Pension 
+70: Annuities Non Participating 
+71: Health
+72: Linked Life 
+73: Linked Pension 
+74: Linked Health 
+75: Linked Group
+76: Linked Group Life
+77: Linked Group Pension
+79:  Net retention ratio 
+80: (Net premium divided by gross premium) 
+83: Yield on investments (%)(Investment income/((Opening investments + Closing investments)/2)
+84: (a) Interest, dividend and rent - Gross Yield
+85: PAR
+86: Non-PAR
+87: Linked
+88: (b) Profit on sale / redemption of investments
+89: (c) (Loss on sale / redemption of investments)
+90: (d) Transfer / Gain on revaluation / Change in Fair value*
+91: (e) Amortisation of (premium) /discount on investments
+102: Ratio of expenses of management
+103: (Expenses of management including commission divided by the total gross direct premium) 
+105: Commission Ratio 
+106: (Gross commission paid to Gross premium) 
+107: Commission Ratio-Premium wise
+108: First year Premiums
+109: PAR
+110: Non-PAR
+111: Linked
+112: Renewal Premiums
+113: PAR
+114: Non-PAR
+115: Linked
+116: Single Premiums
+117: PAR
+118: Non-PAR
+119: Linked
+121: Ratio of policyholders liabilities to shareholders’ funds
+123: Growth rate of shareholders’ fund 
+125: Ratio of surplus to policyholders liability 
+126: Participating Life 
+127: Participating Pension 
+128: Non Participating 
+129: Non Participating Variable 
+130: Non Participating Variable Pension 
+131: Annuities Non Participating 
+132: Health
+133: Linked Life 
+134: Linked Pension 
+135: Linked Group
+136: Linked Health 
+137: Linked Group Life
+138: Linked Group Pension
+140: Change in networth 
+141: Profit after tax/Total income 
+142: (Total Real Estate + Loans)/Cash & invested assets 
+143: Total Investment/(Capital + Surplus)
+144: Total Affiliated Investment/(Capital+Surplus) 
+146: Investment Yield (gross and Net)
+147: 1. Without Unrealised Gains/Losses
+148: Shareholders' Funds
+149: Policyholders' Funds
+150: Non Linked
+151:       Participating
+152:       Non Participating
+153: Linked
+154:       Non Participating
+156: Income from Investment  (gross and Net)
+157: 1. Without Unrealised Gains/Losses
+158: Shareholders' Funds
+159: Policyholders' Funds
+160: Non Linked
+161:       Participating
+162:       Non Participating
+163: Linked
+164:       Non Participating
+165: Total Income from Policyholder fund
+167: 2. With Unrealised Gains/Losses
+168: Shareholders' Funds
+169: Policyholders' Funds
+170: Non Linked
+171:       Participating
+172:       Non Participating
+173: Linked
+174:       Non Participating
+176: 2. With Unrealised Gains/Losses
+177: Shareholders' Funds
+178: Policyholders' Funds
+179: Non Linked
+180:       Participating
+181:       Non Participating
+182: Linked
+183:       Non Participating
+184: Total Income from Policyholder fund
+187: Conservation ratio 
+188: Participating Life 
+189: Participating Pension 
+190: Non Participating 
+191: Non Participating Variable 
+192: Non Participating Variable Pension 
+193: Annuities Non Participating 
+194: Health
+195: Linked Life 
+196: Linked Pension 
+197: Linked Health 
+198: Linked Group
+199: Linked Group Life
+200: Linked Group Pension
+203: Persistency ratios ( By premiums)
+204: 13th month
+205: 25th month
+206: 37th month
+207: 49th month
+208: 61st month
+212:  NPA Ratio 
+213: Gross NPA Ratio 
+214: Net NPA Ratio 
+216:  Solvency Ratio 
+218: Computation of Controlled fund as per the Balance Sheet 
+219: Policyholders' Fund (Life Fund)
+221: Participating Individual Life 
+222: Participating Individual Pension 
+223: Participating Group Life 
+224: Participating Group Pension 
+225: Non Participating Individual Life
+226: Non Participating Group Life
+227: Non Participating Individual Annuity 
+228: Non Participating Health
+229: Non Participating Group Variable Insurance 
+230: Non Participating Group Variable Insurance Pension 
+231: Linked Individual Life
+232: Linked Group Life
+233: Linked Individual Pension 
+234: Linked Group Superannuation 
+235: Linked Group Gratuity 
+236: Linked Health 
+237: Funds for Future Appropriations (FFA)
+238: Total (A)
+240: Par Fund
+241: Non-Par Fund
+242: Linked Fund
+243: Total
+244: FFA/Par Funds(%)
+246: Shareholders' Fund 
+247: Paid up Capital
+248: Reserves & Surplus 
+249: Fair Value Change 
+250: Total (B)
+252: Misc. expenses not written off 
+253: Credit/(Debit) from Profit & Loss Account 
+254: Total ( C )
+255: Total shareholders' funds (B+C)
+256: Controlled Fund (Total (A+B-C)
+259: Reconciliation of the Controlled Fund from Revenue and Profit & Loss Account 
+260: Opening Balance of Controlled Fund 
+261: Add: Inflow
+262: Premium Income
+263: Less: Reinsurance ceded 
+264: Net Premium 
+265: Investment Income
+266: Other Income 
+267: Funds transferred from Shareholders' Accounts 
+268: Total Income 
+269: Less: Outgo 
+270: (i)  Benefits paid (Net)
+271: (ii)  Interim Bonus Paid 
+272: (iii)  Change in Valuation of Liability
+273: (iv)  Commission 
+274: (v)  Operating Expenses
+275: (vi)  GST/Service tax charge on linked charges 
+276: (vi)  Provision for Taxation 
+277: (a)  FB
+278: (b)  I.T
+279: Total Outgo 
+280: Surplus of the Policyholders' Fund 
+281: Less: transferred to Shareholders' Account 
+282: Net Flow in Policyholders' account
+283: Add: Net income in Shareholders' Fund
+284: Net Inflow/Outflow
+285: Add: Change in Valuation Liabilities 
+286: Add: Increase in Paid up Capital
+287: Less: Dividend & dividend distribution tax
+288: Closing balance of controlled fund as per cash flow 
+289: Change in fair value change & revaluation reserve account 
+290: Closing balance of controlled fund
+291: As Per Balance Sheet 
+292: Difference, if any 
+294: Reconciliation with Shareholders' and Policyholders' Fund 
+295: Policyholders' Funds 
+296: Policyholders' Funds - Traditional-PAR and NON-PAR 
+297: Opening Balance of the Policyholders' Fund 
+298: Add: Surplus of the Revenue Account 
+299: Add: Change in Valuation Liabilities 
+300: Total
+301: Change in fair value change & revaluation reserve account 
+302: Total
+303: As per Balance Sheet 
+304: Difference, if any 
+306:  Policyholders' Funds - Linked 
+307: Opening Balance of the Policyholders' Fund 
+308: Add: Surplus of the Revenue Account 
+309: Total
+310: As per Balance Sheet 
+311: Difference, if any 
+313:  Shareholders' Funds 
+314: Opening Balance of Shareholders' Fund 
+315: Add: Net income of Shareholders' account (P&L) 
+316: Add: Infusion of Capital 
+317: Less: Dividend & dividend distribution tax 
+318: Closing Balance of the Shareholders' fund
+319: Change in fair value change
+320: Closing Balance of the Shareholders' fund 
+321: As per Balance Sheet 
+322: Difference, if any 
+=== Schedule ===
+2: =+'P&L BS'!A2
+5: Schedule 1 PREMIUM (Net of Goods and Service Tax/ Service Tax)
+6: First year Premiums
+8: Renewal Premiums
+9: Single Premiums
+11: Premium Income in India
+12: Premium Income from outside India
+13: Total Premium
+15: Schedule 1 PREMIUM (Net of Goods and Service Tax/ Service Tax)
+16: First year Premiums (Income)
+17: Participating Life 
+18: Participating Pension 
+19: Non Participating 
+20: Non Participating Variable 
+21: Non Participating Variable Pension 
+22: Annuities Non Participating 
+23: Health
+24: Linked Life 
+25: Linked Pension 
+26: Linked Health 
+27: Linked Group Life
+28: Linked Group Pension
+29: Total
+30: Par
+31: Non-Par
+32: Linked
+33: Total
+35: Renewal premiums (Income)
+36: Participating Life 
+37: Participating Pension 
+38: Non Participating 
+39: Non Participating Variable 
+40: Non Participating Variable Pension 
+41: Annuities Non Participating 
+42: Health
+43: Linked Life 
+44: Linked Pension 
+45: Linked Health 
+46: Linked Group Life
+47: Linked Group Pension
+48: Total
+49: Par
+50: Non-Par
+51: Linked
+52: Total
+54: Single premiums (Income)
+55: Participating Life 
+56: Participating Pension 
+57: Non Participating 
+58: Non Participating Variable 
+59: Non Participating Variable Pension 
+60: Annuities Non Participating 
+61: Health
+62: Linked Life 
+63: Linked Pension 
+64: Linked Health 
+65: Linked Group Life
+66: Linked Group Pension
+67: Total
+68: Par
+69: Non-Par
+70: Linked
+71: Total
+73: Income from Investments
+74: (a) Interest, dividend and rent - Gross
+75: Participating Life 
+76: Participating Pension 
+77: Non Participating 
+78: Non Participating Variable 
+79: Non Participating Variable Pension 
+80: Annuities Non Participating 
+81: Health
+82: Linked Life 
+83: Linked Pension 
+84: Linked Health 
+85: Linked Group Life
+86: Linked Group Pension
+87: Sub-Total
+88: Par
+89: Non-Par
+90: Linked
+91: Total
+92: Income AS A % OF TOTAL POLICYHOLDER INVESTMENTS
+94: (b) Profit on sale/redemption of investments
+95: Participating Life 
+96: Participating Pension 
+97: Non Participating 
+98: Non Participating Variable 
+99: Non Participating Variable Pension 
+100: Annuities Non Participating 
+101: Health
+102: Linked Life 
+103: Linked Pension 
+104: Linked Health 
+105: Linked Group Life
+106: Linked Group Pension
+107: Sub-Total
+108: Par
+109: Non-Par
+110: Linked
+111: Total
+115: (c) (Loss) on sale/redemption of investments
+116: Participating Life 
+117: Participating Pension 
+118: Non Participating 
+119: Non Participating Variable 
+120: Non Participating Variable Pension 
+121: Annuities Non Participating 
+122: Health
+123: Linked Life 
+124: Linked Pension 
+125: Linked Health 
+126: Linked Group Life
+127: Linked Group Pension
+128: Sub-Total
+129: Par
+130: Non-Par
+131: Linked
+132: Total
+135: (d) Transfer/gain on revaluation/change in fair value
+136: Participating Life 
+137: Participating Pension 
+138: Non Participating 
+139: Non Participating Variable 
+140: Non Participating Variable Pension 
+141: Annuities Non Participating 
+142: Health
+143: Linked Life 
+144: Linked Pension 
+145: Linked Health 
+146: Linked Group Life
+147: Linked Group Pension
+148: Sub-Total
+149: Par
+150: Non-Par
+151: Linked
+152: Total
+156: (e) Accretion of discount/(amortisation of premium) (Net)
+157: Participating Life 
+158: Participating Pension 
+159: Non Participating 
+160: Non Participating Variable 
+161: Non Participating Variable Pension 
+162: Annuities Non Participating 
+163: Health
+164: Linked Life 
+165: Linked Pension 
+166: Linked Health 
+167: Linked Group Life
+168: Linked Group Pension
+169: Sub-Total
+170: Par
+171: Non-Par
+172: Linked
+173: Total
+176: Contribution from the Shareholders' account
+177: Participating Life 
+178: Participating Pension 
+179: Non Participating 
+180: Non Participating Variable 
+181: Non Participating Variable Pension 
+182: Annuities Non Participating 
+183: Health
+184: Linked Life 
+185: Linked Pension 
+186: Linked Health 
+187: Linked Group Life
+188: Linked Group Pension
+189: Sub-Total
+190: Par
+191: Non-Par
+192: Linked
+193: Total
+196: Fees and charges
+197: Participating Life 
+198: Participating Pension 
+199: Non Participating 
+200: Non Participating Variable 
+201: Non Participating Variable Pension 
+202: Annuities Non Participating 
+203: Health
+204: Linked Life 
+205: Linked Pension 
+206: Linked Health 
+207: Linked Group Life
+208: Linked Group Pension
+209: Sub-Total
+210: Par
+211: Non-Par
+212: Linked
+213: Total
+216: Commission
+217: Direct-First year Premiums (Commission)
+218: Participating Life 
+219: Participating Pension 
+220: Non Participating 
+221: Non Participating Variable 
+222: Non Participating Variable Pension 
+223: Annuities Non Participating 
+224: Health
+225: Linked Life 
+226: Linked Pension 
+227: Linked Health 
+228: Linked Group Life
+229: Linked Group Pension
+230: Sub-Total
+231: Par
+232: Non-Par
+233: Linked
+234: Total
+236: Direct-Renewal premiums (Commission)
+237: Participating Life 
+238: Participating Pension 
+239: Non Participating 
+240: Non Participating Variable 
+241: Non Participating Variable Pension 
+242: Annuities Non Participating 
+243: Health
+244: Linked Life 
+245: Linked Pension 
+246: Linked Health 
+247: Linked Group Life
+248: Linked Group Pension
+249: Sub-Total
+250: Par
+251: Non-Par
+252: Linked
+253: Total
+255: Direct-Single premiums (Commission)
+256: Participating Life 
+257: Participating Pension 
+258: Non Participating 
+259: Non Participating Variable 
+260: Non Participating Variable Pension 
+261: Annuities Non Participating 
+262: Health
+263: Linked Life 
+264: Linked Pension 
+265: Linked Health 
+266: Linked Group Life
+267: Linked Group Pension
+268: Sub-Total
+269: Total
+270: Par
+271: Non-Par
+272: Linked
+273: Total
+275: Operating Expenses Related to Insurance Business
+277: Employees’ remuneration
+278: Travel conveyance
+279: Agents training, recruitment and incentives
+280: Rents, rates and taxes
+281: Advertisement and publicity
+282: Others
+283: Total
+286: Participating Life 
+287: Participating Pension 
+288: Non Participating 
+289: Non Participating Variable 
+290: Non Participating Variable Pension 
+291: Annuities Non Participating 
+292: Health
+293: Linked Life 
+294: Linked Pension 
+295: Linked Health 
+296: Linked Group Life
+297: Linked Group Pension
+298: Total
+299: Difference, if any 
+300: Par
+301: Non-Par
+302: Linked
+303: Total
+306: Goods & Service Tax charge on linked charges
+307: Participating Life 
+308: Participating Pension 
+309: Non Participating 
+310: Non Participating Variable 
+311: Non Participating Variable Pension 
+312: Annuities Non Participating 
+313: Health
+314: Linked Life 
+315: Linked Pension 
+316: Linked Health 
+317: Linked Group Life
+318: Linked Group Pension
+319: Total
+320: Difference, if any 
+321: Par
+322: Non-Par
+323: Linked
+324: Total
+327: Benefits Paid [Gross]
+329: Insurance claims
+330: (a) Claims by death
+331: (b) Claims by maturity
+332: (c) Annuities/Pension payment
+333: (d) Other benefits
+334: - Surrender/Withdrawal
+335: -Survival
+336: -Rider
+337: -Health
+338: -Interest on unclaimed amounts
+339: Total
+341: Insurance claims
+342: Participating Life 
+343: Participating Pension 
+344: Non Participating 
+345: Non Participating Variable 
+346: Non Participating Variable Pension 
+347: Annuities Non Participating 
+348: Health
+349: Linked Life 
+350: Linked Pension 
+351: Linked Health 
+352: Linked Group Life
+353: Linked Group Pension
+354: Total
+355: Difference, if any 
+356: Par
+357: Non-Par
+358: Linked
+359: Total
+361: (a) Claims by death
+362: Participating Life 
+363: Participating Pension 
+364: Non Participating 
+365: Non Participating Variable 
+366: Non Participating Variable Pension 
+367: Annuities Non Participating 
+368: Health
+369: Linked Life 
+370: Linked Pension 
+371: Linked Health 
+372: Linked Group Life
+373: Linked Group Pension
+374: Total
+375: Difference, if any 
+377: (b) Claims by maturity
+378: Participating Life 
+379: Participating Pension 
+380: Non Participating 
+381: Non Participating Variable 
+382: Non Participating Variable Pension 
+383: Annuities Non Participating 
+384: Health
+385: Linked Life 
+386: Linked Pension 
+387: Linked Health 
+388: Linked Group Life
+389: Linked Group Pension
+390: Total
+391: Difference, if any 
+393: (c) Annuities/Pension payment
+394: Participating Life 
+395: Participating Pension 
+396: Non Participating 
+397: Non Participating Variable 
+398: Non Participating Variable Pension 
+399: Annuities Non Participating 
+400: Health
+401: Linked Life 
+402: Linked Pension 
+403: Linked Health 
+404: Linked Group Life
+405: Linked Group Pension
+406: Total
+407: Difference, if any 
+409: (d)(1) Surrender/withdrawal
+410: Participating Life 
+411: Participating Pension 
+412: Non Participating 
+413: Non Participating Variable 
+414: Non Participating Variable Pension 
+415: Annuities Non Participating 
+416: Health
+417: Linked Life 
+418: Linked Pension 
+419: Linked Health 
+420: Linked Group Life
+421: Linked Group Pension
+422: Total
+423: Difference, if any 
+425: (d)(2) Survival
+426: Participating Life 
+427: Participating Pension 
+428: Non Participating 
+429: Non Participating Variable 
+430: Non Participating Variable Pension 
+431: Annuities Non Participating 
+432: Health
+433: Linked Life 
+434: Linked Pension 
+435: Linked Health 
+436: Linked Group Life
+437: Linked Group Pension
+438: Total
+439: Difference, if any 
+441: (d)(3) Rider
+442: Participating Life 
+443: Participating Pension 
+444: Non Participating 
+445: Non Participating Variable 
+446: Non Participating Variable Pension 
+447: Annuities Non Participating 
+448: Health
+449: Linked Life 
+450: Linked Pension 
+451: Linked Health 
+452: Linked Group Life
+453: Linked Group Pension
+454: Total
+455: Difference, if any 
+457: (d)(4) Health
+458: Participating Life 
+459: Participating Pension 
+460: Non Participating 
+461: Non Participating Variable 
+462: Non Participating Variable Pension 
+463: Annuities Non Participating 
+464: Health
+465: Linked Life 
+466: Linked Pension 
+467: Linked Health 
+468: Linked Group Life
+469: Linked Group Pension
+470: Total
+471: Difference, if any 
+473: (d)(5) Interest on unclaimed amounts
+474: Participating Life 
+475: Participating Pension 
+476: Non Participating 
+477: Non Participating Variable 
+478: Non Participating Variable Pension 
+479: Annuities Non Participating 
+480: Health
+481: Linked Life 
+482: Linked Pension 
+483: Linked Health 
+484: Linked Group Life
+485: Linked Group Pension
+486: Total
+487: Difference, if any 
+490: Reinsurance ceded ( benefits paid )
+492: Insurance claims
+493: (a) Claims by death
+494: (b) Claims by maturity
+495: (c) Annuities/Pension payment
+496: (d) Other benefits
+497: - Surrender/Withdrawal
+498: -Survival
+499: -Rider
+500: -Health
+501: Total
+503: Insurance claims
+504: Participating Life 
+505: Participating Pension 
+506: Non Participating 
+507: Non Participating Variable 
+508: Non Participating Variable Pension 
+509: Annuities Non Participating 
+510: Health
+511: Linked Life 
+512: Linked Pension 
+513: Linked Health 
+514: Linked Group Life
+515: Linked Group Pension
+516: Total
+517: Difference, if any 
+519: Par
+520: Non-Par
+521: Linked
+522: Total
+524: (a) Claims by death
+525: Participating Life 
+526: Participating Pension 
+527: Non Participating 
+528: Non Participating Variable 
+529: Non Participating Variable Pension 
+530: Annuities Non Participating 
+531: Health
+532: Linked Life 
+533: Linked Pension 
+534: Linked Health 
+535: Linked Group Life
+536: Linked Group Pension
+537: Total
+538: Difference, if any 
+540: (d)(4) Health
+541: Participating Life 
+542: Participating Pension 
+543: Non Participating 
+544: Non Participating Variable 
+545: Non Participating Variable Pension 
+546: Annuities Non Participating 
+547: Health
+548: Linked Life 
+549: Linked Pension 
+550: Linked Health 
+551: Linked Group Life
+552: Linked Group Pension
+553: Total
+554: Difference, if any 
+557: Interim bonus paid
+558: Participating Life 
+559: Participating Pension 
+560: Non Participating 
+561: Non Participating Variable 
+562: Non Participating Variable Pension 
+563: Annuities Non Participating 
+564: Health
+565: Linked Life 
+566: Linked Pension 
+567: Linked Health 
+568: Linked Group Life
+569: Linked Group Pension
+570: Total
+571: Difference, if any 
+572: Par
+573: Non-Par
+574: Linked
+575: Total
+578: (a) Gross (Policy liabilities (non-unit/mathematical reserves))
+579: Participating Life 
+580: Participating Pension 
+581: Non Participating 
+582: Non Participating Variable 
+583: Non Participating Variable Pension 
+584: Annuities Non Participating 
+585: Health
+586: Linked Life 
+587: Linked Pension 
+588: Linked Health 
+589: Linked Group Life
+590: Linked Group Pension
+591: Total
+592: Difference, if any 
+593: Par
+594: Non-Par
+595: Linked
+596: Total
+599: (b) Amount ceded in Reinsurance
+600: Participating Life 
+601: Participating Pension 
+602: Non Participating 
+603: Non Participating Variable 
+604: Non Participating Variable Pension 
+605: Annuities Non Participating 
+606: Health
+607: Linked Life 
+608: Linked Pension 
+609: Linked Health 
+610: Linked Group Life
+611: Linked Group Pension
+612: Total
+613: Difference, if any 
+614: Par
+615: Non-Par
+616: Linked
+617: Total
+619: Total Amount of  Reinsurance Ceded 
+620: (Terminal Bonus + Benefits paid)
+623: (d) Unit Reserve
+624: Participating Life 
+625: Participating Pension 
+626: Non Participating 
+627: Non Participating Variable 
+628: Non Participating Variable Pension 
+629: Annuities Non Participating 
+630: Health
+631: Linked Life 
+632: Linked Pension 
+633: Linked Health 
+634: Linked Group Life
+635: Linked Group Pension
+636: Total
+637: Difference, if any 
+638: Par
+639: Non-Par
+640: Linked
+641: Total
+644: (e) Funds for Discontinued Policies
+645: Participating Life 
+646: Participating Pension 
+647: Non Participating 
+648: Non Participating Variable 
+649: Non Participating Variable Pension 
+650: Annuities Non Participating 
+651: Health
+652: Linked Life 
+653: Linked Pension 
+654: Linked Health 
+655: Linked Group Life
+656: Linked Group Pension
+657: Total
+658: Difference, if any 
+659: Par
+660: Non-Par
+661: Linked
+662: Total
+665: Provision for taxation
+666: Participating Life 
+667: Participating Pension 
+668: Non Participating 
+669: Non Participating Variable 
+670: Non Participating Variable Pension 
+671: Annuities Non Participating 
+672: Health
+673: Linked Life 
+674: Linked Pension 
+675: Linked Health 
+676: Linked Group Life
+677: Linked Group Pension
+678: Total
+679: Difference, if any 
+680: Par
+681: Non-Par
+682: Linked
+683: Total
+686: Transfer to Shareholders' account
+687: Participating Life 
+688: Participating Pension 
+689: Non Participating 
+690: Non Participating Variable 
+691: Non Participating Variable Pension 
+692: Annuities Non Participating 
+693: Health
+694: Linked Life 
+695: Linked Pension 
+696: Linked Health 
+697: Linked Group Life
+698: Linked Group Pension
+699: Total
+700: Difference, if any 
+701: Par
+702: Non-Par
+703: Linked
+704: Total
+707: Balance being funds for future appropriation
+708: Participating Life 
+709: Participating Pension 
+710: Non Participating 
+711: Non Participating Variable 
+712: Non Participating Variable Pension 
+713: Annuities Non Participating 
+714: Health
+715: Linked Life 
+716: Linked Pension 
+717: Linked Health 
+718: Linked Group Life
+719: Linked Group Pension
+720: Total
+721: Difference, if any 
+722: Par
+723: Non-Par
+724: Linked
+725: Total
+728: details of surplus after tax
+729: (a) Interim bonuses paid
+730: Participating Life 
+731: Participating Pension 
+732: Non Participating 
+733: Non Participating Variable 
+734: Non Participating Variable Pension 
+735: Annuities Non Participating 
+736: Health
+737: Linked Life 
+738: Linked Pension 
+739: Linked Health 
+740: Linked Group Life
+741: Linked Group Pension
+742: Total
+743: Difference, if any 
+744: Par
+745: Non-Par
+746: Linked
+747: Total
+750: (b) Allocation of bonus to policyholders'
+751: Participating Life 
+752: Participating Pension 
+753: Non Participating 
+754: Non Participating Variable 
+755: Non Participating Variable Pension 
+756: Annuities Non Participating 
+757: Health
+758: Linked Life 
+759: Linked Pension 
+760: Linked Health 
+761: Linked Group Life
+762: Linked Group Pension
+763: Total
+764: Difference, if any 
+765: Par
+766: Non-Par
+767: Linked
+768: Total
+771: (c) Surplus shown in the Revenue Account
+772: Participating Life 
+773: Participating Pension 
+774: Non Participating 
+775: Non Participating Variable 
+776: Non Participating Variable Pension 
+777: Annuities Non Participating 
+778: Health
+779: Linked Life 
+780: Linked Pension 
+781: Linked Health 
+782: Linked Group Life
+783: Linked Group Pension
+784: Total
+785: Difference, if any 
+786: Par
+787: Non-Par
+788: Linked
+789: Total
+792: Surplus After Tax (Revenue Account)
+793: PAR
+794: Non-PAR
+795: Linked
+796: Surplus After Tax (Net of Contribution from Shatreholder)
+797: Add: Contribution from Shatreholder
+798: Surplus after tax
+799: Funds for Future Appropriation
+800: Balance Transfer to shareholder Accounts
+804: SHARE CAPITAL
+805: Issued Capital
+806: Face Value/shares
+807: No of Shares (in mn)
+809: RESERVES AND SURPLUS
+810: Capital Reserve
+811: Capital Redemption Reserve
+812: Share Premium
+813: Revaluation Reserve
+814: General Reserves
+815: Catastrophe Reserve
+816: Other Reserves
+817: Balance of profit in Profit and Loss Account
+818: Total
+820: Investment-Policyholder Non linked
+822: Participating Life 
+823: Participating Pension 
+824: Non Participating 
+825: Non Participating Variable 
+826: Non Participating Variable Pension 
+827: Annuities Non Participating 
+828: Health
+829: Linked Life 
+830: Linked Pension 
+831: Linked Health 
+832: Linked Group Life
+833: Linked Group Pension
+834: Total
+835: As Per Balance Sheet 
+836: Difference, if any 
+837: Par
+838: Non-Par
+839: Linked
+840: Total
+843: Investment-Assets held to cover Linked Libilities
+845: Linked Life 
+846: Linked Pension 
+847: Linked Health 
+848: Linked Group Life
+849: Linked Group Pension
+850: Total
+851: As Per Balance Sheet 
+852: Difference, if any 
+855: Asset Composition-Linked funds
+857: Equity shares
+859: Government securities
+861: Debentures and bonds
+863: Money market instruments
+865: Mutual funds
+867: Fixed deposits
+869: Investment property
+871: Loan against policies
+873: Net current assets and other investments
+874: Total Linked Funds
+875: Total
+876: As per Balance Sheet 
+877: Difference, if any 
+879: Asset Composition-Non Linked funds
+881: Equity shares
+883: Government securities
+885: Debentures and bonds
+887: Money market instruments
+889: Mutual funds
+891: Fixed deposits
+893: Investment property
+895: Loan against policies
+897: Net current assets and other investments
+898: Total Non-Linked Funds
+899: Total (%)
+900: As per Balance Sheet 
+901: Difference, if any 
+903: Asset Composition-Shareholder's funds
+905: Equity shares
+907: Government securities
+909: Debentures and bonds
+911: Money market instruments
+913: Mutual funds
+915: Fixed deposits
+917: Investment property
+919: Loan against policies
+921: Net current assets and other investments
+922: Total Shareholder's Funds
+923: Total (%)
+924: As per Balance Sheet 
+925: Difference, if any 
+927: Funds Mix 
+929: Linked Funds(%)
+931: Non-Linked Funds(%)
+933: Shareholders Funds(%)
+934: Total
+935: Total (%)

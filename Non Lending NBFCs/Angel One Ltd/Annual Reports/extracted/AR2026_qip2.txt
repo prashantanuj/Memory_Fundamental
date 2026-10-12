@@ -1,0 +1,467 @@
+
+===== PDF PAGE 118 - LEFT HALF =====
+Standalone Statement of Cash Flow
+for the year ended 31 March, 2026
+(H in million)
+Note Year ended Year ended
+No. 31 March, 2026 31 March, 2025
+A. Cash flow from operating activities
+Profit before tax 13,730.07 16,344.18
+Adjustments for non cash and non-operating activities:
+Depreciation, amortisation and impairment 37 1,172.57 995.06
+(Gain) / loss on cancellation of lease 33 (1.74) (0.74)
+Expense on employee stock option scheme 36 1,680.01 973.68
+Interest income on inter corporate deposits 29 - (0.02)
+Lease income from subsidiary companies and directors 33 (24.09) (20.84)
+Interest expense on borrowings 34 3,990.01 2,453.71
+Interest on Income tax 31.60 (0.85)
+Expected credit loss on trade receivables 35 4.64 3.30
+Bad debt written off (net) 35 26.37 21.69
+Interest income on financial assets (5.30) (5.07)
+(Profit) / loss on sale of property, plant and equipment 38 5.60 0.49
+Net (gain) / loss on fair value changes 32 (22.66) (3.90)
+Operating profit before working capital changes 20,587.08 20,760.69
+Changes in working capital
+Increase / (decrease) in trade payables 18,535.64 1,205.35
+Increase / (decrease) in other financial liabilities (704.08) (35.94)
+Increase / (decrease) in other non-financial liabilities (43.70) 88.45
+Increase / (decrease) in provisions 83.61 107.46
+(Increase) / decrease in trade receivables (1,282.39) 1,894.34
+(Increase) / decrease in loans (14,292.92) (22,146.52)
+(Increase) / decrease in bank balance other than cash and cash equivalents (53,795.03) (22,479.44)
+(Increase) / decrease in other financial assets (6,196.80) 6,537.21
+(Increase) / decrease in other non-financial assets (21.72) (9.07)
+Cash generated from / (used in) operations (37,130.31) (14,077.47)
+Income tax paid (net of refunds) (3,405.53) (4,038.41)
+Net cash (used in) / generated from operating activities (A) (40,535.84) (18,115.88)
+B. Cash flow from investing activities
+Purchase of property, plant and equipment and intangible assets (737.63) (1,538.99)
+Proceeds from sale of property, plant and equipment and intangible assets 4.04 4.30
+Interest received on inter corporate deposit 29 - 0.02
+Lease income from subsidiary companies and directors 33 24.09 20.84
+Inter corporate deposits given (26.50) 2.82
+Inter corporate deposit repayment received 26.00 (2.82)
+Investment in subsidiaries (258.60) (5.00)
+Payment for purchase of mutual funds (59,447.03) (499.98)
+Proceeds from redemption of mutual funds 59,464.99 503.88
+Net cash (used in) / generated from investing activities (B) (950.64) (1,514.93)
+C. Cash flow from financing activities
+Proceeds from / (repayments) of overdrafts and WCDL 24,211.89 1,030.73
+Proceeds from debt securities (net) 89,605.00 43,380.00
+Repayments of debt securities (67,837.50) (35,797.50)
+Repayment of long term borrowings - vehicle loan (7.36) (9.21)
+Proceeds from issue of equity shares 166.59 15,113.35
+Share issue expenses - (257.47)
+Interest paid on borrowings (4,966.67) (2,562.90)
+Interest paid on income tax - 0.27
+Inter corporate deposit taken 1,710.00 4,109.40
+Inter corporate deposit repaid (1,710.00) (5,281.79)
+Dividend paid 28 (4,442.08) (1,985.82)
+230 ANGEL ONE LIMITED
+===== PDF PAGE 118 - RIGHT HALF =====
+ANNUAL REPORT 2025-26
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+231
+Statutory
+Reports
+Financial
+Reports
+Standalone Statement of Cash Flow
+for the year ended 31 March, 2026
+(H in million)
+Note Year ended Year ended
+No. 31 March, 2026 31 March, 2025
+Interest paid on lease liabilities (33.06) (19.92)
+Repayment of lease liabilities (95.36) (59.84)
+Net cash (used in) / generated from financing activities (C) 36,601.45 17,659.30
+Net increase / (decrease) in cash and cash equivalents (A+B+C) (4,885.03) (1,971.51)
+Cash and cash equivalents at the beginning of the year 5,900.28 7,871.79
+Cash and cash equivalents at the end of the year 1,015.25 5,900.28
+Cash and cash equivalents comprise
+Balances with banks
+In current accounts 1,015.21 5,900.26
+Cash on hand 0.04 0.02
+Cheques on hand - -
+Total cash and bank balances at end of the year 4 1,015.25 5,900.28
+Notes:
+1. Changes in liabilities arising from financing activities
+(H in million)
+As at
+1 April, 2025 Cash flows New leases Other
+31 March, 2026
+Borrowings (other than 25,085.05 24,204.53 - (27.04) 49,262.54
+debt securities)
+Debt securities 8,743.25 21,767.50 - (982.68) 29,528.07
+Lease liabilities 259.08 (128.42) 442.17 12.17 585.00
+Total liabilities from 34,087.38 45,843.61 442.17 (997.55) 79,375.61
+financing activities
+(H in million)
+As at
+1 April, 2024 Cash flows New leases Other
+31 March, 2025
+Borrowings (other than 25,195.22 (150.87) - 40.70 25,085.05
+debt securities)
+Debt securities 1,330.56 7,582.50 - (169.81) 8,743.25
+Lease liabilities 56.58 (79.76) 269.25 13.01 259.08
+Total liabilities from 26,582.36 7,351.87 269.25 (116.10) 34,087.38
+financing activities
+2. The above statement of cash flow has been prepared under the "Indirect method" as set out in IND AS-7 "Statement of cash flow".
+The accompanying notes are an integral part of the standalone financial statements
+As per our report of even date
+For S.R. Batliboi & Co. LLP For and on behalf of the Board of Directors
+Firm Registration No. : 301003E/E300005
+Chartered Accountants
+Rutushtra Patell Dinesh Thakkar Ambarish Kenghe
+Partner Chairman and Managing Director CEO & Whole Time Director
+Membership No.: 123596 Din: 00004382 Din: 10949234
+Vineet Agrawal Naheed Patel
+Chief Financial Officer Company Secretary
+Membership No.: ACS22506
+Place: Mumbai Place: Mumbai
+Date: 16 April, 2026 Date: 16 April, 2026
+===== PDF PAGE 119 - LEFT HALF =====
+Standalone Statement of Changes in Equity
+for the year ended 31 March, 2026
+A EQUITY SHARE CAPITAL
+(H in million)
+No. of shares Amount
+Equity shares of J 1 issued, subscribed and fully paid up
+Balance as at 1 April, 2025 90,29,40,370 902.94
+Changes in equity share capital due to prior year errors - -
+Restated balance at the beginning of the current reporting period 90,29,40,370 902.94
+Changes in equity share capital during the year 79,18,860 7.92
+Balance as at 31 March, 2026 91,08,59,230 910.86
+Balance as at 1 April, 2024 84,00,81,880 840.08
+Changes in equity share capital due to prior year errors - -
+Restated balance at the beginning of the previous reporting year 84,00,81,880 840.08
+Changes in equity share capital during the year 6,28,58,490 62.86
+Balance as at 31 March, 2025 90,29,40,370 902.94
+B OTHER EQUITY (REFER NOTE 28)
+(H in million)
+Reserves and Surplus
+Share
+Equity-settled
+application
+Securities General Retained share-based Total
+money pending
+premium reserve earnings payment
+allotment
+reserve
+Balance as at 01 April, 2025 19,894.11 132.88 33,606.62 1,442.13 - 55,075.74
+Changes in accounting policy or prior year errors - - - - - -
+Restated balance at the beginning of the current 19,894.11 132.88 33,606.62 1,442.13 - 55,075.74
+reporting year
+Profit for the year - - 10,227.11 - - 10,227.11
+Other comprehensive income for the year - - (17.08) - - (17.08)
+Premium on equity shares issued 1,202.05 - - - - 1,202.05
+Utilised towards equity share option exercised - - - (1,043.38) - (1,043.38)
+Transfer to retained earnings from equity-settled - - 13.79 (13.79) - -
+share-based payment reserve
+Adjusted against share issue expense - - - - - -
+Shares allotted during the year - - - - - -
+Addition for equity share options granted - - - 1,697.42 - 1,697.42
+Dividends paid - - (6,032.93) - - (6,032.93)
+Balance as at 31 March, 2026 21,096.16 132.88 37,797.51 2,082.38 - 61,108.93
+Balance as at 01 April, 2024 4,737.43 132.88 23,466.51 808.27 10.33 29,155.42
+Changes in accounting policy or prior year errors - - - - - -
+Restated balance at the beginning of the previous 4,737.43 132.88 23,466.51 808.27 10.33 29,155.42
+reporting year
+Profit for the year - - 12,159.46 - - 12,159.46
+Other comprehensive income for the year - - (36.88) - - (36.88)
+Premium on equity shares issued 15,414.15 - - - - 15,414.15
+Utilised towards equity share option exercised - - - (353.33) - (353.33)
+Transfer to retained earnings from equity-settled - - 3.35 (3.35) - -
+share-based payment reserve
+Adjusted against share issue expense (257.47) - - - - (257.47)
+Shares allotted during the year - - - - (10.33) (10.33)
+Addition for equity share options granted - - - 990.54 - 990.54
+Dividends paid - - (1,985.82) - - (1,985.82)
+Balance as at 31 March, 2025 19,894.11 132.88 33,606.62 1,442.13 - 55,075.74
+The accompanying notes are an integral part of the standalone financial statements
+As per our report of even date
+For S.R. Batliboi & Co. LLP For and on behalf of the Board of Directors
+Firm Registration No. : 301003E/E300005
+Chartered Accountants
+Rutushtra Patell Dinesh Thakkar Ambarish Kenghe
+Partner Chairman and Managing Director CEO & Whole Time Director
+Membership No.: 123596 Din: 00004382 Din: 10949234
+Vineet Agrawal Naheed Patel
+Chief Financial Officer Company Secretary
+Membership No.: ACS22506
+Place: Mumbai Place: Mumbai
+Date: 16 April, 2026 Date: 16 April, 2026
+232 ANGEL ONE LIMITED
+===== PDF PAGE 119 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 233
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+1 CORPORATE INFORMATION These standalone financial statements are presented
+in Indian Rupees (INR)/(H), which is also the functional
+Angel One Limited ("AOL" or 'the Company’) (CIN:
+currency. All amounts are rounded to the nearest
+L67120MH1996PLC 101709) was originally incorporated
+million with two decimals, except unless otherwise
+on 08 August, 1996, under the Companies Act, 1956. The
+stated. Amount indicated as 0.00 are below rounding
+Company converted into a public limited company w.e.f
+off threshold.
+28 June, 2018 via a certificate of incorporation issued by
+Summary of material accounting policies
+the Registrar of Companies, Mumbai, Maharashtra. The
+registered office is located at 601, 6th Floor, Ackruti Star,
+2.2 Revenue recognition
+Central Road, MIDC, Andheri East, Mumbai - 400093.
+Revenue (other than for those items to which Ind AS 109,
+The Company is a member of National Stock Exchange
+Financial Instruments, are applicable) is measured at
+of India Limited (NSE), Bombay Stock Exchange Limited
+the transaction price, which includes but is not limited
+(BSE), National Commodity and Derivatives Exchange
+to estimating variable consideration, adjusting the
+Limited (NCDEX), Multi Commodity Exchange of India
+consideration for the effects of the time value of money,
+Limited (MCX), Metropolitan Stock Exchange of India
+and measuring non-cash consideration as applicable. Ind
+Limited (MSEI). The Company is also registered with
+AS 115, Revenue from Contracts with Customers, outlines
+Central Depository Services (India) Limited (CDSL) as a
+a single comprehensive model of accounting for revenue
+Depository Participant.
+arising from contracts with customers. Revenue from
+The Company is primarily engaged in the business of contracts with customers is recognised when control of
+stock, currency and commodity broking, providing margin the goods or services are transferred to the customer at
+trading facility, depository services and distribution an amount that reflects the consideration to which the
+of mutual funds to its clients. It earns brokerage, fees, Company expects to be entitled in exchange for those
+commission and interest income thereon. goods or services. The Company has generally concluded
+that it is the principal in its revenue arrangements,
+2 ACCOUNTING POLICIES except for the agency services below, because it typically
+controls the goods or services before transferring them
+2.1 Basis of preparation and presentation to the customer.
+The standalone financial statements of the Company The Company recognises revenue from contracts with
+comply in all material aspects with Indian Accounting customers based on a five step model as set out in Ind
+Standards ('Ind AS') notified under Section 133 of the AS 115:
+Companies Act, 2013 ('the Act') read with the Companies
+Step 1: Identify contract(s) with a customer: A contract
+(Indian Accounting Standards) Rules, 2015, as amended
+is defined as an agreement between two or more parties
+from time to time, and other relevant provisions of the Act.
+that creates enforceable rights and obligations and sets
+Accounting policies have been consistently applied to all out the criteria for every contract that must be met.
+the financial years presented in the standalone financial
+Step 2: Identify performance obligations in the contract:
+statements, except where a newly issued accounting
+A performance obligation is a promise in a contract with a
+standard is initially adopted or a revision to the existing
+customer to transfer a good or service to the customer.
+accounting standard requires a change in the accounting
+policy hitherto in use. Step 3: Determine the transaction price: The transaction
+price is the amount of consideration to which the Company
+The standalone balance sheet, the standalone statement
+expects to be entitled in exchange for transferring
+of profit and loss, the standalone statement of changes
+promised goods or services to a customer, excluding
+in equity and disclosures are presented in the format
+amounts collected on behalf of third parties.
+prescribed under Division III of Schedule III of the
+Companies Act, as amended from time to time, that are Step 4: Allocate the transaction price to the performance
+required to comply with Ind AS. The standalone statement obligations in the contract: For a contract that has more
+of cash flows has been presented as per the requirements than one performance obligation, the Company allocates
+of Ind AS 7 Statement of Cash Flows. the transaction price to each performance obligation in
+an amount that depicts the amount of consideration to
+The standalone financial statements have been prepared
+which the Company expects to be entitled in exchange for
+under the historical cost convention and on an accrual
+satisfying each performance obligation.
+basis, except for certain financial assets and liabilities,
+defined benefit plan assets and liabilities, and share Step 5: Recognise revenue when (or as) the Company
+based payments, which are measured at fair value. satisfies a performance obligation.
+===== PDF PAGE 120 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Specific policies for the Company's different sources of (vii) F inancial assets at fair value through profit or loss
+revenue are explained below: are carried in the balance sheet at fair value, with net
+changes in fair value recognised in the statement of
+(i) Revenue from contract with customer is recognised
+profit and loss. This category includes investments
+at the point in time when performance obligation
+in mutual funds.
+is satisfied. Income from broking activities is
+accounted for on the trade date of transactions.
+2.3 Property, plant and equipment
+(ii) D ividend income is recognised when the right to
+receive the dividend is established, it is probable that (i) Recognition and measurement
+the economic benefits associated with the dividend
+P roperty, plant and equipment are stated at cost
+will flow to the entity and the amount of the dividend
+less accumulated depreciation and impairment,
+can be measured reliably.
+if any. The cost of property, plant and equipment
+(iii) D epository services income are accounted as follows: comprise purchase price and any attributable cost
+Revenue from depository services on account of bringing the asset to its working condition for its
+of annual maintenance charges is accounted for intended use.
+over the period of the performance obligation.
+A dvances paid towards the acquisition of property,
+Revenue from depository services on account of
+plant and equipment outstanding at each balance
+transaction charges is recognised at the point in
+sheet date is classified as capital advances under
+time when the performance obligation is satisfied.
+other non-financial assets and the cost of assets
+(iv) I nterest income on a financial asset at amortised not put to use before such date is disclosed under
+cost is recognised on a time proportion basis, ‘Capital work-in-progress’.
+taking into account the amount outstanding and
+the effective interest rate (‘EIR’). The EIR is the rate (ii) Subsequent expenditure
+that exactly discounts estimated future cash flows
+S ubsequent expenditure relating to property, plant
+of the financial assets through the expected life of
+and equipment is capitalised only when it is probable
+the financial asset, or where appropriate, a shorter
+that future economic benefit associated with these
+period, to the net carrying amount of the financial
+will flow with the Company and the cost of the item
+instrument. The internal rate of return on financial
+can be measured reliably.
+assets, after netting off the fees received and cost
+incurred, approximates the effective interest rate
+(iii) Depreciation, estimated useful lives and residual
+method of return for the financial asset. The future
+value
+cash flows are estimated, taking into account all the
+contractual terms of the instrument. D epreciation is calculated on a straight–line basis
+over the estimated useful lives of the property,
+T he interest income is calculated by applying the EIR
+plant and equipments to write down assets to their
+to the gross carrying amount of non-credit impaired
+residual values in the manner prescribed in Schedule
+financial assets (i.e. at the amortised cost of the
+II of the Companies Act, 2013. The estimated lives
+financial asset before adjusting for any expected
+used are noted in the table below:
+credit loss allowance). For credit-impaired financial
+assets the interest income is calculated by applying Useful life of assets
+Asset class
+the EIR to the amortised cost of the credit-impaired (in years)
+financial assets (i.e. the gross carrying amount less Buildings 60
+the allowance for ECLs). Office equipments 2 to 5
+(v) D elayed payment charges (interest on late payments) Air conditioners 5
+are accounted for at the point in time of default. Computer equipments 3 to 6
+Furniture and fixtures 10
+(vi) I n respect of other heads of income, it is accounted
+VSAT equipments 5
+for to the extent it is probable that the economic
+benefits will flow, and the revenue can be reliably Leasehold improvements Amortised over
+shorter of the
+measured, regardless of when the payment is being
+useful life or
+made. An entity shall recognise a refund liability if the remaining period of
+entity receives consideration from a customer and the underlying lease
+expects to refund some or all of that consideration Vehicles 8
+to the customer.
+234 ANGEL ONE LIMITED
+===== PDF PAGE 120 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 235
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+T he residual values, useful lives and methods of Company becomes a party to the contractual provisions
+depreciation of property, plant and equipment are of the instrument.
+reviewed at the end of each financial year and adjusted
+prospectively, if appropriate. Changes in the expected (ii) Initial recognition and measurement
+useful life are accounted for by modifying the
+F inancial assets are classified, at initial recognition,
+depreciation period or methodology, as appropriate,
+as subsequently measured at amortised cost, fair
+and treated as change in accounting estimates.
+value through other comprehensive income (OCI),
+T he carrying amount of an item of property, plant and fair value through profit or loss.
+and equipment is derecognised upon disposal or
+T he classification of financial assets at initial
+when no future economic benefits are expected
+recognition depends on the financial asset’s
+from its use or disposal. The gain or loss arising from
+contractual cash flow characteristics and the
+the derecognition of an item of property, plant and
+Company’s business model for managing them. With
+equipment is measured as the difference between
+the exception of trade receivables are measured at
+the net disposal proceeds and the carrying amount
+transaction price determined under Ind AS 115 since
+of the item, and it is recognised in the Statement of
+it do not contain a significant financing component
+Profit and Loss. The date of disposal of an item of
+and the Company has applied the practical expedient
+property, plant and equipment is the date when the
+as well.
+recipient gains control of the item, in accordance
+with the requirements for determining when a F inancial assets and liabilities, with the exception of
+performance obligation is satisfied under Ind AS 115. loans, debt securities, deposits and borrowings are
+initially recognised on the trade date, i.e., the date
+2.4 Capital work-in-progress
+that the Company becomes a party to the contractual
+provisions of the instrument. Recognised financial
+Capital work-in-progress is stated at cost, net of
+instruments are initially measured at fair value.
+accumulated impairment loss, if any.
+Transaction costs that are directly attributable to the
+2.5 I ntangible assets including intangible assets acquisition or issue of financial assets and financial
+under development liabilities are added to or deducted from the fair
+value of the financial assets or financial liabilities, as
+An intangible asset is recognised only when its cost can appropriate, on initial recognition. Transaction costs
+be measured reliably, and it is probable that the expected directly attributable to the acquisition of financial
+future economic benefits that are attributable to it will assets or financial liabilities at fair value through
+flow to the Company. Software and system development profit or loss are recognised immediately in profit
+expenditure are capitalised at cost of acquisition, or loss.
+including cost attributable to preparing the asset for use.
+These intangible assets are subsequently measured at
+(iii) Classification and subsequent measurement
+cost less accumulated amortisation and any accumulated
+impairment losses. The useful life of these intangible
+(A) Financial assets
+assets is estimated at 5 years with zero residual value. Any
+B ased on the business model, the contractual
+annual expenses for support and maintenance of such
+characteristics of the financial assets, the Company
+software are charged to the statement of profit and loss.
+classifies and measures financial assets in the
+The residual values, useful lives and methods of following categories:
+amortisation are reviewed at the end of each financial year
+and adjusted prospectively, if appropriate. Changes in the • Amortised cost
+expected useful life are accounted for by modifying the
+• Fair value through other comprehensive income
+amortisation period or methodology, as appropriate, and
+('FVOCI')
+treated as changes in accounting estimates. Intangible
+assets under development are stated at cost, including • Fair value through profit or loss ('FVTPL')
+directly attributable employee costs, net of accumulated
+impairment losses, if any. (a) Financial assets carried at amortised cost
+A financial assets is measured at amortised
+2.6 Financial instruments
+cost if it meets both of the following conditions
+and is not designated as at FVTPL:
+(i) Date of recognition
+Financial assets and financial liabilities are recognised • the asset is held within a business model
+in the Company's Standalone Balance sheet, when the whose objective is to hold assets to collect

@@ -1,0 +1,322 @@
+
+===== PDF PAGE 173 - LEFT HALF =====
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+Nature and purpose of reserves
+(A) General reserve
+Under the erstwhile Companies Act 1956, general reserve was created through an annual transfer of net income at a
+specified percentage in accordance with applicable regulations however, the same is not required to be created under
+Companies Act, 2013. This reserve can be utilised only in accordance with the specified requirements of Companies
+Act, 2013.
+(B) Securities premium
+Securities premium is used to record the premium received on issue of shares. The reserve can be utilised only for limited
+purposes in accordance with the provisions of the Companies Act, 2013.
+(C) Retained earnings
+Retained earnings are the profits that the Group has earned till reporting date, less any transfers to generate reserve,
+dividends or other distributions paid to Shareholders. It also includes remeasurement gains and losses on defined benefit
+plans recognised in other comprehensive income (net of taxes). This also includes transfer within equity, i.e., transfer from
+Equity-Settled share-based payment reserve towards the amount recognised for services received from an employee, if the
+vested equity settled shared based payments instruments are later forfeited or not exercised.
+(D) Statutory reserve
+As required by section 45-IC of the RBI Act 1934, the Group maintains a reserve fund and transfers there in a sum not less than
+twenty per cent of its net profit every year as disclosed in the profit and loss account and before any dividend is declared.
+The Group cannot appropriate any sum from the reserve fund except for the purpose specified by Reserve Bank of India from
+time to time.
+(E) Capital reserve
+Capital reserve is utilised in accordance with provision of the Act.
+(F) Non-controlling interest reserve
+Non-controlling interest reserve represents the difference between the consideration paid and the carrying value of non-
+controlling interest acquired in subsidiaries.
+(G) Impairment reserve
+This reserve represents the difference of impairment allowance under Ind AS 109 and provision required under IRACP
+(Income Recognition, Asset classification and Provisioning). This impairment reserve should not be reckoned for regulatory
+capital. Further, no withdrawals are permitted from this reserve without the prior permission from the Department of
+Supervision, RBI.
+(H) Corpus Fund
+Capital fund comprises an amount paid, on a non-repatriable basis to Angel One Trustee Limited (AOTL), a wholly owned
+subsidiary, as a contribution to the Angel One Mutual Fund (‘the fund’) in accordance with the terms of the Trust Deed. The
+amount is held by AOTL in its fiduciary capacity as the trustee to the fund and is intended to be utilised only for the purposes
+of settlement of claims, if any, from the unit holders of the mutual fund schemes launched by the Fund.
+(I) Equity settled share based payment reserve
+This reserve is created by debiting the statement of profit and loss account with the value of share options granted to the
+employees by the Group. Once shares are issued by the Group, the amount in this reserve will be transferred to Share capital,
+Securities premium or retained earnings. Further, if options are lapsed the amount in this reserve will be transferred to
+retained earnings.
+340 ANGEL ONE LIMITED
+===== PDF PAGE 173 - RIGHT HALF =====
+341
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+ANNUAL REPORT 2025-26
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+29 NON CONTROLLING INTEREST (NCI) (REFER NOTE (a) BELOW)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Opening balance 177.04 -
+Add: Non controlling interest on CCD issued by subsidiary - 111.51
+Add: Transferred from equity settled share based payment reserve 134.35 65.53
+Closing balance 311.39 177.04
+(a) i) T he Board of Directors and the Member of Angel One Wealth Limited, a wholly owned subsidiary of the Company
+approved the issuance of 1,81,15,940 Compulsory Convertible Debentures (hereinafter referred to as “CCDs”) on
+10 October, 2024 and 17 October, 2024 respectively and thereafter on 12 November, 2024 the board of directors vide its
+Circular Resolution approved the allotment of CCDs at a face value of I 21.79 each for an aggregate cash consideration
+of I 394.75 million carrying interest rate of 0.001% per annum. Each CCDs shall be converted into 1 (One) fully paid-up
+equity share of the Company having face value of I 10.00 at a premium of I 11.79 upon expiry of 5 years from the date of
+issuance as per the Debenture Subscription and Holders' Agreement (“Agreement”) dated 08 November, 2024. The CCDs
+shall not carry any voting rights until converted into the Equity Shares of AOWL.
+F urther in case of dilution in the shareholding of the Company in AOWL, in excess of 5% on a fully diluted basis excluding
+any stock options granted or to be granted; an initial public offering of the securities of AOWL; removal/replacement of
+the chief executive officer of AOWL; or liquidation of AOWL in accordance with the Companies Act, 2013, in accordance
+with the terms of the Agreement an early conversion event will be trigged.
+ii) T he allotment of ESOPs by AOWL (refer note 43), when exercised by the eligible employees, will also result in the issuance
+of additional equity shares, further diluting the holding Company’s ownership.
+iii) The Group has accounted for the potential future dilution effects in the non-controlling interest, recognising that these
+transactions will impact both the overall ownership structure.
+30 INTEREST INCOME
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+On financial assets measured at amortised cost
+Interest on margin trading fund and other facilities 8,418.33 6,073.35
+Interest on fixed deposits with banks 7,848.30 7,330.57
+Other interest income 48.20 5.60
+Amortisation of discount on financial assets 2.13 -
+Total 16,316.96 13,409.52
+31 FEES AND COMMISSION INCOME
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Brokerage 30,784.24 33,043.03
+Income from depository operations 1,927.84 2,320.42
+Income from distribution operations 1,921.54 1,039.23
+Other operating income 207.99 2,336.69
+Total 34,841.61 38,739.37
+===== PDF PAGE 174 - LEFT HALF =====
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+32 NET GAIN ON FAIR VALUE CHANGES*
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+On financial instruments designated at fair value through profit or loss
+- I nvestments 203.45 234.88
+- O ther financial assets and liabilities 4.05 0.02
+Total net gain/(loss) on fair value changes 207.50 234.90
+Fair value changes:
+- R ealised 247.30 177.38
+- U nrealised (39.80) 57.52
+*Fair value changes in this note are other than those arising on account of interest income/expense.
+33 OTHER INCOME
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Gain on cancellation of operating leases 1.97 0.89
+Profit on sale of property, plant and equipment (net) 0.13 -
+Lease income from director 2.30 1.61
+Interest on security deposits measured at amortised cost 1.69 0.93
+Interest on trade receivables measured at amortised cost 4.28 4.55
+Interest on income tax refund 2.44 1.28
+Insurance claim received 49.69 33.93
+Donation income - section 8 subsidiary - 1.00
+Miscellaneous income 93.77 48.71
+Total 156.27 92.90
+34 FINANCE COSTS
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+On financial liabilities measured at amortised cost
+Interest on borrowings 1,558.71 1,579.82
+Interest on debt securities 2,396.30 885.37
+Interest on lease liabilities 42.13 23.48
+Interest on income tax 32.21 0.36
+Interest on GST 2.75 0.25
+Bank guarantee, commission and other charges 335.39 458.75
+Total 4,367.49 2,948.03
+35 IMPAIRMENT ON FINANCIAL INSTRUMENTS
+The below table show impairment loss on financial instruments charge to statement of profit and loss based on category of
+financial instrument.
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Financial instruments measured at amortised cost
+Expected credit loss on trade receivable 4.78 3.30
+Bad debts written off (net) 26.37 21.35
+Total 31.15 24.65
+342 ANGEL ONE LIMITED
+===== PDF PAGE 174 - RIGHT HALF =====
+343
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+ANNUAL REPORT 2025-26
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+36 EMPLOYEE BENEFITS EXPENSES
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Salaries and wages 8,206.67 6,874.37
+Contribution to provident and other funds (refer note 42) 237.26 213.57
+Gratuity expenses (refer note 42 and note 60) 110.06 56.71
+Compensated absences expenses (refer note 60) 68.03 84.04
+Training and recruitment expenses 85.92 99.33
+Expense on employee stock option scheme (refer note 43) 1,831.78 1,056.08
+Staff welfare expenses 130.73 167.90
+Total 10,670.45 8,552.00
+37 DEPRECIATION, AMORTISATION AND IMPAIRMENT
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Depreciation on property plant and equipment 922.83 798.79
+Depreciation on investment property 0.58 0.58
+Amortisation of intangible assets 163.90 142.95
+Depreciation on right to use assets 162.68 91.89
+Total 1,249.99 1,034.21
+38 OTHERS EXPENSES
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Rent, rates and taxes 99.90 85.69
+Communication costs 421.10 546.49
+Printing and stationery 28.46 38.77
+Advertisement and publicity (refer note (a) below) 8,191.55 8,906.95
+Directors' sitting fees and commission 24.69 18.89
+Legal and professional charges 476.39 715.13
+Insurance 16.61 18.36
+Software connectivity license/maintenance expenses 4,625.56 4,004.63
+Travel and conveyance 153.73 182.54
+Electricity 15.80 19.23
+Exchange and statutory charges 45.11 296.13
+Administrative support services 30.81 45.94
+Demat charges 452.15 485.98
+Membership and subscription fees 9.28 13.73
+Corporate social responsibility expenses (refer note 51) 280.63 240.17
+Loss on account of error trades (net) 9.56 10.47
+Repairs and maintenance
+- Buildings 9.99 7.57
+- Others 13.93 9.82
+Auditors' remuneration (refer note (b) below) 11.28 8.42
+Loss on sale/write off of property, plant and equipment (net) 6.53 0.49
+Office expenses 23.83 23.72
+===== PDF PAGE 175 - LEFT HALF =====
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Bank charges 9.42 10.84
+Security guards expenses 9.43 7.98
+Donation expense - section 8 subsidiary - 1.00
+Mutual fund scheme expenses 6.87 3.91
+Miscellaneous expenses (refer note (c) below) 309.38 49.06
+Total 15,281.99 15,751.91
+a) I ncludes Indian Premier League ("IPL") sponsorship and related expenses amounting to I 1,267.25 million during the year
+ended 31 March, 2026 and I 1,489.63 million during the year ended 31 March, 2025.
+b) A uditors' remuneration (excluding input credit of GST availed, if any)
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+For statutory audit fees 8.57 6.86
+For other services (including limited reviews and certificates) 1.92 1.39
+Out of pocket expenses 0.78 0.17
+Total 11.28 8.42
+c) Includes an amount of I 191.67 million representing reimbursement of losses incurred by the customers due to an
+operational disruption linked to an external market infrastructure institution during the year ended 31 March, 2026.
+39 EARNING PER SHARE (EPS)
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Profits attributable to equity holders 9,150.99 11,720.81
+Weighted average number of equity shares outstanding (A) (refer note (a)) 90,67,78,656 90,12,76,081
+Basic earnings per share (I) (face value of Re. 1 each) 10.09 13.00
+Add: Potential number of equity share that could arise on exercise of employee stock options (B) 2,22,88,059 2,28,97,757
+(refer note (a))
+Weighted average number of shares used in computing diluted earnings per equity share (A+B) 92,90,66,715 92,41,73,838
+Diluted earnings per share (I) (face value of Re. 1 each) 9.85 12.68
+Note (a):
+Earnings per share and weighted average number of shares outstanding for basic and diluted EPS for the year ended 31 March,
+2025 have been adjusted retrospectively for the sub-division of shares.
+40 CONTINGENT LIABILITIES
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Guarantees
+(i) B ank guarantees with exchanges as margin/government authorities 27,227.50 17,792.50
+(ii) Other bank guarantee (refer note (a) below) 825.00 825.00
+Others
+(i) C laims against the Group not acknowledged as debts* 88.14 72.62
+(ii) Disputed income tax demands not provided for (refer note (b) below) 160.73 105.20
+28,301.37 18,795.32
+*Relates to legal claims filed against the Company by our customers in the ordinary course of business.
+344 ANGEL ONE LIMITED
+===== PDF PAGE 175 - RIGHT HALF =====
+345
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+ANNUAL REPORT 2025-26
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the consolidated financial statements for the year ended 31 March, 2026
+Note (a):
+The Company has entered into an official partner agreement. In terms of this agreement, a bank guarantee has been issued for
+securing the Company’s obligation to make rights fees as well as performance of other obligations.
+Note (b):
+Above disputed income tax demands not provided for includes:
+(i) I 93.91 million (31 March, 2025: I 93.91 million) on account of disallowance made as speculation loss for A.Y. 2009-
+10 considered by ITAT in favour of the Company. Department filed an appeal before Hon'ble High Court of Bombay on 25
+July, 2018;
+(ii) I 7.53 million (31 March, 2025: I 7.53 million) on account of disallowance made as speculation loss for A.Y. 2012-13
+vide reassessment order dated 15 December, 2017 passed by Assessing Officer. Company filed an appeal before
+CIT(A) on 17 January, 2018;
+(iii) I 1.99 million (31 March, 2025: I 1.99 million) on account of disallowance made under section 14A for A.Y. 2020-21 vide
+assessment order dated 27 September, 2022 passed by Assessing Officer. Company filed an appeal before CIT(A) on
+25 October, 2022;
+(iv) I 0.11 million (31 March, 2025: I 0.11 million) demand for F.Y. 2017-18 made by GST officer, Punjab vide order dated
+20 December, 2023. Company filed an appeal before the Appellate Authority on 20 March, 2024;
+(v) I 0.38 million (31 March, 2025: I 0.38 million) demand for F.Y. 2018-19 made by GST officer, Punjab vide order dated
+19 April ,2024. Company filed an appeal before the Appellate Authority on 18 July, 2024;
+(vi) I 0.33 million (31 March, 2025: I 0.33 million) demand for F.Y. 2017-18 to 2019-20 made by GST officer, Bihar vide order dated
+05 February, 2025. Company filed an appeal before the Appellate Authority on 04 April, 2025;
+(vii) I 0.94 million (31 March, 2025: I 0.94 million) demand for F.Y. 2020-21 made by GST officer, Karnataka vide order dated 25
+February, 2025. Company filed an appeal before the Appellate Authority on 26 May, 2025;
+(viii) I 0.59 million (31 March, 2025: NIL) demand for F.Y. 2018-19 made by GST officer, Rajasthan vide order dated
+26 September, 2025. Company filed an appeal before the Appellate Authority on 25 December, 2025;
+(ix) I 0.05 million (31 March, 2025: NIL) on account of defects not corrected in Form 61B for A.Y. 2023-24 vide order dated 04
+November, 2025 passed by Officer on 11 November, 2025. Company filed an appeal before CIT(A) on 11 December, 2025;
+(x) I 44.88 million (31 March, 2025: NIL) demand for F.Y. 2018-19 to F.Y. 2022-23 made by GST officer, Maharashtra vide order
+dated 9 December, 2025. Company filed an appeal before the Appellate Authority on 07 March 2026;
+(xi) I 1.61 million (31 March, 2025: NIL) demand for F.Y. 2018-19 made by GST officer, Maharashtra vide order dated
+18 December, 2025. Company filed an appeal before the Appellate Authority on 05 March 2026;
+(xii) I 7.03 million (31 March, 2025: NIL) demand for F.Y. 2021-22 made by GST officer, Karnataka vide order dated
+26 December, 2025. Company filed an appeal before the Appellate Authority on 05 March 2026; and
+(xiii) I 1.05 million (31 March, 2025: NIL) demand for F.Y. 2021-22 made by GST officer, Delhi vide order dated 30 December, 2025.
+Company will file an appeal before the Appellate Authority.
+(xiv) I 0.33 million (31 March, 2025: NIL) demand for F.Y. 2019-20 to F.Y. 2022-23 made by GST officer, Maharashtra vide order dated
+27 February, 2026. Company will file an appeal before the Appellate Authority.
+Above disputed demands does not include interest under the Income Tax Act, 1961 and GST Act, 2017 as the same is not
+determinable till the final outcome. The management believes that the ultimate outcome of the above proceedings will not have a
+material adverse effect on the Company's financial position and result of operations.

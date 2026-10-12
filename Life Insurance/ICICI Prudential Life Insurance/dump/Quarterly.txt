@@ -1,0 +1,285 @@
+Row2: A2=[=+'P&L BS'!A2]->ICICI Pru Life
+Row4: A4='POLICYHOLDERS’ A/C' | B4='Q1FY17' | C4='Q2FY17' | D4='Q3FY17' | E4='Q4FY17' | F4='Q1FY18' | G4='Q2FY18' | H4='Q3FY18' | I4='Q4FY18' | J4='Q1FY19' | K4='Q2FY19' | L4='Q3FY19' | M4='Q4FY19' | N4='Q1FY20' | O4='YOY'
+Row5: A5='Gross premium income' | J5=[=+J6+J7+J8]->0 | K5=[=+K6+K7+K8]->0 | L5=[=+L6+L7+L8]->0 | M5=[=+M6+M7+M8]->0 | N5=[=+N6+N7+N8]->632927
+Row6: A6='a) First Year Premium' | N6=126975
+Row7: A7='b) Renewal Premium' | N7=404271
+Row8: A8='c) Single Premium' | N8=101681
+Row9: A9='Reinsurance ceded' | J9=[=+J10-J5]->0 | K9=[=+K10-K5]->0 | L9=[=+L10-L5]->0 | M9=[=+M10-M5]->0 | N9=[=+N10-N5]->-12114
+Row10: A10='Net premium income' | N10=620813
+Row11: A11='Income from investments: (Net)' | N11=199155
+Row12: A12='Other income' | N12=1649
+Row13: A13='Transfer of funds from Shareholders’ A/c' | N13=21592
+Row14: A14='Total' | N14=[=+N10+N11+N12+N13]->843209
+Row15: A15='Commission on' | J15=[=+J16+J17+J18]->0 | K15=[=+K16+K17+K18]->0 | L15=[=+L16+L17+L18]->0 | M15=[=+M16+M17+M18]->0 | N15=[=+N16+N17+N18]->26484
+Row16: A16='a) First Year Premium' | N16=17823
+Row17: A17='b) Renewal Premium' | N17=7367
+Row18: A18='c) Single Premium' | N18=1294
+Row19: A19='Operating Expenses related to insurance business' | J19=[=+J20+J21+J22]->0 | K19=[=+K20+K21+K22]->0 | L19=[=+L20+L21+L22]->0 | M19=[=+M20+M21+M22]->0 | N19=[=+N20+N21+N22]->64582
+Row20: A20='a) Employees remuneration and welfare expenses' | N20=25940
+Row21: A21='b) Advertisement and publicity' | N21=14101
+Row22: A22='c) Other operating expenses' | N22=24541
+Row24: A24='Provisions for doubtful debts (including bad debts written off)' | N24=42
+Row25: A25='Provisions for diminution in value of investments' | N25=4102
+Row26: A26='Opex+Provision' | J26=[=+J19+J24+J25]->0 | K26=[=+K19+K24+K25]->0 | L26=[=+L19+L24+L25]->0 | M26=[=+M19+M24+M25]->0 | N26=[=+N19+N24+N25]->68726
+Row27: A27='Goods and Service tax charge on linked charges' | N27=15283
+Row28: A28='Benefits Paid' | N28=364456
+Row29: A29='Change in actuarial liability' | N29=323138
+Row30: A30='SURPLUS / (DEFICIT) before Tax' | J30=[=+J14-J15-J26-J27-J28-J29]->0 | K30=[=+K14-K15-K26-K27-K28-K29]->0 | L30=[=+L14-L15-L26-L27-L28-L29]->0 | M30=[=+M14-M15-M26-M27-M28-M29]->0 | N30=[=+N14-N15-N26-N27-N28-N29]->45122
+Row31: A31='Provision for taxes' | N31=2914
+Row32: A32='SURPLUS / (DEFICIT) after Tax' | J32=[=+J30-J31]->0 | K32=[=+K30-K31]->0 | L32=[=+L30-L31]->0 | M32=[=+M30-M31]->0 | N32=[=+N30-N31]->42208
+Row34: A34='Appropriations'
+Row35: A35='a) Transferred to Shareholders' | N35=36888
+Row36: A36='b) Funds for Future Appropriations' | N36=5320
+Row38: A38='Details of Surplus/(Deficit)'
+Row39: A39='a) Interim bonus paid' | N39=1658
+Row40: A40='b) Allocation of bonus to policyholders'
+Row41: A41='c) Surplus shown in the Revenue Account' | N41=42208
+Row42: A42='Total Surplus' | J42=[=+J39+J40+J41]->0 | K42=[=+K39+K40+K41]->0 | L42=[=+L39+L40+L41]->0 | M42=[=+M39+M40+M41]->0 | N42=[=+N39+N40+N41]->43866
+Row44: A44='SHAREHOLDERS’ A/C' | J44=[=+J4]->Q1FY19 | K44=[=+K4]->Q2FY19 | L44=[=+L4]->Q3FY19 | M44=[=+M4]->Q4FY19 | N44=[=+N4]->Q1FY20
+Row45: A45='Transfer from Policyholders’ Account' | J45=[=+J35]->0 | K45=[=+K35]->0 | L45=[=+L35]->0 | M45=[=+M35]->0 | N45=[=+N35]->36888
+Row46: A46='Total income under Shareholders’ Account'
+Row47: A47='a) Investment Income' | N47=14326
+Row48: A48='b) Other income' | N48=7
+Row49: A49='Total Income' | J49=[=+J45+J47+J48]->0 | K49=[=+K45+K47+K48]->0 | L49=[=+L45+L47+L48]->0 | M49=[=+M45+M47+M48]->0 | N49=[=+N45+N47+N48]->51221
+Row50: A50='Expenses other than those related to insurance business' | N50=930
+Row51: A51='Transfer of funds to Policyholders A/c' | N51=21592
+Row52: A52='Provisions for doubtful debts (including write off)'
+Row53: A53='Provisions for diminution in value of investments'
+Row54: A54='Profit/ (loss) before tax' | N54=[=+N49-N50-N51]->28699
+Row55: A55='Provisions for tax' | N55=205
+Row56: A56='Profit after tax' | J56=[=+J54-J55]->0 | K56=[=+K54-K55]->0 | L56=[=+L54-L55]->0 | M56=[=+M54-M55]->0 | N56=[=+N54-N55]->28494
+Row59: A59='Balance Sheet' | J59=[=+J4]->Q1FY19 | K59=[=+K4]->Q2FY19 | L59=[=+L4]->Q3FY19 | M59=[=+M4]->Q4FY19 | N59=[=+N4]->Q1FY20 | O59=[=+O4]->YOY
+Row60: A60='Sources of funds'
+Row61: A61="Shareholders' funds:"
+Row62: A62='Share capital' | N62=143584
+Row63: A63='Share application money' | N63=0
+Row64: A64='Reserve and surplus' | N64=572534
+Row65: A65='Credit/[debit] fair value change account' | N65=14039
+Row66: A66='Sub - total' | J66=[=+J62+J63+J64+J65]->0 | K66=[=+K62+K63+K64+K65]->0 | L66=[=+L62+L63+L64+L65]->0 | M66=[=+M62+M63+M64+M65]->0 | N66=[=+N62+N63+N64+N65]->730157
+Row68: A68='Borrowings'
+Row69: A69="Policyholders' funds :"
+Row70: A70='Credit/[debit] fair value change account' | N70=186403
+Row71: A71='Revaluation reserve - Investment property' | N71=6481
+Row73: A73='Policy liabilities' | J73=[=+J74+J75]->0 | K73=[=+K74+K75]->0 | L73=[=+L74+L75]->0 | M73=[=+M74+M75]->0 | N73=[=+N74+N82]->15272890
+Row74: A74='Non unit liabilities (mathematical reserves)' | N74=4017084
+Row75: A75='Provision for linked liabilities (fund reserves)' | J75=[=+J76+J77]->0 | K75=[=+K76+K77]->0 | L75=[=+L76+L77]->0 | M75=[=+M76+M77]->0 | N75=[=+N76+N77]->10418926
+Row76: A76='a) Provision for linked liabilities' | N76=9378831
+Row77: A77='b) Credit/[debit] fair value change account (Linked)' | N77=1040095
+Row78: A78='Funds for discontinued policies' | J78=[=+J79+J80+J81]->0 | K78=[=+K79+K80+K81]->0 | L78=[=+L79+L80+L81]->0 | M78=[=+M79+M80+M81]->0 | N78=[=+N79+N80+N81]->836880
+Row79: A79='a) Discontinued on account of non-payment of premium' | N79=833731
+Row80: A80='b) Other discontinuance' | N80=3130
+Row81: A81='c) Credit/[debit] fair value change account' | N81=19
+Row82: A82='Total linked liabilities' | N82=[=+N75+N78]->11255806
+Row84: A84='Funds for Future Appropriations'
+Row85: A85='Linked' | N85=70
+Row86: A86='Non linked' | N86=108691
+Row87: A87='Sub - total' | N87=[=+N85+N86]->108761
+Row88: A88='Total' | N88=16304692
+Row91: A91='FIXED ASSETS' | N91=46814
+Row92: A92='Deferred tax asset' | N92=4
+Row93: A93='INVESTMENTS:' | J93=[=+J94+J95+J96]->0 | K93=[=+K94+K95+K96]->0 | L93=[=+L94+L95+L96]->0 | M93=[=+M94+M95+M96]->0 | N93=[=+N94+N95+N96]->16253069
+Row94: A94="    Shareholders'" | N94=777371
+Row95: A95="    Policyholders'" | N95=4219821
+Row96: A96='    Assets held to cover Linked Liabilities' | N96=11255877
+Row97: A97='LOANS' | N97=31552
+Row99: A99='Miscellaneous Expenditure (to the extent not written off or Adjusted)' | N99=0
+Row100: A100="Debit Balance in Profit and Loss Account (Shareholders' Account)" | N100=0
+Row102: A102='Net Current Assets' | J102=[=+J103+J104-J106-J107]->0 | K102=[=+K103+K104-K106-K107]->0 | L102=[=+L103+L104-L106-L107]->0 | M102=[=+M103+M104-M106-M107]->0 | N102=[=+N103+N104-N106-N107]->-26747
+Row103: A103='Cash and Bank Balances' | N103=9782
+Row104: A104='Advances and Other Assets' | N104=216532
+Row106: A106='Current Libilities' | N106=250000
+Row107: A107='Provisions' | N107=3061
+Row109: A109='Total Assets' | J109=[=+J91+J92+J93+J97+J99+J100+J102]->0 | K109=[=+K91+K92+K93+K97+K99+K100+K102]->0 | L109=[=+L91+L92+L93+L97+L99+L100+L102]->0 | M109=[=+M91+M92+M93+M97+M99+M100+M102]->0 | N109=[=+N91+N92+N93+N97+N99+N100+N102]->16304692
+Row110: A110='Check' | J110=[=+J109-J88]->0 | K110=[=+K109-K88]->0 | L110=[=+L109-L88]->0 | M110=[=+M109-M88]->0 | N110=[=+N109-N88]->0
+Row112: A112='Contingent liabilities' | N112=80491
+Row114: A114='Analytical Ratios'
+Row115: A115='Solvency Ratio' | N115=2.167
+Row116: A116='Expenses of management ratio' | N116=0.144
+Row117: A117='Policyholder’s liabilities to shareholders’ fund' | N117=21.33
+Row118: A118='Earnings per share' | N118=1.98
+Row120: A120="NPA ratios: (for policyholders' fund)"
+Row121: A121='Gross NPA' | N121=0
+Row122: A122='Net NPA' | N122=0
+Row124: A124='Gross NPA' | N124=0
+Row125: A125='Net NPA' | N125=0
+Row128: A128="Yield On Investment  (On Policyholders' fund)"
+Row129: A129='1. Without Unrealised Gains/Losses'
+Row130: A130='Non Linked'
+Row131: A131='      Participating' | N131=0.062
+Row132: A132='      Non Participating' | N132=0.066
+Row133: A133='Linked'
+Row134: A134='      Non Participating' | N134=0.063
+Row137: A137='2. With Unrealised Gains/Losses'
+Row138: A138='Non Linked'
+Row139: A139='      Participating' | N139=0.181
+Row140: A140='      Non Participating' | N140=0.184
+Row141: A141='Linked'
+Row142: A142='      Non Participating' | N142=0.032
+Row145: A145="NPA ratios: (on Shareholders' A/c)"
+Row146: A146='Gross NPA' | N146=0
+Row147: A147='Net NPA' | N147=0
+Row149: A149='Gross NPA' | N149=0
+Row150: A150='Net NPA' | N150=0
+Row154: A154="Yield On Investment  (on Shareholders' A/c)"
+Row155: A155='Without unrealised gains' | N155=0.079
+Row156: A156='With unrealised gains' | N156=0.074
+Row159: A159='Persistency Ratio (by premium)'
+Row160: A160='13th month ' | N160=0.836
+Row161: A161='25th month ' | N161=0.756
+Row162: A162='37th month ' | N162=0.701
+Row163: A163='49th month ' | N163=0.636
+Row164: A164='61st month' | N164=0.579
+Row167: A167='Conservation Ratio'
+Row168: A168='Participating Life ' | N168=0.905
+Row169: A169='Participating Pension ' | N169=0.878
+Row170: A170='Non Participating ' | N170=0.684
+Row171: A171='Non Participating Variable ' | N171='NA'
+Row172: A172='Non Participating Variable Pension ' | N172='NA'
+Row173: A173='Annuities Non Participating ' | N173='NA'
+Row174: A174='Health' | N174=0.662
+Row175: A175='Linked Life ' | N175=0.816
+Row176: A176='Linked Pension ' | N176=0.718
+Row177: A177='Linked Health ' | N177=0.906
+Row178: A178='Linked Group Life' | N178=0.198
+Row179: A179='Linked Group Pension' | N179=1.131
+Row364: A364='Premium earned' | J364=50600 | N364=65400
+Row365: A365='Reinsurance ceded' | J365=-600 | N365=-800
+Row366: A366='Income from Investments' | J366=18000 | N366=20500
+Row367: A367='Other Income' | J367=400 | N367=200
+Row369: A369="Transfer from Shareholders' Account" | J369=100 | N369=0
+Row371: A371='Total Income' | J371=[=+J364+J365+J366+J367+J369]->68500 | K371=[=+K364+K365+K366+K367+K369]->0 | L371=[=+L364+L365+L366+L367+L369]->0 | M371=[=+M364+M365+M366+M367+M369]->0 | N371=[=+N364+N365+N366+N367+N369]->85300
+Row373: A373='Commissions' | J373=200 | N373=3200
+Row374: A374='Expenses' | J374=7200 | N374=8800
+Row375: A375='GST on UL charges' | J375=800 | N375=800
+Row376: A376='Provision for taxation' | J376=200 | N376=0
+Row377: A377='Provision for diminution in value of investments' | J377=100 | N377=800
+Row378: A378='Benefits paid' | J378=28800 | N378=35100
+Row379: A379='Change in valuation reserve' | J379=25400 | N379=31200
+Row380: A380='Bonuses Paid' | J380=600 | N380=1500
+Row382: A382='Total Outgoing' | J382=[=+J373+J374+J375+J376+J377+J378+J379+J380]->63300 | K382=[=+K373+K374+K375+K376+K377+K378+K379+K380]->0 | L382=[=+L373+L374+L375+L376+L377+L378+L379+L380]->0 | M382=[=+M373+M374+M375+M376+M377+M378+M379+M380]->0 | N382=[=+N373+N374+N375+N376+N377+N378+N379+N380]->81400
+Row384: A384='Surplus' | J384=[=+J371-J382]->5200 | K384=[=+K371-K382]->0 | L384=[=+L371-L382]->0 | M384=[=+M371-M382]->0 | N384=[=+N371-N382]->3900
+Row385: A385="Transfer to Shareholders' Account" | J385=3200 | N385=3500
+Row386: A386='Funds for future appropriation - Par' | J386=200 | N386=[=+N384-N385]->400
+Row388: A388='Total Appropriation' | J388=[=+J385+J386]->3400 | K388=[=+K385+K386]->0 | L388=[=+L385+L386]->0 | M388=[=+M385+M386]->0 | N388=[=+N385+N386]->3900
+Row391: A391='P&L  A/c' | J391=[=+J4]->Q1FY19 | K391=[=+K4]->Q2FY19 | L391=[=+L4]->Q3FY19 | M391=[=+M4]->Q4FY19 | N391=[=+N4]->Q1FY20
+Row392: A392='Income'
+Row393: A393='Interest and dividend income' | J393=600 | N393=800
+Row394: A394='Net profit/(loss) on sale' | J394=100 | N394=200
+Row395: A395="Transfer from Policyholders' Account" | J395=3200 | N395=3500
+Row396: A396='Other Income' | J396=100 | N396=0
+Row397: A397='Total Income' | J397=[=+J393+J394+J395+J396]->4000 | K397=[=+K393+K394+K395+K396]->0 | L397=[=+L393+L394+L395+L396]->0 | M397=[=+M393+M394+M395+M396]->0 | N397=[=+N393+N394+N395+N396]->4500
+Row399: A399='Expenses'
+Row400: A400="Transfer to Policyholders' Account" | J400=100 | N400=0
+Row401: A401='Expenses' | J401=0 | N401=0
+Row402: A402='Provision for diminution in value of investments' | J402=100 | N402=100
+Row403: A403='Total Expeses' | J403=[=+J400+J401+J402]->200 | K403=[=+K400+K401+K402]->0 | L403=[=+L400+L401+L402]->0 | M403=[=+M400+M401+M402]->0 | N403=[=+N400+N401+N402]->100
+Row404: A404='PBT' | J404=[=+J397-J403]->3800 | K404=[=+K397-K403]->0 | L404=[=+L397-L403]->0 | M404=[=+M397-M403]->0 | N404=[=+N397-N403]->4400
+Row405: A405='Provision for Taxation' | J405=100 | N405=100
+Row406: A406='PAT' | J406=[=+J404-J405]->3700 | N406=[=+N404-N405]->4300
+Row410: A410='Balance Sheet' | J410=[=+J4]->Q1FY19 | K410=[=+K4]->Q2FY19 | L410=[=+L4]->Q3FY19 | M410=[=+M4]->Q4FY19 | N410=[=+N4]->Q1FY20
+Row411: A411='Shareholders’ funds'
+Row412: A412='Share capital (including Sh premium)' | J412=23300 | N412=23900
+Row413: A413='Accumulated profits' | J413=27700 | N413=37000
+Row414: A414='Fair value change' | J414=100 | N414=0
+Row415: A415='Sub Total' | J415=[=+J412+J413+J414]->51100 | K415=[=+K412+K413+K414]->0 | L415=[=+L412+L413+L414]->0 | M415=[=+M412+M413+M414]->0 | N415=[=+N412+N413+N414]->60900
+Row417: A417='Policyholders’ funds'
+Row418: A418='Fair value change' | J418=8300 | N418=10300
+Row419: A419='Policy Liabilities' | J419=445000 | N419=568000
+Row420: A420='Provision for Linked Liabilities' | J420=546800 | N420=600400
+Row421: A421='Funds for discontinued policies' | J421=28700 | N421=33000
+Row422: A422='Sub Total' | J422=[=+J418+J419+J420+J421]->1028800 | K422=[=+K418+K419+K420+K421]->0 | L422=[=+L418+L419+L420+L421]->0 | M422=[=+M418+M419+M420+M421]->0 | N422=[=+N418+N419+N420+N421]->1211700
+Row424: A424='Funds for future appropriation (Par)' | J424=9800 | N424=11300
+Row426: A426='Total Source of funds' | J426=[=+J415+J422+J424]->1089700 | K426=[=+K415+K422+K424]->0 | L426=[=+L415+L422+L424]->0 | M426=[=+M415+M422+M424]->0 | N426=[=+N415+N422+N424]->1283900
+Row428: A428='Shareholders’ investment' | J428=41300 | N428=51800
+Row429: A429='Policyholders’ investments: Non-linked' | J429=479600 | N429=610700
+Row430: A430='Policyholders’ investments: Linked' | J430=575500 | N430=633300
+Row431: A431='Loans' | J431=200 | N431=1200
+Row432: A432='Fixed Assets' | J432=3300 | N432=3400
+Row433: A433='Net current assets' | J433=-10100 | N433=-16700
+Row435: A435='Total Application of funds' | J435=[=+J428+J429+J430+J431+J432+J433]->1089800 | K435=[=+K428+K429+K430+K431+K432+K433]->0 | L435=[=+L428+L429+L430+L431+L432+L433]->0 | M435=[=+M428+M429+M430+M431+M432+M433]->0 | N435=[=+N428+N429+N430+N431+N432+N433]->1283700
+Row437: A437='Check' | J437=[=+J435-J426]->100 | K437=[=+K435-K426]->0 | L437=[=+L435-L426]->0 | M437=[=+M435-M426]->0 | N437=[=+N435-N426]->-200
+Row440: A440='Key Matrics (Rs in mn)' | J440=[=+J4]->Q1FY19 | K440=[=+K4]->Q2FY19 | L440=[=+L4]->Q3FY19 | M440=[=+M4]->Q4FY19 | N440=[=+N4]->Q1FY20 | O440=[=+O4]->YOY
+Row441: A441='New Business Premium (Indl. + Group)' | J441=26800 | N441=[=39.3*1000]->39300 | O441=[=+N441/J441-1]->0.46641791044776126
+Row442: A442='Renewal Premium (Indl. +Group)' | J442=23800 | N442=[=26.1*1000]->26100 | O442=[=+N442/J442-1]->0.09663865546218497
+Row443: A443='Total Premium' | J443=[=+J441+J442]->50600 | K443=[=+K441+K442]->0 | L443=[=+L441+L442]->0 | M443=[=+M441+M442]->0 | N443=[=+N441+N442]->65400
+Row444: A444='Individual APE'
+Row445: A445='Overall APE'
+Row446: A446='Group Premium (NB)'
+Row447: A447='Profit after Tax'
+Row448: A448='Policyholder Surplus'
+Row449: A449='Shareholder Surplus'
+Row450: A450='Dividend Paid'
+Row451: A451='Assets Under Management'
+Row452: A452='Indian Embedded Value'
+Row453: A453='Net Worth'
+Row454: A454='NB (Individual and Group segment) lives insured (Mn.)'
+Row455: A455='New Business Sum Assured'
+Row456: A456='No. of Individual Policies (NB) sold (In 000s)'
+Row459: A459='EV and VNB Sensitivity' | J459=[=+J4]->Q1FY19 | K459=[=+K4]->Q2FY19 | L459=[=+L4]->Q3FY19 | M459=[=+M4]->Q4FY19 | N459=[=+N4]->Q1FY20
+Row460: A460='Embedded Value ( Opening)' | N460=[=+M466]->183100
+Row461: A461='Unwind' | N461=3200
+Row462: A462='Post over-run VNB' | N462=5100
+Row463: A463='Operating Variances' | N463=200
+Row464: A464='Economic Variances' | N464=800
+Row465: A465='Dividend & ESOP Exercise' | N465=10
+Row466: A466='Embedded Value (Closing)' | M466=183100 | N466=[=+SUM(N460:N465)]->192410
+Row468: A468='EVOP' | N468=[=+N461+N462+N463]->8500
+Row469: A469='EVOP%' | N469=0.199
+Row472: A472='Key elements of cashflow included in future projections'
+Row474: A474='Embedded value (EV)=(1)+(2)' | J474=[=+J475+J476]->0 | K474=[=+K475+K476]->0 | L474=[=+L475+L476]->0 | M474=[=+M475+M476]->183100 | N474=[=+N475+N476]->192300
+Row475: A475='(1)Value of in-force business (VIF)' | M475=124300 | N475=122700
+Row476: A476='(2)Adjusted net assets' | M476=58800 | N476=69600
+Row478: A478='value of new business (VNB)'
+Row480: A480='EV and VNB Sensitivity'
+Row481: A481='Scenario'
+Row482: A482='Interest Rate +1%'
+Row483: A483='EV' | N483=-0.013
+Row484: A484='VNB Margin' | N484=-0.0009
+Row486: A486='Interest Rate +1%'
+Row487: A487='EV' | N487=0.01
+Row488: A488='VNB Margin' | N488=0.001
+Row491: A491='Product mix across key channels'
+Row492: A492='Banca'
+Row493: A493='UL' | N493=0.31
+Row494: A494='Par' | N494=0.05
+Row495: A495='Non par savings' | N495=0.6
+Row496: A496='Term' | N496=0.02
+Row497: A497='Annuity' | N497=0.02
+Row498: A498='Total' | J498=[=+SUM(J493:J497)]->0 | K498=[=+SUM(K493:K497)]->0 | L498=[=+SUM(L493:L497)]->0 | M498=[=+SUM(M493:M497)]->0 | N498=[=+SUM(N493:N497)]->1
+Row500: A500='Direct'
+Row501: A501='UL' | N501=0.34
+Row502: A502='Par' | N502=0.02
+Row503: A503='Non par savings' | N503=0.29
+Row504: A504='Term' | N504=0.04
+Row505: A505='Annuity' | N505=0.31
+Row506: A506='Total' | J506=[=+SUM(J501:J505)]->0 | K506=[=+SUM(K501:K505)]->0 | L506=[=+SUM(L501:L505)]->0 | M506=[=+SUM(M501:M505)]->0 | N506=[=+SUM(N501:N505)]->1
+Row508: A508='Agency'
+Row509: A509='UL' | N509=0.07
+Row510: A510='Par' | N510=0.09
+Row511: A511='Non par savings' | N511=0.73
+Row512: A512='Term' | N512=0.08
+Row513: A513='Annuity' | N513=0.02
+Row514: A514='Total' | J514=[=+SUM(J509:J513)]->0 | K514=[=+SUM(K509:K513)]->0 | L514=[=+SUM(L509:L513)]->0 | M514=[=+SUM(M509:M513)]->0 | N514=[=+SUM(N509:N513)]->0.99
+Row516: A516='Online'
+Row517: A517='UL' | N517=0.4
+Row518: A518='Par' | N518=0
+Row519: A519='Non par savings' | N519=0.28
+Row520: A520='Term' | N520=0.26
+Row521: A521='Annuity' | N521=0.06
+Row522: A522='Total' | J522=[=+SUM(J517:J521)]->0 | K522=[=+SUM(K517:K521)]->0 | L522=[=+SUM(L517:L521)]->0 | M522=[=+SUM(M517:M521)]->0 | N522=[=+SUM(N517:N521)]->1
+Row525: A525='Company'
+Row526: A526='UL' | N526=0.26
+Row527: A527='Par' | N527=0.06
+Row528: A528='Non par savings' | N528=0.58
+Row529: A529='Term' | N529=0.05
+Row530: A530='Annuity' | N530=0.05
+Row531: A531='Total' | J531=[=+SUM(J526:J530)]->0 | K531=[=+SUM(K526:K530)]->0 | L531=[=+SUM(L526:L530)]->0 | M531=[=+SUM(M526:M530)]->0 | N531=[=+SUM(N526:N530)]->1
+Row533: A533='Protection'
+Row534: A534='Total APE'
+Row535: A535='Term' | N535=0.18
+Row536: A536='Annuity' | N536=0.04
+Row537: A537='Total' | J537=[=+SUM(J535:J536)]->0 | K537=[=+SUM(K535:K536)]->0 | L537=[=+SUM(L535:L536)]->0 | M537=[=+SUM(M535:M536)]->0 | N537=[=+SUM(N535:N536)]->0.22
+Row540: A540='Total NBP'
+Row541: A541='Term' | N541=0.26
+Row542: A542='Annuity' | N542=0.18
+Row543: A543='Total' | J543=[=+SUM(J541:J542)]->0 | K543=[=+SUM(K541:K542)]->0 | L543=[=+SUM(L541:L542)]->0 | M543=[=+SUM(M541:M542)]->0 | N543=[=+SUM(N541:N542)]->0.44

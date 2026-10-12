@@ -1,0 +1,2844 @@
+==================== St. P&L ====================
+A2 "=+'St. BS'!A2"
+A4 'Standalone Income Statement (Rs mn)'
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 2021
+I4 2022
+A6 'Revenue from Operations'
+B6 '=+B9+B10'
+C6 '=+C9+C10'
+D6 '=+D9+D10'
+E6 '=+E9+E10'
+F6 '=+F9+F10'
+G6 '=+G9+G10'
+H6 '=+H9+H10'
+I6 '=+I9+I10'
+A7 'YoY Growth'
+B7 '=+B6/A6-1'
+C7 '=+C6/B6-1'
+D7 '=+D6/C6-1'
+E7 '=+E6/D6-1'
+F7 '=+F6/E6-1'
+G7 '=+G6/F6-1'
+H7 '=+H6/G6-1'
+I7 '=+I6/H6-1'
+A9 'Rating Income (Incl.  Surveillance)'
+B9 2549.210361
+C9 2621.758488
+D9 2779.000146
+E9 3182.535769
+F9 2947.788241
+G9 2185.209
+H9 "=+'Revenue Model'!H19"
+I9 "=+'Revenue Model'!I19"
+A10 'Sale of Publication'
+B10 22.871397
+C10 26.662018
+D10 25.795662
+E10 33.564313
+F10 25.785689
+G10 5.814
+H10 '=+Assumptions!H8'
+I10 '=+Assumptions!I8'
+A12 'Employee benefits expenses'
+B12 '=+B15+B18+B21+B24'
+C12 '=+C15+C18+C21+C24'
+D12 '=+D15+D18+D21+D24'
+E12 '=+E15+E18+E21+E24'
+F12 '=+F15+F18+F21+F24'
+G12 '=+G15+G18+G21+G24'
+H12 '=+H15+H18+H21+H24'
+I12 '=+I15+I18+I21+I24'
+A13 '% of Total Operating Expenses'
+B13 '=+B12/B53'
+C13 '=+C12/C53'
+D13 '=+D12/D53'
+E13 '=+E12/E53'
+F13 '=+F12/F53'
+G13 '=+G12/G53'
+H13 '=+H12/H53'
+I13 '=+I12/I53'
+A14 'YoY Growth'
+C14 '=+C12/B12-1'
+D14 '=+D12/C12-1'
+E14 '=+E12/D12-1'
+F14 '=+F12/E12-1'
+G14 '=+G12/F12-1'
+H14 '=+H12/G12-1'
+I14 '=+I12/H12-1'
+A15 '-Salaries and wages'
+B15 601.172974
+C15 605.215408
+D15 611.894988
+E15 659.296024
+F15 732.557703
+G15 826.303
+H15 '=+H17*Operation!H7'
+I15 '=+I17*Operation!I7'
+A16 'YoY Growth'
+C16 '=+C15/B15-1'
+D16 '=+D15/C15-1'
+E16 '=+E15/D15-1'
+F16 '=+F15/E15-1'
+G16 '=+G15/F15-1'
+H16 '=+H15/G15-1'
+I16 '=+I15/H15-1'
+A17 'Per Employee (₹ mn)'
+B17 '=+B15/Operation!B7'
+C17 '=+C15/Operation!C7'
+D17 '=+D15/Operation!D7'
+E17 '=+E15/Operation!E7'
+F17 '=+F15/Operation!F7'
+G17 '=+G15/Operation!G7'
+H17 '=+Assumptions!H14'
+I17 '=+Assumptions!I14'
+A18 '-Contribution to provident and other funds'
+B18 37.0593
+C18 36.023342
+D18 37.43702
+E18 54.984269
+F18 48.610052
+G18 59.724
+H18 '=+H20*Operation!H7'
+I18 '=+I20*Operation!I7'
+A19 'YoY Growth'
+C19 '=+C18/B18-1'
+D19 '=+D18/C18-1'
+E19 '=+E18/D18-1'
+F19 '=+F18/E18-1'
+G19 '=+G18/F18-1'
+H19 '=+H18/G18-1'
+I19 '=+I18/H18-1'
+A20 'Per Employee (₹ mn)'
+B20 '=+B18/Operation!B7'
+C20 '=+C18/Operation!C7'
+D20 '=+D18/Operation!D7'
+E20 '=+E18/Operation!E7'
+F20 '=+F18/Operation!F7'
+G20 '=+G18/Operation!G7'
+H20 '=+Assumptions!H15'
+I20 '=+Assumptions!I15'
+A21 '-Employee stock option scheme'
+B21 52.931954
+C21 38.410096
+D21 0
+E21 86.489983
+F21 127.373013
+G21 53.451
+H21 '=+H23*Operation!H11'
+I21 '=+I23*Operation!I11'
+A22 'YoY Growth'
+C22 '=+C21/B21-1'
+D22 '=+D21/C21-1'
+E22 '=+E21/D21-1'
+F22 '=+F21/E21-1'
+G22 '=+G21/F21-1'
+H22 '=+H21/G21-1'
+I22 '=+I21/H21-1'
+A23 'Per (Pref. Quilified Emp.) Employee (₹ mn)'
+B23 '=+B21/Operation!B11'
+C23 '=+C21/Operation!C11'
+D23 '=+D21/Operation!D11'
+E23 '=+E21/Operation!E11'
+F23 '=+F21/Operation!F11'
+G23 '=+G21/Operation!G11'
+H23 '=+Assumptions!H16'
+I23 '=+Assumptions!I16'
+A24 '-Staff welfare expenses'
+B24 15.564201
+C24 16.933818
+D24 20.049876
+E24 21.358329
+F24 26.862285
+G24 27.476
+H24 '=+H26*Operation!H7'
+I24 '=+I26*Operation!I7'
+A25 'YoY Growth'
+C25 '=+C24/B24-1'
+D25 '=+D24/C24-1'
+E25 '=+E24/D24-1'
+F25 '=+F24/E24-1'
+G25 '=+G24/F24-1'
+H25 '=+H24/G24-1'
+I25 '=+I24/H24-1'
+A26 'Per Employee (₹ mn)'
+B26 '=+B24/Operation!B7'
+C26 '=+C24/Operation!C7'
+D26 '=+D24/Operation!D7'
+E26 '=+E24/Operation!E7'
+F26 '=+F24/Operation!F7'
+G26 '=+G24/Operation!G7'
+H26 '=+Assumptions!H17'
+I26 '=+Assumptions!I17'
+A29 'Others expenses'
+B29 '=+B32+B33+B34+B35+B36+B37+B38+B39+B40+B41+B42+B43+B44+B45+B46+B47+B48+B49+B50+B51'
+C29 '=+C32+C33+C34+C35+C36+C37+C38+C39+C40+C41+C42+C43+C44+C45+C46+C47+C48+C49+C50+C51'
+D29 '=+D32+D33+D34+D35+D36+D37+D38+D39+D40+D41+D42+D43+D44+D45+D46+D47+D48+D49+D50+D51'
+E29 '=+E32+E33+E34+E35+E36+E37+E38+E39+E40+E41+E42+E43+E44+E45+E46+E47+E48+E49+E50+E51'
+F29 '=+F32+F33+F34+F35+F36+F37+F38+F39+F40+F41+F42+F43+F44+F45+F46+F47+F48+F49+F50+F51'
+G29 '=+G32+G33+G34+G35+G36+G37+G38+G39+G40+G41+G42+G43+G44+G45+G46+G47+G48+G49+G50+G51'
+H29 '=+H32+H33+H34+H35+H36+H37+H38+H39+H40+H41+H42+H43+H44+H45+H46+H47+H48+H49+H50+H51'
+I29 '=+I32+I33+I34+I35+I36+I37+I38+I39+I40+I41+I42+I43+I44+I45+I46+I47+I48+I49+I50+I51'
+A30 '% of Total Operating Expenses'
+C30 '=+C29/C53'
+D30 '=+D29/D53'
+E30 '=+E29/E53'
+F30 '=+F29/F53'
+G30 '=+G29/G53'
+H30 '=+H29/H53'
+I30 '=+I29/I53'
+A32 '-Electricity Charges'
+B32 13.05179
+C32 12.651229
+D32 11.171589
+E32 11.758123
+F32 11.866082
+G32 12.807
+H32 '=+Assumptions!H20'
+I32 '=+Assumptions!I20'
+A33 '-Postage & Telephone Charges'
+B33 12.882066
+C33 12.006901
+D33 12.178919
+E33 9.83529
+F33 10.534594
+G33 10.61
+H33 '=+Assumptions!H21'
+I33 '=+Assumptions!I21'
+A34 '-Rent'
+B34 44.744278
+C34 43.174918
+D34 29.71048
+E34 27.72013
+F34 29.754486
+G34 0.134
+H34 '=+Assumptions!H22'
+I34 '=+Assumptions!I22'
+A35 '-Trav. & Conv. Expenses'
+B35 22.419597
+C35 19.517073
+D35 19.678388
+E35 23.795592
+F35 22.808617
+G35 21.019
+H35 '=+Assumptions!H23'
+I35 '=+Assumptions!I23'
+A36 "-Directors' Sitting Fees"
+B36 '=2.08+5.58'
+C36 '=2.2125+5.4426'
+D36 '=3.05+6.7536'
+E36 5.0085
+F36 9.45
+G36 12.35
+H36 '=+Assumptions!H24'
+I36 '=+Assumptions!I24'
+A37 '-Insurance Premium'
+B37 0.651785
+C37 0.416854
+D37 0.356965
+E37 0.478105
+F37 1.666985
+G37 3.499
+H37 '=+Assumptions!H25'
+I37 '=+Assumptions!I25'
+A38 '-Legal Expenses'
+B38 41.895712
+C38 18.503427
+D38 1.39091
+E38 4.732853
+F38 2.865759
+G38 15.304
+H38 '=+Assumptions!H26'
+I38 '=+Assumptions!I26'
+A39 '-Professional Fees'
+D39 25.903016
+E39 24.715082
+F39 25.575975
+G39 70.862
+H39 '=+Assumptions!H27'
+I39 '=+Assumptions!I27'
+A40 '-Business Develop. Associate Fees'
+C40 23.562723
+D40 38.064422
+E40 58.866384
+F40 72.584616
+G40 54.369
+H40 '=+Assumptions!H28'
+I40 '=+Assumptions!I28'
+A41 '-Rates & Taxes'
+B41 3.082278
+C41 2.061768
+D41 24.379778
+E41 52.647127
+F41 2.351084
+G41 24.766
+H41 '=+Assumptions!H29'
+I41 '=+Assumptions!I29'
+A42 '-Repairs and maintenance'
+B42 '=6.9006+14.922112'
+C42 '=7.311107+16.442273'
+D42 '=7.393512+19.884895'
+E42 '=8.000582+14.037963'
+F42 '=9.484495+16.259813'
+G42 '=9.763+20.423'
+H42 '=+Assumptions!H30'
+I42 '=+Assumptions!I30'
+A43 '-Loss on Sale of Fixed Assets'
+B43 0.280944
+C43 0.026996
+D43 0.409342
+G43 '=+Assumptions!G31'
+H43 '=+Assumptions!H31'
+I43 '=+Assumptions!I31'
+A44 '-Advert. and Sponsorship Exp'
+B44 1.426363
+C44 1.484891
+D44 0.521513
+E44 8.817007
+F44 5.126507
+G44 0.137
+H44 '=+Assumptions!H32'
+I44 '=+Assumptions!I32'
+A45 '-Security, Housekeeping & Office Supplies'
+B45 13.984785
+C45 12.936471
+D45 12.915331
+E45 14.866875
+F45 18.216714
+G45 22.277
+H45 '=+Assumptions!H33'
+I45 '=+Assumptions!I33'
+A46 '-Membership and subscription'
+B46 4.323396
+C46 6.490327
+D46 6.466823
+E46 8.325427
+F46 9.167783
+G46 8.793
+H46 '=+Assumptions!H34'
+I46 '=+Assumptions!I34'
+A47 '-Provision for Bad and Doubtful Debts'
+B47 41.564855
+C47 6.75037
+D47 10.35705
+F47 12.474778
+G47 71.219
+H47 '=+Assumptions!H35'
+I47 '=+Assumptions!I35'
+A48 '-Bad Debts written off'
+C48 20.633665
+D48 22.788891
+F48 6.42136
+G48 23.738
+H48 '=+Assumptions!H36'
+I48 '=+Assumptions!I36'
+A49 '-Auditors Remuneration'
+B49 1.897211
+C49 2.639299
+D49 2.738039
+E49 2.344562
+F49 2.485413
+G49 '=2.43+0.12+0.095+0.065'
+H49 '=+Assumptions!H37'
+I49 '=+Assumptions!I37'
+A50 '-CSR'
+B50 5
+C50 5
+D50 5
+E50 4.148717
+F50 38.365031
+G50 52.682
+H50 '=+Assumptions!H38'
+I50 '=+Assumptions!I38'
+A51 '-Miscellaneous expenses'
+B51 7.97293
+C51 '=11.504133'
+D51 '=13.104491'
+E51 19.446695
+F51 17.96328
+G51 21.036
+H51 '=+Assumptions!H39'
+I51 '=+Assumptions!I39'
+A53 'Total Operating Expenses'
+B53 '=B12+B29'
+C53 '=C12+C29'
+D53 '=D12+D29'
+E53 '=E12+E29'
+F53 '=F12+F29'
+G53 '=G12+G29'
+H53 '=H12+H29'
+I53 '=I12+I29'
+A54 'YoY Growth'
+C54 '=+C53/B53-1'
+D54 '=+D53/C53-1'
+E54 '=+E53/D53-1'
+F54 '=+F53/E53-1'
+G54 '=+G53/F53-1'
+H54 '=+H53/G53-1'
+I54 '=+I53/H53-1'
+A57 'EBITDA'
+B57 '=B6-B53'
+C57 '=C6-C53'
+D57 '=D6-D53'
+E57 '=E6-E53'
+F57 '=F6-F53'
+G57 '=G6-G53'
+H57 '=H6-H53'
+I57 '=I6-I53'
+A58 'YoY Growth'
+D58 '=+D57/C57-1'
+E58 '=+E57/D57-1'
+F58 '=+F57/E57-1'
+G58 '=+G57/F57-1'
+H58 '=+H57/G57-1'
+I58 '=+I57/H57-1'
+A60 'Depreciation, Amortisation  and Impairment'
+B60 49.545009
+C60 38.904072
+D60 31.418807
+E60 29.613805
+F60 30.638613
+G60 69.075
+H60 '=+Assumptions!H42'
+I60 '=+Assumptions!I42'
+A61 'YoY Growth'
+D61 '=+D60/C60-1'
+E61 '=+E60/D60-1'
+F61 '=+F60/E60-1'
+G61 '=+G60/F60-1'
+H61 '=+H60/G60-1'
+I61 '=+I60/H60-1'
+A63 'EBIT'
+B63 '=B57-B60'
+C63 '=C57-C60'
+D63 '=D57-D60'
+E63 '=E57-E60'
+F63 '=F57-F60'
+G63 '=G57-G60'
+H63 '=H57-H60'
+I63 '=I57-I60'
+A64 'Finance costs'
+B64 12.99176
+E64 0
+F64 0
+G64 7.387
+H64 '=+Assumptions!H43'
+I64 '=+Assumptions!I43'
+A66 'PBT before Other Income'
+B66 '=B63-B64'
+C66 '=C63-C64'
+D66 '=D63-D64'
+E66 '=E63-E64'
+F66 '=F63-F64'
+G66 '=G63-G64'
+H66 '=H63-H64'
+I66 '=I63-I64'
+A68 'Interest Income'
+B68 '=65.196915+7.714592+3.836266'
+C68 '=31.411823+1.039457+2.38929'
+D68 2.519427
+E68 32.83498
+F68 33.450242
+G68 57.942
+H68 "=+H69*'St. BS'!H83"
+I68 "=+I69*'St. BS'!I83"
+J68 '=+Quarterly!N27+Quarterly!O27'
+A69 'Yield on Interest Earning assets'
+B69 "=+B68/'St. BS'!B83"
+C69 "=+C68/'St. BS'!C83"
+D69 "=+D68/'St. BS'!D83"
+E69 "=+E68/'St. BS'!E83"
+F69 "=+F68/'St. BS'!F83"
+G69 "=+G68/'St. BS'!G83"
+H69 '=+Assumptions!H46'
+I69 '=+Assumptions!I46'
+A70 'Dividend income'
+B70 '=26.500646+0.179613'
+C70 31.496099
+D70 102.812015
+E70 136.881496
+F70 104.265544
+G70 65.856
+H70 "=+'St. BS'!H52*'St. P&L'!H71"
+I70 "=+'St. BS'!I52*'St. P&L'!I71"
+A71 'Dividend Yield on Non-current Invest.'
+B71 "=+B70/'St. BS'!B40"
+C71 "=+C70/'St. BS'!C40"
+D71 "=+D70/'St. BS'!D40"
+E71 "=+E70/'St. BS'!E40"
+F71 "=+F70/'St. BS'!F40"
+G71 "=+G70/'St. BS'!G40"
+H71 '=+Assumptions!H47'
+I71 '=+Assumptions!I47'
+A72 'Net Gain on sale of Investment'
+B72 329.760845
+C72 16.070938
+D72 89.394348
+E72 16.201331
+F72 6.062316
+G72 0
+H72 "=+'St. BS'!H52*'St. P&L'!H73"
+I72 "=+'St. BS'!I52*'St. P&L'!I73"
+A73 'Profit/(Loss) on sell of  current Invest.'
+B73 "=+B72/'St. BS'!B48"
+C73 "=+C72/'St. BS'!C48"
+D73 "=+D72/'St. BS'!D48"
+E73 "=+E72/'St. BS'!E48"
+F73 "=+F72/'St. BS'!F48"
+G73 "=+G72/'St. BS'!G48"
+H73 '=+Assumptions!H48'
+I73 '=+Assumptions!I48'
+A74 'Gain on Fair Val. of Invest.'
+D74 144.28817
+E74 60.750797
+F74 142.769275
+G74 181.947
+A75 'MtoM on Fair Val of Non Current Invest'
+B75 "=+B74/'St. BS'!B40"
+C75 "=+C74/'St. BS'!C40"
+D75 "=+D74/'St. BS'!D40"
+E75 "=+E74/'St. BS'!E40"
+F75 "=+F74/'St. BS'!F40"
+G75 "=+G74/'St. BS'!G40"
+H75 '=+Assumptions!H49'
+I75 '=+Assumptions!I49'
+A76 'Miscellaneous income'
+B76 2.4159
+C76 '=0.129789+2.257525+1.234953'
+D76 1.818964
+E76 6.054892
+F76 11.793016
+G76 7.605
+H76 '=+Assumptions!H50'
+I76 '=+Assumptions!I50'
+A77 'Other Income'
+B77 '=+B68+B70+B72+B74+B76'
+C77 '=+C68+C70+C72+C74+C76'
+D77 '=+D68+D70+D72+D74+D76'
+E77 '=+E68+E70+E72+E74+E76'
+F77 '=+F68+F70+F72+F74+F76'
+G77 '=+G68+G70+G72+G74+G76'
+H77 '=+H68+H70+H72+H74+H76'
+I77 '=+I68+I70+I72+I74+I76'
+A78 'EXCEPTIONAL ITEMS'
+A79 'PBT'
+B79 '=B66+B77-B78'
+C79 '=C66+C77-C78'
+D79 '=D66+D77'
+E79 '=E66+E77'
+F79 '=F66+F77'
+G79 '=G66+G77'
+H79 '=H66+H77'
+I79 '=I66+I77'
+A81 'Current tax'
+B81 587.819092
+C81 596.372069
+D81 634.54085
+E81 780.663016
+F81 598.964495
+G81 210
+H81 '=+H79*H84'
+I81 '=+I79*I84'
+A82 'Deferred tax & other taxes'
+B82 '=-6.238535+8.879268'
+C82 '=-3.66168-1.367725'
+D82 13.560845
+E82 -73.403972
+F82 31.616358
+G82 '=+(-10.583-1.966)'
+A83 'Total tax expense'
+B83 '=B81+B82'
+C83 '=C81+C82'
+D83 '=D81+D82'
+E83 '=E81+E82'
+F83 '=F81+F82'
+G83 '=G81+G82'
+H83 '=H81+H82'
+I83 '=I81+I82'
+A84 'Tax Rate'
+B84 '=+B83/B79'
+C84 '=+C83/C79'
+D84 '=+D83/D79'
+E84 '=+E83/E79'
+F84 '=+F83/F79'
+G84 '=+G83/G79'
+H84 '=+Assumptions!H52'
+I84 '=+Assumptions!I52'
+A86 'PAT before Other comprehensive Income'
+B86 '=B79-B83'
+C86 '=C79-C83'
+D86 '=D79-D83'
+E86 '=E79-E83'
+F86 '=F79-F83'
+G86 '=G79-G83'
+H86 '=H79-H83'
+I86 '=I79-I83'
+A87 'Other comprehensive Income/(loss)'
+D87 -11.3
+E87 41
+F87 -20.4
+G87 -7.025
+H87 '=+Assumptions!H53'
+I87 '=+Assumptions!I53'
+A89 'Net Profit'
+B89 '=B86+B87'
+C89 '=C86+C87'
+D89 '=D86+D87'
+E89 '=E86+E87'
+F89 '=F86+F87'
+G89 '=G86+G87'
+H89 '=H86+H87'
+I89 '=I86+I87'
+A90 'Margin'
+B90 '=+B89/(B6+B77)'
+C90 '=+C89/(C6+C77)'
+D90 '=+D89/(D6+D77)'
+E90 '=+E89/(E6+E77)'
+F90 '=+F89/(F6+F77)'
+G90 '=+G89/(G6+G77)'
+H90 '=+H89/(H6+H77)'
+I90 '=+I89/(I6+I77)'
+A91 'PAT Growth'
+B91 '=+B89/A89-1'
+C91 '=+C89/B89-1'
+D91 '=+D89/C89-1'
+E91 '=+E89/D89-1'
+F91 '=+F89/E89-1'
+G91 '=+G89/F89-1'
+H91 '=+H89/G89-1'
+I91 '=+I89/H89-1'
+A94 'No of Shares (In mn)'
+B94 "=+'St. BS'!B8"
+C94 "=+'St. BS'!C8"
+D94 "=+'St. BS'!D8"
+E94 "=+'St. BS'!E8"
+F94 "=+'St. BS'!F8"
+G94 "=+'St. BS'!G8"
+H94 "=+'St. BS'!H8"
+I94 "=+'St. BS'!I8"
+A95 'Total Dividend (Net of Tax)'
+B95 '=+B97+B99'
+C95 '=+C97+C99'
+D95 '=+D97+D99'
+E95 '=+E97+E99'
+F95 '=+F97+F99'
+G95 '=+G97+G99'
+H95 '=+H94*H96'
+I95 '=+I94*I96'
+A96 'Dividend per share'
+B96 '=+B95/B94'
+C96 '=+C95/C94'
+D96 '=+D95/D94'
+E96 '=+E95/E94'
+F96 '=+F95/F94'
+G96 '=+G95/G94'
+H96 '=+Assumptions!H55'
+I96 '=+Assumptions!I55'
+A97 'Interim Dividend'
+B97 2058.9
+C97 524.4
+D97 530.1
+E97 530.3
+F97 530.3
+G97 500.8
+A98 'Interim Dividend Tax'
+B98 349.9
+C98 106.8
+D98 107.9
+E98 108
+F98 109
+G98 102.9
+A99 'Final Dividend'
+B99 232
+C99 294
+D99 294
+E99 294.5
+F99 1090.1
+G99 353.5
+A100 'Final Dividend Tax'
+B100 47.2
+C100 59.9
+D100 59.9
+E100 59.9
+F100 224.1
+G100 72.7
+A101 'Dividend distribution tax '
+B101 '=+B98+B100'
+C101 '=+C98+C100'
+D101 '=+D98+D100'
+E101 '=+E98+E100'
+F101 '=+F98+F100'
+G101 '=+G95*G103'
+H101 '=+H95*H103'
+I101 '=+I95*I103'
+A102 'Preference Share Dividend'
+A103 'DDT'
+B103 '=+B101/B95'
+C103 '=+C101/C95'
+D103 '=+D101/D95'
+E103 '=+E101/E95'
+F103 '=+F101/F95'
+G103 '=+Assumptions!G56'
+H103 '=+Assumptions!H56'
+I103 '=+Assumptions!I56'
+A104 'Total'
+B104 '=+B97+B99+B101'
+C104 '=+C97+C99+C101'
+D104 '=+D97+D99+D101'
+E104 '=+E97+E99+E101'
+F104 '=+F97+F99+F101'
+G104 '=+G95+G101'
+H104 '=+H95+H101'
+I104 '=+I95+I101'
+B105 '=+B104/B89'
+C105 '=+C104/C89'
+D105 '=+D104/D89'
+E105 '=+E104/E89'
+F105 '=+F104/F89'
+G105 '=+G104/G89'
+H105 '=+H104/H89'
+I105 '=+I104/I89'
+A106 'Balance carried to Bs'
+B106 '=+B89-B104'
+C106 '=+C89-C104'
+D106 '=+D89-D104'
+E106 '=+E89-E104'
+F106 '=+F89-F104'
+G106 '=+G89-G104'
+H106 '=+H89-H104'
+I106 '=+I89-I104'
+A109 'No of Shares (In mn)'
+B109 "=+'St. BS'!B8"
+C109 "=+'St. BS'!C8"
+D109 "=+'St. BS'!D8"
+E109 "=+'St. BS'!E8"
+F109 "=+'St. BS'!F8"
+G109 "=+'St. BS'!G8"
+H109 "=+'St. BS'!H8"
+I109 "=+'St. BS'!I8"
+A110 'Face value (Rs)'
+B110 "=+'St. BS'!B7"
+C110 "=+'St. BS'!C7"
+D110 "=+'St. BS'!D7"
+E110 "=+'St. BS'!E7"
+F110 "=+'St. BS'!F7"
+G110 "=+'St. BS'!G7"
+H110 "=+'St. BS'!H7"
+I110 "=+'St. BS'!I7"
+A111 'EPS'
+B111 '=+B89/B109'
+C111 '=+C89/C109'
+D111 '=+D89/D109'
+E111 '=+E89/E109'
+F111 '=+F89/F109'
+G111 '=+G89/G109'
+H111 '=+H89/H109'
+I111 '=+I89/I109'
+A112 'Cash Profit'
+B112 '=+(B89+B60)'
+C112 '=+(C89+C60)'
+D112 '=+(D89+D60)'
+E112 '=+(E89+E60)'
+F112 '=+(F89+F60)'
+G112 '=+(G89+G60)'
+H112 '=+(H89+H60)'
+I112 '=+(I89+I60)'
+A113 'CEPS'
+B113 '=+B112/B109'
+C113 '=+C112/C109'
+D113 '=+D112/D109'
+E113 '=+E112/E109'
+F113 '=+F112/F109'
+G113 '=+G112/G109'
+H113 '=+H112/H109'
+I113 '=+I112/I109'
+A115 'Dividend Paid '
+B115 '=+B95'
+C115 '=+C95'
+D115 '=+D95'
+E115 '=+E95'
+F115 '=+F95'
+G115 '=+G95'
+H115 '=+H95'
+I115 '=+I95'
+A116 'DPS (Rs)'
+B116 '=+B115/B109'
+C116 '=+C115/C109'
+D116 '=+D115/D109'
+E116 '=+E115/E109'
+F116 '=+F115/F109'
+G116 '=+G115/G109'
+H116 '=+H115/H109'
+I116 '=+I115/I109'
+A117 'Dividend yield %'
+B117 '=+B116/Sunidhi!$R$14*100'
+C117 '=+C116/Sunidhi!$R$14*100'
+D117 '=+D116/Sunidhi!$R$14*100'
+E117 '=+E116/Sunidhi!$R$14*100'
+F117 '=+F116/Sunidhi!$R$14*100'
+G117 '=+G116/Sunidhi!$R$14*100'
+H117 '=+H116/Sunidhi!$R$14*100'
+I117 '=+I116/Sunidhi!$R$14*100'
+A118 'Dividend %'
+B118 '=+B116/B110*100'
+C118 '=+C116/C110*100'
+D118 '=+D116/D110*100'
+E118 '=+E116/E110*100'
+F118 '=+F116/F110*100'
+G118 '=+G116/G110*100'
+H118 '=+H116/H110*100'
+I118 '=+I116/I110*100'
+A119 'Dividend Tax %'
+B119 '=+B103*100'
+C119 '=+C103*100'
+D119 '=+D103*100'
+E119 '=+E103*100'
+F119 '=+F103*100'
+G119 '=+G103*100'
+H119 '=+H103*100'
+I119 '=+I103*100'
+A120 'Payout Ratio (%)'
+B120 '=+B115/B89*100'
+C120 '=+C115/C89*100'
+D120 '=+D115/D89*100'
+E120 '=+E115/E89*100'
+F120 '=+F115/F89*100'
+G120 '=+G115/G89*100'
+H120 '=+H115/H89*100'
+I120 '=+I115/I89*100'
+A121 'Net Worth'
+B121 "=+'St. BS'!B19"
+C121 "=+'St. BS'!C19"
+D121 "=+'St. BS'!D19"
+E121 "=+'St. BS'!E19"
+F121 "=+'St. BS'!F19"
+G121 "=+'St. BS'!G19"
+H121 "=+'St. BS'!H19"
+I121 "=+'St. BS'!I19"
+A123 'Valuation Ratios'
+A124 'No of Shares (In mn)'
+B124 '=+B109'
+C124 '=+C109'
+D124 '=+D109'
+E124 '=+E109'
+F124 '=+F109'
+G124 '=+G109'
+H124 '=+H109'
+I124 '=+I109'
+A125 'CMP (Rs)'
+B125 '=+Sunidhi!$R$14'
+C125 '=+Sunidhi!$R$14'
+D125 '=+Sunidhi!$R$14'
+E125 '=+Sunidhi!$R$14'
+F125 '=+Sunidhi!$R$14'
+G125 '=+Sunidhi!$R$14'
+H125 '=+Sunidhi!$R$14'
+I125 '=+Sunidhi!$R$14'
+A126 'P/E (x)'
+B126 '=+B125/B111'
+C126 '=+C125/C111'
+D126 '=+D125/D111'
+E126 '=+E125/E111'
+F126 '=+F125/F111'
+G126 '=+G125/G111'
+H126 '=+H125/H111'
+I126 '=+I125/I111'
+A127 'P/CEPS (x)'
+B127 '=+B125/B113'
+C127 '=+C125/C113'
+D127 '=+D125/D113'
+E127 '=+E125/E113'
+F127 '=+F125/F113'
+G127 '=+G125/G113'
+H127 '=+H125/H113'
+I127 '=+I125/I113'
+A128 'P/BV (x)'
+B128 '=+B125/B129'
+C128 '=+C125/C129'
+D128 '=+D125/D129'
+E128 '=+E125/E129'
+F128 '=+F125/F129'
+G128 '=+G125/G129'
+H128 '=+H125/H129'
+I128 '=+I125/I129'
+A129 'BVPS (Rs)'
+B129 '=+B121/B124'
+C129 '=+C121/C124'
+D129 '=+D121/D124'
+E129 '=+E121/E124'
+F129 '=+F121/F124'
+G129 '=+G121/G124'
+H129 '=+H121/H124'
+I129 '=+I121/I124'
+A130 'Mkt Cap (Rs m)'
+B130 '=+B124*B125'
+C130 '=+C124*C125'
+D130 '=+D124*D125'
+E130 '=+E124*E125'
+F130 '=+F124*F125'
+G130 '=+G124*G125'
+H130 '=+H124*H125'
+I130 '=+I124*I125'
+==================== St. BS ====================
+A2 'CARE Ratings Ltd'
+A4 'Standalone Balance Sheet (Rs mn)'
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 2021
+I4 2022
+A6 'Equity share capital'
+B6 289.99122
+C6 294.01096
+D6 294.51201
+E6 294.61214
+F6 294.61214
+G6 294.61214
+H6 '=+G6'
+I6 '=+H6'
+A7 'Face value (Rs)'
+B7 10
+C7 10
+D7 10
+E7 10
+F7 10
+G7 10
+H7 '=+G7'
+I7 '=+H7'
+A8 'No of Equity Shares (mn)'
+B8 '=B6/B7'
+C8 '=C6/C7'
+D8 '=D6/D7'
+E8 '=E6/E7'
+F8 '=F6/F7'
+G8 '=G6/G7'
+H8 '=H6/H7'
+I8 '=I6/I7'
+A9 'Preference Share Capital'
+A10 'Reserves'
+B10 '=+SUM(B11:B16)'
+C10 '=+SUM(C11:C16)'
+D10 '=+SUM(D11:D16)'
+E10 '=+SUM(E11:E16)'
+F10 '=+SUM(F11:F16)'
+G10 '=+SUM(G11:G16)'
+H10 '=+SUM(H11:H16)'
+I10 '=+SUM(I11:I16)'
+A11 'Securities premium'
+B11 265.644194
+C11 601.529649
+D11 643.396886
+E11 651.762962
+F11 651.762962
+G11 651.763
+H11 '=+G11'
+I11 '=+H11'
+A12 'Capital redemption reserve'
+B12 2.25
+C12 2.25
+D12 2.25
+E12 2.25
+F12 2.25
+G12 2.25
+H12 '=+G12'
+I12 '=+H12'
+A13 'General reserve'
+B13 1497.759516
+C13 1647.759516
+D13 1797.759516
+E13 1947.759516
+F13 1947.759516
+G13 1979.918
+H13 '=+G13'
+I13 '=+H13'
+A14 'Surplus/ (deficit) in the statement of profit and loss'
+B14 1481.362562
+C14 2132.719576
+D14 2525.627662
+E14 2993.055496
+F14 2377.651876
+G14 2141.95
+H14 "=+G14+'St. P&L'!H106"
+I14 "=+H14+'St. P&L'!I106"
+A15 'Share based options outstanding account (ESOP)'
+B15 67.218828
+C15 13.741687
+D15 2.288185
+E15 86.489983
+F15 213.862996
+G15 235.156
+H15 "=+G15+'St. P&L'!H21"
+I15 "=+H15+'St. P&L'!I21"
+A16 'Other Comprehensive Income'
+D16 -23.895524
+E16 17.236225
+F16 8.68908
+G16 10.161
+H16 '=+G16'
+I16 '=+H16'
+A17 'Total Reserves'
+B17 3314.2351
+C17 4398.000428
+D17 4947.426725
+E17 5698.554182
+F17 5201.976429
+G17 5021.198
+H17 '=+H10'
+I17 '=+I10'
+A19 'Networth'
+B19 '=B6+B17'
+C19 '=C6+C17'
+D19 '=D6+D17'
+E19 '=E6+E17'
+F19 '=F6+F17'
+G19 '=G6+G17'
+H19 '=H6+H17'
+I19 '=I6+I17'
+A21 'Other Current Financial Liabilities'
+C21 93.838919
+D21 96.919336
+E21 96.643332
+F21 87.301459
+G21 104.15
+A22 'Contract Liabilities'
+C22 326.792492
+D22 347.492292
+E22 198.391742
+F22 169.400707
+G22 243.048
+A23 'Other Current Liabilities'
+B23 371.497655
+C23 47.289929
+D23 18.285695
+E23 98.877005
+F23 115.158292
+G23 122.921
+H23 '=+G23*1.2'
+I23 '=+H23*1.2'
+A24 'Provision'
+B24 391.015568
+E24 42.163661
+F24 39.691342
+G24 43.168
+A25 'Current Tax Liability (Net)'
+E25 31.214713
+F25 17.385384
+G25 0
+H25 '=+G25'
+I25 '=+H25'
+A26 'Financial Liabilities'
+B26 '=SUM(B21:B25)'
+C26 '=SUM(C21:C25)'
+D26 '=SUM(D21:D25)'
+E26 '=SUM(E21:E25)'
+F26 '=SUM(F21:F25)'
+G26 '=SUM(G21:G25)'
+H26 '=SUM(H23:H25)'
+I26 '=SUM(I23:I25)'
+A27 '% of Total Libilities'
+E27 '=+E26/E35'
+F27 '=+F26/F35'
+G27 '=+G26/G35'
+H27 '=+H26/H35'
+I27 '=+I26/I35'
+A29 'Provisions'
+B29 51.863525
+C29 54.774274
+D29 38.224165
+E29 44.912118
+F29 60.899928
+G29 76.484
+H29 '=+G29*(1+H30)'
+I29 '=+H29*(1+I30)'
+A30 'YoY Growth'
+B30 '=+B29/A29-1'
+C30 '=+C29/B29-1'
+D30 '=+D29/C29-1'
+E30 '=+E29/D29-1'
+F30 '=+F29/E29-1'
+G30 '=+G29/F29-1'
+H30 0.2
+I30 0.2
+A31 'Deferred Tax Liabilities (Net)'
+B31 29.414579
+E31 53.173544
+F31 73.842361
+G31 60.897
+A32 'Other non-financial liabilities'
+C32 104.039175
+D32 114.298012
+E32 0
+F32 0
+G32 64.89
+H32 '=+G32*1.2'
+I32 '=+H32*1.2'
+A33 'Non Financial Liabilities'
+B33 '=+B29+B31+B32'
+C33 '=+C29+C31+C32'
+D33 '=+D29+D31+D32'
+E33 '=+E29+E31+E32'
+F33 '=+F29+F31+F32'
+G33 '=+G29+G31+G32'
+H33 '=+H29+H31+H32'
+I33 '=+I29+I31+I32'
+A35 'Total Equity and Liabilities'
+B35 '=B19+B26+B33'
+C35 '=C19+C26+C33'
+D35 '=D19+D26+D33'
+E35 '=E19+E26+E33'
+F35 '=F19+F26+F33'
+G35 '=G19+G26+G33'
+H35 '=H19+H26+H33'
+I35 '=I19+I26+I33'
+A37 'Cash and Cash Equivalents'
+B37 126.358673
+C37 117.558868
+D37 112.650179
+E37 218.535772
+F37 183.262629
+G37 39.27
+A38 'Bank Balances other than Cash and Cash Equivalents'
+C38 4.863287
+D38 5.441343
+E38 22.395782
+F38 22.043869
+G38 972.651
+H38 '=+G38'
+I38 '=+H38'
+A39 'Trade Receivables'
+B39 144.872184
+C39 222.355117
+D39 231.907837
+E39 371.809714
+F39 435.279538
+G39 360.174
+H39 '=+G39*1.2'
+I39 '=+H39*1.2'
+A40 'Investments'
+B40 1488.356157
+C40 1802.350414
+D40 3802.168148
+E40 2578.793275
+F40 1838.27648
+G40 1078.584
+A41 'Loans'
+B41 19.306221
+C41 18.04308
+D41 4.038259
+E41 12.663818
+F41 6.451187
+G41 6.372
+H41 0
+I41 0
+A42 'Other Current Financial Assets'
+B42 32.333912
+C42 11.716874
+D42 11.532615
+E42 10.652626
+F42 16.989847
+G42 35.614
+H42 0
+I42 0
+A43 'Contract Assets'
+C43 59.740679
+D43 75.323359
+E43 6.776171
+F43 6.869668
+G43 3.014
+H43 0
+I43 0
+A44 'Other Current Assets'
+C44 62.992914
+D44 34.951793
+E44 17.741858
+F44 24.629318
+G44 '=22.262+109.021'
+H44 0
+I44 0
+A45 'Total Current Assets'
+B45 '=+B37+B38+B39+B40+B41+B42+B43+B44'
+C45 '=+C37+C38+C39+C40+C41+C42+C43+C44'
+D45 '=+D37+D38+D39+D40+D41+D42+D43+D44'
+E45 '=+E37+E38+E39+E40+E41+E42+E43+E44'
+F45 '=+F37+F38+F39+F40+F41+F42+F43+F44'
+G45 '=+G37+G38+G39+G40+G41+G42+G43+G44'
+H45 '=+H37+H38+H39+H40+H41+H42+H43+H44'
+I45 '=+I37+I38+I39+I40+I41+I42+I43+I44'
+A46 'YoY Growth'
+F46 '=+F45/E45-1'
+G46 '=+G45/F45-1'
+A48 'Investments'
+B48 1967.990786
+C48 2448.606364
+D48 1033.327926
+E48 2792.134815
+F48 2743.353702
+G48 2515.416
+A49 'Loans'
+B49 107.528759
+C49 15.446786
+D49 15.58765
+E49 7.486602
+F49 26.829827
+G49 55.494
+A50 'Other Non-Current Financial Assets'
+C50 0.821118
+D50 1.025523
+E50 0.972219
+F50 0.943775
+G50 0.774
+A51 'Other Non-Current Assets'
+C51 2.964055
+D51 1.958436
+E51 1.13697
+F51 7.342317
+G51 2.992
+A52 'Total Non-Current Assets'
+B52 '=+B48+B49+B50+B51'
+C52 '=+C48+C49+C50+C51'
+D52 '=+D48+D49+D50+D51'
+E52 '=+E48+E49+E50+E51'
+F52 '=+F48+F49+F50+F51'
+G52 '=+G48+G49+G50+G51'
+H52 '=+G52*(1+H53)'
+I52 '=+H52*(1+I53)'
+A53 'YoY Growth'
+F53 '=+F52/E52-1'
+G53 '=+G52/F52-1'
+H53 0.05
+I53 0.05
+A55 'Gross carrying amount'
+A56 'Accumulated depreciation'
+G56 '=+F56+G57'
+H56 '=+G56+H57'
+I56 '=+H56+I57'
+A57 '-Dep'
+F57 '=+AVERAGE(E55:F55)*F58'
+G57 '=+AVERAGE(F55:G55)*G58'
+H57 '=+AVERAGE(G55:H55)*H58'
+I57 '=+AVERAGE(H55:I55)*I58'
+A58 '-Dep %'
+F58 '=+(F56-E56)/AVERAGE(E55:F55)'
+A59 'Property, plant and equipment'
+B59 559.229949
+C59 549.600574
+D59 523.733994
+E59 508.6723
+F59 '=F55-F56'
+G59 '=G55-G56'
+H59 '=H55-H56'
+I59 '=I55-I56'
+A60 'Capital work-in-progress'
+D60 0.745804
+G60 '=+F60'
+H60 '=+G60'
+I60 '=+H60'
+A61 'Fixed Assets'
+B61 '=+B59+B60'
+C61 '=+C59+C60'
+D61 '=+D59+D60'
+E61 '=+E59+E60'
+F61 732.347124
+G61 728.34
+H61 '=SUM(H59:H60)'
+I61 '=SUM(I59:I60)'
+A62 '% of Total Assets'
+E62 '=+E61/E81'
+F62 '=+F61/F81'
+G62 '=+G61/G81'
+A64 'Computer software / Licensing cost'
+G64 '=F64*(1+G65)'
+H64 '=G64*(1+H65)'
+I64 '=H64*(1+I65)'
+A65 'YoY Growth'
+F65 '=+F64/E64-1'
+G65 '=+Assumptions!#REF!'
+H65 '=+Assumptions!#REF!'
+I65 '=+Assumptions!#REF!'
+A66 'Accumulated amortisation'
+G66 '=+F66+G67'
+H66 '=+G66+H67'
+I66 '=+H66+I67'
+A67 'Amort '
+F67 '=+F68*AVERAGE(E64:F64)'
+G67 '=+G68*AVERAGE(F64:G64)'
+H67 '=+H68*AVERAGE(G64:H64)'
+I67 '=+I68*AVERAGE(H64:I64)'
+A68 'Amort %'
+F68 '=+(F66-E66)/AVERAGE(E64:F64)'
+G68 '=+Assumptions!#REF!'
+H68 '=+Assumptions!#REF!'
+I68 '=+Assumptions!#REF!'
+A69 'Gross carrying amount of computer software / Licensing cost'
+C69 '=C64-C66'
+D69 '=D64-D66'
+E69 '=E64-E66'
+F69 '=F64-F66'
+G69 '=G64-G66'
+H69 '=H64-H66'
+I69 '=I64-I66'
+A71 'Asset management rights'
+G71 '=F71*(1+G72)'
+H71 '=G71*(1+H72)'
+I71 '=H71*(1+I72)'
+A72 'YoY Growth'
+F72 '=+F71/E71-1'
+G72 '=+Assumptions!#REF!'
+H72 '=+Assumptions!#REF!'
+I72 '=+Assumptions!#REF!'
+A73 'Accumulated amortisation'
+G73 '=+F73+G74'
+H73 '=+G73+H74'
+I73 '=+H73+I74'
+A74 'Amort '
+F74 '=+F75*AVERAGE(E71:F71)'
+G74 '=+G75*AVERAGE(F71:G71)'
+H74 '=+H75*AVERAGE(G71:H71)'
+I74 '=+I75*AVERAGE(H71:I71)'
+A75 'Amort %'
+F75 '=+(F73-E73)/AVERAGE(E71:F71)'
+G75 '=+Assumptions!#REF!'
+H75 '=+Assumptions!#REF!'
+I75 '=+Assumptions!#REF!'
+A76 'Gross carrying amount of asset management rights'
+C76 '=C71-C73'
+D76 '=D71-D73'
+E76 '=E71-E73'
+F76 '=F71-F73'
+G76 '=G71-G73'
+H76 '=H71-H73'
+I76 '=I71-I73'
+A77 'Intangible assets'
+B77 2.041006
+C77 1.686047
+D77 2.765369
+E77 8.770515
+F77 15.648761
+G77 11.705
+H77 '=H69+H76'
+I77 '=I69+I76'
+A79 'Other non-financial assets'
+G79 '=86.271+3.414'
+H79 '=+G79*1.2'
+I79 '=+H79*1.2'
+A81 'Total Assets'
+B81 '=+B77+B61+B52+B45+B79'
+C81 '=+C77+C61+C52+C45+C79'
+D81 '=+D77+D61+D52+D45+D79'
+E81 '=+E77+E61+E52+E45+E79'
+F81 '=+F77+F61+F52+F45+F79'
+G81 '=+G77+G61+G52+G45+G79'
+H81 '=+H35'
+I81 '=+I35'
+A82 'Difference'
+C82 '=C35-C81'
+D82 '=D35-D81'
+E82 '=E35-E81'
+F82 '=F35-F81'
+G82 '=G35-G81'
+H82 '=H35-H81'
+I82 '=I35-I81'
+A83 'Interest Earning assets'
+B83 '=+B40+B41+B48+B49'
+C83 '=+C40+C41+C48+C49'
+D83 '=+D40+D41+D48+D49'
+E83 '=+E40+E41+E48+E49'
+F83 '=+F40+F41+F48+F49'
+G83 '=+G40+G41+G48+G49'
+A85 'Employees Stock Options Outstanding'
+A86 'Opening Balance as per last audited Financial Statement'
+B86 114.295
+C86 '=+B90'
+D86 '=+C90'
+E86 '=+D90'
+F86 '=+E90'
+G86 '=+F90'
+H86 '=+G90'
+I86 '=+H90'
+A87 'Add: Options granted during the year'
+E87 86.489983
+F87 127.373013
+G87 53.451
+H87 "=+'St. P&L'!H21"
+I87 "=+'St. P&L'!I21"
+A88 'Less : Options exercised during the year'
+C88 -91.887237
+D88 -11.453502
+E88 -2.288185
+A89 'Less : Options lapsed during the year'
+B89 -6.744784
+C89 -1.921292
+G89 -32.158
+A90 'Sub Closing Balance'
+B90 '=+B86+B87+B88+B89'
+C90 '=+C86+C87+C88+C89'
+D90 '=+D86+D87+D88+D89'
+E90 '=+E86+E87+E88+E89'
+F90 '=+F86+F87+F88+F89'
+G90 '=+G86+G87+G88+G89'
+H90 '=+H86+H87+H88+H89'
+I90 '=+I86+I87+I88+I89'
+A91 'Less :Deferred Employees Compensation'
+A92 'Opening Balance as per last audited Financial Statement'
+B92 -100.008126
+C92 '=+B97'
+D92 '=+C97'
+E92 '=+D97'
+F92 '=+E97'
+G92 '=+F97'
+H92 '=+G97'
+I92 '=+H97'
+A93 'Add: Options granted during the year'
+A94 'Less : Options exercised during the year'
+A95 'Less : Options lapsed during the year'
+B95 6.744784
+C95 1.921292
+A96 'Amortization of deferred employees compensation'
+B96 52.931954
+C96 38.410096
+A97 'Sub Closing Balance'
+B97 '=+B92+B93+B94+B95+B96'
+C97 '=+C92+C93+C94+C95+C96'
+D97 '=+D92+D93+D94+D95+D96'
+E97 '=+E92+E93+E94+E95+E96'
+F97 '=+F92+F93+F94+F95+F96'
+G97 '=+G92+G93+G94+G95+G96'
+H97 '=+H92+H93+H94+H95+H96'
+I97 '=+I92+I93+I94+I95+I96'
+A98 'Closing Balance (ESOP Outstanding)'
+B98 '=+B90+B97'
+C98 '=+C90+C97'
+D98 '=+D90+D97'
+E98 '=+E90+E97'
+F98 '=+F90+F97'
+G98 '=+G90+G97'
+H98 '=+H90+H97'
+I98 '=+I90+I97'
+A99 'Difference'
+B99 '=+B98-B15'
+C99 '=+C98-C15'
+D99 '=+D98-D15'
+E99 '=+E98-E15'
+F99 '=+F98-F15'
+G99 '=+G98-G15'
+H99 '=+H98-H15'
+I99 '=+I98-I15'
+A101 'Equity Shares at the beginning of the year (No in mn)'
+C101 '=+B8'
+D101 '=+C8'
+E101 '=+D8'
+F101 '=+E8'
+G101 '=+F8'
+H101 '=+G8'
+I101 '=+H8'
+A102 'Add: Shares issued under (ESOP) (No in mn)'
+C102 0.401974
+D102 0.050105
+E102 0.010013
+F102 0
+A103 'Equity Shares at the end of the year (No in mn)'
+C103 '=+C101+C102'
+D103 '=+D101+D102'
+E103 '=+E101+E102'
+F103 '=+F101+F102'
+G103 '=+G101+G102'
+H103 '=+H101+H102'
+I103 '=+I101+I102'
+A105 'No of Equity Shares (mn)'
+B105 "=+'St. BS'!B8"
+C105 "=+'St. BS'!C8"
+D105 "=+'St. BS'!D8"
+E105 "=+'St. BS'!E8"
+F105 "=+'St. BS'!F8"
+G105 "=+'St. BS'!G8"
+H105 "=+'St. BS'!H8"
+I105 "=+'St. BS'!I8"
+A106 'Shares issued under ESOP'
+C106 '=+C105-B105'
+D106 '=+D105-C105'
+E106 '=+E105-D105'
+F106 '=+F105-E105'
+G106 '=+G105-F105'
+H106 '=+H105-G105'
+I106 '=+I105-H105'
+A107 'ESOP /Share (mn)'
+C107 '=-Assumptions!C62/C106'
+D107 '=-Assumptions!D62/D106'
+E107 '=-Assumptions!E62/E106'
+F107 '=-Assumptions!F62/F106'
+A108 'ESOP Face Value'
+A109 'ESOP Premium'
+==================== St. CF ====================
+A2 "=+'St. BS'!A2"
+A4 'CASH FLOW ANALYSIS (Rs mn)'
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 2021
+I4 2021
+A5 'PBT'
+C5 "=+'St. P&L'!C79"
+D5 "=+'St. P&L'!D79"
+E5 "=+'St. P&L'!E79"
+F5 "=+'St. P&L'!F79"
+G5 "=+'St. P&L'!G79"
+H5 "=+'St. P&L'!H79"
+I5 "=+'St. P&L'!I79"
+A6 'Depreciation'
+C6 "=+'St. P&L'!C60"
+D6 "=+'St. P&L'!D60"
+E6 "=+'St. P&L'!E60"
+F6 "=+'St. P&L'!F60"
+G6 "=+'St. P&L'!G60"
+H6 "=+'St. P&L'!H60"
+I6 "=+'St. P&L'!I60"
+A7 'Interest Income'
+C7 "=-'St. P&L'!C68"
+D7 "=-'St. P&L'!D68"
+E7 "=-'St. P&L'!E68"
+F7 "=-'St. P&L'!F68"
+G7 "=-'St. P&L'!G68"
+H7 "=-'St. P&L'!H68"
+I7 "=-'St. P&L'!I68"
+A8 'Other Income'
+C8 "=-('St. P&L'!C77-'St. P&L'!C68)"
+D8 "=-('St. P&L'!D77-'St. P&L'!D68)"
+E8 "=-('St. P&L'!E77-'St. P&L'!E68)"
+F8 "=-('St. P&L'!F77-'St. P&L'!F68)"
+G8 "=-('St. P&L'!G77-'St. P&L'!G68)"
+H8 "=-('St. P&L'!H77-'St. P&L'!H68)"
+I8 "=-('St. P&L'!I77-'St. P&L'!I68)"
+A9 'Others'
+C9 '=+C72-C8-C7-C6'
+D9 '=+D72-D8-D7-D6'
+E9 '=+E72-E8-E7-E6'
+F9 '=+F72-F8-F7-F6'
+G9 0
+H9 0
+I9 0
+A10 'Op. profit before working capital changes'
+C10 '=SUM(C5:C9)'
+D10 '=SUM(D5:D9)'
+E10 '=SUM(E5:E9)'
+F10 '=SUM(F5:F9)'
+G10 '=SUM(G5:G9)'
+H10 '=SUM(H5:H9)'
+I10 '=SUM(I5:I9)'
+A11 'Change in working capital'
+C11 '=+C37'
+D11 '=+D37'
+E11 '=+E37'
+F11 '=+F37'
+G11 '=+G37'
+H11 '=+H37'
+I11 '=+I37'
+A12 'Tax '
+C12 "=-'St. P&L'!C83"
+D12 "=-'St. P&L'!D83"
+E12 "=-'St. P&L'!E83"
+F12 "=-'St. P&L'!F83-('St. BS'!#REF!-'St. BS'!#REF!)"
+G12 "=-'St. P&L'!G83-('St. BS'!#REF!-'St. BS'!#REF!)"
+H12 "=-'St. P&L'!H83-('St. BS'!#REF!-'St. BS'!#REF!)"
+I12 "=-'St. P&L'!I83-('St. BS'!#REF!-'St. BS'!#REF!)"
+A13 'Cash flow from operations'
+C13 '=SUM(C10:C12)'
+D13 '=SUM(D10:D12)'
+E13 '=SUM(E10:E12)'
+F13 '=SUM(F10:F12)'
+G13 '=SUM(G10:G12)'
+H13 '=SUM(H10:H12)'
+I13 '=SUM(I10:I12)'
+A14 'Interest Received'
+C14 "=+'St. P&L'!C68"
+D14 "=+'St. P&L'!D68"
+E14 "=+'St. P&L'!E68"
+F14 "=+'St. P&L'!F68"
+G14 "=+'St. P&L'!G68"
+H14 "=+'St. P&L'!H68"
+I14 "=+'St. P&L'!I68"
+A15 'Dividend Received'
+C15 "=+'St. P&L'!C70"
+D15 "=+'St. P&L'!D70"
+E15 "=+'St. P&L'!E70"
+F15 "=+'St. P&L'!F70"
+G15 "=+'St. P&L'!G70"
+H15 "=+'St. P&L'!H70"
+I15 "=+'St. P&L'!I70"
+A16 'Change in Property, Plant and Equipment'
+C16 "=-('St. BS'!C55-'St. BS'!B55)"
+D16 "=-('St. BS'!D55-'St. BS'!C55)"
+E16 "=-('St. BS'!E55-'St. BS'!D55)"
+F16 "=-('St. BS'!F55-'St. BS'!E55)"
+G16 "=-('St. BS'!G55-'St. BS'!F55)"
+H16 "=-('St. BS'!H55-'St. BS'!G55)"
+I16 "=-('St. BS'!I55-'St. BS'!H55)"
+A17 'Change in Intangible assets'
+C17 "=-('St. BS'!C77-'St. BS'!B77)"
+D17 "=-('St. BS'!D77-'St. BS'!C77)"
+E17 "=-('St. BS'!E77-'St. BS'!D77)"
+F17 "=-('St. BS'!F64+'St. BS'!F71-'St. BS'!E64-'St. BS'!F71)"
+G17 "=-('St. BS'!G64+'St. BS'!G71-'St. BS'!F64-'St. BS'!G71)"
+H17 "=-('St. BS'!H64+'St. BS'!H71-'St. BS'!G64-'St. BS'!H71)"
+I17 "=-('St. BS'!I64+'St. BS'!I71-'St. BS'!H64-'St. BS'!I71)"
+A18 'Change in investments'
+C18 "=-('St. BS'!C52-'St. BS'!B52)"
+D18 "=-('St. BS'!D52-'St. BS'!C52)"
+E18 "=-('St. BS'!E52-'St. BS'!D52)"
+F18 "=-('St. BS'!F52-'St. BS'!E52)-F8-F15"
+G18 "=-('St. BS'!G52-'St. BS'!F52)-G8-G15"
+H18 "=-('St. BS'!H52-'St. BS'!G52)-H8-H15"
+I18 "=-('St. BS'!I52-'St. BS'!H52)-I8-I15"
+A19 ' Change in Fixed Deposits'
+C19 "=-('St. BS'!C38-'St. BS'!B38)"
+D19 "=-('St. BS'!D38-'St. BS'!C38)"
+E19 "=-('St. BS'!E38-'St. BS'!D38)"
+F19 "=-('St. BS'!F38-'St. BS'!E38)"
+G19 "=-('St. BS'!G38-'St. BS'!F38)"
+H19 "=-('St. BS'!H38-'St. BS'!G38)"
+I19 "=-('St. BS'!I38-'St. BS'!H38)"
+A20 'Change in loans'
+C20 "=-('St. BS'!C43-'St. BS'!B43)"
+D20 "=-('St. BS'!D43-'St. BS'!C43)"
+E20 "=-('St. BS'!E43-'St. BS'!D43)"
+F20 "=-('St. BS'!F43-'St. BS'!E43)"
+G20 "=-('St. BS'!G45-'St. BS'!F45)"
+H20 "=-('St. BS'!H43-'St. BS'!G43)"
+I20 "=-('St. BS'!I43-'St. BS'!H43)"
+A22 'Difference'
+A23 'Cash flow from investments'
+E23 '=SUM(E14:E20)'
+F23 '=SUM(F14:F20)'
+G23 '=SUM(G14:G20)'
+H23 '=SUM(H14:H20)'
+I23 '=SUM(I14:I20)'
+A24 'Free cash flow'
+A25 'Change in equity capital'
+C25 "=+('St. BS'!C6-'St. BS'!B6)+('St. BS'!C11-'St. BS'!B17)"
+D25 "=+('St. BS'!D6-'St. BS'!C6)+('St. BS'!D11-'St. BS'!C17)"
+E25 "=+('St. BS'!E6-'St. BS'!D6)+('St. BS'!E11-'St. BS'!D17)"
+F25 "=+('St. BS'!F6-'St. BS'!E6)+('St. BS'!F11-'St. BS'!E11)"
+G25 "=+('St. BS'!G6-'St. BS'!F6)+('St. BS'!G11-'St. BS'!F11)"
+H25 "=+('St. BS'!H6-'St. BS'!G6)+('St. BS'!H11-'St. BS'!G11)"
+I25 "=+('St. BS'!I6-'St. BS'!H6)+('St. BS'!I11-'St. BS'!H11)"
+A27 'Dividends paid (incl. tax)'
+C27 "=-'St. P&L'!C104"
+D27 "=-'St. P&L'!D104"
+E27 "=-'St. P&L'!E104"
+F27 "=-'St. P&L'!F104"
+G27 "=-'St. P&L'!G104"
+H27 "=-'St. P&L'!H104"
+I27 "=-'St. P&L'!I104"
+A28 'Others'
+C28 '=C34-C32-C13-C23-C25-C26-C27'
+D28 '=D34-D32-D13-D23-D25-D26-D27'
+E28 '=E34-E32-E13-E23-E25-E26-E27'
+F28 '=F34-F32-F13-F23-F25-F26-F27'
+G28 '=G34-G32-G13-G23-G25-G26-G27'
+H28 '=H34-H32-H13-H23-H25-H26-H27'
+I28 '=I34-I32-I13-I23-I25-I26-I27'
+A30 'Cash flow from financing'
+E30 '=SUM(E25:E29)'
+F30 '=SUM(F25:F29)'
+G30 '=SUM(G25:G29)'
+H30 '=SUM(H25:H29)'
+I30 '=SUM(I25:I29)'
+A31 'Net cash flow'
+C31 '=+C13+C23+C30'
+D31 '=+D13+D23+D30'
+E31 '=+E13+E23+E30'
+F31 '=+F13+F23+F30'
+G31 '=+G13+G23+G30'
+H31 '=+H13+H23+H30'
+I31 '=+I13+I23+I30'
+A32 'Add: opening cash as per Bal Sheet'
+C32 '=+B34'
+D32 '=+C34'
+E32 '=+D34'
+F32 '=+E34'
+G32 '=+F34'
+H32 '=+G34'
+I32 '=+H34'
+A33 'Closing cash balance'
+C33 '=+C31+C32'
+D33 '=+D31+D32'
+E33 '=+E31+E32'
+F33 '=+F31+F32'
+G33 '=+G31+G32'
+H33 '=+H31+H32'
+I33 '=+I31+I32'
+A34 'Closing as per bal sheet'
+C34 "='St. BS'!C37"
+D34 "='St. BS'!D37"
+E34 "='St. BS'!E37"
+F34 "='St. BS'!F37"
+G34 "='St. BS'!G37"
+H34 "='St. BS'!H37"
+I34 "='St. BS'!I37"
+E35 '=+E33-E34'
+F35 '=+F33-F34'
+G35 '=+G33-G34'
+H35 '=+H33-H34'
+I35 '=+I33-I34'
+A37 'Change in working capital'
+E37 '=SUM(E38:E47)'
+F37 '=SUM(F38:F47)'
+G37 '=SUM(G38:G47)'
+H37 '=SUM(H38:H47)'
+I37 '=SUM(I38:I47)'
+A38 '(Inc.)/ Dec. Loan and Advances to employees'
+E38 "=-('St. BS'!#REF!-'St. BS'!#REF!)"
+F38 "=-('St. BS'!F42-'St. BS'!E42)"
+G38 "=-('St. BS'!G42-'St. BS'!F42)"
+H38 "=-('St. BS'!H42-'St. BS'!G42)"
+I38 "=-('St. BS'!I42-'St. BS'!H42)"
+A39 '(Inc.)/ Dec. Other Financial Assets'
+E39 "=-('St. BS'!#REF!-'St. BS'!#REF!)-('St. BS'!#REF!-'St. BS'!#REF!)"
+F39 "=-('St. BS'!#REF!-'St. BS'!#REF!)"
+G39 "=-('St. BS'!#REF!-'St. BS'!#REF!)"
+H39 "=-('St. BS'!#REF!-'St. BS'!#REF!)"
+I39 "=-('St. BS'!#REF!-'St. BS'!#REF!)"
+A40 '(Inc.)/ Dec. Non Financial Assets'
+E40 "=-('St. BS'!E79-'St. BS'!D79)"
+F40 "=-('St. BS'!F79-'St. BS'!E79)"
+G40 "=-('St. BS'!G79-'St. BS'!F79)"
+H40 "=-('St. BS'!H79-'St. BS'!G79)"
+I40 "=-('St. BS'!I79-'St. BS'!H79)"
+A41 '(Inc.)/ Dec. Other current assets'
+E41 "=-('St. BS'!E39-'St. BS'!D39)"
+F41 "=-('St. BS'!F39-'St. BS'!E39)"
+G41 "=-('St. BS'!G39-'St. BS'!F39)"
+H41 "=-('St. BS'!H39-'St. BS'!G39)"
+I41 "=-('St. BS'!I39-'St. BS'!H39)"
+A42 '(Inc.)/ Dec. capital WIP'
+F42 "=-('St. BS'!F60-'St. BS'!E60)"
+G42 "=-('St. BS'!G60-'St. BS'!F60)"
+H42 "=-('St. BS'!H60-'St. BS'!G60)"
+I42 "=-('St. BS'!I60-'St. BS'!H60)"
+A44 '(Inc.)/ Dec. Provision'
+E44 "=('St. BS'!E29-'St. BS'!D29)"
+F44 "=('St. BS'!F29-'St. BS'!E29)"
+G44 "=('St. BS'!G29-'St. BS'!F29)"
+H44 "=('St. BS'!H29-'St. BS'!G29)"
+I44 "=('St. BS'!I29-'St. BS'!H29)"
+A45 '(Inc.)/ Dec. Other non Financial Liabilities'
+E45 "=('St. BS'!E32-'St. BS'!D32)"
+F45 "=('St. BS'!F32-'St. BS'!E32)"
+G45 "=('St. BS'!G32-'St. BS'!F32)"
+H45 "=('St. BS'!H32-'St. BS'!G32)"
+I45 "=('St. BS'!I32-'St. BS'!H32)"
+A46 '(Inc.)/ Dec. Other Financial Liabilities'
+F46 "=+'St. BS'!F25-'St. BS'!E25"
+G46 "=+'St. BS'!G25-'St. BS'!F25"
+H46 "=+'St. BS'!H25-'St. BS'!G25"
+I46 "=+'St. BS'!I25-'St. BS'!H25"
+A47 'Inc./ (Dec.) payables'
+E47 "=('St. BS'!E26-'St. BS'!D26)+('St. BS'!E29-'St. BS'!D29)"
+F47 "=+'St. BS'!F23-'St. BS'!E23"
+G47 "=+'St. BS'!G23-'St. BS'!F23"
+H47 "=+'St. BS'!H23-'St. BS'!G23"
+I47 "=+'St. BS'!I23-'St. BS'!H23"
+A49 'FCF yield analysis '
+A50 'PAT'
+E50 "=+'St. P&L'!E89"
+F50 "=+'St. P&L'!F89"
+G50 "=+'St. P&L'!G89"
+H50 "=+'St. P&L'!H89"
+I50 "=+'St. P&L'!I89"
+A51 'Depreciation'
+E51 "=+'St. P&L'!E60"
+F51 "=+'St. P&L'!F60"
+G51 "=+'St. P&L'!G60"
+H51 "=+'St. P&L'!H60"
+I51 "=+'St. P&L'!I60"
+A52 'Non-cash charges'
+E52 '=+E41'
+F52 '=+F41'
+G52 '=+G41'
+H52 '=+H41'
+I52 '=+I41'
+A53 'Less: Capex'
+E53 '=-E16'
+F53 '=-F16'
+G53 '=-G16'
+H53 '=-H16'
+I53 '=-I16'
+A54 'Less: Inc. In working capital'
+E54 '=-E37'
+F54 '=-F37'
+G54 '=-G37'
+H54 '=-H37'
+I54 '=-I37'
+A55 'FCF'
+E55 '=SUM(E50:E52)-SUM(E53:E54)'
+F55 '=SUM(F50:F52)-SUM(F53:F54)'
+G55 '=SUM(G50:G52)-SUM(G53:G54)'
+H55 '=SUM(H50:H52)-SUM(H53:H54)'
+I55 '=SUM(I50:I52)-SUM(I53:I54)'
+A58 'Cash Flow Statement (Rs mn)'
+B58 2015
+C58 2016
+D58 2017
+E58 2018
+F58 2019
+G58 2020
+H58 2021
+I58 2021
+A60 'Cash Flow from Operating Activities'
+A62 'Profit before tax:'
+B62 1993.760635
+C62 1768.194119
+D62 2170.6100869999996
+E62 2317.536154
+F62 1980.449285
+G62 1002.469
+A64 'Income from investments'
+B64 -433.188877
+C64 -82.407607
+D64 -337.881362
+E64 -231.54588
+F64 -137.715786
+G64 -121.042
+A65 'Unrealized Gain on Fair Valuation of Investments through Profit and Loss'
+B65 0
+C65 -2.257525
+D65 5.226
+E65 0
+F65 -142.769275
+G65 -181.947
+A66 'Unrealised Foreign Exchange (Gain) / Loss'
+B66 -0.062034
+C66 -0.129789
+D66 0.064288
+E66 -0.151468
+F66 0
+G66 0
+A67 'Provision for Compensated Absence'
+B67 14.359648
+C67 7.458581
+D67 -31.291444
+E67 11.32301
+F67 13.304767
+G67 9.631
+A68 'Provision for Gratuity'
+B68 3.6382660000000002
+C68 6.013676
+D68 -0.496783
+E68 17.330977
+F68 -2.420005
+G68 8.161
+A69 'Provision for Leave Travel Allowance'
+B69 0
+C69 0
+D69 10.35705
+E69 1.911932
+F69 2.630729
+G69 1.269
+A70 'Provision for Bad Debts'
+B70 41.564855
+C70 27.384035
+D70 0.409342
+E70 0
+F70 12.474778
+G70 71.219
+A71 'Bad Debts written off'
+B71 0
+C71 0
+D71 0
+E71 0
+F71 6.42136
+G71 23.738
+A72 'Deferred Lease expenses'
+B72 0
+C72 0
+D72 0
+E72 0
+F72 1.03954
+G72 0
+A73 'Loss on Sale of Fixed Assets'
+B73 0.280944
+C73 0.026996
+D73 0
+E73 0.131653
+F73 -0.281178
+G73 1.003
+A74 'ESOP Expense'
+B74 52.931954
+C74 38.410096
+D74 0
+E74 86.489983
+F74 127.373013
+G74 53.451
+A75 'Profit on sale of investments'
+C75 0
+D75 0
+E75 0
+F75 -6.062316
+G75 0
+A76 'Amortisation of bonds'
+B76 12.99176
+C76 0
+D76 0
+E76 0
+F76 1.704208
+G76 1.709
+A77 'Depreciation'
+B77 49.545009
+C77 38.904072
+D77 31.418807
+E77 29.613805
+F77 30.638613
+G77 69.075
+A78 'Total Adjustments'
+B78 '=+SUM(B64:B77)'
+C78 '=+SUM(C64:C77)'
+D78 '=+SUM(D64:D77)'
+E78 '=+SUM(E64:E77)'
+F78 '=+SUM(F64:F77)'
+G78 '=+SUM(G64:G77)'
+A80 'Operating profit before working capital changes'
+B80 '=+B62+B78'
+C80 '=+C62+C78'
+D80 '=+D62+D78'
+E80 '=+E62+E78'
+F80 '=+F62+F78'
+G80 '=+G62+G78'
+A82 'Movements in working capital'
+A83 'Increase in Financial Assets'
+B83 -45.577834
+C83 -104.866969
+D83 -7.575174
+E83 -163.223706
+F83 -101.453419
+G83 -987.497
+A84 'Decrease/(Increase) in Other Assets'
+B84 0.727525
+C84 -13.6074
+D84 31.314763
+E84 19.261478
+F84 -4.54604
+G84 3.083
+A85 'Increase in Current Financial Assets'
+B85 0.018575
+C85 0.819693
+E85 0
+F85 -0.093497
+G85 3.856
+A86 'Increase in Other Current Assets'
+E86 0
+F86 -6.887462
+G86 2.367
+A87 'Increase in Financial Liabilities'
+B87 -49.640641
+C87 -22.578611
+D87 18.616925
+E87 -0.276004
+F87 -9.341874
+G87 -7.644
+A88 'Increase in Contract Liabilities'
+E88 -122.891494
+F88 -28.991035
+G88 73.648
+A89 'Decrease/(Increase) in Other Liabilities'
+B89 7.817537
+C89 0.235005
+D89 -8.078903
+E89 72.667949
+F89 -15.047528
+G89 7.762
+A90 'Total Movements in working capital'
+B90 '=+SUM(B83:B89)'
+C90 '=+SUM(C83:C89)'
+D90 '=+SUM(D83:D89)'
+E90 '=+SUM(E83:E89)'
+F90 '=+SUM(F83:F89)'
+G90 '=+SUM(G83:G89)'
+A91 'Taxes paid'
+B91 -580.96388
+C91 -581.544761
+D91 -650.12353
+E91 -674.124943
+F91 -612.793824
+G91 -334.441
+A93 'Net cash from operating activities '
+B93 '=+B80+B90+B91'
+C93 '=+C80+C90+C91'
+D93 '=+D80+D90+D91'
+E93 '=+E80+E90+E91'
+F93 '=+F80+F90+F91'
+G93 '=+G80+G90+G91'
+A95 'Cash flows from Investing Activities '
+A97 'Income from investments'
+B97 453.301613
+C97 82.09108
+D97 327.463978
+E97 169.716476
+F97 137.715786
+G97 121.042
+A98 'Investment in Company'
+B98 -101.292132
+C98 -3.2556
+D98 -108.623537
+E98 -15.990561
+G98 0
+A99 'Sale of fixed assets'
+B99 0.615939
+C99 0.390299
+D99 1.128357
+E99 0.438441
+F99 0.281178
+G99 2.22
+A100 'Purchase of fixed assets & capital advance'
+B100 -107.382136
+C100 -27.079508
+D100 -8.915052
+E100 -20.381547
+F100 -263.890529
+G100 -38.58
+A101 'Purchase of investments'
+B101 -6259.189428
+C101 -1525.347352
+D101 -2809.259424
+E101 -4714.378559
+F101 -1637.422106
+G101 -270
+A102 'Redemption of investments'
+B102 7581.099137
+C102 1064.647238
+D102 2322.034557
+E102 4308.976433
+F102 2573.847398
+G102 1425.253
+A103 'Others'
+G103 -30
+A105 'Net cash from/(used in) investing activities'
+B105 '=+SUM(B97:B103)'
+C105 '=+SUM(C97:C103)'
+D105 '=+SUM(D97:D103)'
+E105 '=+SUM(E97:E103)'
+F105 '=+SUM(F97:F103)'
+G105 '=+SUM(G97:G103)'
+A107 'Cash flows from Financing Activities '
+A109 'Amount Borrowed'
+B109 728.526267
+A110 'Amount Paid'
+B110 -728.526267
+G110 -7.387
+A111 'Amount Repaid'
+B111 -12.99176
+G111 -22.805
+A112 'Proceeds from issue of equity shares'
+B112 0
+C112 248.017958
+D112 30.914785
+E112 6.178021
+A113 'Dividend and Dividend Tax paid'
+B113 -2748.129347
+C113 -910.372021
+D113 -992.22242
+E113 -992.726558
+F113 -1953.437925
+G113 -1029.995
+A115 'Net cash used in financing activities'
+B115 '=+SUM(B109:B113)'
+C115 '=+SUM(C109:C113)'
+D115 '=+SUM(D109:D113)'
+E115 '=+SUM(E109:E113)'
+F115 '=+SUM(F109:F113)'
+G115 '=+SUM(G109:G113)'
+H115 '=+H112+H113'
+I115 '=+I112+I113'
+A117 'Net increase / (decrease) in cash and cash equivalents '
+B117 '=+B115+B105+B93'
+C117 '=+C115+C105+C93'
+D117 '=+D115+D105+D93'
+E117 '=+E115+E105+E93'
+F117 '=+F115+F105+F93'
+G117 '=+G115+G105+G93'
+H117 '=+H115+H105+H93'
+I117 '=+I115+I105+I93'
+A118 'Cash And Cash Equivalents at the Beginning'
+B118 234.177835
+C118 '=+B119'
+D118 '=+C119'
+E118 '=+D119'
+F118 '=+E119'
+G118 '=+F119'
+H118 '=+G119'
+I118 '=+H119'
+A119 'Cash And Cash Equivalents at the End'
+B119 '=+B117+B118'
+C119 '=+C117+C118'
+D119 '=+D117+D118'
+E119 '=+E117+E118'
+F119 '=+F117+F118'
+G119 '=+G117+G118'
+H119 '=+H117+H118'
+I119 '=+I117+I118'
+==================== Revenue Model ====================
+A2 "=+'St. BS'!A2"
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 2021
+I4 2021
+A5 'No. of assignments'
+A6 '--Short & Medium term'
+E6 156
+F6 110
+G6 74
+A7 '--Long term'
+E7 365
+F7 338
+G7 290
+A8 '--Bank Facility Ratings'
+E8 8090
+F8 8088
+G8 4046
+A9 '--Others including NSIC rating'
+E9 1632
+F9 844
+G9 933
+A10 'Total No. of assignments'
+B10 7973
+C10 7527
+D10 10027
+E10 '=+E6+E7+E8+E9'
+F10 '=+F6+F7+F8+F9'
+G10 '=+G6+G7+G8+G9'
+H10 '=+Assumptions!H6'
+I10 '=+Assumptions!I6'
+A11 '% Yoy'
+C11 '=+C10/B10-1'
+D11 '=+D10/C10-1'
+E11 '=+E10/D10-1'
+F11 '=+F10/E10-1'
+G11 '=+G10/F10-1'
+A13 '% of Total Assignments'
+A14 '--Short & Medium term'
+E14 '=+E6/E$10'
+F14 '=+F6/F$10'
+G14 '=+G6/G$10'
+A15 '--Long term'
+E15 '=+E7/E$10'
+F15 '=+F7/F$10'
+G15 '=+G7/G$10'
+A16 '--Bank Facility Ratings'
+E16 '=+E8/E$10'
+F16 '=+F8/F$10'
+G16 '=+G8/G$10'
+A17 '--Others including NSIC rating'
+E17 '=+E9/E$10'
+F17 '=+F9/F$10'
+G17 '=+G9/G$10'
+A19 'Revenue from Operations (₹ mn)'
+B19 "=+'St. P&L'!B6"
+C19 "=+'St. P&L'!C6"
+D19 "=+'St. P&L'!D6"
+E19 "=+'St. P&L'!E6"
+F19 "=+'St. P&L'!F6"
+G19 "=+'St. P&L'!G6"
+H19 '=+H10*H21'
+I19 '=+I10*I21'
+A20 '% Yoy'
+C20 '=+C19/B19-1'
+D20 '=+D19/C19-1'
+E20 '=+E19/D19-1'
+F20 '=+F19/E19-1'
+G20 '=+G19/F19-1'
+A21 'Revenue/Assignments (₹ mn)'
+B21 '=+B19/B10'
+C21 '=+C19/C10'
+D21 '=+D19/D10'
+E21 '=+E19/E10'
+F21 '=+F19/F10'
+G21 '=+G19/G10'
+H21 '=+Assumptions!H7'
+I21 '=+Assumptions!I7'
+A24 '--Short & Medium term'
+E24 3559.28
+F24 3269.32
+G24 2247.72
+A25 '--Long term'
+E25 6536.9
+F25 8134.05
+G25 6325.84
+A26 '--Bank Facility Ratings'
+E26 6379.16
+F26 8501.7
+G26 4158.12
+A27 '--Others including NSIC rating'
+A28 'Total Volume of Debt Rated (₹ tn)'
+B28 10970
+C28 10840
+D28 13190
+E28 '=+E24+E25+E26+E27'
+F28 '=+F24+F25+F26+F27'
+G28 '=+G24+G25+G26+G27'
+A29 '% Yoy'
+C29 '=+C28/B28-1'
+D29 '=+D28/C28-1'
+E29 '=+E28/D28-1'
+F29 '=+F28/E28-1'
+G29 '=+G28/F28-1'
+A31 'Bank Facility-No. of Instrument rated'
+B31 5054
+C31 6038
+D31 5828
+E31 8090
+F31 8088
+G31 '=+G8'
+A32 'Volume of Bank Facilities Rated (₹ tn)'
+B32 6450
+C32 5450
+D32 5930
+E32 6380
+F32 8500
+G32 '=+G26'
+A34 'Debentures/Bonds - No. of Instruments Rated'
+B34 317
+C34 325
+D34 363
+E34 365
+F34 338
+G34 '=+G7'
+A35 ' Volume of Debentures/Bonds Rated (₹ tn)'
+B35 3800
+C35 4230
+D35 5970
+E35 6540
+F35 8130
+G35 '=+G25'
+A38 'Large & Mid Corprate Client Profile of CARE'
+A39 'ET Top 500'
+F39 0.5
+A40 'BS Top 1000'
+F40 0.42
+A41 'FE Top 1000'
+F41 0.45
+A43 'Industry Trends'
+A45 'Corporate Bond issued during the Year (₹ tn)'
+E45 6040
+F45 6440
+A46 'Bond issued by '
+A47 '--Banking'
+F47 0.3
+A48 '--Financial services'
+F48 0.23
+A49 '--Housing Finance'
+F49 0.19
+A50 'Others'
+F50 '=1-F47-F48-F49'
+A52 'Commercial Paper issued during the Year (₹ tn)'
+E52 22900
+F52 26000
+A53 'CP issued by '
+A54 '--Financial services'
+F54 0.28
+A55 '--Banking'
+F55 0.17
+A56 '--Housing Finance'
+F56 0.16
+A57 '--Petroleum'
+F57 0.1
+A58 '--Power Gen and Supply'
+F58 0.06
+A59 'Others'
+F59 '=1-F54-F55-F56-F57-F58%'
+==================== Operation ====================
+A2 "=+'St. BS'!A2"
+A4 'Standalone Income Statement'
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 2021
+I4 2022
+A7 'No of Employees'
+B7 655
+C7 552
+D7 569
+E7 627
+F7 633
+G7 646
+H7 '=+Assumptions!H11'
+I7 '=+Assumptions!I11'
+A8 'Added during the Yr'
+C8 '=+C7-B7'
+D8 '=+D7-C7'
+E8 '=+E7-D7'
+F8 '=+F7-E7'
+G8 '=+G7-F7'
+H8 '=+H7-G7'
+I8 '=+I7-H7'
+A9 'Out of Which '
+A10 'Professionally qualified Employee (%)'
+B10 0.9
+C10 0.9
+D10 0.9
+E10 0.9
+F10 0.9
+G10 0.9
+H10 '=+Assumptions!H12'
+I10 '=+Assumptions!I12'
+A11 'Professionally qualified Employee'
+B11 '=+B7*B10'
+C11 '=+C7*C10'
+D11 '=+D7*D10'
+E11 '=+E7*E10'
+F11 '=+F7*F10'
+G11 '=+G7*G10'
+H11 '=+H7*H10'
+I11 '=+I7*I10'
+==================== Assumptions ====================
+A2 "=+'St. BS'!A2"
+B4 2015
+C4 2016
+D4 2017
+E4 2018
+F4 2019
+G4 2020
+H4 '2021E'
+I4 '2022E'
+A5 'P&L A/c Assumption'
+A6 'Total No. of assignments'
+B6 "=+'Revenue Model'!B10"
+C6 "=+'Revenue Model'!C10"
+D6 "=+'Revenue Model'!D10"
+E6 "=+'Revenue Model'!E10"
+F6 "=+'Revenue Model'!F10"
+G6 9500
+H6 9700
+I6 9700
+A7 'Revenue/Assignments (₹ mn)'
+B7 "=+'Revenue Model'!B21"
+C7 "=+'Revenue Model'!C21"
+D7 "=+'Revenue Model'!D21"
+E7 "=+'Revenue Model'!E21"
+F7 "=+'Revenue Model'!F21"
+G7 0.33
+H7 0.33
+I7 0.33
+A8 'Sale of Publication (₹ mn)'
+B8 22.871397
+C8 26.662018
+D8 25.795662
+E8 33.564313
+F8 25.785689
+G8 30
+H8 30
+I8 30
+A11 'No of Employees'
+B11 655
+C11 552
+D11 569
+E11 627
+F11 633
+G11 646
+H11 '=+G11*1.05'
+I11 '=+H11*1.05'
+A12 'Professionally qualified Employee (%)'
+B12 0.9
+C12 0.9
+D12 0.9
+E12 0.9
+F12 0.9
+G12 0.9
+H12 '=+G12'
+I12 '=+H12'
+A14 '-Salaries and wages/Per Empl. (₹ mn)'
+B14 "=+'St. P&L'!B17"
+C14 "=+'St. P&L'!C17"
+D14 "=+'St. P&L'!D17"
+E14 "=+'St. P&L'!E17"
+F14 "=+'St. P&L'!F17"
+G14 "=+'St. P&L'!G17"
+H14 1.16
+I14 1.16
+A15 '-Contrib. to provident & other funds /Per Empl. (₹ mn)'
+B15 "=+'St. P&L'!B20"
+C15 "=+'St. P&L'!C20"
+D15 "=+'St. P&L'!D20"
+E15 "=+'St. P&L'!E20"
+F15 "=+'St. P&L'!F20"
+G15 "=+'St. P&L'!G20"
+H15 0.08
+I15 0.08
+A16 '-ESOP/Per Quilified Empl. (₹ mn)'
+B16 "=+'St. P&L'!B23"
+C16 "=+'St. P&L'!C23"
+D16 "=+'St. P&L'!D23"
+E16 "=+'St. P&L'!E23"
+F16 "=+'St. P&L'!F23"
+G16 "=+'St. P&L'!G23"
+H16 0.2
+I16 0.2
+A17 '-Staff welfare expenses/Per Empl. (₹ mn)'
+B17 "=+'St. P&L'!B26"
+C17 "=+'St. P&L'!C26"
+D17 "=+'St. P&L'!D26"
+E17 "=+'St. P&L'!E26"
+F17 "=+'St. P&L'!F26"
+G17 "=+'St. P&L'!G26"
+H17 0.04
+I17 0.04
+A19 'Others expenses'
+A20 '-Electricity Charges'
+B20 13.05179
+C20 12.651229
+D20 11.171589
+E20 11.758123
+F20 "=+'St. P&L'!F32"
+G20 12.807
+H20 12.3
+I20 12.3
+A21 '-Postage & Telephone Charges'
+B21 12.882066
+C21 12.006901
+D21 12.178919
+E21 9.83529
+F21 "=+'St. P&L'!F33"
+G21 10.61
+H21 11
+I21 11
+A22 '-Rent'
+B22 44.744278
+C22 43.174918
+D22 29.71048
+E22 27.72013
+F22 "=+'St. P&L'!F34"
+G22 0.134
+H22 31.6
+I22 31.6
+A23 '-Trav. & Conv. Expenses'
+B23 22.419597
+C23 19.517073
+D23 19.678388
+E23 23.795592
+F23 "=+'St. P&L'!F35"
+G23 21.019
+H23 24.2
+I23 24.2
+A24 "-Directors' Sitting Fees"
+B24 '=2.08+5.58'
+C24 '=2.2125+5.4426'
+D24 '=3.05+6.7536'
+E24 5.0085
+F24 "=+'St. P&L'!F36"
+G24 12.35
+H24 9.5
+I24 9.5
+A25 '-Insurance Premium'
+B25 0.651785
+C25 0.416854
+D25 0.356965
+E25 0.478105
+F25 "=+'St. P&L'!F37"
+G25 3.499
+H25 1.7
+I25 1.7
+A26 '-Legal Expenses'
+B26 41.895712
+C26 18.503427
+D26 1.39091
+E26 4.732853
+F26 "=+'St. P&L'!F38"
+G26 15.304
+H26 3
+I26 3
+A27 '-Professional Fees'
+D27 25.903016
+E27 24.715082
+F27 "=+'St. P&L'!F39"
+G27 70.862
+H27 26.6
+I27 26.6
+A28 '-Business Develop. Associate Fees'
+C28 23.562723
+D28 38.064422
+E28 58.866384
+F28 "=+'St. P&L'!F40"
+G28 54.369
+H28 75.5
+I28 75.5
+A29 '-Rates & Taxes'
+B29 3.082278
+C29 2.061768
+D29 24.379778
+E29 52.647127
+F29 "=+'St. P&L'!F41"
+G29 24.766
+H29 2.4
+I29 2.4
+A30 '-Repairs and maintenance'
+B30 '=6.9006+14.922112'
+C30 '=7.311107+16.442273'
+D30 '=7.393512+19.884895'
+E30 '=8.000582+14.037963'
+F30 "=+'St. P&L'!F42"
+G30 '=9.763+20.423'
+H30 27.8
+I30 27.8
+A31 '-Loss on Sale of Fixed Assets'
+B31 0.280944
+C31 0.026996
+D31 0.409342
+F31 "=+'St. P&L'!F43"
+G31 '=+Assumptions!G19'
+A32 '-Advert. and Sponsorship Exp'
+B32 1.426363
+C32 1.484891
+D32 0.521513
+E32 8.817007
+F32 "=+'St. P&L'!F44"
+G32 0.137
+H32 5.3
+I32 5.3
+A33 '-Security, Housekeeping & Office Supplies'
+B33 13.984785
+C33 12.936471
+D33 12.915331
+E33 14.866875
+F33 "=+'St. P&L'!F45"
+G33 22.277
+H33 22
+I33 22
+A34 '-Membership and subscription'
+B34 4.323396
+C34 6.490327
+D34 6.466823
+E34 8.325427
+F34 "=+'St. P&L'!F46"
+G34 8.793
+H34 9.4
+I34 9.4
+A35 '-Provision for Bad and Doubtful Debts'
+B35 41.564855
+C35 6.75037
+D35 10.35705
+F35 "=+'St. P&L'!F47"
+G35 71.219
+H35 13
+I35 13
+A36 '-Bad Debts written off'
+C36 20.633665
+D36 22.788891
+F36 "=+'St. P&L'!F48"
+G36 23.738
+H36 6.7
+I36 6.7
+A37 '-Auditors Remuneration'
+B37 1.897211
+C37 2.639299
+D37 2.738039
+E37 2.344562
+F37 "=+'St. P&L'!F49"
+G37 '=2.43+0.12+0.095+0.065'
+H37 2.5
+I37 2.5
+A38 '-CSR'
+B38 5
+C38 5
+D38 5
+E38 4.148717
+F38 "=+'St. P&L'!F50"
+G38 52.682
+H38 39.1
+I38 39.1
+A39 '-Miscellaneous expenses'
+B39 7.97293
+C39 '=11.504133'
+D39 '=13.104491'
+E39 19.446695
+F39 "=+'St. P&L'!F51"
+G39 21.036
+H39 18.3
+I39 18.3
+A42 'Depreciation, Amortisation  and Impairment'
+B42 49.545009
+C42 38.904072
+D42 31.418807
+E42 29.613805
+F42 30.638613
+G42 31
+H42 32
+I42 32
+A43 'Finance costs'
+B43 12.99176
+E43 0
+F43 0
+G43 0
+H43 0
+I43 0
+A46 'Yield on Interest Earning assets'
+B46 "=+'St. P&L'!B69"
+C46 "=+'St. P&L'!C69"
+D46 "=+'St. P&L'!D69"
+E46 "=+'St. P&L'!E69"
+F46 "=+'St. P&L'!F69"
+G46 "=+'St. P&L'!G69"
+H46 0.009
+I46 0.009
+A47 'Dividend Yield on Non-current Invest.'
+B47 "=+'St. P&L'!B71"
+C47 "=+'St. P&L'!C71"
+D47 "=+'St. P&L'!D71"
+E47 "=+'St. P&L'!E71"
+F47 "=+'St. P&L'!F71"
+G47 "=+'St. P&L'!G71"
+H47 0.05
+I47 0.05
+A48 'Profit/(Loss) on sell of  current Invest.'
+B48 "=+'St. P&L'!B73"
+C48 "=+'St. P&L'!C73"
+D48 "=+'St. P&L'!D73"
+E48 "=+'St. P&L'!E73"
+F48 "=+'St. P&L'!F73"
+G48 "=+'St. P&L'!G73"
+H48 0.005
+I48 0.005
+A49 'MtoM on Fair Val of Non Current Invest'
+B49 "=+'St. P&L'!B75"
+C49 "=+'St. P&L'!C75"
+D49 "=+'St. P&L'!D75"
+E49 "=+'St. P&L'!E75"
+F49 "=+'St. P&L'!F75"
+G49 "=+'St. P&L'!G75"
+H49 0.025
+I49 0.025
+A50 'Miscellaneous income'
+B50 2.4159
+C50 '=0.129789+2.257525+1.234953'
+D50 1.818964
+E50 6.054892
+F50 11.793016
+G50 10
+H50 10
+I50 10
+A52 'Tax Rate'
+B52 "=+'St. P&L'!B84"
+C52 "=+'St. P&L'!C84"
+D52 "=+'St. P&L'!D84"
+E52 "=+'St. P&L'!E84"
+F52 "=+'St. P&L'!F84"
+G52 "=+'St. P&L'!G84"
+H52 0.26
+I52 0.26
+A53 'Other comprehensive Income/(loss)'
+D53 -11.3
+E53 41
+F53 -20.4
+G53 10
+H53 10
+I53 10
+A55 'Dividend per share'
+B55 "=+'St. P&L'!B96"
+C55 "=+'St. P&L'!C96"
+D55 "=+'St. P&L'!D96"
+E55 "=+'St. P&L'!E96"
+F55 "=+'St. P&L'!F96"
+G55 "=+'St. P&L'!G96"
+H55 35
+I55 35
+A56 'DDT'
+B56 "=+'St. P&L'!B103"
+C56 "=+'St. P&L'!C103"
+D56 "=+'St. P&L'!D103"
+E56 "=+'St. P&L'!E103"
+F56 "=+'St. P&L'!F103"
+G56 0.21
+H56 0
+I56 0
+A58 'Balance Sheet A/c Assumption'
+A61 'Add: Options granted during the year'
+B61 "=+'St. BS'!B87"
+C61 "=+'St. BS'!C87"
+D61 "=+'St. BS'!D87"
+E61 "=+'St. BS'!E87"
+F61 "=+'St. BS'!F87"
+G61 "=+'St. BS'!G87"
+H61 "=+'St. BS'!H87"
+I61 "=+'St. BS'!I87"
+A62 'Less : Options exercised during the year'
+B62 "=+'St. BS'!B88"
+C62 "=+'St. BS'!C88"
+D62 "=+'St. BS'!D88"
+E62 "=+'St. BS'!E88"
+F62 "=+'St. BS'!F88"
+G62 "=+'St. BS'!G88"
+H62 -20
+I62 -20
+A63 'Less : Options lapsed during the year'
+B63 "=+'St. BS'!B89"
+C63 "=+'St. BS'!C89"
+D63 "=+'St. BS'!D89"
+E63 "=+'St. BS'!E89"
+F63 "=+'St. BS'!F89"
+G63 "=+'St. BS'!G89"
+H63 -2
+I63 -2
+A64 'ESOP Outstanding'
+B64 "=+'St. BS'!B98"
+C64 "=+'St. BS'!C98"
+D64 "=+'St. BS'!D98"
+E64 "=+'St. BS'!E98"
+F64 "=+'St. BS'!F98"
+G64 "=+'St. BS'!G98"
+H64 "=+'St. BS'!H98"
+I64 "=+'St. BS'!I98"
+==================== Quarterly ====================
+A2 "=+'St. BS'!A2"
+A4 'Standalone (Rs mn)'
+B4 'Q1FY17'
+C4 'Q2FY17'
+D4 'Q3FY17'
+E4 'Q4FY17'
+F4 'Q1FY18'
+G4 'Q2FY18'
+H4 'Q3FY18'
+I4 'Q4FY18'
+J4 'Q1FY19'
+K4 'Q2FY19'
+L4 'Q3FY19'
+M4 'Q4FY19'
+N4 'Q1FY20'
+O4 'Q2FY20'
+A6 'Revenue from operation'
+A8 'Fee and commission expenses'
+A9 'Employee benefits expenses'
+A10 'Others expenses'
+A11 'Operating Expenses'
+K11 '=+K8+K9+K10'
+L11 '=+L8+L9+L10'
+M11 '=+M8+M9+M10'
+N11 '=+N8+N9+N10'
+O11 '=+O8+O9+O10'
+A13 'EBITDA'
+K13 '=+K6-K11'
+L13 '=+L6-L11'
+M13 '=+M6-M11'
+N13 '=+N6-N11'
+O13 '=+O6-O11'
+A15 'Depreciation, amortisation and impairment'
+A17 'EBIT'
+K17 '=+K13-K15'
+L17 '=+L13-L15'
+M17 '=+M13-M15'
+N17 '=+N13-N15'
+O17 '=+O13-O15'
+A19 'Finance costs'
+A21 'PBT before Other Income'
+K21 '=+K17-K19'
+L21 '=+L17-L19'
+M21 '=+M17-M19'
+N21 '=+N17-N19'
+O21 '=+O17-O19'
+A23 'Interest Income'
+A24 'Dividend income'
+A25 'Gain on sale of Investment'
+A26 'Miscellaneous income'
+A27 'Other Income'
+A29 'PBT'
+K29 '=+K21+K27'
+L29 '=+L21+L27'
+M29 '=+M21+M27'
+N29 '=+N21+N27'
+O29 '=+O21+O27'
+A31 'Current tax'
+A32 'Deferred tax'
+A33 'Total tax expense'
+K33 '=+K31+K32'
+L33 '=+L31+L32'
+M33 '=+M31+M32'
+N33 '=+N31+N32'
+O33 '=+O31+O32'
+A35 'Net Profit'
+K35 '=+K29-K33'
+L35 '=+L29-L33'
+M35 '=+M29-M33'
+N35 '=+N29-N33'
+O35 '=+O29-O33'
+A36 'Other Comprehensive Income'
+A37 'Net Profit After Other Comprehensive Income'
+K37 '=+K35+K36'
+L37 '=+L35+L36'
+M37 '=+M35+M36'
+N37 '=+N35+N36'
+O37 '=+O35+O36'
+A44 'Balance Sheet'
+F44 'Q1FY18'
+G44 'Q2FY18'
+H44 '=+H4'
+I44 '=+I4'
+J44 '=+J4'
+K44 '=+K4'
+L44 '=+L4'
+M44 '=+M4'
+N44 '=+N4'
+O44 '=+O4'
+A45 'Liabilites'
+A46 'Share Capital'
+A47 'Reserves'
+A48 'Shareholders Funds'
+M48 '=+M46+M47'
+N48 0
+O48 '=+O46+O47'
+A49 'Financial Liabilities'
+A50 'Non-Financial Liabilities'
+A51 'Provisions'
+A52 'DeferredTax iabilities(Net)'
+M52 0.2
+O52 0
+A53 'Total Liabilites'
+M53 '=+M48+M49+M50+M51+M52'
+N53 0
+O53 '=+O48+O49+O50+O51+O52'
+A55 'Assets'
+A56 'Fixed Assets'
+A57 'Non-Financial Assets'
+A58 'Investments'
+A59 'Loans'
+A60 'Current Tax Assets(Net)'
+A61 'Deferred Tax Assets(Net)'
+A62 'Cash and Cash Eqivalent(incl Bank Balance)'
+A63 'Other Assets'
+H63 '=+H64-(H56+H57+H58+H59+H60+H61+H62)'
+I63 '=+I64-(I56+I57+I58+I59+I60+I61+I62)'
+J63 '=+J64-(J56+J57+J58+J59+J60+J61+J62)'
+K63 '=+K64-(K56+K57+K58+K59+K60+K61+K62)'
+L63 '=+L64-(L56+L57+L58+L59+L60+L61+L62)'
+M63 '=+M64-(M56+M57+M58+M59+M60+M61+M62)'
+N63 '=+N64-(N56+N57+N58+N59+N60+N61+N62)'
+O63 '=+O64-(O56+O57+O58+O59+O60+O61+O62)'
+A64 'Total Assets'
+I64 '=+I53'
+J64 '=+J53'
+K64 '=+K53'
+L64 '=+L53'
+M64 '=+M53'
+N64 '=+N53'
+O64 '=+O53'
+A65 'Check'
+H65 '=+H64-H53'
+I65 '=+I64-I53'
+J65 '=+J64-J53'
+K65 '=+K64-K53'
+L65 '=+L64-L53'
+M65 '=+M64-M53'
+N65 '=+N64-N53'
+O65 '=+O64-O53'

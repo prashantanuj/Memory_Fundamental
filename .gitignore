@@ -1,0 +1,16 @@
+# source documents / legacy binaries
+*.pdf
+*.ppt
+*.pptx
+*.doc
+# temp / lock / download artifacts
+~$*
+*.tmp
+*.download
+*.loaded_0
+*.crdownload
+__pycache__/
+*.pyc
+.git.nested-backup/
+Thumbs.db
+NBFCs/Sammaan Capital Ltd/Samman Q1FY27/

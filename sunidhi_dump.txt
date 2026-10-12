@@ -1,0 +1,621 @@
+A1 'Valuations Summary'
+H1 'Balance Sheet (` mn)'
+O1 'Financials'
+P1 'Revenues'
+Q1 'EBIDTA'
+R1 'PAT'
+S1 'EPS'
+T1 'P/E'
+U1 'EV/EBIDTA'
+V1 'ROE'
+A2 'Year End-March'
+B2 'FY24A'
+C2 'FY25A'
+D2 'FY26A'
+E2 'FY27E'
+F2 'FY28E'
+H2 'Year End-March'
+I2 'FY24A'
+J2 'FY25A'
+K2 'FY26A'
+L2 'FY27E'
+M2 'FY28E'
+P2 'Rs mn'
+Q2 'Rs mn'
+R2 'Rs mn'
+S2 'Rs'
+T2 'x'
+U2 'x'
+V2 '%'
+A3 'Per share (`)'
+H3 'Equity and Liabilities'
+O3 'FY24A'
+P3 '=+B35'
+Q3 '=+B37'
+R3 '=+B50'
+S3 '=+B4'
+T3 '=+B10'
+U3 "=('P&L'!E110-('Balance Sheet'!E53+'Balance Sheet'!E44+'Balance Sheet'!E51))/B37"
+V3 '=+B17'
+A4 'EPS'
+B4 "=+'P&L'!E97"
+C4 "=+'P&L'!F97"
+D4 "=+'P&L'!G97"
+E4 "=+'P&L'!H97"
+F4 "=+'P&L'!I97"
+H4 '  Share Capital'
+I4 "=+'Balance Sheet'!E6"
+J4 "=+'Balance Sheet'!F6"
+K4 "=+'Balance Sheet'!G6"
+L4 "=+'Balance Sheet'!H6"
+M4 "=+'Balance Sheet'!I6"
+O4 'FY25A'
+P4 '=+C35'
+Q4 '=+C37'
+R4 '=+C50'
+S4 '=+C4'
+T4 '=+C10'
+U4 "=('P&L'!F110-('Balance Sheet'!F53+'Balance Sheet'!F44+'Balance Sheet'!F51))/C37"
+V4 '=+C17'
+A5 'CEPS'
+B5 "=+'P&L'!E99"
+C5 "=+'P&L'!F99"
+D5 "=+'P&L'!G99"
+E5 "=+'P&L'!H99"
+F5 "=+'P&L'!I99"
+H5 '  Reserves and Surplus'
+I5 "=+'Balance Sheet'!E18"
+J5 "=+'Balance Sheet'!F18"
+K5 "=+'Balance Sheet'!G18"
+L5 "=+'Balance Sheet'!H18"
+M5 "=+'Balance Sheet'!I18"
+O5 'FY26A'
+P5 '=+D35'
+Q5 '=+D37'
+R5 '=+D50'
+S5 '=+D4'
+T5 '=+D10'
+U5 "=('P&L'!G110-('Balance Sheet'!G53+'Balance Sheet'!G44+'Balance Sheet'!G51))/D37"
+V5 '=+D17'
+A6 'BVPS'
+B6 "=+'P&L'!E113"
+C6 "=+'P&L'!F113"
+D6 "=+'P&L'!G113"
+E6 "=+'P&L'!H113"
+F6 "=+'P&L'!I113"
+H6 'Total Shareholders funds'
+I6 '=+I4+I5'
+J6 '=+J4+J5'
+K6 '=+K4+K5'
+L6 '=+L4+L5'
+M6 '=+M4+M5'
+O6 'FY27E'
+P6 '=+E35'
+Q6 '=+E37'
+R6 '=+E50'
+S6 '=+E4'
+T6 '=+E10'
+U6 "=('P&L'!H110-('Balance Sheet'!H53+'Balance Sheet'!H44+'Balance Sheet'!H51))/E37"
+V6 '=+E17'
+A7 'DPS'
+B7 "=+'P&L'!E104"
+C7 "=+'P&L'!F104"
+D7 "=+'P&L'!G104"
+E7 "=+'P&L'!H104"
+F7 "=+'P&L'!I104"
+H7 'Minority Interest'
+I7 0
+J7 0
+K7 0
+L7 0
+M7 0
+O7 'FY28E'
+P7 '=+F35'
+Q7 '=+F37'
+R7 '=+F50'
+S7 '=+F4'
+T7 '=+F10'
+U7 "=('P&L'!I110-('Balance Sheet'!I53+'Balance Sheet'!I44+'Balance Sheet'!I51))/F37"
+V7 '=+F17'
+A8 'Payout (%)'
+B8 "=+'P&L'!E105*100"
+C8 "=+'P&L'!F105*100"
+D8 "=+'P&L'!G105*100"
+E8 "=+'P&L'!H105*100"
+F8 "=+'P&L'!I105*100"
+H8 'Non-Current Liability'
+A9 'Valuation (x)'
+H9 '  Long Term Borrowings'
+I9 0
+J9 0
+K9 0
+L9 0
+M9 0
+A10 'P/E'
+B10 '=IF(\'P&L\'!E111="","",\'P&L\'!E111)'
+C10 '=IF(\'P&L\'!F111="","",\'P&L\'!F111)'
+D10 '=IF(\'P&L\'!G111="","",\'P&L\'!G111)'
+E10 '=IF(\'P&L\'!H111="","",\'P&L\'!H111)'
+F10 '=IF(\'P&L\'!I111="","",\'P&L\'!I111)'
+H10 '  Deferred Tax Liabilities (Net)'
+I10 "=+'Balance Sheet'!E24"
+J10 "=+'Balance Sheet'!F24"
+K10 "=+'Balance Sheet'!G24"
+L10 "=+'Balance Sheet'!H24"
+M10 "=+'Balance Sheet'!I24"
+A11 'P/BV'
+B11 '=IF(\'P&L\'!E114="","",\'P&L\'!E114)'
+C11 '=IF(\'P&L\'!F114="","",\'P&L\'!F114)'
+D11 '=IF(\'P&L\'!G114="","",\'P&L\'!G114)'
+E11 '=IF(\'P&L\'!H114="","",\'P&L\'!H114)'
+F11 '=IF(\'P&L\'!I114="","",\'P&L\'!I114)'
+H11 'Long Term Liab/ Provisions'
+I11 "=+'Balance Sheet'!E22+'Balance Sheet'!E23"
+J11 "=+'Balance Sheet'!F22+'Balance Sheet'!F23"
+K11 "=+'Balance Sheet'!G22+'Balance Sheet'!G23"
+L11 "=+'Balance Sheet'!H22+'Balance Sheet'!H23"
+M11 "=+'Balance Sheet'!I22+'Balance Sheet'!I23"
+H12 'Current Liabilities'
+I12 "=+'Balance Sheet'!E34"
+J12 "=+'Balance Sheet'!F34"
+K12 "=+'Balance Sheet'!G34"
+L12 "=+'Balance Sheet'!H34"
+M12 "=+'Balance Sheet'!I34"
+A13 'Dividend Yield (%)'
+B13 "=+'P&L'!E115*100"
+C13 "=+'P&L'!F115*100"
+D13 "=+'P&L'!G115*100"
+E13 "=+'P&L'!H115*100"
+F13 "=+'P&L'!I115*100"
+H13 '  Short Term Borrowings'
+I13 0
+J13 0
+K13 0
+L13 0
+M13 0
+A14 'Return ratio (%)'
+H14 '  Trade Payables'
+I14 "=+'Balance Sheet'!E29"
+J14 "=+'Balance Sheet'!F29"
+K14 "=+'Balance Sheet'!G29"
+L14 "=+'Balance Sheet'!H29"
+M14 "=+'Balance Sheet'!I29"
+Q14 'CMP'
+R14 1660
+S14 'Target'
+T14 "=30*'P&L'!I97"
+U14 'Upside'
+V14 '=(T14/R14-1)*100'
+W14 'Hold'
+A15 'EBIDTA Margin'
+B15 "=+'P&L'!E57*100"
+C15 "=+'P&L'!F57*100"
+D15 "=+'P&L'!G57*100"
+E15 "=+'P&L'!H57*100"
+F15 "=+'P&L'!I57*100"
+H15 '  Other Current Liabilities'
+I15 "=+'Balance Sheet'!E30+'Balance Sheet'!E31+'Balance Sheet'!E33"
+J15 "=+'Balance Sheet'!F30+'Balance Sheet'!F31+'Balance Sheet'!F33"
+K15 "=+'Balance Sheet'!G30+'Balance Sheet'!G31+'Balance Sheet'!G33"
+L15 "=+'Balance Sheet'!H30+'Balance Sheet'!H31+'Balance Sheet'!H33"
+M15 "=+'Balance Sheet'!I30+'Balance Sheet'!I31+'Balance Sheet'!I33"
+A16 'PAT Margin'
+B16 "=+'P&L'!E88*100"
+C16 "=+'P&L'!F88*100"
+D16 "=+'P&L'!G88*100"
+E16 "=+'P&L'!H88*100"
+F16 "=+'P&L'!I88*100"
+H16 '  Short Term Provisions'
+I16 "=+'Balance Sheet'!E32"
+J16 "=+'Balance Sheet'!F32"
+K16 "=+'Balance Sheet'!G32"
+L16 "=+'Balance Sheet'!H32"
+M16 "=+'Balance Sheet'!I32"
+A17 'ROAE'
+B17 "=+'P&L'!E87/(('Balance Sheet'!D19+'Balance Sheet'!E19)/2)*100"
+C17 "=+'P&L'!F87/(('Balance Sheet'!E19+'Balance Sheet'!F19)/2)*100"
+D17 "=+'P&L'!G87/(('Balance Sheet'!F19+'Balance Sheet'!G19)/2)*100"
+E17 "=+'P&L'!H87/(('Balance Sheet'!G19+'Balance Sheet'!H19)/2)*100"
+F17 "=+'P&L'!I87/(('Balance Sheet'!H19+'Balance Sheet'!I19)/2)*100"
+H17 'Grand Total'
+I17 "=+'Balance Sheet'!E36"
+J17 "=+'Balance Sheet'!F36"
+K17 "=+'Balance Sheet'!G36"
+L17 "=+'Balance Sheet'!H36"
+M17 "=+'Balance Sheet'!I36"
+A18 'ROACE'
+B18 'NM'
+C18 'NM'
+D18 'NM'
+E18 'NM'
+F18 'NM'
+H18 'Assets'
+A19 'Leverage Ratios (x)'
+H19 'Non Current Assets'
+I19 "=+'Balance Sheet'!E48"
+J19 "=+'Balance Sheet'!F48"
+K19 "=+'Balance Sheet'!G48"
+L19 "=+'Balance Sheet'!H48"
+M19 "=+'Balance Sheet'!I48"
+A20 'Long term D/E'
+B20 0
+C20 0
+D20 0
+E20 0
+F20 0
+H20 '  Fixed Assets'
+I20 "=+'Balance Sheet'!E40+'Balance Sheet'!E41+'Balance Sheet'!E42+'Balance Sheet'!E43"
+J20 "=+'Balance Sheet'!F40+'Balance Sheet'!F41+'Balance Sheet'!F42+'Balance Sheet'!F43"
+K20 "=+'Balance Sheet'!G40+'Balance Sheet'!G41+'Balance Sheet'!G42+'Balance Sheet'!G43"
+L20 "=+'Balance Sheet'!H40+'Balance Sheet'!H41+'Balance Sheet'!H42+'Balance Sheet'!H43"
+M20 "=+'Balance Sheet'!I40+'Balance Sheet'!I41+'Balance Sheet'!I42+'Balance Sheet'!I43"
+A21 'Net Debt/Equity'
+B21 "=-('Balance Sheet'!E53+'Balance Sheet'!E44+'Balance Sheet'!E51)/'Balance Sheet'!E19"
+C21 "=-('Balance Sheet'!F53+'Balance Sheet'!F44+'Balance Sheet'!F51)/'Balance Sheet'!F19"
+D21 "=-('Balance Sheet'!G53+'Balance Sheet'!G44+'Balance Sheet'!G51)/'Balance Sheet'!G19"
+E21 "=-('Balance Sheet'!H53+'Balance Sheet'!H44+'Balance Sheet'!H51)/'Balance Sheet'!H19"
+F21 "=-('Balance Sheet'!I53+'Balance Sheet'!I44+'Balance Sheet'!I51)/'Balance Sheet'!I19"
+H21 '  Deferred Tax Assets'
+I21 0
+J21 0
+K21 0
+L21 0
+M21 0
+A22 'Interest Coverage'
+B22 '=IF(\'P&L\'!E20=0,"NM",\'P&L\'!E56/\'P&L\'!E20)'
+C22 '=IF(\'P&L\'!F20=0,"NM",\'P&L\'!F56/\'P&L\'!F20)'
+D22 '=IF(\'P&L\'!G20=0,"NM",\'P&L\'!G56/\'P&L\'!G20)'
+E22 '=IF(\'P&L\'!H20=0,"NM",\'P&L\'!H56/\'P&L\'!H20)'
+F22 '=IF(\'P&L\'!I20=0,"NM",\'P&L\'!I56/\'P&L\'!I20)'
+H22 '  Non-Current Investments'
+I22 "=+'Balance Sheet'!E44"
+J22 "=+'Balance Sheet'!F44"
+K22 "=+'Balance Sheet'!G44"
+L22 "=+'Balance Sheet'!H44"
+M22 "=+'Balance Sheet'!I44"
+A23 'Current ratio'
+B23 "='Balance Sheet'!E60/'Balance Sheet'!E34"
+C23 "='Balance Sheet'!F60/'Balance Sheet'!F34"
+D23 "='Balance Sheet'!G60/'Balance Sheet'!G34"
+E23 "='Balance Sheet'!H60/'Balance Sheet'!H34"
+F23 "='Balance Sheet'!I60/'Balance Sheet'!I34"
+H23 '  Long Term Loans and Advances'
+I23 "=+'Balance Sheet'!E45"
+J23 "=+'Balance Sheet'!F45"
+K23 "=+'Balance Sheet'!G45"
+L23 "=+'Balance Sheet'!H45"
+M23 "=+'Balance Sheet'!I45"
+A24 'Growth Ratios (%)'
+H24 'Other non-current assets'
+I24 "=+'Balance Sheet'!E46+'Balance Sheet'!E47"
+J24 "=+'Balance Sheet'!F46+'Balance Sheet'!F47"
+K24 "=+'Balance Sheet'!G46+'Balance Sheet'!G47"
+L24 "=+'Balance Sheet'!H46+'Balance Sheet'!H47"
+M24 "=+'Balance Sheet'!I46+'Balance Sheet'!I47"
+A25 'Income growth'
+B25 "=('P&L'!E10/'P&L'!D10-1)*100"
+C25 "=('P&L'!F10/'P&L'!E10-1)*100"
+D25 "=('P&L'!G10/'P&L'!F10-1)*100"
+E25 "=('P&L'!H10/'P&L'!G10-1)*100"
+F25 "=('P&L'!I10/'P&L'!H10-1)*100"
+H25 'Current Assets'
+I25 "=+'Balance Sheet'!E60"
+J25 "=+'Balance Sheet'!F60"
+K25 "=+'Balance Sheet'!G60"
+L25 "=+'Balance Sheet'!H60"
+M25 "=+'Balance Sheet'!I60"
+A26 'EBITDA growth'
+B26 "=('P&L'!E56/'P&L'!D56-1)*100"
+C26 "=('P&L'!F56/'P&L'!E56-1)*100"
+D26 "=('P&L'!G56/'P&L'!F56-1)*100"
+E26 "=('P&L'!H56/'P&L'!G56-1)*100"
+F26 "=('P&L'!I56/'P&L'!H56-1)*100"
+H26 '  Current Investments'
+I26 "=+'Balance Sheet'!E51"
+J26 "=+'Balance Sheet'!F51"
+K26 "=+'Balance Sheet'!G51"
+L26 "=+'Balance Sheet'!H51"
+M26 "=+'Balance Sheet'!I51"
+A27 'PAT growth'
+B27 "=('P&L'!E87/'P&L'!D87-1)*100"
+C27 "=('P&L'!F87/'P&L'!E87-1)*100"
+D27 "=('P&L'!G87/'P&L'!F87-1)*100"
+E27 "=('P&L'!H87/'P&L'!G87-1)*100"
+F27 "=('P&L'!I87/'P&L'!H87-1)*100"
+H27 '  Inventories'
+I27 0
+J27 0
+K27 0
+L27 0
+M27 0
+A28 'Turnover Ratios'
+H28 '  Trade Receivables'
+I28 "=+'Balance Sheet'!E52"
+J28 "=+'Balance Sheet'!F52"
+K28 "=+'Balance Sheet'!G52"
+L28 "=+'Balance Sheet'!H52"
+M28 "=+'Balance Sheet'!I52"
+A29 'F.A Turnover x'
+B29 '=B35/I20'
+C29 '=C35/J20'
+D29 '=D35/K20'
+E29 '=E35/L20'
+F29 '=F35/M20'
+H29 '  Cash and Cash Equivalents'
+I29 "=+'Balance Sheet'!E53+'Balance Sheet'!E54"
+J29 "=+'Balance Sheet'!F53+'Balance Sheet'!F54"
+K29 "=+'Balance Sheet'!G53+'Balance Sheet'!G54"
+L29 "=+'Balance Sheet'!H53+'Balance Sheet'!H54"
+M29 "=+'Balance Sheet'!I53+'Balance Sheet'!I54"
+A30 'Inventory Days'
+B30 0
+C30 0
+D30 0
+E30 0
+F30 0
+H30 '  Short Term Loans and Advances'
+I30 "=+'Balance Sheet'!E55"
+J30 "=+'Balance Sheet'!F55"
+K30 "=+'Balance Sheet'!G55"
+L30 "=+'Balance Sheet'!H55"
+M30 "=+'Balance Sheet'!I55"
+A31 'Debtors Days'
+B31 '=I28/B35*365'
+C31 '=J28/C35*365'
+D31 '=K28/D35*365'
+E31 '=L28/E35*365'
+F31 '=M28/F35*365'
+H31 '  Other Current Assets'
+I31 "=+'Balance Sheet'!E56+'Balance Sheet'!E57+'Balance Sheet'!E58+'Balance Sheet'!E59"
+J31 "=+'Balance Sheet'!F56+'Balance Sheet'!F57+'Balance Sheet'!F58+'Balance Sheet'!F59"
+K31 "=+'Balance Sheet'!G56+'Balance Sheet'!G57+'Balance Sheet'!G58+'Balance Sheet'!G59"
+L31 "=+'Balance Sheet'!H56+'Balance Sheet'!H57+'Balance Sheet'!H58+'Balance Sheet'!H59"
+M31 "=+'Balance Sheet'!I56+'Balance Sheet'!I57+'Balance Sheet'!I58+'Balance Sheet'!I59"
+A32 'Payable days'
+B32 '=I14/B35*365'
+C32 '=J14/C35*365'
+D32 '=K14/D35*365'
+E32 '=L14/E35*365'
+F32 '=M14/F35*365'
+H32 'Grand Total'
+I32 "=+'Balance Sheet'!E62"
+J32 "=+'Balance Sheet'!F62"
+K32 "=+'Balance Sheet'!G62"
+L32 "=+'Balance Sheet'!H62"
+M32 "=+'Balance Sheet'!I62"
+A33 'Income Statement(` mn)'
+H33 'Cash flow Statement '
+A34 'Year End-March'
+H34 'Year End-March'
+I34 'FY24A'
+J34 'FY25A'
+K34 'FY26A'
+L34 'FY27E'
+M34 'FY28E'
+A35 'Revenues'
+B35 "=+'P&L'!E6"
+C35 "=+'P&L'!F6"
+D35 "=+'P&L'!G6"
+E35 "=+'P&L'!H6"
+F35 "=+'P&L'!I6"
+H35 'PBT '
+I35 "=+'Cash Flow'!E7"
+J35 "=+'Cash Flow'!F7"
+K35 "=+'Cash Flow'!G7"
+L35 "=+'Cash Flow'!H7"
+M35 "=+'Cash Flow'!I7"
+A36 'Op. Expenses'
+B36 "=+'P&L'!E14+'P&L'!E29"
+C36 "=+'P&L'!F14+'P&L'!F29"
+D36 "=+'P&L'!G14+'P&L'!G29"
+E36 "=+'P&L'!H14+'P&L'!H29"
+F36 "=+'P&L'!I14+'P&L'!I29"
+H36 'Depreciation '
+I36 "=+'Cash Flow'!E8"
+J36 "=+'Cash Flow'!F8"
+K36 "=+'Cash Flow'!G8"
+L36 "=+'Cash Flow'!H8"
+M36 "=+'Cash Flow'!I8"
+A37 'EBITDA'
+B37 '=+B35-B36'
+C37 '=+C35-C36'
+D37 '=+D35-D36'
+E37 '=+E35-E36'
+F37 '=+F35-F36'
+H37 'Interest Exp '
+I37 "=+'Cash Flow'!E10"
+J37 "=+'Cash Flow'!F10"
+K37 "=+'Cash Flow'!G10"
+L37 "=+'Cash Flow'!H10"
+M37 "=+'Cash Flow'!I10"
+A38 'Other Income'
+B38 "=+'P&L'!E9"
+C38 "=+'P&L'!F9"
+D38 "=+'P&L'!G9"
+E38 "=+'P&L'!H9"
+F38 "=+'P&L'!I9"
+H38 'Others'
+I38 "=+'Cash Flow'!E9+'Cash Flow'!E11"
+J38 "=+'Cash Flow'!F9+'Cash Flow'!F11"
+K38 "=+'Cash Flow'!G9+'Cash Flow'!G11"
+L38 "=+'Cash Flow'!H9+'Cash Flow'!H11"
+M38 "=+'Cash Flow'!I9+'Cash Flow'!I11"
+A39 'Depreciation'
+B39 "=+'P&L'!E22"
+C39 "=+'P&L'!F22"
+D39 "=+'P&L'!G22"
+E39 "=+'P&L'!H22"
+F39 "=+'P&L'!I22"
+H39 'CF before W.cap '
+I39 '=+SUM(I35:I38)'
+J39 '=+SUM(J35:J38)'
+K39 '=+SUM(K35:K38)'
+L39 '=+SUM(L35:L38)'
+M39 '=+SUM(M35:M38)'
+A40 'EBIT'
+B40 '=+B37+B38-B39'
+C40 '=+C37+C38-C39'
+D40 '=+D37+D38-D39'
+E40 '=+E37+E38-E39'
+F40 '=+F37+F38-F39'
+H40 'Inc/dec in W.cap'
+I40 "=+'Cash Flow'!E14"
+J40 "=+'Cash Flow'!F14"
+K40 "=+'Cash Flow'!G14"
+L40 "=+'Cash Flow'!H14"
+M40 "=+'Cash Flow'!I14"
+A41 'Interest'
+B41 "=+'P&L'!E20"
+C41 "=+'P&L'!F20"
+D41 "=+'P&L'!G20"
+E41 "=+'P&L'!H20"
+F41 "=+'P&L'!I20"
+H41 'Op CF after W.cap'
+I41 '=+I39+I40'
+J41 '=+J39+J40'
+K41 '=+K39+K40'
+L41 '=+L39+L40'
+M41 '=+M39+M40'
+A42 'Prov., Write offs'
+B42 "=+'P&L'!E27"
+C42 "=+'P&L'!F27"
+D42 "=+'P&L'!G27"
+E42 "=+'P&L'!H27"
+F42 "=+'P&L'!I27"
+H42 'Less Taxes '
+I42 "=+'Cash Flow'!E15"
+J42 "=+'Cash Flow'!F15"
+K42 "=+'Cash Flow'!G15"
+L42 "=+'Cash Flow'!H15"
+M42 "=+'Cash Flow'!I15"
+A43 'PBT'
+B43 '=+B40-B41-B42'
+C43 '=+C40-C41-C42'
+D43 '=+D40-D41-D42'
+E43 '=+E40-E41-E42'
+F43 '=+F40-F41-F42'
+H43 'Exceptional & Prior Period Adj'
+I43 0
+J43 0
+K43 0
+L43 0
+M43 0
+A44 'Tax'
+B44 "=+'P&L'!E84"
+C44 "=+'P&L'!F84"
+D44 "=+'P&L'!G84"
+E44 "=+'P&L'!H84"
+F44 "=+'P&L'!I84"
+H44 'Net CF From Operations'
+I44 '=+I41+I42+I43'
+J44 '=+J41+J42+J43'
+K44 '=+K41+K42+K43'
+L44 '=+L41+L42+L43'
+M44 '=+M41+M42+M43'
+A45 'PAT'
+B45 '=+B43-B44'
+C45 '=+C43-C44'
+D45 '=+D43-D44'
+E45 '=+E43-E44'
+F45 '=+F43-F44'
+H45 'Inc/(dec) in F.A + CWIP'
+I45 "=+'Cash Flow'!E20"
+J45 "=+'Cash Flow'!F20"
+K45 "=+'Cash Flow'!G20"
+L45 "=+'Cash Flow'!H20"
+M45 "=+'Cash Flow'!I20"
+A46 'Minority'
+B46 0
+C46 0
+D46 0
+E46 0
+F46 0
+H46 'others'
+I46 "=+'Cash Flow'!E19+'Cash Flow'!E21+'Cash Flow'!E22"
+J46 "=+'Cash Flow'!F19+'Cash Flow'!F21+'Cash Flow'!F22"
+K46 "=+'Cash Flow'!G19+'Cash Flow'!G21+'Cash Flow'!G22"
+L46 "=+'Cash Flow'!H19+'Cash Flow'!H21+'Cash Flow'!H22"
+M46 "=+'Cash Flow'!I19+'Cash Flow'!I21+'Cash Flow'!I22"
+A47 'Prior Period Adj'
+B47 0
+C47 0
+D47 0
+E47 0
+F47 0
+H47 'CF from Invst Activities '
+I47 '=+I45+I46'
+J47 '=+J45+J46'
+K47 '=+K45+K46'
+L47 '=+L45+L46'
+M47 '=+M45+M46'
+A48 'Sh. of Associates'
+B48 0
+C48 0
+D48 0
+E48 0
+F48 0
+H48 'Loan Raised/(repaid)'
+I48 0
+J48 0
+K48 0
+L48 0
+M48 0
+A49 'Ex. ordinary'
+B49 0
+C49 0
+D49 0
+E49 0
+F49 0
+H49 'Equity Raised'
+I49 "=+'Cash Flow'!E27"
+J49 "=+'Cash Flow'!F27"
+K49 "=+'Cash Flow'!G27"
+L49 "=+'Cash Flow'!H27"
+M49 "=+'Cash Flow'!I27"
+A50 'Adj PAT'
+B50 '=+B45+B46+B47+B48+B49'
+C50 '=+C45+C46+C47+C48+C49'
+D50 '=+D45+D46+D47+D48+D49'
+E50 '=+E45+E46+E47+E48+E49'
+F50 '=+F45+F46+F47+F48+F49'
+H50 'Dividend'
+I50 "=+'Cash Flow'!E26"
+J50 "=+'Cash Flow'!F26"
+K50 "=+'Cash Flow'!G26"
+L50 "=+'Cash Flow'!H26"
+M50 "=+'Cash Flow'!I26"
+A51 '\xa0Source: Company, Sunidhi Research'
+H51 'Others'
+I51 "=+'Cash Flow'!E28"
+J51 "=+'Cash Flow'!F28"
+K51 "=+'Cash Flow'!G28"
+L51 "=+'Cash Flow'!H28"
+M51 "=+'Cash Flow'!I28"
+H52 'CF from Fin Activities'
+I52 '=+SUM(I48:I51)'
+J52 '=+SUM(J48:J51)'
+K52 '=+SUM(K48:K51)'
+L52 '=+SUM(L48:L51)'
+M52 '=+SUM(M48:M51)'
+H53 'Net inc /(dec) in cash '
+I53 '=+I44+I47+I52'
+J53 '=+J44+J47+J52'
+K53 '=+K44+K47+K52'
+L53 '=+L44+L47+L52'
+M53 '=+M44+M47+M52'
+H54 'Op. bal of cash'
+I54 "=+'Cash Flow'!E32"
+J54 "=+'Cash Flow'!F32"
+K54 "=+'Cash Flow'!G32"
+L54 "=+'Cash Flow'!H32"
+M54 "=+'Cash Flow'!I32"
+H55 'Cl. balance of cash'
+I55 '=+I53+I54'
+J55 '=+J53+J54'
+K55 '=+K53+K54'
+L55 '=+L53+L54'
+M55 '=+M53+M54'
+H56 'Cash Check'
+I56 "=+I55-'Balance Sheet'!G53"
+H58 'Bal. sheet check'
+I58 "=+I32-'Balance Sheet'!G36"

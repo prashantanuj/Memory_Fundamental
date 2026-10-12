@@ -1,0 +1,146 @@
+{
+ "Form No.": [
+  2024.0,
+  2023.0
+ ],
+ "Share Capital L-8, L-9,L-9A": [
+  144062.0,
+  143857.0
+ ],
+ "Share Application Money Pending Allotment": [
+  35.0,
+  19.0
+ ],
+ "Reserves And Surplus L-10": [
+  922232.0,
+  837295.0
+ ],
+ "Credit/[Debit] Fair Value Change Account": [
+  34529.0,
+  28007.0
+ ],
+ "Sub-Total": [
+  1100858.0,
+  1009178.0
+ ],
+ "Borrowings L-11": [
+  120000.0,
+  120000.0
+ ],
+ "Credit/[Debit] Fair Value Change Account*": [
+  502730.0,
+  283269.0
+ ],
+ "Policy liabilities": [
+  11016205.0,
+  9030735.0
+ ],
+ "(i) Discontinued on account of non-payment of premium": [
+  691323.0,
+  880087.0
+ ],
+ "(ii) Others": [
+  1190.0,
+  2484.0
+ ],
+ "Insurance Reserves": [
+  0.0,
+  0.0
+ ],
+ "Provision for Linked Liabilities": [
+  15791727.0,
+  13523235.0
+ ],
+ "Sub-Total (2)": [
+  28123175.0,
+  23839810.0
+ ],
+ "Linked": [
+  0.0,
+  0.0
+ ],
+ "Non-Linked (Non-Par)": [
+  0.0,
+  0.0
+ ],
+ "Non-Linked (Par)": [
+  128658.0,
+  166927.0
+ ],
+ "Deferred Tax Liabilities (Net)": [
+  0.0,
+  0.0
+ ],
+ "Total": [
+  29352691.0,
+  25015915.0
+ ],
+ "Shareholders’ L-12": [
+  1057549.0,
+  985141.0
+ ],
+ "Policyholders’ L-13": [
+  11431821.0,
+  9431095.0
+ ],
+ "Assets Held To Cover Linked Liablities L-14,L-14A": [
+  16484240.0,
+  14405806.0
+ ],
+ "Loans L-15": [
+  176064.0,
+  131412.0
+ ],
+ "Fixed Assets - net block L-16": [
+  71801.0,
+  59555.0
+ ],
+ "Deferred Tax Assets (Net)": [
+  0.0,
+  0.0
+ ],
+ "Cash And Bank Balances L-17": [
+  83691.0,
+  77086.0
+ ],
+ "Advances And Other Assets L-18": [
+  594810.0,
+  494625.0
+ ],
+ "Sub-Total (A)": [
+  678501.0,
+  571711.0
+ ],
+ "Current Liabilities L-19": [
+  544032.0,
+  566244.0
+ ],
+ "Provisions L-20": [
+  3253.0,
+  2561.0
+ ],
+ "Sub-Total (B)": [
+  547285.0,
+  568805.0
+ ],
+ "Net Current Assets (C) = (A–B)": [
+  131216.0,
+  2906.0
+ ],
+ "Miscellaneous Expenditure (To The Extent Not Written Off Or Adjusted) L-21": [
+  0.0,
+  0.0
+ ],
+ "Debit Balance In Profit & Loss Account (Shareholders’ Account)": [
+  0.0,
+  0.0
+ ],
+ "Defict In Revenue Account (Policyholders' Account)": [
+  0.0,
+  0.0
+ ],
+ "Total (2)": [
+  29352691.0,
+  25015915.0
+ ]
+}

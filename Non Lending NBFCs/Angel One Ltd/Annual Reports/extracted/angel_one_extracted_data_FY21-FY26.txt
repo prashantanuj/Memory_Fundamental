@@ -1,0 +1,429 @@
+==================================================================================================================================================
+ANGEL ONE LIMITED (NSE: ANGELONE) -- EXTRACTED ANNUAL REPORT DATA, FY21-FY26
+All amounts in Rs CRORE (2dp) unless noted. Source ARs report in Rs MILLION; Rs Crore = Rs Million / 10 (exact).
+Sources: AR FY22 (FY21,FY22 cols) | AR FY24 (FY23,FY24 cols) | AR FY26 (FY25,FY26 cols). Cross-checked vs AR23/AR25 where flagged.
+==================================================================================================================================================
+
+SECTION 0: KEY BASIS-OF-PREPARATION FLAGS (READ FIRST)
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+1) FACE VALUE / STOCK SPLIT: FV was Rs 10/share for FY21-FY25. During FY26 (Board+shareholder approval ~18-Feb-2026,
+   effective before FYE 31-Mar-2026) each Rs10 share was SUB-DIVIDED into 10 shares of Re 1. AR2026 RESTATES FY25
+   comparatives (share count, EPS, per-share dividend disclosures) to the post-split Re1 basis. AR2022/AR2024 report
+   FY21-FY24 on the ORIGINAL Rs10 FV basis. --> When building the model, EPS/DPS/share-count series will show a 10x
+   discontinuity between FY24 (Rs10 basis, as filed) and FY25 (Re1 basis, as re-presented in AR2026) unless you
+   explicitly re-scale FY21-FY24 by /10 for a consistent per-share series. Aggregate Rs Crore P&L/BS/CF figures are
+   NOT affected by the split (only share count and per-share metrics are).
+
+2) SEGMENT REPORTING CHANGE: FY21-FY23 -- Group reported 3 segments (Broking & related services; Finance & Investing
+   Activities [Angel Fincap NBFC]; Health & allied fitness [discontinued]). Effective 1-Apr-2023 (i.e. from FY24
+   onward), CODM reviews the Group at a single consolidated level -- Group now discloses ONE reportable segment
+   ("Broking and related services") both standalone and consolidated. Standalone was ALWAYS single-segment
+   (it explicitly said segment info is disclosed at the consolidated level instead).
+
+3) DISCONTINUED OPERATIONS: A small "Health and allied fitness" subsidiary business (gym/wellness, via Angel Digitech
+   Services Pvt Ltd, formerly Angel Wellness Pvt Ltd) was discontinued 30-Jun-2020 and shown as a separate
+   "discontinued operations" P&L strip (tiny, <Rs 3 Cr impact) in CONSOLIDATED accounts through FY24. This line
+   disappears from FY25/FY26 consolidated P&L (immaterial, folded away / entity now repurposed for new activities).
+
+4) NO OTHER MERGER / RESTATEMENT: No merger, demerger, or Ind-AS transition affects FY21-FY26 comparability for the
+   parent entity itself (unlike lending-NBFC peers). Angel One Ltd itself has one continuous corporate history; the
+   consolidation PERIMETER changed materially (see point 6) but prior-year comparatives were not restated for that
+   (new subs simply show "NA" for pre-existence years).
+
+5) CAPITAL EVENTS:
+   - FY21: IPO -- 1,96,07,835 equity shares of FV Rs10 issued (Sep-2020), net IPO proceeds Rs 2,831.70 mn after
+     Rs 151.57 mn IPO expenses; shares listed on NSE & BSE.
+   - FY25: QIP -- ~Rs 15,000 mn (~Rs 1,500 Cr) Qualified Institutions Placement completed at the start of FY25;
+     cash-flow "Proceeds from issue of equity shares" of Rs 15,113.35 mn (standalone & consol) for FY25 is
+     predominantly this QIP (balance = ESOP exercises). Proceeds used to grow the client funding (MTF) book.
+   - FY26: 1:10 stock split (Rs10 -> Re1 FV), see point 1. No fresh equity capital raised via IPO/QIP in FY26 (only
+     ESOP exercise proceeds of Rs 166.59 mn standalone).
+   - FY25: Angel One Wealth Ltd (a wholly-owned sub) issued Rs 394.75 mn of Compulsory Convertible Debentures (CCDs)
+     to an external party (1,81,15,940 CCDs @ FV Rs 21.79, convert 1:1 into AOWL equity Rs10 FV shares at Rs11.79
+     premium after 5 years) -- this created a Non-Controlling-Interest (NCI) line in the consolidated Balance Sheet
+     for the first time from FY25 (Rs 177.04 mn FY25 -> Rs 311.39 mn FY26).
+   - No bonus issue, buyback, or rights issue observed in FY21-FY26 (only a pre-window FY17-18 bonus is referenced
+     in older notes, outside the modeled period).
+
+6) SUBSIDIARY / GROUP STRUCTURE EVOLUTION (see Section 6 below for full detail) -- new entities added FY24 (AMC,
+   Trustee, Wealth Mgmt, "Angel Crest"), further step-down subs added by FY25 (Angel One Investment Services /
+   Investment Managers & Advisors, both under Angel One Wealth Ltd), Angel One Foundation (Sec-8 non-profit) and a
+   new 26%-owned ASSOCIATE "Angel One Livwell Life Insurance Limited" (a life-insurance JV) added in FY26.
+   Consolidated scope therefore expands materially FY24->FY26; standalone (parent-only) is unaffected by this and is
+   the cleaner like-for-like series if the model wants continuity.
+
+7) AUDITOR: S.R. Batliboi & Co. LLP (EY network), Firm Regn 301003E/E300005, throughout FY21-FY26, UNQUALIFIED
+   opinion every year (no qualification / adverse opinion / disclaimer / emphasis-of-matter found standalone or
+   consolidated in any of the 3 primary ARs reviewed). Engagement partner: Viren H. Mehta (FY21-FY24 signing dates
+   seen) -> Rutushtra Patell (FY26 signing, partner rotation). Consolidated FY26 opinion notes reliance on other
+   auditors for certain subsidiaries/the new associate (standard group-audit language, not a qualification).
+
+8) NBFC / MARGIN-FUNDING NUANCE: The parent Angel One Ltd is NOT itself RBI-registered as an NBFC ("not applicable...
+   as it is in broking business and not an NBFC registered under Section 45-IA of RBI Act" -- stated every year).
+   The "Loans" line on the STANDALONE balance sheet (Rs 1,270 Cr FY22 -> Rs 5,128 Cr FY26) is the parent's own
+   margin-trade-financing (MTF) / client funding book, funded via broking-entity borrowings, NOT subject to RBI
+   IRACP asset-classification norms. The actual RBI-registered NBFC in the group is the subsidiary ANGEL FINCAP
+   PRIVATE LIMITED, which is far smaller (~Rs 66-88 Cr gross loan book seen FY21/FY22 in the Ind-AS-vs-IRACP
+   Stage1/2/3 comparison note) and follows Sec 45-IC statutory-reserve rules (transfer >=20% of net profit to a
+   statutory reserve every year) -- reflected as a "Statutory reserve" line that appears in Other Equity only at the
+   CONSOLIDATED level from FY26 (Rs 103.66 mn) once separately called out. NO explicit CRAR%/net-owned-fund
+   disclosure for Angel Fincap was found in any of the 3 ARs (unlike the dedicated NBFC lenders in the other house
+   models) -- only the Ind-AS/IRACP provisioning comparison table. Treat CRAR data for this subsidiary as NOT
+   DISCLOSED, not zero.
+
+
+==================================================================================================================================================
+SECTION 1: STANDALONE STATEMENT OF PROFIT & LOSS (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Interest income                                                       169.22        320.10        514.71        782.83      1,329.59      1,619.26
+Dividend income                                                          n/a           n/a           n/a           n/a          4.14         13.93
+Fees and commission income                                          1,072.54      1,888.81      2,467.57      3,463.74      3,838.37      3,418.62
+Net gain on fair value changes                                          8.71         28.76          1.79          0.08          0.39          2.27
+Total revenue from operations (I)                                   1,250.47      2,237.67      2,984.08      4,246.65      5,172.48      5,054.07
+Other income (II)                                                      39.27         43.74         17.60          8.25         10.82         17.70
+Total income (I+II)                                                 1,289.74      2,281.40      3,001.68      4,254.90      5,183.31      5,071.77
+  Finance costs                                                        39.63         70.22         90.26        136.72        291.65        436.25
+  Fees and commission expense                                         362.98        550.24        640.67        810.70        824.57        720.48
+  Impairment on financial instruments                                  34.07         11.47          4.17          8.87          2.50          3.10
+  Employee benefits expenses                                          164.42        275.32        391.48        537.04        771.78        935.02
+  Depreciation, amortisation & imp.                                    17.42         17.68         29.38         49.27         99.51        117.26
+  Other expenses                                                      273.04        533.41        664.60      1,193.77      1,558.89      1,486.67
+Total expenses (IV)                                                   891.56      1,458.36      1,820.56      2,736.38      3,548.89      3,698.77
+Profit before tax (III-IV)                                            398.18        823.05      1,181.12      1,518.52      1,634.42      1,373.01
+  Current tax                                                         102.84        206.02        293.95        373.03        405.12        350.67
+  Deferred tax                                                         -2.88          2.16          5.70         13.10         13.35          0.90
+  Tax for earlier years                                                 7.82           n/a         -0.27         -0.68           n/a         -1.28
+Total income tax expense (VI)                                         107.78        208.18        299.37        385.45        418.47        350.30
+Profit for the year (V-VI)                                            290.40        614.87        881.74      1,133.07      1,215.95      1,022.71
+  OCI: remeasurement gains/(losses)                                    -1.55         -1.32         -1.89         -2.62         -4.93         -2.28
+  Tax on above                                                          0.39          0.33          0.47          0.66          1.24          0.57
+Other comprehensive income (VIII)                                      -1.16         -0.98         -1.41         -1.96         -3.69         -1.71
+Total comprehensive income                                            289.24        613.88        880.33      1,131.10      1,212.26      1,021.00
+
+Basic EPS (Rs/share, FV as noted):        37.76      74.52     105.90     135.11      13.49*     11.28
+Diluted EPS (Rs/share):                   37.49      73.25     104.13     132.70      13.16*     11.01
+Face value per share (Rs):                10.00      10.00      10.00      10.00       1.00*      1.00
+*FY25 EPS/FV as RESTATED in AR2026 for the FY26 stock split. As originally reported in AR2024/AR2025 on the
+ pre-split Rs10 FV basis, FY25 standalone Basic/Diluted EPS were Rs 134.85 / Rs 131.63 approx (i.e. ~10x the
+ restated figure) -- not independently re-verified from AR2025 face value; flagged for cross-check if needed.
+
+NOTE: 'Fees and commission expense' and 'Tax for earlier years' carry no note number in the AR schedule (i.e.
+they are not broken out into their own note) -- taken directly off the face of the P&L as printed.
+
+==================================================================================================================================================
+SECTION 2: STANDALONE BALANCE SHEET (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+-- ASSETS --
+Cash and cash equivalents                                              70.67        420.22        131.22        787.18        590.03        101.53
+Bank balance other than cash                                        1,780.38      4,451.77      5,351.28      8,713.62     10,961.57     16,341.07
+Trade receivables                                                     227.28        564.46        372.09        485.08        293.61        419.17
+Loans (client funding / MTF book)                                   1,063.28      1,270.36      1,005.19      1,484.12      3,698.78      5,128.12
+Investments                                                            82.98         83.03         83.03        432.94        435.12        462.72
+Other financial assets                                              1,427.30        193.25        183.84        847.69        193.88        811.99
+Current tax assets (net)                                                 n/a           n/a           n/a          6.59          5.37          3.82
+Deferred tax assets (net)                                               6.82          4.99           n/a           n/a           n/a           n/a
+Investment property                                                     3.39          3.34          3.28          3.22          3.16          3.10
+Property, plant & equipment                                            85.92        126.78        133.93        337.40        406.22        363.20
+Right of use assets                                                     5.44          1.54          3.72          5.42         25.11         57.00
+Capital work-in-progress                                                 n/a           n/a         61.52           n/a           n/a          0.13
+Intangible assets under development                                     0.18         12.00          0.11          0.20          0.59          7.83
+Intangible assets                                                       5.36          6.48         33.07         49.25         40.77         44.13
+Other non-financial assets                                             23.22         39.51         60.26        167.88        168.79        170.96
+TOTAL ASSETS                                                        4,782.22      7,177.72      7,422.54     13,320.62     16,823.01     23,914.76
+-- LIABILITIES & EQUITY --
+Trade payables - MSME                                                   0.20           n/a          2.31          4.43          0.04          0.40
+Trade payables - other                                              2,276.18      4,066.81      4,069.11      7,191.95      7,316.88      9,169.61
+Debt securities                                                          n/a         24.57         27.83        133.06        874.33      2,952.81
+Borrowings (other than debt securities)                             1,171.38      1,232.98        756.12      2,519.52      2,508.51      4,926.25
+Lease liabilities                                                        n/a           n/a          3.83          5.66         25.91         58.50
+Other financial liabilities                                           178.57        251.37        384.31        395.80        392.20        480.88
+Current tax liabilities (net)                                          11.40          0.96          7.30           n/a           n/a         10.45
+Provisions                                                              8.60         11.69         15.82         21.91         37.58         48.23
+Deferred tax liabilities (net)                                           n/a           n/a          0.23         12.67         24.78         25.11
+Other non-financial liabilities                                        33.81         43.78         41.08         36.07         44.91         40.54
+Equity share capital                                                   81.83         82.86         83.42         84.01         90.29         91.09
+Other equity                                                        1,020.25      1,462.71      2,031.17      2,915.54      5,507.57      6,110.89
+TOTAL LIABILITIES & EQUITY                                          4,782.22      7,177.72      7,422.54     13,320.62     16,823.01     23,914.76
+
+NOTE (FY23 std BS): 'Lease liabilities' as its own line and 'Current tax liabilities' were reclassified between
+FY22-style schedule (no separate lease-liability line; folded into 'other financial liabilities') and the
+FY23/24-style schedule which breaks lease liabilities out separately, and adds a 'Deferred tax liabilities (net)'
+line (FY21/22 only had 'Deferred tax ASSETS'). This is a presentation regrouping, not a restatement of totals --
+Total Assets = Total Liabilities+Equity ties exactly in every year above.
+
+==================================================================================================================================================
+SECTION 3: STANDALONE CASH FLOW STATEMENT -- SUMMARY (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Net cash from/(used in) operating activities                       -1,165.91        551.86        716.88       -238.62     -1,811.59     -4,053.58
+Net cash from/(used in) investing activities                            1.63        -39.17        -97.92       -553.09       -151.49        -95.06
+Net cash from/(used in) financing activities                          896.39       -163.14       -907.97      1,447.67      1,765.93      3,660.14
+Net increase/(decrease) in cash                                      -267.88        349.55       -289.01        655.96       -197.15       -488.50
+Cash & cash equiv. at start of year                                   338.55         70.67        420.22        131.22        787.18        590.03
+Cash & cash equiv. at end of year                                      70.67        420.22        131.22        787.18        590.03        101.53
+
+Key financing-activity sub-components (Rs Crore), standalone:
+  Proceeds from issue of equity shares                                300.58         22.86         11.41         13.40      1,511.34         16.66  [IPO tail-FY21; QIP FY25]
+  ^ FY21 figure of Rs 300.58 Cr includes IPO proceeds net of nothing yet (gross-ish); FY25 Rs 1,511.34 Cr = QIP.
+  Dividend paid                                                        42.66        208.88        375.57        324.22        198.58        444.21
+  Proceeds/(repayment) of debt securities (net)                          n/a         24.57          3.00        107.00        758.25      2,176.75  [net of repayments shown]
+  Proceeds/(repayment) of borrowings other than debt securities        694.04         66.16       -475.91      1,643.06        103.07      2,421.19
+
+==================================================================================================================================================
+SECTION 4: CONSOLIDATED STATEMENT OF PROFIT & LOSS (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Interest income                                                       176.94        332.82        519.50        785.88      1,340.95      1,631.70
+Fees and commission income                                          1,077.82      1,896.07      2,476.02      3,479.19      3,873.94      3,484.16
+Net gain on fair value changes                                          8.92         29.71          6.06          6.61         23.49         20.75
+Total revenue from operations (I)                                   1,263.68      2,258.61      3,001.59      4,271.68      5,238.38      5,136.61
+Other income (II)                                                      35.30         46.47         19.53          8.10          9.29         15.63
+Total income (I+II)                                                 1,298.98      2,305.07      3,021.12      4,279.79      5,247.67      5,152.23
+  Finance costs                                                        38.93         72.15         90.28        135.94        294.80        436.75
+  Fees and commission expense                                         362.98        550.24        640.67        810.70        824.64        720.24
+  Impairment on financial instruments                                  34.60         11.53          3.61          8.86          2.46          3.12
+  Employee benefits expenses                                          171.84        280.90        397.90        556.46        855.20      1,067.05
+  Depreciation, amortisation & imp.                                    18.36         18.64         30.26         49.93        103.42        125.00
+  Other expenses                                                      261.09        534.90        666.58      1,204.16      1,575.19      1,528.20
+Total expenses (IV)                                                   887.82      1,468.36      1,829.30      2,766.06      3,655.72      3,880.35
+Profit before assoc. share & tax (V)                                  411.17        836.71      1,191.82      1,513.73      1,591.95      1,271.89
+  Share of profit/(loss) of associate                                    n/a           n/a           n/a           n/a           n/a         -0.13
+Profit before tax                                                     411.17        836.71      1,191.82      1,513.73      1,591.95      1,271.76
+  Current tax                                                         104.18        208.41        295.60        376.05        409.05        357.83
+  Deferred tax                                                          0.39          2.56          6.30         12.76         10.83          0.11
+  Tax for earlier years                                                 8.54          0.68         -0.27         -0.68         -0.01         -1.28
+Total income tax expense                                              113.11        211.66        301.63        388.14        419.87        356.66
+PAT from continuing operations                                        298.06        625.06        890.19      1,125.59           n/a           n/a
+Loss before tax - discontinued ops                                     -1.04         -0.29         -0.28         -0.05           n/a           n/a
+Tax on discontinued ops                                                 0.16         -0.04         -0.04          0.01           n/a           n/a
+Loss after tax - discontinued ops                                      -1.20         -0.25         -0.24         -0.06           n/a           n/a
+Profit for the year                                                   296.86        624.80        889.95      1,125.53      1,172.08        915.10
+  OCI: remeasurement gains/(losses)                                    -1.67         -1.38         -1.96         -2.69         -5.04         -2.40
+  Tax on above                                                          0.42          0.35          0.50          0.68          1.27          0.57
+Other comprehensive income                                             -1.25         -1.03         -1.47         -2.01         -3.77         -1.82
+Total comprehensive income                                            295.61        623.77        888.49      1,123.52      1,168.31        913.28
+
+Basic EPS - continuing ops (Rs):        38.75      75.75     106.91     134.22       n/a       n/a
+Basic EPS - total (incl. discontinued): 38.60      75.72     106.88     134.21      13.00*    10.09
+Diluted EPS - total:                    38.32      74.44     105.09     131.81      12.68*     9.85
+Face value (Rs):                        10.00      10.00      10.00      10.00       1.00*      1.00
+*FY25 restated in AR2026 for FY26 stock split (see Section 0.1).
+Note: 'discontinued operations' strip disappears from consolidated P&L from FY25 onward (immaterial legacy
+gym/wellness business finally wound down / folded in; no separate disclosure needed).
+Note: 'Non-controlling interest' share of profit is NIL/negligible in both FY25 and FY26 per the Schedule-III
+'share in profit or loss' disclosure (all consolidated profit attributed 100% to owners of the parent even
+though an NCI balance exists on the Balance Sheet -- the CCD-linked NCI recognition works through equity/OCI
+reserve movements, not through a P&L NCI-attribution line, in this structure).
+
+==================================================================================================================================================
+SECTION 5: CONSOLIDATED BALANCE SHEET (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+-- ASSETS --
+Cash and cash equivalents                                              82.04        422.11        133.06      1,042.98        759.22        162.36
+Bank balance other than cash                                        1,795.40      4,452.85      5,358.02      8,801.31     11,045.20     16,398.13
+Trade receivables                                                     227.69        565.32        374.18        486.95        299.59        434.45
+Loans                                                               1,128.49      1,357.50      1,005.19      1,484.12      3,698.78      5,128.07
+Investments                                                             5.54         18.65        109.47          0.00        201.59        257.36
+Other financial assets                                              1,428.93        194.89        186.20        850.96        198.50        819.83
+Current tax assets (net)                                                1.48          2.14          1.68          7.28          8.51          7.26
+Deferred tax assets (net)                                               4.70          1.85           n/a           n/a           n/a           n/a
+Investment property                                                     3.39          3.34          3.28          3.22          3.16          3.10
+Property, plant & equipment                                           100.44        140.21        146.35        350.73        420.43        376.84
+Right of use assets                                                     5.52          1.72          3.79          5.55         29.98         70.60
+Capital work-in-progress                                                 n/a           n/a         61.52           n/a           n/a          0.64
+Intangible assets under development                                     0.18         12.00          0.11          0.60          3.87          9.05
+Intangible assets                                                       5.47          6.56         33.12         49.27         45.53         54.41
+Other non-financial assets                                             24.53         40.81         61.70        170.76        174.27        181.70
+TOTAL ASSETS                                                        4,813.83      7,219.94      7,477.67     13,253.73     16,888.61     23,903.79
+-- LIABILITIES & EQUITY --
+Trade payables - MSME                                                   0.20           n/a          2.31          4.60          0.06          0.44
+Trade payables - other                                              2,276.23      4,066.81      4,069.20      7,192.38      7,317.65      9,169.85
+Debt securities                                                          n/a         24.57         27.83        133.06        874.33      2,952.81
+Borrowings (other than debt securities)                             1,171.47      1,233.16        756.12      2,402.28      2,508.51      4,926.25
+Lease liabilities                                                        n/a           n/a          3.90          5.78         30.91         72.35
+Other financial liabilities                                           179.71        253.39        387.20        400.54        404.82        500.91
+Current tax liabilities (net)                                          12.05          0.99          7.63          0.19          0.00         11.93
+Provisions                                                              9.10         12.10         16.34         22.59         39.27         51.15
+Deferred tax liabilities (net)                                           n/a           n/a          3.91         16.01         25.57         25.11
+Other non-financial liabilities                                        34.08         44.54         41.67         37.70         48.39         44.07
+Equity share capital                                                   81.83         82.86         83.42         84.01         90.29         91.09
+Other equity                                                        1,049.17      1,501.52      2,078.14      2,954.59      5,531.10      6,026.70
+Non-controlling interest                                                 n/a           n/a           n/a           n/a         17.70         31.14
+TOTAL LIABILITIES & EQUITY                                          4,813.83      7,219.94      7,477.67     13,253.73     16,888.61     23,903.79
+
+==================================================================================================================================================
+SECTION 6: CONSOLIDATED CASH FLOW STATEMENT -- SUMMARY (Rs Crore)
+==================================================================================================================================================
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Net cash from/(used in) operating activities                       -1,198.67        557.55        804.20       -329.90     -1,859.84     -4,141.74
+Net cash from/(used in) investing activities                           24.80        -52.35       -185.11        -91.05       -340.82       -110.93
+Net cash from/(used in) financing activities                          894.12       -165.13       -908.13      1,330.88      1,916.90      3,655.82
+Net increase/(decrease) in cash                                      -279.75        340.06       -289.05        909.92       -283.76       -596.85
+Cash & cash equiv. at start of year                                   361.80         82.04        422.11        133.06      1,042.98        759.22
+Cash & cash equiv. at end of year (per CF recon)                       82.04        422.11        133.06      1,042.98        759.23        162.37
+(Minor Rs 0.01-0.07 Cr rounding difference between the CF-statement reconciliation closing-cash figure and the
+ Balance Sheet cash line exists in the AR itself for FY25/FY26 consolidated -- both figures shown are as printed.)
+
+==================================================================================================================================================
+SECTION 7: STANDALONE REVENUE & EXPENSE SUB-LINE BREAKDOWNS (Rs Crore) -- as disclosed in the notes
+==================================================================================================================================================
+
+7a) Fees and commission income breakdown (standalone):
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Brokerage                                                             906.54      1,573.63      2,080.51      2,916.96      3,304.30      3,078.42
+Income from depository ops                                             88.88        126.36        100.09        156.58        232.04        192.78
+Income from distribution ops                                           10.23         25.11         22.86         28.91         69.92        137.75
+Other operating income                                                 66.89        163.72        264.11        361.29        232.11          9.66
+TOTAL                                                               1,072.54      1,888.81      2,467.57      3,463.74      3,838.37      3,418.62
+
+7b) Employee benefits expense breakdown (standalone):
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Salaries, allowances/wages                                            149.53        237.13        311.04        434.73        617.03        710.27
+Contribution to PF & other funds                                        5.37          6.85         10.04         12.75         19.72         21.10
+Gratuity expense                                                        0.89          1.13          1.52          2.17          5.43         10.49
+Compensated absences expense                                            1.99          2.91          2.48          3.42          7.66          6.13
+Training and recruitment expense                                        4.05          7.14          7.58         11.74          8.44          7.02
+Staff welfare expense                                                   1.70          4.59          5.97          9.39         16.13         12.01
+ESOP expense                                                            0.90         15.58         52.85         62.84         97.37        168.00
+TOTAL                                                                 164.42        275.32        391.48        537.04        771.78        935.02
+
+7c) 'Other expenses' -- major sub-lines only (standalone; full detail has ~20 lines per year, see source notes):
+                                                                        FY21          FY22          FY23          FY24          FY25          FY26
+--------------------------------------------------------------------------------------------------------------------------------------------------
+Advertisement and publicity (incl. IPL sponsorship from FY25/26)        127.98        299.56        376.39        737.47        887.49        801.16
+Software connectivity / licence / maintenance                          36.54         69.96        124.35        216.27        395.41        453.43
+Demat charges                                                          21.66         48.55         31.11         33.31         48.58         45.20
+Legal and professional charges                                         29.33         41.62         23.23         42.70         69.79         43.44
+Exchange and statutory charges                                           n/a           n/a         26.69         66.93         29.23          4.49
+Corporate social responsibility                                         2.61          4.25          8.95         16.04         24.02         29.12
+Auditors' remuneration                                                  0.43          0.46          0.40          0.66          0.48          0.64
+TOTAL other expenses                                                  273.04        533.41        664.60      1,193.77      1,558.89      1,486.67
+
+IPL sponsorship specifically called out FY25/FY26: Rs 148.96 Cr (FY25), Rs 126.73 Cr (FY26), embedded in the
+advertisement line above (only separately footnoted from FY25 onward).
+
+==================================================================================================================================================
+SECTION 8: DIVIDEND HISTORY (per equity share, as declared -- cash basis differs, see Section 3)
+==================================================================================================================================================
+
+FY21 (FV Rs10): No interim dividend paid history captured pre-IPO in the reviewed AR; IPO completed during the year.
+FY22 (FV Rs10): FOUR interim dividends + one final, aggregating Rs 27.10/share:
+    1. Rs 5.15 -- Board meeting 15-Jul-2021
+    2. Rs 5.70 -- Board meeting 20-Oct-2021
+    3. Rs 7.00 -- Board meeting 17-Jan-2022
+    4. Rs 7.00 -- Board meeting 01-Apr-2022 (circular resolution; economically FY22 but paid just after FYE)
+    Final:  Rs 2.25 -- recommended for FY22, subject to AGM approval (22.5% of Rs10 FV)
+FY23 (FV Rs10): dividend paid during FY23 (cash basis, per CF) = Rs 375.57 Cr; per-share breakdown not extracted from
+    AR2024 (AR2024 does not repeat FY23 declaration detail) -- cross-check AR2023 if per-share FY23 detail is needed.
+FY24 (FV Rs10): THREE interim dividends only, NO final, aggregating Rs 34.65/share (per Notice of AGM); highlights
+    slide independently confirms "Rs 34.6 DPS, paid across three quarters." Individual interim dates/amounts for
+    FY24 were not located in the extracted pages (would need AR2024 Directors' Report main body, page ~15-25, not
+    yet pulled in full) -- FLAG if needed for the model.
+FY25 (mixed FV, see Section 0.1): per AR2026's "Distribution made and proposed" note (Note 53, consolidated):
+    - First interim (FV Rs10):  Rs 11.00/share -- Rs 99.28 Cr
+    - Second interim (FV Rs10): Rs 11.00/share -- Rs 99.31 Cr
+    - Total interim paid FY25: Rs 22.00/share, Rs 198.58 Cr (ties to CF statement dividend-paid line)
+    - Final dividend PROPOSED for FY25 (not yet paid at FY25 year-end): Rs 26.00/share, Rs 234.76 Cr -- paid in FY26.
+FY26 (mixed FV, post-split from 2nd interim onward): per AR2026 Note 53, dividends PAID during FY26:
+    - Final for FY25 (FV Rs10):        Rs 26.00/share -- Rs 235.24 Cr (paid in FY26; small diff to the Rs 234.76 Cr
+      proposed amount reflects shares issued/ESOP exercises between the FY25 proposal and the FY26 payment date)
+    - First interim FY26 (FV Rs10, pre-split): Rs 23.00/share -- Rs 208.97 Cr
+    - Second interim FY26 (FV Re1, post-split): Rs 1.75/share -- Rs 159.09 Cr
+    - Total cash dividend paid in FY26: Rs 50.75/share (mixed FV basis -- NOT a clean per-share comparison across
+      the two interims because of the mid-year stock split), Rs 603.29 Cr (ties to CF statement).
+    - No final dividend for FY26 shown as "proposed" in the note as extracted -- confirm against the FY26 AGM
+      notice/Directors' Report if the model needs a FY26 final-dividend assumption.
+
+Dividend Distribution Policy (Reg 43A SEBI LODR): Board's stated aim is a quarterly interim payout, "aggregating to
+at least 35% of PAT (standalone/consolidated), in every financial year," rather than one large final payment --
+consistent with the multi-interim, near-zero-final pattern seen FY22-FY26.
+
+
+==================================================================================================================================================
+SECTION 9: SUBSIDIARY / GROUP-STRUCTURE EVOLUTION
+==================================================================================================================================================
+
+FY21 & FY22 (per AR2022, 5 direct subsidiaries, 100% owned each):
+  1. Angel Financial Advisors Private Limited
+  2. Angel Fincap Private Limited              -- the group's RBI-registered NBFC (margin/loan-against-securities book)
+  3. Angel Securities Limited
+  4. Angel Digitech Services Private Limited (formerly Angel Wellness Private Limited) -- legacy discontinued
+     gym/health business, repurposed
+  5. Mimansa Software Systems Private Limited
+  No joint ventures or associates.
+
+FY23 (per AR2024 comparative column): SAME 5 subsidiaries as above, unchanged.
+
+FY24 (per AR2024 current column) -- 4 NEW subsidiaries added, taking the count to 9:
+  6. Angel Crest Limited                        (NEW, 100%)
+  7. Angel One Asset Management Limited          (NEW, 100%) -- the Mutual Fund / AMC business
+  8. Angel One Trustee Limited                   (NEW, 100%) -- trustee to the Angel One Mutual Fund
+  9. Angel One Wealth Limited (formerly Angel One Wealth Management Limited) (NEW, 100%) -- wealth management arm
+  Note: Company also made a standalone-CF "Investment in subsidiaries" outflow of Rs 349.11 Cr in FY24, consistent
+  with funding these new entities' capital.
+
+FY25 (per AR2026 comparative column) -- grows to 11 direct/step-down entities (all still 100% except see NCI note):
+  Adds two STEP-DOWN subsidiaries under Angel One Wealth Limited:
+  10. Angel One Investment Services Private Limited
+  11. Angel One Investment Managers & Advisors Private Limited
+  Angel One Wealth Limited itself issued Rs 39.475 Cr of CCDs to an outside investor in FY25 (see Section 0.5),
+  creating the first-ever Non-Controlling-Interest balance in the consolidated accounts (Rs 17.70 Cr at FY25-end).
+
+FY26 (per AR2026 current column) -- 12 subsidiaries + first-ever ASSOCIATE:
+  12. Angel One Foundation                       (NEW, 100%) -- Section-8 (not-for-profit) CSR vehicle
+  NEW ASSOCIATE: Angel One Livwell Life Insurance Limited -- 26% stake, a life-insurance JV/associate (equity-
+      accounted; Rs 0.13 Cr share of associate loss recognised in FY26 consolidated P&L). This is a new business
+      line (life insurance) for the Group, first appearing in FY26.
+  NCI balance grows to Rs 31.14 Cr at FY26-end (continued build-up from the AOWL CCD + ESOP-driven dilution).
+
+Overall: consolidation perimeter roughly DOUBLES in entity count from FY22 (5 subs) to FY26 (12 subs + 1 associate),
+driven by the AMC, Wealth Management, and (from FY26) Life Insurance diversification strategy. Standalone financials
+are UNAFFECTED by this and remain the cleaner base for a like-for-like 6-year standalone build; consolidated
+financials will show a widening standalone-vs-consolidated gap in Other Equity / PAT from FY24 onward as these new,
+currently loss-making subsidiaries (Wealth Ltd, AMC, the two step-down investment-services subs all show net losses
+in FY25/FY26 per the Schedule-III profit-share note) drag consolidated PAT below standalone PAT.
+
+
+==================================================================================================================================================
+SECTION 10: SEGMENT REPORTING, RELATED PARTY, AUDITOR -- SUMMARY
+==================================================================================================================================================
+
+SEGMENT REPORTING:
+  Standalone: ALWAYS single segment (broking & related activities), every year FY21-FY26 -- the standalone financial
+    statements explicitly defer segment disclosure to the consolidated statements each year.
+  Consolidated FY21-FY23: THREE reportable segments --
+    (a) Broking and related services (broking, advisory, 3rd-party distribution, MTF, other fee-based services)
+    (b) Finance and Investing Activities (Angel Fincap NBFC income)
+    (c) Health and allied fitness activities (discontinued 30-Jun-2020, wound down through the window)
+    FY22 segment PBT split (Rs Crore): Broking 828.12 / Finance 8.58 / Health (0.29) / Unallocated 0.005 = Total 836.42
+    FY21 segment PBT split (Rs Crore): Broking 407.84 / Finance 3.31 / Health (1.04) / Unallocated 0.02 = Total 410.12
+  Consolidated FY24 onward: single reportable segment (Broking and related services) -- CODM moved to a group-level
+    review from 1-Apr-2023; Finance & Investing and Health segments no longer met the Ind AS 108 quantitative
+    threshold for separate disclosure.
+  Geographic: 100% domestic ("within India") every year at the standalone level; consolidated picks up a small
+    "Outside India" revenue sliver from FY26 (Rs 0.48 Cr FY26 vs Rs 0.02 Cr FY25 -- immaterial, <0.01% of revenue).
+
+RELATED PARTY TRANSACTIONS: No unusually large RPT amounts identified in the FY24/FY26 disclosures reviewed -- all
+  transactions are small (KMP remuneration, minor broking/lease income from promoter family members Dinesh Thakkar
+  and relatives, small professional fees). Nothing flagged as material or non-arm's-length. KMP change of note:
+  CEO Narayan Gangadhar resigned effective 16-May-2023; leadership restructured to Whole-Time-Director model (Ketan
+  Shah, then Amit Majumdar, then by FY26 Ambarish Kenghe as "CEO & Whole Time Director").
+
+AUDITOR: S.R. Batliboi & Co. LLP (Firm Regn 301003E/E300005), UNQUALIFIED opinion, every year FY21-FY26, both
+  standalone and consolidated. Engagement partner: Viren H. Mehta (seen through FY24 signing) -> Rutushtra Patell
+  (FY26 signing) -- routine partner rotation, not an auditor change. No emphasis-of-matter, adverse opinion, or
+  disclaimer identified in any year reviewed. FY26 consolidated opinion references reliance on other auditors for
+  certain subsidiaries/the new associate (standard group-audit para, not a qualification). Secretarial auditor
+  (Company Secretary, separate from statutory audit): M/s. U. Hegde & Associates (FY26).

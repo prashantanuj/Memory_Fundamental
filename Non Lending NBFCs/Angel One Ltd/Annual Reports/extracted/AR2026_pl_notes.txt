@@ -1,0 +1,1919 @@
+
+===== PDF PAGE 123 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+D eferred tax assets on account of other temporary 2.14 Investment in subsidiaries
+differences are recognised only to the extent that
+Investments in subsidiaries, joint ventures and associates
+there is reasonable certainty that sufficient future
+are recognised at cost as per Ind AS 27. Except where
+taxable income will be available against which such
+investments accounted for at cost shall be accounted
+deferred tax assets can be realised.
+for in accordance with Ind AS 105, Non-current Assets
+D eferred tax assets and liabilities are measured Held for Sale and Discontinued Operations, when they are
+using tax rates and tax laws that have been enacted classified as held for sale.
+or substantively enacted at the Balance Sheet
+2.15 G oods and services tax paid on acquisition of
+date. Changes in deferred tax assets / liabilities on
+assets or on incurring expenses
+account of changes in enacted tax rates are given
+effect to in the standalone statement of profit and
+Expenses and assets are recognised net of the goods
+loss in the period of the change. The carrying amount
+and services tax paid, except when the tax incurred on a
+of deferred tax assets are reviewed at each Balance
+purchase of assets or services is not recoverable from the
+Sheet date.
+tax authority, in which case, the tax paid is recognised as
+D eferred tax assets and deferred tax liabilities are off part of the cost of acquisition of the asset or as part of the
+set when there is a legally enforceable right to set- expense item, as applicable.
+off assets against liabilities representing current
+The net amount of tax recoverable from, or payable to,
+tax and where the deferred tax assets and deferred
+the tax authority is included as part of receivables or
+tax liabilities relate to taxes on income levied by the
+payables, respectively, in the balance sheet.
+same governing taxation laws.
+2.16 Foreign currency
+2.12 Earnings per share (basic and diluted)
+Transactions in foreign currencies are recorded at the
+The Company reports basic and diluted earnings per rate of exchange prevailing on the date of the transaction.
+equity share. Basic earnings per equity share have been Exchange differences arising on settlement of revenue
+computed by dividing net profit/loss attributable to the transactions are recognised in the statement of profit
+equity share holders for the year by the weighted average and loss. Monetary assets and liabilities contracted in
+number of equity shares outstanding during the year. foreign currencies are restated at the rate of exchange
+Diluted earnings per equity share have been computed ruling at the Balance Sheet date. Non-monetary assets
+by dividing the net profit attributable to the equity share and liabilities that are measured at fair value in a foreign
+holders after giving impact of dilutive potential equity currency are translated into the functional currency at the
+shares for the year by the weighted average number exchange rate when the fair value was determined. Non-
+of equity shares and dilutive potential equity shares monetary assets and liabilities that are measured based
+outstanding during the year, except where the results are on historical cost in a foreign currency are translated at
+anti-dilutive. the exchange rate at the date of the transaction.
+2.13 Borrowing costs 2.17 Standards issued and effective
+Expenses related to borrowing cost are accounted using The Ministry of Corporate Affairs (“MCA”) has notified the
+effective interest rate. Borrowing costs are interest and Companies (Indian Accounting Standards) Amendment
+other costs (including exchange differences relating to Rules, 2025 to amend the following Ind AS which are
+foreign currency borrowings to the extent that they are effective from effective from 01 April, 2025. These
+regarded as an adjustment to interest costs) incurred in amendments do not have a material impact on The
+connection with the borrowing of funds. Borrowing costs Company’s financial statements or material accounting
+directly attributable to acquisition or construction of policy information.
+an asset which necessarily take a substantial period of
+time to get ready for their intended use are capitalised as Ind AS 12 – Income Taxes - The amendment introduced
+part of the cost of that asset. Other borrowing costs are relates to OECD Pillar Two global minimum tax rules. The
+recognised as an expense in the period in which they are Company has assessed the amendment and concluded
+incurred. The difference between the discounted amount that there is no impact.
+mobilised and redemption value of commercial papers is
+Ind AS 21 – The Effects of Changes in Foreign Exchange
+recognised in the statement of profit and loss over the life
+Rates - A new framework has been introduced for situations
+of the instrument using the EIR.
+involving non-exchangeable currencies, requiring entities
+240 ANGEL ONE LIMITED
+===== PDF PAGE 123 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 241
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+to assess exchangeability and estimate spot rates when 1 April, 2026, any breach of a covenant—whether
+exchangeability is lacking. Additional disclosures are material or immaterial—occurring on or before the
+required for currencies under restrictions. The Company reporting date will, in accordance with Ind AS 1,
+has assessed these changes and noted no impact. require the related liability to be classified as current,
+unless the lender has granted a waiver of the breach
+Ind AS 1 – Presentation of Financial Statements -
+on or before the reporting date and has agreed not to
+Amendments clarify the principles for classification
+demand repayment for at least 12 months after the
+of liabilities as current or non-current, including
+reporting date as a consequence of the breach. Such
+treatments of covenant breaches and updated disclosure
+a waiver shall be treated as an adjusting event.
+requirements. The Company has evaluated these
+amendments and determined no significant impact. T he amendments are effective for annual reporting
+periods beginning on or after 1 April, 2026
+Ind AS 7 / Ind AS 107 – Statement of Cash Flows /
+retrospectively in accordance with Ind AS 8. The
+Financial Instruments Disclosures - Amendments require
+Company has evaluated the amendment and there is
+enhanced disclosures relating to supplier-finance
+no impact on its financial statement.
+arrangements, including terms, outstanding balances,
+and liquidity risk considerations. The Company does not
+3 CRITICAL ACCOUNTING ESTIMATES AND
+have material supplier-finance arrangements; therefore,
+no impact arises. JUDGEMENTS
+Ind AS 101 – First-time Adoption of Ind AS - Amendments The preparation of financial statements in conformity
+require additional disclosures for entities operating with Ind AS requires management to make estimates,
+in hyperinflationary environments and introduce judgements and assumptions that affect the application
+transitional reliefs relating to lease classification under of accounting policies and the reported amounts of
+Ind AS 116. As The Company is not a first-time adopter, assets and liabilities (including contingent liabilities) and
+these amendments do not affect the Company. disclosures as of the date of the financial statements
+and the reported amounts of revenues and expenses
+Ind AS 115 – Revenue Recognition - Technical updates
+for the reporting period. Actual results could differ from
+have been made to replace outdated cross-references
+these estimates. Accounting estimates and underlying
+to superseded standards. No impact on the Company’s
+assumptions are reviewed on an ongoing basis and
+financial statements.
+could change from period to period. Appropriate
+Ind AS 116 – Leases - Transitional relief is provided changes in estimates are recognised in the periods in
+for lease arrangements involving land and building which the Company becomes aware of the changes in
+components, allowing classification based on facts at the circumstances surrounding the estimates. Any revisions
+transition date. This is not applicable to the Company. to accounting estimates are recognised prospectively
+in the period in which the estimate is revised and future
+2.18 Standards notified but not yet effective periods. Following are estimates and judgements that
+have significant impact on the carrying amount of assets
+The amendments to the standards that are notified and liabilities at each balance sheet:
+by the Ministry of Corporate Affairs (MCA), but not yet
+effective, up to the date of issuance of the Company’s 3.1 Business model assessment
+financial statements are disclosed below. The Company
+will adopt these amendments to the standards, when they Classification and measurement of financial assets
+become effective. depends on the results of the SPPI (Solely Payments of
+Principal and Interest) and the business model test. The
+(i) A mendments to Ind AS 1 - Classification of Liabilities
+Company determines the business model at a level that
+as Current or Non-current and Non-current
+reflects how groups of financial assets are managed
+Liabilities with Covenants and Ind AS 10 Events after
+together to achieve a particular business objective. This
+the Reporting Period Ind AS 10 has been amended
+assessment includes judgement reflecting all relevant
+to remove the previous treatment under which
+evidence including how the performance of the assets
+a lender’s post reporting date waiver—granted
+is evaluated and their performance measured, the risks
+before the financial statements were approved
+that affect the performance of the assets and how these
+for issue—of a breach of a material covenant in a
+are managed. The Company monitors financial assets
+long term loan arrangement that occurred on or
+measured at amortised cost or fair value through other
+before the end of the reporting period, resulting
+comprehensive income that are derecognised prior to
+in the liability becoming payable on demand at the
+their maturity to understand the reason for their disposal
+reporting date, was regarded as an adjusting event.
+and whether the reasons are consistent with the objective
+For annual reporting periods beginning on or after
+of the business for which the asset was held. Fair value
+===== PDF PAGE 124 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+through profit or loss (FVTPL), where the assets are 3.3 Effective Interest Rate (EIR) method
+managed in accordance with an approved investment
+The Company’s EIR methodology, recognises interest
+strategy that triggers purchase and sale decisions
+income / expense using a rate of return that represents
+based on the fair value of such assets. Such assets are
+the best estimate of a constant rate of return over
+subsequently measured at fair value, with unrealised
+the expected behavioral life of loans given / taken and
+gains and losses arising from changes in the fair value
+recognises the effect of potentially different interest
+being recognised in the standalone statement of profit
+rates at various stages and other characteristics of the
+and loss in the period in which they arise.
+financial instruments.
+3.2 Fair value of financial instruments This estimation, by nature, requires an element of
+judgement regarding the expected behavior and life-
+The fair value of financial instruments is the price that
+cycle of the instruments, as well expected changes to
+would be received to sell an asset or paid to transfer a
+India’s base rate and other fee income/expense that are
+liability in an orderly transaction in the principal (or most
+integral parts of the instrument.
+advantageous) market at the measurement date under
+current market conditions (i.e., an exit price) regardless
+3.4 Provisions and other contingent liabilities
+of whether that price is directly observable or estimated
+using another valuation technique. When the fair values The Company operates in a regulatory and legal
+of financial assets and financial liabilities recorded environment that, by nature, has a heightened element
+in the balance sheet cannot be derived from active of litigation risk inherent to its operations. As a
+markets, they are determined using a variety of valuation result, it is involved in various litigation, arbitration
+techniques that include the use of valuation models. The and regulatory investigations and proceedings in
+inputs to these models are taken from observable markets the ordinary course of the Company’s business.
+where possible, but where this is not feasible, estimation When the Company can reliably measure the outflow
+is required in establishing fair values. Judgements and of economic benefits in relation to a specific case and
+estimates include considerations of liquidity and model considers such outflows to be probable, the Company
+inputs related to items such as credit risk (both own and records a provision against the case. Where the probability
+counterparty), funding value adjustments, correlation of outflow is considered to be remote, or probable, but a
+and volatility. For further details about determination of reliable estimate cannot be made, a contingent liability
+fair value please see note 47. is disclosed.
+Some of the Company's assets and liabilities are measured Given the subjectivity and uncertainty of determining the
+at fair value for financial reporting purposes. Fair value is probability and amount of losses, the Company takes into
+the price that would be received to sell an asset or paid account a number of factors including legal advice, the
+to transfer a liability in an orderly transaction between stage of the matter and historical evidence from similar
+market participants at the measurement date regardless incidents. Significant judgement is required to conclude
+of whether that price is directly observable or estimated on these estimates.
+using another valuation technique.
+3.5 Share based payments
+Fair value measurements under Ind AS are categorised
+into Level 1, 2, or 3 based on the degree to which the inputs Estimating fair value for share based payment requires
+to the fair value measurements are observable and the determination of the most appropriate valuation model.
+significance of the inputs to the fair value measurement The estimate also requires determination of the most
+in its entirety, which are described as follows: appropriate inputs to the valuation model including the
+expected life of the option, volatility and dividend yield
+• Level 1: quoted prices (unadjusted) in active markets
+and making assumptions about them. The assumptions
+for identical assets or liabilities that the Company can
+and models used for estimating fair value for share
+access at measurement date
+based payments transactions are discussed in note 43
+• Level 2: inputs other than quoted prices included in Level "Employee stock option plan" (ESOP).
+1 that are observable for the asset or liability, either
+directly or indirectly; and 3.6 Expected Credit loss
+• Level 3: inputs for the asset or liability that are not based When determining whether the risk of default on a
+on observable market data (unobservable inputs) that financial instruments has increased significantly since
+the Company can access at measurement date initial recognition, the Company considers reasonable
+242 ANGEL ONE LIMITED
+===== PDF PAGE 124 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 243
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+and supportable information that is relevant and 3.8 Defined benefit plans
+available without undue cost or effort. This includes both
+The cost of the defined benefit plans and the present value
+quantitative and qualitative information and analysis,
+of the defined benefit obligation are based on actuarial
+based on the Company's historical experience and credit
+valuation using the projected unit credit method. An
+assessment and including forward-looking information.
+actuarial valuation involves making various assumptions
+The inputs used and process followed by the Company in that may differ from actual developments in the future.
+determining the ECL have been detailed in note 48. These include the determination of the discount rate,
+future salary increases and mortality rates. Due to the
+3.7 Deferred Tax complexities involved in the valuation and its long-term
+nature, a defined benefit obligation is highly sensitive
+Deferred tax is recorded on temporary differences
+to changes in these assumptions. All assumptions are
+between the tax bases of assets and liabilities and their
+reviewed at each reporting date.
+carrying amounts, at the rates that have been enacted or
+substantively enacted at the reporting date. The ultimate
+3.9 Leases
+realisation of deferred tax assets is dependent upon the
+generation of future taxable profits during the periods in Ind AS 116 defines a lease term as the non-cancellable
+which those temporary differences become deductible. period for which the lessee has the right to use an
+The Company considers the expected reversal of deferred underlying asset including optional periods, when
+tax liabilities and projected future taxable income in an entity is reasonably certain to exercise an option
+making this assessment. The amount of the deferred tax to extend (or not to terminate) a lease. The Company
+assets considered realisable, however, could be reduced consider all relevant facts and circumstances that create
+in the near term if estimates of future taxable income an economic incentive for the lessee to exercise the
+during the carry-forward period are reduced. option when determining the lease term. The option to
+extend the lease term are included in the lease term, if it is
+reasonably certain that the lessee will exercise the option.
+The Company reassess the option when significant
+events or changes in circumstances occur that are within
+the control of the lessee.
+===== PDF PAGE 125 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+4 CASH AND CASH EQUIVALENTS
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Cash on hand 0.04 0.02
+Balances with banks
+- in current accounts 1,015.21 5,900.26
+Cheques on hand - -
+Total 1,015.25 5,900.28
+5 BANK BALANCE OTHER THAN CASH AND CASH EQUIVALENTS
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Earmarked balances with banks towards unclaimed dividend and dividend payable 1,595.56 996.00
+Fixed deposit with maturity for less than twelve months* 1,48,880.15 67,036.46
+Fixed deposit with maturity for more than twelve months* 10,692.44 39,802.47
+Interest accrued on fixed deposits 2,242.56 1,780.75
+Total 1,63,410.71 1,09,615.68
+* Breakup of deposits
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Fixed deposits under lien with stock exchanges** 1,17,194.78 74,204.84
+Fixed deposits against credit facilities 27,764.26 22,400.26
+Fixed deposits against bank guarantees 14,446.87 10,137.28
+Fixed deposits free from charges 164.68 94.55
+Fixed deposits with government authorities 2.00 2.00
+Total 1,59,572.59 1,06,838.93
+**The above fixed deposits are under lien with stock exchange as security deposits and minimum base capital requirements/arbitration matters.
+6 TRADE RECEIVABLES
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Receivables considered good - secured (refer note 20)* 4,176.84 2,931.06
+Receivables considered good - unsecured* 24.10 13.87
+Receivables which have significant increase in credit risk - -
+Receivables - credit impaired - -
+Less : Provision for expected credit loss / impairment loss allowance (9.21) (8.86)
+Total 4,191.73 2,936.07
+No trade or other receivable are due from directors or other officers of the Company either severally or jointly with any other person
+nor any trade or other receivable are due from firms or private companies respectively in which any director is a partner, a director
+or a member.
+*Includes H 563.38 million as on 31 March, 2026 (31 March, 2025: H 996.73 million) receivable from stock exchanges on account of trades executed by clients.
+244 ANGEL ONE LIMITED
+===== PDF PAGE 125 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 245
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Trade receivables ageing schedule as at 31 March, 2026
+(H in million)
+Outstanding for following periods from due date of paymen
+Particulars Not due Unbilled Less than 6 months - More than Total
+1-2 Years 2-3 years
+6 months 1 year 3 years
+Undisputed - considered good 542.61 35.07 3,541.78 6.58 13.01 3.97 57.92 4,200.94
+Trade receivables ageing schedule as at 31 March, 2025
+(H in million)
+Outstanding for following periods from due date of payment
+Particulars Not due Unbilled Less than 6 months - More than
+1-2 Years 2-3 years Total
+6 months 1 year 3 years
+Undisputed - considered good 996.73 - 1,847.57 9.54 5.11 1.42 84.56 2,944.93
+7 LOANS
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Loans measured at amortised cost
+(i) Margin trading facility 50,947.09 36,751.36
+Add: Accrued interest on margin trading fund 333.58 236.39
+51,280.67 36,987.75
+(ii) Inter corporate deposits given to subsidiary (refer note 44) 0.50 -
+Total Gross 51,281.17 36,987.75
+Less: Provision for expected credit loss - -
+Total Net 51,281.17 36,987.75
+Secured by:
+(i) Secured by shares/securities 51,279.05 36,977.40
+(ii) Unsecured 2.12 10.35
+Total Gross 51,281.17 36,987.75
+Less: Provision for expected credit loss - -
+Total Net 51,281.17 36,987.75
+Loans in India
+(i) Public sector - -
+(ii) Others
+- Body corporates 245.80 0.01
+- Others (includes firms, trusts, HUFs, individuals) 51,035.37 36,987.74
+Total Gross 51,281.17 36,987.75
+Less: Provision for expected credit loss - -
+Total Net 51,281.17 36,987.75
+===== PDF PAGE 126 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+8 INVESTMENTS
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Investment in India
+Measured at fair value through profit or loss: (refer note A)
+Equity instruments 0.00 0.00
+Measured at cost:
+Investment in equity instruments of subsidiaries (refer note B) 4,700.00 4,444.00
+Investment in associates (refer note C) 2.60 -
+Value of stock options granted to employees of subsidiaries* 49.64 32.23
+Total Gross 4,752.24 4,476.23
+Less: Impairment loss allowance** (125.00) (125.00)
+Total Net 4,627.24 4,351.23
+*The Company has issued ESOP to group companies employees and the excess of option value over the exercise price is recognised as a deemed investments.
+(refer note 43)
+**The Company has made an investment into Angel Digitech Services Private Limited, a wholly owned subsidiary, which was operating into Gym business. The economic
+environment on account of COVID-19 posed significant challenges to the Gym and healthcare business. After evaluating various options relating to sustainability of
+this business, Management of subsidiary company had decided to discontinue this business in their board meeting dated 23 June, 2020. Subsequent to the decision
+taken to discontinue the business, the Company has evaluated the carrying value of the investments as per the requirement of the accounting standards and recorded
+adequate provision for impairment of the investment. The Company has no significant continuing obligation towards this subsidiary.
+Details of investments -
+A Investments measured at fair value through profit or loss
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Investments in equity instruments (unquoted, fully paid-up) 0.00 0.00
+Equity shares in Hubtown Limited (face value of H 350 each, 01 share (01 share as on 31 March, 2025))
+(Represents ownership of premises as a member in co-operative society)
+Total of (A) 0.00 0.00
+B Investments in equity instruments of subsidiaries (unquoted, fully paid-up)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Investments measured at cost
+Investments in equity shares of subsidiaries:
+- A ngel Financial Advisors Private Limited 250.00 250.00
+(face value of H 10 each, 2,50,00,000 shares (2,50,00,000 shares as on 31 March, 2025))
+- A ngel Securities Limited 137.12 137.12
+(face value of H 10 each, 95,74,200 shares (95,74,200 shares as on 31 March, 2025))
+- M imansa Software Systems Private Limited 0.10 0.10
+(face value of H 10 each, 10,000 shares (10,000 shares as on 31 March, 2025))
+- A ngel Fincap Private Limited 505.68 505.68
+(face value of H 10 each, 55,16,400 shares (55,16,400 shares as on 31 March, 2025))
+- A ngel Digitech Services Private Limited 125.00 125.00
+(face value of H 10 each, 1,25,00,000 shares (1,25,00,000 shares as on 31 March, 2025))
+- A ngel Crest Limited 171.00 171.00
+(face value of H 10 each, 1,71,00,000 shares (1,71,00,000 shares as on 31 March, 2025))
+- A ngel One Wealth Limited 2,500.00 2,500.00
+(face value of H 10 each, 25,00,00,000 shares (25,00,00,000 shares as on 31 March, 2025))
+- A ngel One Asset Management Company Limited 990.00 750.00
+(face value of H 10 each, 9,90,00,000 shares (7,50,00,000 shares as on 31 March, 2025))
+- A ngel One Trustee Limited 20.00 5.00
+(face value of H 10 each, 20,00,000 shares (5,00,000 shares as on 31 March, 2025))
+- A ngel One Foundation 1.10 0.10
+(face value of H 10 each, 1,10,000 shares (10,000 shares as on 31 March, 2025))
+Total of (B) 4,700.00 4,444.00
+246 ANGEL ONE LIMITED
+===== PDF PAGE 126 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 247
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+C Investment in Associates (unquoted, fully paid-up)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Investments measured at cost
+- Angel One Livwell Life Insurance Limited 2.60 -
+(face value of H 10 each, 2,60,000 shares (Nil shares as on 31 March, 2025))
+Total of (C) 2.60 -
+Significant investment in the Subsidiaries and Associates
+Holding/
+Principal place of subsidiary /
+Name of company
+business Associate/Joint
+Venture
+Angel Financial Advisors Private Limited
+Angel Securities Limited
+Mimansa Software Systems Private Limited
+Angel Fincap Private Limited
+Angel Digitech Services Private Limited Wholly-owned
+India
+Angel Crest Limited Subsidiary
+Angel One Asset Management Company Limited
+Angel One Trustee Limited
+Angel One Wealth Limited
+Angel One Foundation#
+Angel One Livwell Life Insurance Limited* India Associate
+#This new subsidiary, incorporated during the year ended 31 March, 2025, has place of business in India. Its primary purpose is to drive and enhance the Corporate
+Social Responsibility (CSR) initiatives.
+*This new Associate, incorporated during the year ended 31 March, 2026, has place of business in India. Its primary purpose is to to undertake Life Insurance business.
+9 OTHER FINANCIAL ASSETS (UNSECURED, CONSIDERED GOOD)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Measured at amortised cost
+Security deposits (refer note (a) below) 7,428.36 1,521.88
+Accrued delayed payment charges 16.73 12.34
+Accrued collateral margin interest 26.04 14.55
+Receivable from subsidiaries - 5.01
+Deposits against arbitrations* 15.43 15.66
+Less: Provision against arbitrations (15.43) (15.66)
+Other receivables 648.75 385.04
+Total 8,119.88 1,938.82
+*Represent amount withheld by stock exchanges for the claim secured by the constituents under the arbitration matters.
+===== PDF PAGE 127 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(a) Security deposits
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Security deposits - stock exchanges** 7,349.67 1,455.19
+Security deposits - premises 39.77 27.91
+Security deposits - others 38.92 38.78
+Total 7,428.36 1,521.88
+**The deposits are kept with stock exchanges as security deposits and minimum base capital requirements.
+10 CURRENT TAX ASSETS (NET)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Income tax paid (net of provisions for taxation: 31 March, 2026: H 8,040.13 million; 31 March, 2025: 38.23 53.72
+H 13,373.45 million).
+Total 38.23 53.72
+11 INVESTMENT PROPERTY
+(A) Reconciliation of carrying amount
+(H in million)
+Amount
+Gross carrying amount
+As at 01 April, 2024 34.49
+Additions / adjustments -
+Disposals / adjustments -
+As at 31 March, 2025 34.49
+Additions / adjustments -
+Disposals / adjustments -
+As at 31 March, 2026 34.49
+Accumulated depreciation
+As at 01 April, 2024 2.29
+Depreciation for the year 0.58
+Disposals / adjustments -
+As at 31 March, 2025 2.87
+Depreciation for the year 0.58
+Disposals / adjustments -
+As at 31 March, 2026 3.45
+Net carrying amount
+As at 31 March, 2025 31.62
+As at 31 March, 2026 31.04
+Fair value
+As at 31 March, 2025 59.70
+As at 31 March, 2026 65.60
+248 ANGEL ONE LIMITED
+===== PDF PAGE 127 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 249
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(B) Amount recognised in Statement of Profit and Loss from investment property
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Rental income derived from investment property 2.30 1.61
+Direct operating expenses generating rental income (0.14) (0.14)
+Income arising from investment property before depreciation 2.16 1.47
+Depreciation (0.58) (0.58)
+Income arising from investment property (net) 1.58 0.89
+(C) Measurement of fair values
+(i) Fair value hierarchy
+The fair values of the Company’s investment property has been determined by Mr. Vimal Shah, a registered valuer as defined
+under the Companies (Registered Valuers and Valuation) Rules, 2017. The fair value measurement for the property to be valued,
+being the residential flat, which represent their highest and best use, have been categorised as Level 2 fair value based on the
+inputs to the valuation technique. These inputs include comparable sale instances for the market approach.
+(ii) Valuation technique
+For the purpose of valuation, the primary valuation methodology used is the Direct Comparison Method (market approach), as
+the best evidence of fair value is current prices in an active market for similar properties. The market rate for sale/purchase
+of similar assets is representative of fair values. The property to be valued being the residential flat is located at place where
+an active market is available for similar kinds of properties.
+Range (weighted average)
+Significant unobservable inputs
+31 March, 2026 31 March, 2025
+Estimated property rate H 44,000 / per Sq Ft H 40,000/ per Sq Ft
+(D) Premises given on operating lease
+The Company’s investment property comprise one residential property located in India, which is leased under cancellable
+agreements with a lease term of 12 months.
+(E) There is no undiscounted future minimum lease rentals receivable at the Balance Sheet date from above investment property.
+(F) All the immovable properties are in the name of the Company.
+===== PDF PAGE 128 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+12 PROPERTY, PLANT AND EQUIPMENT
+(H in million)
+Premises Furniture Vehicles
+Leasehold Office Air Computer
+(refer note and (refer note Total
+improvements equipments conditioners equipments
+(a) (d)) fixtures (c))
+Gross carrying amount
+As at 01 April, 2024 652.72 1.55 39.15 3.86 3,448.48 47.87 43.02 4,236.65
+Additions / adjustments - - 5.85 1.22 1,470.01 3.32 - 1,480.40
+Disposals / adjustments - - (11.77) (0.42) (95.51) (1.09) (6.27) (115.06)
+As at 31 March, 2025 652.72 1.55 33.23 4.66 4,822.98 50.10 36.75 5,601.99
+Additions / adjustments - 0.25 2.20 1.44 481.71 0.04 - 485.64
+Disposals / adjustments - - (1.31) (0.28) (68.31) (0.78) (4.35) (75.03)
+As at 31 March, 2026 652.72 1.80 34.12 5.82 5,236.38 49.36 32.40 6,012.60
+Accumulated depreciation
+As at 01 April, 2024 77.41 1.47 33.66 2.27 702.08 35.17 10.60 862.66
+Depreciation for the year 12.40 0.08 4.68 0.48 762.24 2.15 5.35 787.38
+Disposals / adjustments - - (11.69) (0.42) (93.11) (1.01) (4.05) (110.28)
+As at 31 March, 2025 89.81 1.55 26.65 2.33 1,371.21 36.31 11.90 1,539.76
+Depreciation for the year 12.40 0.02 3.56 0.81 883.18 1.94 4.33 906.24
+Disposals / adjustments - - (1.31) (0.26) (60.39) (0.74) (2.69) (65.39)
+As at 31 March, 2026 102.21 1.57 28.90 2.88 2,194.00 37.51 13.54 2,380.61
+Net carrying amount
+As at 31 March, 2025 562.91 - 6.58 2.33 3,451.77 13.79 24.85 4,062.23
+As at 31 March, 2026 550.51 0.23 5.22 2.94 3,042.38 11.85 18.86 3,631.99
+(a) I ncludes value of shares in the co-operative society, aggregating to H 0.0005 million (31 March, 2025: H 0.0005 million) registered
+in the name of the Company.
+(b) T here are no adjustments to property, plant and equipment on account of borrowing costs and exchange differences. There
+is no revaluation of property, plant and equipment done during the year/previous year.
+(c) Lien / charge is created against vehicles (refer note 20).
+(d) All the immovable properties are in the name of the Company.
+13 RIGHT OF USE ASSETS
+Changes in carrying value of right-of-use assets are as follows:
+(H in million)
+Particulars Vehicles Premises Total
+As at 01 April, 2024 33.05 21.18 54.23
+Additions 173.59 97.23 270.82
+Adjustments/deletion (0.91) (5.41) (6.32)
+Depreciation for the year (41.47) (26.13) (67.60)
+As at 31 March, 2025 164.26 86.87 251.13
+Additions 66.96 392.28 459.24
+Adjustments/deletion (18.81) (0.65) (19.46)
+Depreciation for the year (59.89) (61.04) (120.93)
+As at 31 March, 2026 152.52 417.46 569.98
+The Company has not revalued any of its right-of-use assets during the year / previous year.
+250 ANGEL ONE LIMITED
+===== PDF PAGE 128 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 251
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+14 CAPITAL WORK-IN-PROGRESS
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Opening balance - -
+Additions 1.27 -
+Capitalised /adjustments - -
+Closing balance 1.27 -
+Ageing schedule as at 31 March, 2026
+(H in million)
+Amount for a period of
+Particulars Total
+Less than 1 year 1-2 years 2-3 years More than 3 years
+Projects in progress 1.27 - - - 1.27
+Ageing schedule as at 31 March, 2025
+(H in million)
+Amount for a period of
+Particulars Total
+Less than 1 year 1-2 years 2-3 years More than 3 years
+Projects in progress - - - - -
+As at 31 March, 2026 and as at 31 March, 2025, no projects are overdue and cost of such projects are not expected to exceed the
+overall projected cost for completion.
+15 INTANGIBLE ASSETS UNDER DEVELOPMENT
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Opening balance 5.88 2.03
+Additions 165.78 5.88
+Capitalised /adjustments (93.40) (2.03)
+Closing balance 78.26 5.88
+Ageing schedule as at 31 March, 2026
+(H in million)
+Amount for a period of
+Particulars Total
+Less than 1 year 1-2 years 2-3 years More than 3 years
+Projects in progress 78.26 - - - 78.26
+Ageing schedule as at 31 March, 2025
+(H in million)
+Amount for a period of
+Particulars Total
+Less than 1 year 1-2 years 2-3 years More than 3 years
+Projects in progress 5.88 - - - 5.88
+As at 31 March, 2026 and as at 31 March, 2025, no projects are overdue and cost of such projects are not expected to exceed the
+overall projected cost for completion.
+===== PDF PAGE 129 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+16 INTANGIBLE ASSETS
+(H in million)
+Computer
+Particulars
+software
+Gross carrying amount
+As at 01 April, 2024 735.11
+Additions 54.74
+Disposals -
+As at 31 March, 2025 789.85
+Additions 178.34
+Disposals -
+As at 31 March, 2026 968.19
+Accumulated amortisation and impairment
+As at 01 April, 2024 242.59
+Amortisation for the year 139.51
+Disposals -
+As at 31 March, 2025 382.10
+Amortisation for the year 144.83
+Disposals -
+As at 31 March, 2026 526.93
+Net carrying amount
+As at 31 March, 2025 407.75
+As at 31 March, 2026 441.26
+The Company has not revalued any of its intangible assets during the year / previous year.
+17 OTHER NON-FINANCIAL ASSETS
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Prepaid expenses 1,347.70 1,153.91
+Advance to vendors 191.11 152.99
+Advance to employees 7.42 4.53
+Balance with government authorities 163.41 376.49
+Total 1,709.64 1,687.92
+18 TRADE PAYABLES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Total outstanding dues of micro enterprises and small enterprises* 4.00 0.43
+Total outstanding dues of creditors other than micro enterprises and small enterprises
+Trade payables - clients** 90,803.59 71,972.73
+Trade payables - expenses 892.52 1,196.02
+Total 91,700.11 73,169.18
+*No interest was paid during the year / previous year in terms of Section 16 of the Micro, Small and Medium Enterprises Development Act, 2006 and no amount was paid
+to the supplier beyond the appointed day. No amount of interest is due and payable for the year of delay in making payment but without adding the interest specified
+under the Micro, Small and Medium Enterprises Development Act, 2006. H Nil (previous year H Nil) interest was accrued and unpaid at the end of the accounting year.
+No further interest remaining due and payable even in the succeeding years for the purpose of disallowance of a deductible expenditure under Section 23 of the Micro,
+Small and Medium Enterprises Development Act, 2006. The above information regarding Micro, Small and Medium Enterprises has been determined to the extent such
+parties have been identified on the basis of information available with the Company.
+**Includes H 6,182.81 million as on 31 March, 2026 (31 March, 2025: H 2,081.48 million) payable to stock exchanges on account of trades executed by clients.
+252 ANGEL ONE LIMITED
+===== PDF PAGE 129 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 253
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Trade payable ageing schedule as at 31 March, 2026
+(H in million)
+Outstanding for following periods from
+due date of payment
+Particulars Not due Unbilled Total
+Less than More than
+1-2 years 2-3 years
+1 year 3 years
+(i) MSME - undisputed 2.12 1.88 - - - - 4.00
+(ii) Others - undisputed 5,924.75 275.61 85,408.49 68.29 6.42 12.55 91,696.11
+Total 5,926.87 277.49 85,408.49 68.29 6.42 12.55 91,700.11
+Trade payable ageing schedule as at 31 March, 2025
+(H in million)
+Outstanding for following periods from
+due date of payment
+Particulars Not due Unbilled Total
+Less than More than
+1-2 years 2-3 years
+1 year 3 years
+(i) MSME - undisputed - 0.43 - - - - 0.43
+(ii) Others - undisputed 2,061.14 854.79 70,194.38 43.60 3.76 11.08 73,168.75
+Total 2,061.14 855.22 70,194.38 43.60 3.76 11.08 73,169.18
+19 DEBT SECURITIES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Measured at amortised cost (in India)
+Unsecured
+Commercial paper (refer note a and b) 29,026.89 8,743.25
+Secured
+Redeemable non-convertible debenture (refer note c and d) 501.18 -
+Total 29,528.07 8,743.25
+(a) Rate of interest is ranging from 7.50% to 8.60% (as at 31 March, 2025: 7.35% to 9.95%) for outstanding commercial papers.
+(b) Terms of repayment (Commercial paper)
+The aforesaid debt securities are repayable on maturity and tenure is 91 days to 365 days (as at 31 March, 2025:
+31 days to 364 days).
+(c) Terms and Condition (Redeemable non-convertible debenture):
+Security Rate of Matuiry Redeemable
+Face value Unit Amount Security provided
+coverage interest date terms
+H 1,00,000/- 5,000 H 500.00 Pari passu charge by way of hypothecation 1.00 time the 8.75% p.a 25 August, Redeemable at
+million on all present and future trade receivables value of the 2027 par at the end
+and loans in the form of margin trading outstanding of 1.5 years
+facilities of the Company, in accordance amounts. from the date of
+with the Deed of Hypothecation. allotment.
+(d) Ratings assigned by credit rating agencies
+As at As at
+Rating agency Instrument type
+31 March, 2026 31 March, 2025
+ICRA Limited Redeemable non-convertible debentures AA- (Stable) Not applicable
+===== PDF PAGE 130 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+20 BORROWINGS (OTHER THAN DEBT SECURITIES)
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Borrowings measured at amortised cost (in India)
+Secured
+(a) Vehicle loans from banks (refer note a) 8.14 15.50
+(b) Loans from banks repayable on demand (refer note b)
+Overdrafts from banks 6,972.84 7,760.95
+Working capital demand loan from banks 35,500.00 9,500.00
+Working capital demand loan from NBFCs 6,750.00 7,750.00
+(c) Interest accrued but not due on borrowings 31.56 58.60
+Total 49,262.54 25,085.05
+Rate of interest is ranging from 7.05% to 9.25% (as at 31 March, 2025: 5.90% to 11.25%) for above borrowings.
+(a) Security and terms of repayment of borrowings from banks:
+The aforesaid term loan from bank is secured by hypothecation of vehicles, repayable in 60 monthly instalments.
+(b) Security against borrowings from banks and NBFCs repayable on demand:
+Secured against hypothecation of book debts / lien on fixed deposits / personal guarantee of directors.
+21 LEASE LIABILITIES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Opening balance 259.08 56.58
+Additions 442.17 269.25
+Adjustments/deletions (20.89) (6.91)
+Interest expense 33.06 19.92
+Lease payments (128.42) (79.76)
+Closing balance 585.00 259.08
+Refer note 46 for further details of lease liabilities.
+22 OTHER FINANCIAL LIABILITIES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Book overdraft - 0.93
+Payable to authorised persons 1,380.31 1,514.00
+Employee benefits payable 761.61 248.63
+Accrued expenses 1,045.09 1,113.06
+Dividend payable 1,590.85 993.06
+Unclaimed dividends 4.71 2.94
+Other payables 26.24 49.42
+Total 4,808.81 3,922.04
+254 ANGEL ONE LIMITED
+===== PDF PAGE 130 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 255
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+23 CURRENT TAX LIABILITIES (NET)
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Income tax payable (net of taxes paid: 31 March, 2026: H 3,434.03 million; 31 March, 2025: Nil) 104.52 -
+Total 104.52 -
+24 PROVISIONS
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Provision for employee benefits
+Provision for gratuity (refer note 42 and 57) 316.52 226.50
+Provision for compensated absences(refer note 57) 165.74 149.33
+Total 482.26 375.83
+25 DEFERRED TAX ASSETS / (LIABILITIES) - (NET)
+(A) Deferred tax relates to the following:
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Deferred tax assets
+- Gratuity 79.66 57.01
+- Compensated absences 46.89 42.76
+- Impairment of investments - -
+- Right of use and lease liabilities 3.78 2.00
+- Expected credit loss on trade receivables 2.32 2.23
+- Revaluation of security deposits to fair value 4.39 0.37
+137.04 104.37
+Deferred tax liabilities
+- Accelerated depreciation for tax purposes (388.16) (352.21)
+(388.16) (352.21)
+Deferred tax assets / (liabilities) - (net) (251.12) (247.84)
+(B) The movement in deferred tax assets and liabilities during the year:
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Opening balance - deferred tax assets / (liabilities) (247.84) (126.74)
+Deferred tax income / (expense) during the year recognised in profit or loss (9.02) (133.50)
+Deferred tax income / (expense) during the year recognised in OCI 5.74 12.40
+Closing balance - deferred tax assets/(liabilities) (251.12) (247.84)
+===== PDF PAGE 131 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(C) Income tax expense
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Current taxes 3,506.73 4,051.22
+Deferred tax charge / (income) 9.02 133.50
+Taxes for earlier years (12.79) -
+Total 3,502.96 4,184.72
+(D) Income tax recognised in other comprehensive income
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Deferred tax asset related to items recognised in other comprehensive income during the year:
+- income tax relating to items that will not reclassified to profit or loss 5.74 12.40
+Total 5.74 12.40
+(E) Reconciliation of tax expense and the accounting profit multiplied by tax rate
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Enacted income tax rate in India applicable to the Company 25.17% 25.17%
+Profit before tax 13,730.07 16,344.18
+Tax amount at the enacted income tax rate 3,455.58 4,113.50
+Tax effect on:
+Adjustment in respect of current income tax pertains to previous years (12.79) -
+Non- deductible expenses /Permanent differences 92.96 92.23
+Deductions on income (35.05) (10.41)
+Additional allowance for tax purpose (1.22) (10.60)
+Others 3.48 -
+Total tax expense charged to the statement of profit and loss 3,502.96 4,184.72
+Effective tax rate 25.51% 25.60%
+26 OTHER NON-FINANCIAL LIABILITIES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Statutory dues payable 393.37 441.85
+Payable to subsidiaries - 0.77
+Revenue received in advance 12.06 6.51
+Total 405.43 449.13
+256 ANGEL ONE LIMITED
+===== PDF PAGE 131 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 257
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+27 EQUITY SHARE CAPITAL
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Authorised
+1,20,00,00,000 (31 March, 2025 : 12,00,00,000 equity shares of H 10/- each) equity shares of H 1/- each 1,200.00 1,200.00
+Total 1,200.00 1,200.00
+Issued, subscribed and paid up
+91,08,59,230 (31 March, 2025 : 9,02,94,037 equity shares of H 10/- each) equity shares of H 1/- each 910.86 902.94
+Total 910.86 902.94
+(a) Reconciliation of equity shares outstanding at the beginning and at the end of the year:
+(H in million)
+No. of shares Amount
+As at 01 April, 2024 8,40,08,188 840.08
+Add: Issued during the year - QIP 58,70,818 58.71
+Add: Issued during the year - ESOP 4,15,031 4.15
+As at 31 March, 2025 9,02,94,037 902.94
+Shares issued before sub-division of shares
+Add: Issued during the year - ESOP 6,11,479 6.11
+Sub-total 9,09,05,516 909.06
+Number of shares after sub-division of shares (Refer note (c) below) 90,90,55,160 909.06
+Shares issued after sub-division of shares
+Add: Issued during the year - ESOP 18,04,070 1.80
+As at 31 March, 2026 91,08,59,230 910.86
+(b) Rights, preferences and restrictions attached to shares
+The Company has one class of equity shares having a par value of H 1/- per share. Each shareholder is eligible for one vote per
+share held. The dividend proposed, if any, by the Board of Directors is subject to the approval of the shareholders in the ensuing
+Annual General Meeting, except in case of interim dividend. In the event of liquidation of Company, the equity shareholders
+are eligible to receive the remaining assets of the Company after distributions of all preferential amounts, in proportion to
+their shareholding.
+(c) D uring the year ended 31 March, 2026, the Board of Directors of the Company at its meeting held on 15 January, 2026 approved
+the sub-division of each equity share of face value of H 10/- into 10 (ten) equity shares of face value of H 1/- each fully paid up
+with effect from the record date 26 February, 2026 (“Sub-division of shares”). The above sub-division/split has been approved
+by the equity shareholders of the Company dated 18 February, 2026 through postal ballot.
+(d) D etails of shares held by shareholders holding more than 5% of the aggregate shares in the Company as on
+31 March, 2026
+Name of the shareholder Number of shares* % of holding
+Dinesh Thakkar 16,76,88,050 18.41%
+Nirwan Monetary Services Private Limited 6,06,53,100 6.66%
+Mukesh Ramanlal Gandhi 4,58,79,710 5.04%
+Total 27,42,20,860 30.11%
+===== PDF PAGE 132 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Details of shares held by shareholders holding more than 5% of the aggregate shares in the Company as on
+31 March, 2025
+Name of the shareholder Number of shares* % of holding
+Dinesh Thakkar 1,67,68,805 18.57%
+Nirwan Monetary Services Private Limited 60,65,310 6.72%
+Mukesh Gandhi jointly with Bela Gandhi 45,87,971 5.08%
+Total 2,74,22,086 30.37%
+*Number of shares as on 31 March, 2025 are based on face value H 10, whereas number of shares as on 31 March, 2026 reflects the split to face value H 1.
+(e) T he Company has not bought back any shares and issued any bonus shares for consideration other than
+cash during the period of five years immediately preceding the reporting date.
+(f) Details of shares held by promoters/promoter group as at 31 March, 2026
+% Change during
+Promoter name Number of shares* % of total shares
+the year
+Dinesh Thakkar 16,76,88,050 18.41% 0.16%
+Nirwan Monetary Services Private Limited 6,06,53,100 6.66% 0.06%
+Ashok Thakkar 2,60,07,470 2.86% 0.03%
+Dinesh Dariyanumal Thakkar HUF 61,69,400 0.68% 0.01%
+Bhagwani Thakkar 8,50,000 0.09% 0.00%
+Tarachand Thakkar 8,50,000 0.09% 0.00%
+Kanta Thakkar 54,200 0.01% 0.00%
+Mahesh Thakkar 9,830 0.00% 0.00%
+Total 26,22,82,050 28.80%
+Details of shares held by promoters/promoter group as at 31 March, 2025
+% Change during
+Promoter name Number of shares* % of total shares
+the year
+Dinesh Thakkar 1,67,68,805 18.57% (1.39%)
+Nirwan Monetary Services Private Limited 60,65,310 6.72% (0.50%)
+Deepak Thakkar 26,93,541 2.98% (0.23%)
+Ashok Thakkar 26,00,747 2.88% (0.22%)
+Lalit Thakkar 24,92,234 2.76% (0.21%)
+Dinesh Dariyanumal Thakkar HUF 6,16,940 0.68% (0.05%)
+Sunita Magnani 6,02,942 0.67% (0.05%)
+Bhagwani Thakkar 85,000 0.09% (0.01%)
+Tarachand Thakkar 85,000 0.09% (0.01%)
+Ramchandani Jaya Prakash 30,770 0.03% (0.01%)
+Kanta Thakkar 5,420 0.01% (0.00%)
+Raaj Magnani 2,835 0.00% (0.00%)
+Mahesh Thakkar 983 0.00% (0.00%)
+Mohit Jairam Chanchlani 51,000 0.06% (0.00%)
+Total 3,21,01,527 35.55%
+*Number of shares as on 31 March, 2025 are based on face value H 10, whereas number of shares as on 31 March, 2026 reflects the split to face value H 1.
+258 ANGEL ONE LIMITED
+===== PDF PAGE 132 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 259
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+28 OTHER EQUITY
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+General reserve 132.88 132.88
+Securities premium 21,096.16 19,894.11
+Retained earnings 37,797.51 33,606.62
+Equity-settled share-based payment reserve 2,082.38 1,442.13
+Total 61,108.93 55,075.74
+(A) General reserve
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Opening balance 132.88 132.88
+Add : Changes during the year - -
+Closing balance 132.88 132.88
+(B) Securities premium
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Opening balance 19,894.11 4,737.43
+Add : Addition during the year 1,202.05 15,414.15
+Less : Utilised towards QIP expenses - (257.47)
+Closing balance 21,096.16 19,894.11
+(C) Retained earnings
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Opening balance 33,606.62 23,466.51
+Add : Net profit for the year 10,227.11 12,159.46
+Add : Transferred from equity-settled share-based payment reserve 13.79 3.35
+Less : Interim dividend (3,680.52) (1,985.82)
+Less : Final dividend (2,352.41) -
+Less : Re-measurement loss on post employment benefit obligation (net of tax) (17.08) (36.88)
+Closing balance 37,797.51 33,606.62
+(D) Equity settled share based payment reserve (refer note 43)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Opening balance 1,442.13 808.27
+Add : Compensation expense recognised during the year 1,680.01 973.68
+Add : Options granted to employees of subsidiaries 17.41 16.86
+Less : Utilised towards equity share option exercised (1,043.38) (353.33)
+Less : Transferred to retained earnings (13.79) (3.35)
+Closing balance 2,082.38 1,442.13
+===== PDF PAGE 133 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Nature and purpose of reserves
+(A) General reserve
+Under the erstwhile Companies Act 1956, general reserve was created through an annual transfer of net income at a specified
+percentage in accordance with applicable regulations, however the same is not required to be created under Companies Act,
+2013. This reserve can be utilised only in accordance with the specified requirements of Companies Act, 2013.
+(B) Securities premium
+Securities premium is used to record the premium received on issue of shares. The reserve can be utilised only for limited
+purposes in accordance with the provisions of the Companies Act, 2013.
+(C) Retained earnings
+Retained earnings are the profits that the Company has earned till reporting date, less any transfers to generate reserve,
+dividends or other distributions paid to shareholders. It also includes remeasurement gains and losses on defined benefit
+plans recognised in other comprehensive income (net of taxes). This also includes transfer within equity, i.e., transfer from
+equity-settled share-based payment reserve towards the amount recognised for services received from an employee, if the
+vested equity settled shared based payments instruments are later forfeited or not exercised.
+(D) Equity settled share based payment reserve
+This reserve is created by debiting the statement of profit and loss account with the value of share options granted to the
+employees by the Company. Once shares are issued by the Company, the amount in this reserve will be transferred to share
+capital, securities premium or retained earnings.
+29 INTEREST INCOME
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+On financial assets measured at amortised cost
+Interest on margin trading fund and other facilities 8,418.33 6,073.35
+Interest on fixed deposits with banks 7,774.31 7,222.50
+Interest on inter corporate deposits 0.00 0.02
+Total 16,192.64 13,295.87
+30 DIVIDEND INCOME
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+From subsidiary companies 139.25 41.37
+Total 139.25 41.37
+31 FEES AND COMMISSION INCOME
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Brokerage 30,784.24 33,043.03
+Income from depository operations 1,927.84 2,320.42
+Income from distribution operations 1,377.47 699.15
+Other operating income 96.62 2,321.07
+Total 34,186.17 38,383.67
+260 ANGEL ONE LIMITED
+===== PDF PAGE 133 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 261
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Revenue from contracts with customers
+Set out below is the disaggregated information on revenue from contracts with customers:
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Types of services
+Revenue from contract with customers 34,186.17 38,383.67
+Geographical markets
+Within India 34,181.41 38,381.46
+Outside India 4.76 2.21
+Total revenue from contract with customers 34,186.17 38,383.67
+Timing of revenue recognition
+Services transferred at a point in time 33,706.80 38,028.00
+Services transferred over time 479.37 355.67
+Total revenue from contracts with customers 34,186.17 38,383.67
+Contract balances
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Trade receivables 4,191.73 2,936.07
+Revenue received in advance (contract liability)* 12.06 6.51
+*Applying practical expedient as given in Ind AS 115, the Company has not disclosed movement of contract liabilities as the performance obligation is part of a
+contract that has an original expected duration of one year or less.
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Revenue recognised from amounts included in contract liability at the beginning of the year 6.51 5.59
+32 NET GAIN ON FAIR VALUE CHANGES*
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+On financial instruments measured at fair value through profit or loss
+- Investments 17.96 3.88
+- Other financial assets and liabilities 4.70 0.02
+Total net gain/(loss) on fair value changes 22.66 3.90
+Fair value changes:
+- Realised 22.64 3.90
+- Unrealised 0.02 -
+*Fair value changes in this schedule are other than those arising on account of interest income / expense.
+===== PDF PAGE 134 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+33 OTHER INCOME
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Gain on cancellation of lease 1.74 0.74
+Interest on income tax 0.23 1.12
+Interest on security deposits measured at amortised cost 1.02 0.52
+Interest on trade receivables measured at amortised cost 4.28 4.55
+Lease income from subsidiary companies 21.79 19.23
+Lease income from director 2.30 1.61
+Insurance claim received 49.69 33.93
+Miscellaneous income 95.97 46.55
+Total 177.02 108.25
+34 FINANCE COSTS
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+On financial liabilities measured at amortised cost
+Interest on borrowings 1,558.71 1,468.59
+Interest on debt securities 2,396.30 885.37
+Interest on lease liabilities 33.06 19.92
+Interest expense on inter corporate deposits 1.94 79.83
+Interest on income tax 31.83 0.27
+Interest on GST 2.75 0.25
+Bank guarantee, commission and other charges 337.87 462.28
+Total 4,362.46 2,916.51
+35 IMPAIRMENT ON FINANCIAL INSTRUMENTS
+The below table show impairment loss on financial instruments charge to statement of profit and loss based on category of
+financial instrument.
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Financial instruments measured at amortised cost
+Expected credit loss on trade receivables 4.64 3.30
+Bad debts written off (net) 26.37 21.69
+Total 31.01 24.99
+36 EMPLOYEE BENEFITS EXPENSES
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Salaries and wages 7,102.67 6,170.26
+Contribution to provident and other funds (refer note 42) 210.98 197.20
+Gratuity expenses (refer note 42 and 57) 104.86 54.34
+Compensated absences expenses (refer note 57) 61.34 76.57
+Training and recruitment expenses 70.23 84.39
+Staff welfare expenses 120.09 161.33
+Expense on employee stock option scheme (refer note 43) 1,680.01 973.68
+Total 9,350.18 7,717.77
+262 ANGEL ONE LIMITED
+===== PDF PAGE 134 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 263
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+37 DEPRECIATION, AMORTISATION AND IMPAIRMENT
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Depreciation on property, plant and equipment 906.23 787.38
+Depreciation on investment property 0.58 0.58
+Amortisation of intangible assets 144.83 139.51
+Depreciation on right to use assets 120.93 67.59
+Total 1,172.57 995.06
+38 OTHERS EXPENSES
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Rent, rates and taxes 68.54 69.83
+Communication costs 419.53 545.53
+Printing and stationery 26.90 38.07
+Advertisement and publicity (refer note (a) below) 8,011.63 8,874.86
+Directors' sitting fees and commission 20.03 15.67
+Legal and professional charges 434.44 697.94
+Insurance 14.65 17.54
+Software connectivity license/maintenance expenses 4,534.32 3,954.12
+Travel and conveyance 130.08 165.16
+Electricity 11.28 13.70
+Exchange and statutory charges 44.93 292.33
+Administrative support services 42.92 56.68
+Demat charges 451.98 485.81
+Membership and subscription fees 6.26 8.17
+Loss on account of error trades (net) 9.56 10.47
+Loss on sale of property, plant and equipment 5.60 0.49
+Corporate social responsibility expenses (refer note 51) 291.22 240.17
+Repairs and maintenance
+- Buildings 9.81 7.44
+- Others 12.95 8.53
+Auditors' remuneration (refer note (b) below) 6.38 4.76
+Office expenses 23.74 23.50
+Bank charges 9.14 10.49
+Security guards expenses 8.25 6.87
+Miscellaneous expenses (refer note (c) below) 272.56 40.74
+Total 14,866.70 15,588.87
+a) I ncludes Indian Premier League ("IPL") sponsorship and related expenses amounting to H 1,267.25 million during the year ended
+31 March, 2026 and H 1,489.63 million during the year ended 31 March, 2025.
+b) Auditors' remuneration (excluding input credit of GST availed, if any)
+===== PDF PAGE 135 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+For statutory audit fees 4.12 3.79
+For other services (including limited reviews and certificates) 1.80 0.85
+Out of pocket expenses 0.46 0.12
+Total 6.38 4.76
+c) I ncludes an amount of H 191.67 millions representing reimbursement of losses incurred by the customers due to an operational
+disruption linked to an external market infrastructure institution during year ended 31 March, 2026.
+39 EARNING PER SHARE
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Profit attributable to all equity holders 10,227.11 12,159.46
+Weighted average number of equity shares used in computing basic earnings per equity share (A) 90,67,78,656 90,12,76,081
+Basic earnings per share (J) (face value of J 1 each)* 11.28 13.49
+Potential number of equity share that could arise on exercise of employee stock options (B) 2,22,88,059 2,28,97,757
+Weighted average number of shares used in computing diluted earnings per equity share (A+B) 92,90,66,715 92,41,73,837
+Diluted earnings per share (J) (face value of J 1 each)* 11.01 13.16
+*Earnings per share and weighted average number of shares outstanding for basic and diluted EPS for the year ended 31 March, 2025 have been adjusted retrospectively
+for the sub-division of shares.
+40 CONTINGENT LIABILITIES
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Guarantees
+(i) B ank guarantees with exchanges as margin / government authorities 27,227.50 17,792.50
+(ii) Other bank guarantee (refer note (a) below) 825.00 825.00
+Others
+(i) C laims against the Company not acknowledged as debts* 87.64 72.12
+(ii) Disputed income tax and GST demands not provided for (refer note (b) below) 160.73 105.20
+28,300.87 18,794.82
+*Relates to legal claims filed against the Company by our customers in the ordinary course of business.
+Note (a):
+The Company has entered into an official partner agreement. In terms of this agreement, a bank guarantee has been issued for
+securing the Company’s obligation to make rights fees as well as performance of other obligations.
+Note (b):
+Above disputed income tax demands not provided for includes:
+(i) H 93.91 million (31 March, 2025: H 93.91 million) on account of disallowance made as speculation loss for A.Y. 2009-10 considered
+by ITAT in favour of the Company. Department filed an appeal before Hon'ble High Court of Bombay on 25 July, 2018;
+(ii) H 7.53 million (31 March, 2025: H 7.53 million) on account of disallowance made as speculation loss for A.Y. 2012-13 vide
+reassessment order dated 15 December, 2017 passed by Assessing Officer. Company filed an appeal before CIT(A) on
+17 January, 2018;
+264 ANGEL ONE LIMITED
+===== PDF PAGE 135 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 265
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(iii) H 1.99 million (31 March, 2025: H 1.99 million) on account of disallowance made under Section 14A for A.Y. 2020-21 vide
+assessment order dated 27 September 2022 passed by Assessing Officer. Company filed an appeal before CIT(A) on
+25 October, 2022;
+(iv) H 0.11 million (31 March, 2025: H 0.11 million) demand for F.Y. 2017-18 made by GST officer, Punjab vide order dated 20 December,
+2023. Company filed an appeal before the Appellate Authority on 20 March, 2024;
+(v) H 0.38 million (31 March, 2025: H 0.38 million) demand for F.Y. 2018-19 made by GST officer, Punjab vide order dated 19 April,
+2024. Company filed an appeal before the Appellate Authority on 18 July, 2024;
+(vi) H 0.33 million (31 March, 2025: H 0.33 million) demand for F.Y. 2017-18 to 2019-20 made by GST officer, Bihar vide order dated
+05 February, 2025. Company filed an appeal before the Appellate Authority on 04 April, 2025;
+(vii) H 0.94 million (31 March, 2025: H 0.94 million) demand for F.Y. 2020-21 made by GST officer, Karnataka vide order dated
+25 February, 2025. Company filed an appeal before the Appellate Authority on 26 May, 2025;
+(viii) H 0.59 million (31 March, 2025: NIL) demand for F.Y. 2018-19 made by GST officer, Rajasthan vide order dated 26 September,
+2025. Company filed an appeal before the Appellate Authority on 25 December, 2025;
+(ix) H 0.05 million (31 March, 2025: NIL) on account of defects not corrected in Form 61B for A.Y. 2023-24 vide order dated
+04 November, 2025 passed by Officer on 11 November, 2025. Company filed an appeal before CIT(A) on 11 December, 2025;
+(x) H 44.88 million (31 March, 2025: NIL) demand for F.Y. 2018-19 to F.Y. 2022-23 made by GST officer, Maharashtra vide order dated
+9 December, 2025. Company filed an appeal before the Appellate Authority on 07 March, 2026;
+(xi) H 1.61 million (31 March, 2025: NIL) demand for F.Y. 2018-19 made by GST officer, Maharashtra vide order dated 18 December,
+2025. Company filed an appeal before the Appellate Authority on 05 March, 2026;
+(xii) H 7.03 million (31 March, 2025: NIL) demand for F.Y. 2021-22 made by GST officer, Karnataka vide order dated 26 December,
+2025. Company filed an appeal before the Appellate Authority on 05 March, 2026; and
+(xiii) H 1.05 million (31 March, 2025: NIL) demand for F.Y. 2021-22 made by GST officer, Delhi vide order dated 30 December, 2025.
+Company will file an appeal before the Appellate Authority.
+(xiv) H 0.33 million (31 March, 2025: NIL) demand for F.Y. 2019-20 to F.Y. 2022-23 made by GST officer, Maharashtra vide order dated
+27 February, 2026. Company will file an appeal before the Appellate Authority.
+Above disputed demands does not include interest under the Income Tax Act, 1961 and GST Act, 2017 as the same is not
+determinable till the final outcome. The management believes that the ultimate outcome of the above proceedings will not have a
+material adverse effect on the Company's financial position and result of operations.
+41 CAPITAL COMMITMENTS
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Capital commitment for purchase of property, plant and equipment and intangible assets 186.62 187.12
+42 EMPLOYEE BENEFITS
+(A) Defined contribution plans
+During the year, the Company has recognised the following amounts in the Statement of Profit and Loss.
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Contribution to provident and other funds 210.98 197.20
+===== PDF PAGE 136 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(B) Defined benefit plans
+Gratuity payable to employees
+The Company’s liabilities under the Payment of Gratuity Act,1972 are determined on the basis of actuarial valuation made at
+the end of each reporting period using the projected unit credit method.
+The gratuity benefit is provided through unfunded plan and annual contributions are charged to the statement of profit and
+loss. Under the scheme, the settlement obligation remains with the Company. Company accounts for the liability for future
+gratuity benefits based on an actuarial valuation. The net present value of the Company’s obligation towards the same is
+actuarially determined based on the projected unit credit method as at the Balance Sheet date.
+The plan is of a final salary defined benefit in nature which is sponsored by the Company and hence it underwrites all the risks
+pertaining to the plan. The actuarial risks associated are:
+Discount rate
+Discount rate for this valuation is based on government bonds having similar term to duration of liabilities. Due to lack of a
+deep and secondary bond market in India, government bond yields are used to arrive at the discount rate.
+Mortality / disability
+If the actual mortality rate in the future turns out to be more or less than expected then it may result in increase / decrease in
+the liability.
+Employee turnover/withdrawal rate
+If the actual withdrawal rate in the future turns out to be more or less than expected then it may result in increase / decrease
+in the liability.
+Salary escalation rate
+More or less than expected increase in the future salary levels may result in increase / decrease in the liability.
+i) Principal assumptions used for the purposes of the actuarial valuations
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Economic assumptions
+Discount rate (per annum) 7.30% 6.57%
+Salary escalation rate 7.50% 7.50%
+Demographic assumptions
+Mortality IALM (2012-14) IALM (2012-14)
+Ultimate Ultimate
+Employee turnover/ withdrawal rate
+(A) Sales employees
+(i) For service less than 4 years 76.00% 92.00%
+(ii) Thereafter 13.40% 18.00%
+(B) Non-sales employees
+(i) For service less than 4 years 26.00% 34.00%
+(ii) Thereafter 8.00% 13.00%
+Retirement age 58 years 58 years
+266 ANGEL ONE LIMITED
+===== PDF PAGE 136 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 267
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+ii) Amount recognised in Balance Sheet
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Present value of unfunded defined benefit obligation 316.52 226.50
+Net liability recognised in balance sheet 316.52 226.50
+Current benefit obligation 42.68 29.12
+Non-current obligation 273.84 197.38
+Net liability recognised in balance sheet 316.52 226.50
+iii) Changes in the present value of defined benefit obligation (DBO)
+(H in million)
+As at As at
+31 March, 2026 31 March, 2025
+Present value of obligation at the beginning of the year 226.50 133.34
+Interest cost on DBO 16.52 9.47
+Current service cost 47.31 22.87
+Benefits paid (37.38) (10.47)
+Actuarial (gain) / loss on obligations
+- Effect of change in financial assumptions (10.29) 41.39
+- Demographic assumptions (0.39) -
+- Experience (gains) / losses 33.50 7.89
+Acquisition / business combination / divestiture (transfer out) (0.29) (0.01)
+Acquisition / business combination / divestiture (transfer in) 0.02 0.02
+Past service cost 41.02 22.00
+Present value of obligation at the end of the year 316.52 226.50
+The weighted average duration of defined benefit obligation is 10.27 years as at 31 March, 2026 (31 March, 2025: 8.01 years).
+iv) Expense recognised in the statement of profit and loss
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Service cost 47.31 22.87
+Net interest cost 16.52 9.47
+Past service cost 41.02 22.00
+Total expenses recognised in the statement of profit and loss 104.86 54.34
+v) Expense recognised in Other Comprehensive Income (OCI)
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Remeasurements due to-
+- Effect of change in financial assumptions (10.29) 41.39
+- Effect of change in demographic assumptions (0.39) -
+- Effect of experience adjustments 33.50 7.89
+Net actuarial (gains) / losses recognised in OCI 22.82 49.28
+===== PDF PAGE 137 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+vi) Quantitative sensitivity analysis
+(H in million)
+Year ended Year ended
+31 March, 2026 31 March, 2025
+Impact on defined benefit obligation
+Rate of discounting
+1% increase (19.14) (11.70)
+1% decrease 21.57 12.96
+Rate of increase in salary
+1% increase 13.30 9.60
+1% decrease (12.90) (9.37)
+Withdrawal rate
+1% increase 2.95 0.59
+1% decrease (3.71) (0.76)
+vii) Maturity profile of undiscounted defined benefit obligation
+(H in million)
+As at As at
+Particulars
+31 March, 2026 31 March, 2025
+Within next 12 months 44.21 30.06
+Between 2 and 5 years 129.73 111.02
+Between 5 and 10 years 148.49 103.01
+Beyond 10 years 246.69 102.14
+Total expected payments 569.12 346.23
+43 EMPLOYEE STOCK OPTION PLAN
+• On 26 April, 2018, the Board of Directors approved the Angel Broking Employee Stock Option Plan 2018 ("ESOP Plan 2018") to
+issue stock options to key employees and directors of the Company and its subsidiaries. According to the ESOP Plan 2018,
+the employees selected by the Nomination and Remuneration Committee, from time to time, are entitled to options, subject
+to satisfaction of the prescribed vesting conditions, viz., continuing employment and subject to performance parameters
+defined in the ESOP Plan 2018.
+• On 28 January, 2021, the Board of Directors approved the Angel Broking Employee Long Term Incentive Plan 2021 ("LTI Plan
+2021") to issue options, equity settled Restricted Stock Units (RSU) and Performance Stock Units (PSU) to eligible employees
+of the Company and its subsidiaries to attract, retain and motivate key talent, align individual performance with the Company
+objective by rewarding senior management and key high performing employees, subject to the approval of shareholders.
+The shareholders approved the LTI Plan 2021 through Postal ballot on 05 March, 2021. According to the LTI Plan 2021, the
+Nomination and Remuneration Committee ("Committee") will decide which of the eligible employees should be granted Award
+units under the plan and accordingly, the Committee would offer the Award units to the identified employees under the LTI Plan
+2021 to the extent permissible by applicable laws. Selection of participants for a given year will be based on and include role
+scope, level, performance and future potential, manager recommendation and any other criteria as approved by the Committee
+for the given year subject to satisfaction of the prescribed vesting conditions, viz., continuing employment in case of options,
+continuing employment and performance parameters in case of PSUs.
+During the year ended 31 March, 2026, the Board of Directors and the shareholders approved a split / sub-division of the
+Company’s equity shares, whereby each equity share of face value H 10 was sub-divided into 10 equity shares of face value
+H 1 each. Pursuant to this share split, appropriate adjustments were approved to the equity-settled Restricted Stock Units
+(RSUs) and Performance Stock Units (PSUs) (“Stock Options”) granted under the LTI Plan 2021, to ensure that all outstanding
+awards (both vested but unexercised and unvested) as well as the pool of options available for future grants were fairly and
+proportionately adjusted in accordance with the share sub-division.
+268 ANGEL ONE LIMITED
+===== PDF PAGE 137 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 269
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Consequent to the sub-division of shares:
+• the number of unvested and unexercised stock options has been increased proportionately by a factor of 10; and
+• the exercise price of each stock option has been reduced to one-tenth of the pre-split exercise price, without requiring any
+additional payment from the grantees and with all other terms and conditions of the stock options remaining unchanged.
+Accordingly, the number of options, exercise prices and fair values under the ESOP schemes have been adjusted retrospectively
+for all periods presented.
+Plan description
+Method of
+Plan name Vesting period Exercise period Life of option
+settlement
+Options under LTI Plan 2021 12 months from the grant date - 25% 10 years from the 120 months Equity settled
+24 months from the grant date - 25% grant date
+36 months from the grant date - 25%
+48 months from the grant date - 25%"
+RSUs under LTI Plan 2021 12 months from the grant date - 25% 10 years / 4 Years 120 months / Equity settled
+24 months from the grant date - 25% from the grant 48 months
+36 months from the grant date - 25% date
+48 months from the grant date - 25% and
+12 months from the grant date - 100% and
+12 months from the grant date - 33.33%
+24 months from the grant date - 33.33%
+36 months from the grant date - 33.33%
+PSUs under LTI Plan 2021 12 months from the grant date - 34% 10 years from the 120 months Equity settled
+24 months from the grant date - 33% grant date
+36 months from the grant date - 33%
+(b) The activity in ESOPS schemes during the year ended 31 March, 2026
+Number of option Number of RSUs Number of PSUs
+Particulars
+LTI Plan 2021 LTI Plan 2021 LTI Plan 2021
+Options outstanding at the beginning of the year 33,86,580 2,08,29,670 8,85,880
+Granted during the year - 95,64,456 -
+Forfeited during the year (2,20,990) (36,01,870) -
+Exercised during the year (20,60,010) (58,58,850) -
+Expired during the year - - -
+Options outstanding at the end of the year 11,05,580 2,09,33,406 8,85,880
+Exercisable at the end of the year 6,82,235 8,67,892 -
+Weighted average remaining contractual life 0.1 year 1.41 years 0.42 year
+Weighted average exercise price in K 124.08 1.00 1.00
+Range of exercise price in K 32.62 to 153.43 1.00 to 1.00 1.00 to 1.00
+The weighted average share price for options exercised 237.50 253.76 NA
+during year in K
+The activity in ESOPS schemes during the year ended 31 March, 2025
+Number of option Number of RSUs Number of PSUs
+Particulars
+LTI Plan 2021 LTI Plan 2021 LTI Plan 2021
+Options outstanding at the beginning of the year 54,12,940 1,15,64,850 8,85,880
+Granted during the year - 1,34,06,280 24,07,330
+Forfeited during the year (3,74,760) (16,42,750) (24,07,330)
+Exercised during the year (16,51,600) (24,98,710) -
+Expired during the year - - -
+Options outstanding at the end of the year 33,86,580 2,08,29,670 8,85,880
+Exercisable at the end of the year 20,04,910 7,42,490 -
+Weighted average remaining contractual life 0.28 year 1.77 years 1.42 years
+Weighted average exercise price in K 96.53 1.00 1.00
+Range of exercise price in K 32.62 to 153.43 1.00 to 1.00 1.00 to 1.00
+The weighted average share price for options exercised during year in K 263.28 260.75 NA
+===== PDF PAGE 138 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+(c) T he fair value of each option granted is estimated on the date of grant using the Black Scholes model with
+the following inputs
+LTI Plan 2021 -Options
+Weighted average
+Share price
+fair value of Exercise price Expected Risk free Expected Number of
+Grant date options grant ( e J d ) (J) at th d e a g te ra ( n J t ) volatility interest rate dividend yield Grants
+30-Mar-21 11.20 33.79 29.58 48.19% - 50.2% 5.95% - 6.29% 3.38% 70,55,040
+16-Aug-21 69.98 97.25 122.55 47.63% - 49.2% 5.95% - 6.32% 0.82% 2,41,640
+13-Sep-21 75.27 109.52 129.56 51.85% - 54.14% 5.77% - 6.14% 0.77% 42,000
+20-Oct-21 79.27 127.50 139.80 51.58% - 53.95% 5.9% - 6.28% 0.72% 6,590
+08-Nov-21 65.54 127.36 123.23 51.49% - 53.88% 5.86% - 6.23% 0.81% 47,270
+22-Nov-21 52.58 127.10 106.88 51.45% - 53.84% 5.84% - 6.2% 0.94% 30,680
+07-Dec-21 55.95 126.40 111.00 51.38% - 53.81% 5.87% - 6.23% 0.90% 15,820
+02-Mar-22 66.21 126.50 133.47 50.91% - 53.21% 6.26% - 6.6% 2.10% 70,090
+01-Apr-22 80.32 137.14 154.29 48.52% - 48.52% 7.1% - 7.1% 2.59% 47,250
+20-Apr-22 86.24 144.45 162.41 48.42% - 48.42% 7.27% - 7.27% 2.46% 15,70,550
+29-Apr-22 113.42 149.61 194.92 48.43% - 48.43% 7.27% - 7.27% 2.05% 90,900
+01-Jun-22 74.35 153.42 149.42 48.29% - 48.29% 7.52% - 7.52% 2.68% 26,200
+04-Jul-22 56.23 148.06 126.35 48.24% - 48.24% 7.4% - 7.4% 3.17% 55,920
+01-Aug-22 65.34 135.55 135.86 48.11% - 48.11% 7.29% - 7.29% 2.94% 95,430
+06-Oct-22 80.49 137.20 154.05 48.09% - 48.09% 7.43% - 7.43% 2.60% 20,410
+01-Nov-22 85.18 145.00 161.03 48.09% - 48.09% 7.48% - 7.48% 2.48% 19,310
+15-Nov-22 77.71 148.50 153.27 48.09% - 48.09% 7.32% - 7.32% 2.61% 1,68,350
+03-Jan-23 58.30 151.00 131.56 46.23% - 46.23% 7.38% - 7.38% 3.04% 10,600
+17-Apr-23 61.38 115.72 127.68 48.14% - 48.14% 7.05% - 7.05% 3.13% 1,72,840
+03-May-23 57.72 115.04 122.94 48.14% - 48.14% 7.11% - 7.11% 3.25% 60,710
+Life of options - The employees have a period of 10 years from grant date, to exercise their vested options. The management
+expects that these options will be exercised over the average period of time.
+LTI Plan 2021 -RSUs
+Weighted average
+Share price
+fair value of Exercise price Expected Risk free Expected Number of
+Grant date options grant ( e J d ) (J) at th d e a g te ra ( n J t ) volatility interest rate dividend yield Grants
+16-Sep-21 125.36 1.00 129.18 55.04% - 58.88% 4.09% - 5.46% 0.77% 33,500
+22-Nov-21 103.07 1.00 106.88 50.36% - 68.15% 4.15% - 5.53% 0.94% 40,680
+07-Dec-21 107.19 1.00 111.00 50.44% - 56.56% 4.19% - 5.56% 0.90% 34,700
+02-Mar-22 124.59 1.00 133.47 47.45% - 54.96% 4.55% - 5.96% 2.10% 1,17,250
+01-Apr-22 118.94 1.00 154.29 48.52% - 48.52% 7.1% - 7.1% 2.59% 53,710
+20-Apr-22 125.34 1.00 162.41 48.42% - 48.42% 7.27% - 7.27% 2.46% 78,65,190
+29-Apr-22 158.59 1.00 194.92 48.43% - 48.43% 7.27% - 7.27% 2.05% 44,740
+04-Jul-22 92.03 1.00 126.35 48.24% - 48.24% 7.4% - 7.4% 3.17% 24,880
+01-Aug-22 101.15 1.00 135.86 48.11% - 48.11% 7.29% - 7.29% 2.94% 53,900
+06-Oct-22 118.73 1.00 154.05 48.09% - 48.09% 7.43% - 7.43% 2.60% 9,460
+01-Nov-22 125.51 1.00 161.03 48.09% - 48.09% 7.48% - 7.48% 2.48% 8,830
+15-Nov-22 117.97 1.00 153.27 48.09% - 48.09% 7.32% - 7.32% 2.61% 5,06,330
+03-Jan-23 97.02 1.00 131.56 46.23% - 46.23% 7.38% - 7.38% 3.04% 7,100
+01-Mar-23 67.33 1.00 100.29 46.23% - 46.23% 7.35% - 7.35% 3.99% 24,820
+270 ANGEL ONE LIMITED
+===== PDF PAGE 138 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 271
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Weighted average
+Share price fair value of Exercise price Expected Risk free Expected Number of
+Grant date options grant ( e J d ) (J) at th d e a g te ra ( n J t ) volatility interest rate dividend yield Grants
+17-Apr-23 93.28 1.00 127.68 48.14% - 48.14% 7.05% - 7.05% 3.13% 63,29,550
+03-May-23 88.75 1.00 122.94 48.14% - 48.14% 7.11% - 7.11% 3.25% 17,930
+05-Jun-23 103.30 1.00 138.12 48.14% - 48.14% 6.87% - 6.87% 2.90% 74,290
+03-Jul-23 139.49 1.00 175.40 49.62% - 49.62% 7.1% - 7.1% 2.28% 25,200
+02-Aug-23 112.52 1.00 147.66 49.62% - 49.62% 7.12% - 7.12% 2.71% 2,35,130
+01-Sep-23 154.93 1.00 191.19 49.62% - 49.62% 7.09% - 7.09% 2.09% 4,57,600
+04-Sep-23 156.11 1.00 192.40 49.62% - 49.62% 7.11% - 7.11% 2.08% 9,35,910
+03-Oct-23 148.87 1.00 185.00 49.34% - 49.34% 7.19% - 7.19% 2.16% 59,410
+02-Nov-23 227.13 1.00 264.49 49.34% - 49.34% 7.27% - 7.27% 1.51% 2,51,320
+01-Dec-23 268.24 1.00 306.00 49.34% - 49.34% 7.25% - 7.25% 1.31% 70,540
+13-Dec-23 265.85 1.00 303.60 49.34% - 49.34% 7.2% - 7.2% 1.32% 72,260
+26-Dec-23 290.95 1.00 328.90 49.34% - 49.34% 7.12% - 7.12% 1.22% 16,140
+01-Jan-24 320.83 1.00 358.99 48.95% - 48.95% 7.14% - 7.14% 1.11% 1,09,810
+01-Mar-24 243.13 1.00 280.67 48.95% - 48.95% 7% - 7% 1.43% 80,950
+19-Mar-24 210.83 1.00 248.01 48.95% - 48.95% 7.03% - 7.03% 1.61% 38,570
+08-Apr-24 261.19 1.00 294.52 46.01% - 46.01% 7.06% - 7.06% 1.19% 1,17,800
+18-Apr-24 246.07 1.00 279.28 46.01% - 46.01% 7.08% - 7.08% 1.25% 39,49,920
+22-May-24 227.55 1.00 260.61 46.01% - 46.01% 6.96% - 6.96% 1.34% 71,410
+03-Jun-24 224.74 1.00 257.78 46.01% - 46.01% 6.91% - 6.91% 1.36% 1,23,840
+01-Jul-24 224.82 1.00 257.86 47.8% - 47.8% 6.91% - 6.91% 1.36% 92,320
+08-Jul-24 200.15 1.00 232.94 47.8% - 47.8% 6.91% - 6.91% 1.50% 3,260
+15-Jul-24 195.03 1.00 227.76 47.8% - 47.8% 6.9% - 6.9% 1.54% 17,240
+01-Aug-24 191.06 1.00 223.75 47.8% - 47.8% 6.84% - 6.84% 1.56% 1,42,530
+02-Sep-24 223.01 1.00 256.04 47.8% - 47.8% 6.8% - 6.8% 1.37% 1,32,190
+09-Sep-24 212.66 1.00 245.58 47.8% - 47.8% 6.78% - 6.78% 1.43% 74,100
+15-Oct-24 288.94 1.00 322.46 47.11% - 47.11% 6.77% - 6.77% 1.09% 9,16,470
+01-Oct-24 226.95 1.00 260.01 47.11% - 47.11% 6.73% - 6.73% 1.35% 1,54,120
+04-Nov-24 255.31 1.00 288.61 47.11% - 47.11% 6.8% - 6.8% 1.21% 69,180
+02-Dec-24 260.22 1.00 293.55 47.11% - 47.11% 6.71% - 6.71% 1.19% 73,830
+02-Jan-25 264.28 1.00 297.64 48.05% - 48.05% 6.79% - 6.79% 1.18% 46,440
+04-Feb-25 202.21 1.00 235.04 48.05% - 48.05% 6.67% - 6.67% 1.49% 80,850
+05-Feb-25 216.85 1.00 249.82 48.05% - 48.05% 6.66% - 6.66% 1.40% 34,110
+03-Mar-25 165.46 1.00 197.81 48.05% - 48.05% 6.73% - 6.73% 1.77% 25,970
+05-Mar-25 177.89 1.00 210.41 48.05% - 48.05% 6.71% - 6.71% 1.66% 61,52,120
+17-Mar-25 165.64 1.00 197.99 48.05% - 48.05% 6.69% - 6.69% 1.77% 10,89,460
+16-Apr-25 194.12 1.00 235.26 49.94% - 49.94% 6.39% - 6.39% 1.91% 57,79,630
+02-May-25 190.79 1.00 231.88 49.94% - 49.94% 6.36% - 6.36% 1.94% 42,600
+09-May-25 191.55 1.00 232.65 49.94% - 49.94% 6.38% - 6.38% 1.93% 22,030
+03-Jun-25 268.42 1.00 310.58 49.94% - 49.94% 6.2% - 6.2% 1.45% 91,340
+02-Jul-25 249.39 1.00 291.34 48.14% - 48.14% 6.28% - 6.28% 1.54% 17,67,300
+04-Aug-25 221.18 1.00 262.76 48.14% - 48.14% 6.31% - 6.31% 1.71% 32,910
+02-Sep-25 186.64 1.00 227.64 48.14% - 48.14% 6.57% - 6.57% 1.98% 69,200
+11-Sep-25 180.71 1.00 221.60 48.14% - 48.14% 6.47% - 6.47% 2.03% 9,84,320
+03-Oct-25 179.63 1.00 220.50 48.27% - 48.27% 6.51% - 6.51% 2.04% 6,46,370
+03-Nov-25 215.03 1.00 256.51 48.27% - 48.27% 6.53% - 6.53% 1.75% 20,900
+06-Jan-26 199.47 1.00 240.70 46.64% - 46.64% 6.61% - 6.61% 1.87% 48,090
+===== PDF PAGE 139 - LEFT HALF =====
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+Weighted average
+Share price
+fair value of Exercise price Expected Risk free Expected Number of
+Grant date options grant ( e J d ) (J) at th d e a g te ra ( n J t ) volatility interest rate dividend yield Grants
+03-Feb-26 217.50 1.00 259.00 46.64% - 46.64% 6.72% - 6.72% 1.74% 16,020
+05-Feb-26 222.69 1.00 264.27 46.64% - 46.64% 6.65% - 6.65% 1.70% 35,860
+06-Mar-26 178.27 1.00 219.10 46.64% - 46.64% 6.69% - 6.69% 2.05% 7,886
+Life of options - The employees have a period of 4 years / 10 years from grant date, to exercise their vested options. The
+management expects that these options will be exercised over the average period of time.
+LTI Plan 2021 -PSUs
+Weighted average
+Share price
+fair value of Exercise price Expected Risk free Expected Number of
+Grant date options grant ( e J d ) (J) at th d e a g te ra ( n J t ) volatility interest rate dividend yield Grants
+01-Sep-23 154.93 1.00 191.19 49.62% - 49.62% 7.09% - 7.09% 2.09% 8,85,880
+Life of options - The employees have a period of 10 years from grant date, to exercise their vested options. The management
+expects that these options will be exercised over the average period of time.
+The expected price volatility is based on the historic volatility (based on the remaining life of options), adjusted for any expected
+changes to future volatility due to publicly available information.
+(d) Expense arising from share based payment transaction
+(H in million)
+Year ended Year ended
+Particulars
+31 March, 2026 31 March, 2025
+Gross expense arising from share based payments 1,697.42 990.54
+Less: Options granted to employees of subsidiaries recognised as deemed investment (17.41) (16.86)
+in subsidiaries
+Employee share based payment expense recognised in statement of profit and loss 1,680.01 973.68
+44 RELATED PARTY DISCLOSURES
+(A) Names of related parties and nature of relationship
+As at As at
+31 March, 2026 31 March, 2025
+(a) Subsidiary companies
+Angel Financial Advisors Private Limited India 100.00% 100.00%
+Angel Fincap Private Limited India 100.00% 100.00%
+Angel Securities Limited India 100.00% 100.00%
+Angel Digitech Services Private Limited India 100.00% 100.00%
+Mimansa Software Systems Private Limited India 100.00% 100.00%
+Angel Crest Limited India 100.00% 100.00%
+Angel One Asset Management Company Limited India 100.00% 100.00%
+Angel One Trustee Limited India 100.00% 100.00%
+Angel One Wealth Limited India 100.00% 100.00%
+Angel One Foundation (from 22 October, 2024) India 100.00% 100.00%
+(b) Step-down subsidiary companies
+Angel One Investment Services Private Limited India 100.00% 100.00%
+(from 30 May, 2024)
+Angel One Investment Managers & Advisors Private Limited India 100.00% 100.00%
+(from 31 May, 2024)
+272 ANGEL ONE LIMITED
+===== PDF PAGE 139 - RIGHT HALF =====
+ANNUAL REPORT 2025-26 273
+Corporate
+Overview
+Business
+Overview
+Business
+Enablers
+Statutory
+Reports
+Financial
+Reports
+Notes
+to the standalone financial statements for the year ended 31 March, 2026
+As at As at
+31 March, 2026 31 March, 2025
+(c) Joint ventures / Associates
+Angel One Livwell Life Insurance Limited India 26.00% NA
+(from 11 September, 2025)
+(d) Individuals owning directly or indirectly interest in voting
+power that gives them control or significant influence
+Dinesh Thakkar Chairman and Managing Director
+(e) Close members of Individuals owning directly or indirectly
+interest in voting power that gives them control or
+significant influence
+Kanta Thakkar Spouse of Dinesh Thakkar
+Vijay Thakkar Son of Dinesh Thakkar
+Vinay Thakkar Son of Dinesh Thakkar
+Poonam Vijay Thakkar Son's wife of Dinesh Thakkar
+Dinesh Dariyanumal Thakkar HUF HUF of Dinesh Thakkar
+Tarachand Thakkar Brother of Dinesh Thakkar
+Sobhraj Thakkar (deceased on 22 February, 2025) Brother of Dinesh Thakkar
+Chandru Thakkar Brother of Dinesh Thakkar
+Mahesh Thakkar Brother of Dinesh Thakkar
+Ashok Thakkar Brother of Dinesh Thakkar
+(f) Key management personnel
+Ambarish Kenghe (from 05 March, 2025) Chief Executive Officer and
+Whole Time Director
+Vineet Agrawal Chief Financial Officer
+Ketan Shah (upto 18 July, 2025) Whole Time Director and KMP
+Krishna Iyer Non Executive Director
+Amit Majumdar Whole Time Director
+Mala Todarwal Independent Director
+Muralidharan Ramachandran Independent Director
+Kalyan Prasath Independent Director
+Sridhar Arabadi Krishnaswamy Independent Director
+Arunkumar Nerur Thiagarajan Independent Director
+Naheed Patel Company Secretary
+(g) Close members of key management personnel as above
+Rajendra Kumar Agrawal Father of Vineet Agrawal
+Shalini Agrawal Spouse of Vineet Agrawal
+Anju Agrawal Mother of Vineet Agrawal
+Nishika Vineet Agrawal Daughter of Vineet Agrawal
+Vineet Agrawal HUF HUF of Vineet Agrawal
+Chandra Shah (upto 18 July, 2025) Mother of Ketan Shah
+Priti Shah (upto 18 July, 2025) Spouse of Ketan Shah
+Deven Bharat Shah (upto 18 July, 2025) Brother of Ketan Shah
+Ganesh Iyer Brother of Krishna Iyer
+Amitava Majumdar Brother of Amit Majumdar
+Dolly Amit Majumdar Spouse of Whole Time Director
+Jay Patel Spouse of Mala Todarwal
+Arun Todarwal Father of Mala Todarwal
+Bhargavi Chellappa Spouse of Arunkumar Nerur
+Thiagarajan
+Nerur Arunkumar Abhishek Krishna Son of Arunkumar Nerur
+Thiagarajan
+(h) Enterprises in which director and its Close Members are
+member
+Nirwan Monetary Services Private Limited
+Jack & Jill Apparel Private Limited

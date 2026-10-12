@@ -1,0 +1,8 @@
+# Source documents and temp files are not versioned - only models, build scripts and extracts
+*.pdf
+*.PDF
+*.docx
+*.pptx
+~$*
+*.tmp
+__pycache__/

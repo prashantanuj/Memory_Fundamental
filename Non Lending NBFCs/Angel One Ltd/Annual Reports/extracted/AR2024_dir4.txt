@@ -1,0 +1,776 @@
+
+===== PDF PAGE 21 =====
+As we evolve our fintech platform with multiple offerings, we aspire to provide
+comprehensive financial solutions through the entire lifetime of a client. In line
+with this vision, we have expanded our offerings to include mutual funds and are
+currently beta testing journeys to introduce credit and fixed income products in
+the future.
+MUTUAL FUNDS
+To expand the investment proposition
+for our clients, we launched our direct
+mutual fund journey on our Super App
+towards the end of FY23. This initiative
+has been a resounding success,
+propelling us to become the second-
+largest player in incremental SIPs
+registered in India. Our achievement
+stems from our ability to create
+simple and intuitive journeys and
+deliver intelligent, personalised
+communication to clients by
+harnessing data insights.
+#2
+Position in incremental
+SIPs registered in India
+134
+527
+559
+393,1
+WIDENING OFFERINGS, STRENGTHENING RELATIONSHIPS
+Moreover, we enabled an SIP mandate
+through UPI and enhanced the
+discoverability of funds on the home
+page, among other enhancements,
+resulting in improved conversions.
+Additionally, we introduced
+revolutionary features such as
+customisation of SIP parameters,
+comparing up to three mutual funds
+across all available parameters
+and tracking portfolio growth
+against indices.
+The success of our mutual
+fund products on our platform
+underscores the effectiveness of our
+Super App strategy and the value it
+delivers to our clients.
+Unique SIPs registered
+(‘000)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+18 ANGEL ONE LIMITED
+===== PDF PAGE 22 =====
+CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS
+• Performance Review 20
+• Business segment performance 22
+• Performance trends 24
+• Technology highlights 30
+• Product developments highlights 32
+• Awards and accolades 34
+WIDENING HORIZONS BY FORAY INTO THE WEALTH Moreover, AOW plans to be an
+INCLUDING CONSUMER MANAGEMENT omnichannel platform, reflecting
+its understanding of the diverse
+CREDIT AND FIXED INCOME We are embarking on a journey into the
+preferences of today's clients. By
+PRODUCTS wealth management business, with a
+providing multiple engagement
+focus on investment and value-added
+We have ambitious plans to options, AOW demonstrates its
+services. Angel One Wealth (AOW) is
+expand our range of products in flexibility and commitment to meeting
+poised to capitalise on the shifting
+the financial services domain. Our clients needs at any point in their
+dynamics of the investment landscape
+goal is to partner with our clients investment journey.
+in India. By leveraging India's financial
+and provide them with the right
+data stack and our proprietary In the long term, we plan to utilise
+products to address their financial
+technology and data analytics, our technology infrastructure and
+needs throughout their lifecycle.
+AOW empowers both emerging and extensive datasets, along with the
+Credit and fixed income products
+ultra-HNIs to make well-informed expertise of our co-founders, to
+are primary financial requirements
+investment decisions, while delivering provide wealth management services
+for individuals and we are currently
+tailored services and technology- to retail investors as well. Through
+developing a platform, that seamlessly
+driven solutions. AOW’s key strength this strategic approach, our goal is to
+integrates our ecosystem with
+is its focused, client-centric approach revolutionise the wealth management
+that of the manufacturer, ensuring
+that offers curated products to meet industry, and improve the affordability
+smooth interaction.
+the evolving financial and wealth and accessibility of these services
+To enhance the lending process, creation needs. across the country.
+we have developed proprietary
+AI/ML models using both internal
+and external client data. These
+50
+models enable our lending partners
+to underwrite and collect more
+effectively, creating a win-win
+proposition for Angel One and
+Seasoned wealth managers
+our clients.
+and tech experts
+On the fixed income products side,
+we are in the process of fostering UHNI
+strategic alliances with some of the
+~0.2 Mn Tax Filers
+top banks and NBFCs, to offer highly-
+> 10 Mn Annual Income | >$5 Mn AUM
+rated Bank FDs and Corporate Bonds.
+By offering a diverse range of products
+HNI
+on one platform, we aim to improve
+client engagement while generating an
+-2.6 Mn Tax Filers
+additional fee-based revenue stream > 2-10 Mn Annual Income | >$100K - 5 Mn AUM
+on the other hand.
+We will adopt a cautious approach, Retail
+carefully navigating the intricacies of
+~62.3 Mn Tax Filers
+this new ecosystem before scaling up
+<2 Mn Annual Income
+the servicing offerings.
+ANNUAL REPORT 2023-24 19
+===== PDF PAGE 23 =====
+PERFORMANCE REVIEW
+REALISING OUR
+GROWTH ASPIRATIONS
+FY24 marked yet another period of robust growth for Angel One.
+We achieved accelerated client acquisition, bolstered market
+share across key parameters and significantly improved our top
+and bottom line.
+By executing our strategy with FY24 PERFORMANCE • Gross broking revenues accounted
+precision, we continued to enhance for 68.2% of the total income
+BREAKDOWN
+features on our Super App, ensuring
+• In our gross broking revenues, F&O
+a seamless user experience. We • Total executed orders on our
+contributed 84.4% in FY24, while
+also expanded our offerings aligned platform grew by 52.2% y-o-y to over
+the share of cash and commodity
+with our 'One Platform' vision, and 1.4 billion, averaging at 5.8 million
+segments stood at 10.8% and
+strengthened our core operations orders per day
+4.5%, respectively
+by leveraging data and analytics
+• The ADTO generated on our platform
+to sharpen our client acquisition • Cash and cash equivalent grew
+continued to remain strong, growing
+strategies while also providing by 143.5% y-o-y to nearly H33.2 to H98.4 billion on the back of an
+personalised experiences. increase in clients’ margins and cash
+trillion, on notional turnover basis,
+Our financial performance reflected and by 47.4% y-o-y to H0.6 trillion, as generated from the business
+a strengthened product-market we continue to gain market share in • Clients from our direct business unit
+fit across both client and business overall retail equity turnover contributed approximately 77.4%
+segments, affirming the resilience of to our net broking revenues, with
+• Average client funding book, during
+our business model. Notably, we added the remaining 22.6% from clients
+the year, was higher by 7.9% y-o-y
+a record 8.8 million clients, with over to nearly H16.0 billion and our period acquired through our assisted
+89% of them coming from beyond business unit
+ending client funding book stood
+metro and Tier 1 cities. Furthermore, 54.1% higher at H17.8 billion • Our interest income grew by a
+the average age of the clients acquired
+remarkable 51.3% y-o-y, driven
+stands at 29 years, a testament to • Total Income witnessed a y-o-y
+by robust growth in client funds
+our commitment to democratising growth of 41.7%, reaching
+investments in the country. About H42.8 billion stemming from our expanding client
+base. Additionally, a higher average
+48%, of the clients acquired in FY24
+• EBDAT grew 28.0% y-o-y to reach client funding book contributed to
+were under the age of 25 years, H15.6 billion this impressive growth trajectory
+highlighting our focus on cultivating
+enduring partnerships with them over • Profit after tax (from continuing Our digital transformation journey
+their lifetime. operations) witnessed a 26.4% y-o-y is a result of our well-defined
+growth, reaching H11.3 billion customer-centric approach. We
+have built an impressive client roster
+that generates consistent revenues
+year after year. Our client base has
+1.4
+emerged as a powerful growth engine
+for us, endorsing our superior product
+experience. This excellence is rooted
+in our continuous augmentation
+Bn
+of our tech stack and the effective
+deployment of data science-driven
+algorithms. By prioritising our clients'
+needs and leveraging technology to
+enhance their experience, we have
+Orders executed on our platform
+established ourselves as a trusted
+partner in their financial journey.
++52.2% y-o-y
+20 ANGEL ONE LIMITED
+===== PDF PAGE 24 =====
+CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS
+Driving Growth and Stability: Achieving Consistent Revenues READY FOR AN EXCITING
+Across All Client Segments FUTURE
+(D Bn)
+Going into FY25, we are optimistic,
+I33.3 Bn fuelled by the exceptional performance
+of the Indian economy. This trajectory
+is expected to continue, further
+I22.9 Bn bolstered by the increasing adoption
+of an equity culture among individuals
+I16.7 Bn as they recognise the benefits of
+investing. Our efforts to implement
+I8.9 Bn this culture nationwide have been
+I4.7 Bn effective, evidenced by the fact that
+one in every five Demat accounts
+opened in India is with Angel One.
+FY20 FY21 FY22 FY23 FY24 Moreover, the success of our Super
+App reinforces our vision of emerging
+Pre-FY20 FY20 FY21 FY22 FY23 FY24
+as a platform that comprehensively
+caters to all financial needs in India.
+Operating expenses totalled to STAKEHOLDER TRUST These factors instil confidence in us to
+H27.2 billion, primarily driven by our DRIVING GROWTH: achieve robust growth going forward.
+historic-best client acquisitions, We remain committed to turning the
+ANGEL ONE’S FINANCIAL
+elevated brand spends including financial aspirations of a billion-plus
+investments in IPL sponsorship and MILESTONES Indians into reality.
+related advertising, commissions
+The trust and confidence of our
+paid to our Authorised Persons and
+stakeholders serve as the cornerstone
+costs associated with expanding our
+of Angel One's growth. Our prudent
+talent pool across all business units.
+financial management empowers
+Our strategic brand investments have
+us to reinvest consistently, ensuring
+significantly amplified our presence
+exceptional services for our clients.
+across the country, enhancing our
+With expanded data centre and
+reach to our target audience. While the
+disaster recovery capabilities, we are
+initial investment in acquiring clients is
+better equipped to handle increasing
+substantial, it yields long-term annuity
+client volumes.
+income, enabling us to leverage our
+operations effectively. Additionally, Driven by the growth in our client base,
+operating expenses were elevated margin monies deposited in their
+due to increased spends on cloud trading accounts surged to nearly
+infrastructure to support the growth H72 billion, boosting our period ending
+of our business. cash, cash equivalents and bank
+balances to over H98 billion. These
+client margin monies are upstreamed
+Building and maintaining client trust
+to the clearing corporation to meet
+is paramount for sustaining business
+their margin obligations, ensuring
+growth. This involves providing a
+seamless transactions in the future.
+seamless onboarding experience and
+Additionally, higher activity in the cash
+enhancing our Super App. We have
+segment led to 54.1% increase in our
+consistently invested in data science, client funding book to H17.8 billion as of
+advanced analytics and machine
+31 March, 2024, funded by a mix of our
+learning to deliver an unparallelled
+net worth and borrowed funds.
+user experience, guiding new clients
+through their investment journey Our relentless focus on unit economics
+on our app and providing education has yielded a healthy lifetime value to
+through relevant blogs and webinars. cost of acquisition multiplier, fostering
+The positive outcome of these efforts profitability and optimal investment
+is reflected in the sequential growth of utilisation. We are pleased to report
+our client Net Promoter Score (NPS), a 43.3% return on average net worth
+which is at our lifetime best. for the year. Our recent fund raising
+programme positions us well for
+future growth.
+ANNUAL REPORT 2023-24 21
+===== PDF PAGE 25 =====
+BUSINESS SEGMENT PERFORMANCE
+ALL-ROUND
+PERFORMANCE
+BROKING AND DEPOSITORY
+OPERATIONS
+K
+61.5% Y-o-Y growth in client base broking income basis, the share of 33.2
+Trn
+direct clients and those under assisted
+During FY24, we experienced robust
+business remained steady at 77.4% and Average daily turnover
+growth, increasing our client base
+22.6%, respectively.
+to 22.2 million. This was driven by a
+143.5% y-o-y growth
+historic best gross client acquisition
+of 8.8 million. Our share in incremental Consistency in revenues across
+Demat accounts in India grew to 22.9%, cohorts 58.1
+%
+boosting our total share in India's Demat Every cohort acquired has consistently
+accounts to 14.7% as of March 2024. contributed to our total net income Commodity market share
+This growth and market share expansion in each financial year, demonstrating
+reflects Angel One's strategic focus on the strength and superiority of our 673 bps y-o-y expansion
+leveraging data science to enhance our business model.
+1.4
+market presence. Bn
+Robust activity in cash delivery
+Total orders executed
+Robust growth in ADTO and orders – segment drives 56.4% y-o-y growth in
+Over 10 million peak orders handled in depository income
+52.2% y-o-y growth
+a single trading session We reported a 56.4% y-o-y increase in
+In FY24, we handled over 10 million peak depository income, reaching nearly H1.6 10,630
+orders in a single trading session, a billion in FY24, driven by robust activity
+testament to our platform's capability. in the cash delivery segment. Clients Overall count of Authorised
+Our growing client base contributed consistently increased their activity in Persons (APs)
+to a significant 42.7% y-o-y growth in this segment, building long-term equity
+NSE active clients, reaching 6.1 million holdings, which contributed to the 17.1
+%
+as of March 2024. Total orders grew by significant growth in depository income.
+52.2% y-o-y to 1.4 billion, while ADTO Overall retail equity turnover
+increased by 143.5% y-o-y to H33.2 trn, market share
+K
+indicating strong client activity and the 34,378
+Mn
+effectiveness of the Super App. The
+CLIENT FUNDING
+growth in ADTO was widespread across Revenue
+all segments, including derivatives,
+7.9% y-o-y growth in average client
+commodities and cash, with the market 40.6% y-o-y growth
+funding book in FY24
+share in the commodity segment hitting
+In FY24, the average client funding
+a lifetime high of 58.1%. 22.2
+Mn book experienced a 7.9% y-o-y growth,
+reaching H16.0 billion from H14.8
+40.2% y-o-y growth in gross Total client base
+billion in the previous year. Growth
+broking income
+was more pronounced in the second
+61.5% y-o-y growth
+Our robust client base and high client
+half of FY24, with a substantial 55.5%
+activity translated into a 40.2% y-o-y increase to H19.4 billion from H12.5
+growth in gross broking income for FY24. 6.1
+Mn billion in the first half. This surge was
+This growth was further supported by
+driven by enhanced activity in the cash
+the introduction of new products, such NSE active client base
+delivery segment during the period.
+as weekly expiry and BSE derivative
+Correspondingly, interest income from
+products by exchanges. On a net 42.7% y-o-y growth
+the client funding book grew in line with
+this expansion, rising by 8.0% y-o-y
+to H2.8 billion in the reporting period.
+22 ANGEL ONE LIMITED
+===== PDF PAGE 26 =====
+CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS
+Maintaining granularity of the book DISTRIBUTION OF THIRD- Robust IPO market
+As of March 2024, our client funding book PARTY FINANCIAL The robust IPO market in FY24 also
+grew by 54.1% y-o-y to H17.8 billion. contributed handsomely to the
+PRODUCTS
+This funding was diversified across revenues. We generated H103.7 million
+0.15 million clients, with an average from distributing 78 IPOs, reflecting a
+Focused on cross-selling long-term
+exposure of over H0.1 million per client. significant 31.5% y-o-y growth.
+investment products
+As much as 25.7% of our client funding The introduction of direct mutual Overall, our strategic investments
+book is towards companies with a funds in late FY23 led to a strong in mutual funds, insurance and
+market capitalisation of over H1 trillion, boost in the number of unique SIPs IPO distribution have resulted in
+51.9% towards companies with a market registered on our platform. Focused on substantial growth across segments.
+capitalisation of H0.1–1 trillion and the
+enhancing client journeys, we added
+balance towards market capitalisation of
+new features, encouraging them to K
+under H100 billion. invest steadily and build long-term 414 Mn
+Furthermore, 88.7% of the clients had portfolios. This strategy has paid
+Revenue
+exposures of less than H0.1 million , 6.9% off, as Angel One consistently gained
+had exposures of between H0.1 – 0.5 market share, becoming the second
+32.2% y-o-y growth
+million and 4.4% had an exposure of player in the country, in terms of
+more than H0.5 million . incremental SIPs. K
+49.4
+Bn
+Negligible delinquencies
+Rapid scale up of unique SIPs
+AUM of
+We maintained negligible delinquencies registered
+mutual funds distributed
+in the client funding book through strict
+During the year, we reported a
+adherence to extant regulations and
+remarkable 13.3x increase in unique 130.6% y-o-y growth
+robust real-time risk management
+SIPs registered, reaching 3.5
+framework coupled with high level of
+million compared to 0.7 million in 3.5
+transparency and daily reporting. The Mn
+the corresponding period last year.
+advanced automated risk management
+The growth was incremental in each Unique SIPs registered
+system monitored the mark-to-market
+quarter, with nearly 1.4 million unique
+value of the underlying assets on
+SIPs registered in the exit quarter 13.3x y-o-y growth
+real-time, ensuring margin adequacy.
+of FY24. This surge contributed to a
+Furthermore, our proprietary risk significant 130.6% y-o-y growth in the K 103.7
+management and exposure parameters Mn
+mutual fund distribution AUM to
+add extra safety layers by filtering H49.4 billion as of March 2024. IPO distribution business revenue
+stocks, resulting in a more selective list
+of eligible scrips, i.e. approximately 60%
+Healthy growth in insurance 31.5% y-o-y growth
+of those defined by the regulators. These
+distribution
+rigorous risk management practices
+The insurance distribution segment
+have been instrumental in maintaining
+also saw healthy growth in FY24. We
+low delinquencies within the client
+generated premiums amounting to
+funding book.
+H989.4 million from the distribution of
+K insurance products, marking a
+2,821
+Mn 7.6% y-o-y increase. This led to a
+47.7% y-o-y growth in income from
+Revenue
+the insurance vertical, totalling
+H124.7 million for the year.
+8.0% y-o-y growth
+K
+16.0
+Bn
+Average client Funding Book
+7.9% y-o-y growth
+ANNUAL REPORT 2023-24 23
+===== PDF PAGE 27 =====
+54.6
+%
+894,7
+519,21
+179,22
+112,03
+897,24
+PERFORMANCE TRENDS
+CONSISTENT
+TRACK RECORD
+Total income
+(D Mn)
+FY20 FY21 FY22 FY23 FY24
+5-year CAGR
+24 ANGEL ONE LIMITED
+===== PDF PAGE 28 =====
+28.0% 82.9%
+y-o-y growth 5-year CAGR
+592,4
+455,8
+122,21
+736,51
+FY20 FY21 FY22 FY23 FY24
+26.4% 89.8%
+y-o-y growth 5-year CAGR
+189,2
+152,6
+209,8
+652,11
+Earnings before depreciation, Profit after tax from
+amortisation and tax continuing operations
+(D Mn) (D Mn)
+FY20 FY21 FY22 FY23 FY24
+25.5% 82.7%
+y-o-y growth 5-year CAGR
+8.83
+8.57
+9.601
+2.431
+Earnings per share
+(D)
+FY20 FY21 FY22 FY23 FY24
+40.6% 50.6% -424 bps 2,783 bps
+y-o-y growth 5-year CAGR y-o-y change expansion over
+5-year
+419,5
+013,11
+448,51
+616,12
+683,03
+5.51
+6.43
+0.64 5.74
+3.34
+FY20 FY21 FY22 FY23 FY24 FY20 FY21 FY22 FY23 FY24
+-13.1% 80.6%
+y-o-y growth 5-year CAGR
+7.21
+1.72
+8.93
+6.43
+FINANCIAL INDICATORS
+Dividend per share Net worth Return on net worth
+(D) (D Mn) (%)
+FY20 FY21 FY22 FY23 Q1-Q3
+FY24
+266 bps 1,025 bps
+y-o-y expansion expansion
+over 5-year
+4.4
+5.7
+3.01
+0.21
+7.41
+OPERATIONAL PERFORMANCE
+Tier-wise gross client Market share in Demat
+Gross client acquisition acquisition accounts
+(Mn) (Mn) (%)
+FY20 FY21 FY22 FY23 FY24
+86.5% 99.0%
+FY20 FY21 FY22 FY23 FY24 FY20 FY21 FY22 FY23 FY24
+y-o-y growth 5-year CAGR
+86.5% 99.0%
+y-o-y growth 5-year CAGR
+Assisted Business Direct Business
+1.0
+4.0
+5.0
+9.1
+5.1
+8.3
+2.1
+5.3
+8.1
+0.7
+(Mn)
+Year FY20 FY21 FY22 FY23 FY24
+Tier 1 0.1 0.3 0.6 0.5 1.0
+Tier 2 0.2 0.8 1.7 1.4 2.0
+Tier 3 0.3 1.3 2.9 2.9 5.8
+793,1
+3.3
+868 1.21
+CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS
+ANNUAL REPORT 2023-24 25
+===== PDF PAGE 29 =====
+42.7% 80.5%
+y-o-y growth 5-year CAGR
+6.1
+7.3
+3.4
+1.6
+FY20 FY21 FY22 FY23 FY24
+188 bps 966 bps
+y-o-y expansion expansion over
+5-year
+3.5
+3.8
+1.01
+1.31
+0.51
+FY20 FY21 FY22 FY23 FY24
+Maintained y-o-y +2 over 5-year
+5
+4 4
+3 3
+Market share in NSE active Rank in NSE active
+NSE active client base client base client base
+(Mn) (%) (No.)
+FY20 FY21 FY22 FY23 FY24
+OPERATIONAL PERFORMANCE (QUARTER-WISE)
+627,22
+126,92
+179,53
+853,44
+Overall retail equity ADTO
+(Based on notional turnover for
+options segment)
+(C Bn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+Retail F&O ADTO
+(based on premium turnover
+for options segment)
+(C Bn)
+68
+401 901
+151
+Overall retail equity ADTO
+(Based on premium turnover for
+options segment)
+(C Bn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+464
+045 165
+756
+Retail F&O ADTO
+(Based on notional turnover for
+options segment)
+(C Bn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+943,22
+581,92
+915,53
+258,34
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+Retail cash ADTO
+(C Bn)
+33
+74
+55
+67
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+642
+982
+733 563
+Retail commodity ADTO
+(C Bn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+6.0
+PERFORMANCE TRENDS
+26 ANGEL ONE LIMITED
+===== PDF PAGE 30 =====
+Overall retail equity turnover
+market share
+(based on premium turnover for
+options segment)
+(%)
+9.51
+5.61
+2.71 1.81
+Retail F&O turnover
+market share
+(based on premium turnover for
+options segment)
+(%)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+1.71
+9.71
+6.81 8.91
+Retail cash turnover
+market share
+(%)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+4.31
+0.41 1.51 4.51
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+942
+833 053
+174
+Total orders
+(Mn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+9.65 6.65
+8.85 5.95
+Retail commodity turnover
+market share
+(%)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+991
+462 262
+553
+F&O orders
+(Mn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+Cash orders
+(Mn)
+83
+26
+47
+201
+Commodity orders
+(Mn)
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+11
+21
+41 41
+CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS
+Q1 Q2 Q3 Q4
+FY24 FY24 FY24 FY24
+ANNUAL REPORT 2023-24 27
+===== PDF PAGE 31 =====
+PERFORMANCE TRENDS
+STRENGThENING
+OUR OFFERINGS
+Q1 Q2
+Seamless client onboarding Super App feature enhancement
+• Pioneering integration with the SmartAPI product, enabling
+account aggregator, CAMSFinserv; clients to gain valuable market Introduced the feature of basket order
+amongst the early movers in data for real-time trading and • Clients can place multiple orders in a
+the industry single click
+investment decisions
+• Auto fetch of client’s bank • View overall margin while placing
+statement, using Account • Significantly empowered multiple orders in a single view
+Aggregator integration
+traders, through enhanced rate • Enables clients to clone any basket
+• Concurrent KYC fulfilment process limit, to perform their actions at the click of a button
+leading to significant reduction in
+swiftly. This improves clients
+account opening TAT
+abilities to respond to various Introduced stock SIP function
+• Seamless fetch of PAN card
+through Digio integration market dynamics, building • Set up regular investment plan to
+greater flexibility and efficiency invest in equity market
+• Enhanced signature validations;
+drop in manual scrutiny to manage their trading • Facilitate systematic wealth building
+strategies better over the lifetime
+Super App feature enhancement • Introduced Autopay functionality via
+• Augmented digital libraries,
+Bank mandates
+• Revamped the Options Watchlist
+allowing clients to remain
+• Introduced super portfolio – a updated with market data, thus
+Features to handhold newly acquired
+unique dashboard providing
+enhancing their performance
+snapshots of the entire investment clients
+portfolio on the app • Notable improvement in • Guiding newly onboarded clients
+• Enhanced the equity SmartAPI’s order placement, through various journeys,
+watchlist feature step-by-step, building a robust
+modification and cancellation
+engagement foundation
+• The notification centre was processes led to better trade
+made more intuitive for • Criteria-based stock
+execution for clients
+enhanced engagement searching enabled
+• Reduced friction in their order
+Top 15
+Trading view platform placing journey
+• Released a new enterprise
+version of TradingView library Super App ranking in Android Enhanced customer experience
+with enhanced features such as • BSE Derivative products activated
+Playstore and iOS Appstore
+expanded chart types, multi-panel for clients
+support and optimisations for
+• Sensibull is free for all Angel One
+week and month candle look ups,
+clients, improving accessibility
+among others
+• Launched TradeBuddy, vernacular
+• Focused on building journeys to
+educational videos
+enable clients to trade on Angel
+platform directly from charts • Partners Connect, a feature
+within NXT to allow our partners to
+provide feedback
+Enhanced customer experience
+• Developed QR code with referral
+• Enhanced capabilities of links for partners, thus easing
+SmartAPI as we introduced client acquisition
+newer features, focused on
+>2 Mn
+easing trading and investing in
+Indian capital markets
+Clients acquired in a quarter,
+• Introduced new Live Market
+for the first time
+Data API, a powerful addition to
+28 ANGEL ONE LIMITED

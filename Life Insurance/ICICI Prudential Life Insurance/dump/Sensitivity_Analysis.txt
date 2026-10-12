@@ -1,0 +1,52 @@
+Row2: A2=[=+'P&L BS'!A2]->ICICI Pru Life
+Row4: A4='scenario  (₹ mn)' | B4=[=+'P&L BS'!B4]->FY14 | C4=[=+'P&L BS'!C4]->FY15 | D4=[=+'P&L BS'!D4]->FY16 | E4=[=+'P&L BS'!E4]->FY17 | F4=[=+'P&L BS'!F4]->FY18 | G4=[=+'P&L BS'!G4]->FY19 | H4=[=+'P&L BS'!H4]->FY20E | I4=[=+'P&L BS'!I4]->FY21E
+Row5: A5='Change in Embeded Value'
+Row6: A6='Base results' | E6=161840 | F6=187880 | G6=216230
+Row8: A8='Reference rates'
+Row9: A9='An increase of 100 bps in the reference rates' | C9=-0.024 | E9=-0.02 | F9=-0.021 | G9=-0.02
+Row10: A10='A decrease of 100 bps in the reference rates' | C10=0.026 | E10=0.021 | F10=0.022 | G10=0.02
+Row12: A12='Acquisition Expenses'
+Row13: A13='10% increase in acquisition expenses' | B13=0 | C13=0 | D13=0 | E13=0 | F13=0 | G13=0
+Row14: A14='10% decrease in acquisition expenses' | B14=0 | C14=0 | D14=0 | E14=0 | F14=0 | G14=0
+Row16: A16='Maintenance expenses'
+Row17: A17='10% increase in maintenance expenses' | C17=-0.008 | E17=-0.011 | F17=-0.01 | G17=-0.009
+Row18: A18='10% decrease in maintenance expenses' | C18=0.008 | E18=0.011 | F18=0.01 | G18=0.009
+Row20: A20='persistency'
+Row21: A21='10% increase (multiplicative) in the policy / premium discontinuance rates and partial withdrawal rates' | C21=-0.01 | E21=-0.011 | F21=-0.013 | G21=-0.013
+Row22: A22='10% decrease (multiplicative) in the policy / premium discontinuance rates and partial withdrawal rates' | C22=0.012 | E22=0.012 | F22=0.014 | G22=0.014
+Row24: A24='Mortality/Morbidity'
+Row25: A25='An increase of 10% (multiplicative) in the mortality / morbidity rates' | C25=-0.007 | E25=-0.008 | F25=-0.01 | G25=-0.014
+Row26: A26='A decrease of 10% (multiplicative) in the mortality / morbidity rates' | C26=0.007 | E26=0.008 | F26=0.01 | G26=0.014
+Row28: A28='Taxation'
+Row29: A29='Assumed tax rate increased to 25%' | F29=-0.046 | G29=-0.04
+Row33: A33='Change in new business value' | B33=[=+B4]->FY14 | C33=[=+C4]->FY15 | D33=[=+D4]->FY16 | E33=[=+E4]->FY17 | F33=[=+F4]->FY18 | G33=[=+G4]->FY19 | H33=[=+H4]->FY20E | I33=[=+I4]->FY21E
+Row34: A34='Base results' | E34=6660 | F34=12860 | G34=13280
+Row36: A36='Reference rates'
+Row37: A37='An increase of 100 bps in the reference rates' | C37=0.017 | E37=-0.052 | F37=-0.049 | G37=-0.043
+Row38: A38='A decrease of 100 bps in the reference rates' | C38=-0.03 | E38=0.055 | F38=0.052 | G38=0.044
+Row40: A40='Acquisition Expenses'
+Row41: A41='10% increase in acquisition expenses' | E41=-0.205 | F41=-0.092 | G41=-0.13
+Row42: A42='10% decrease in acquisition expenses' | E42=0.205 | F42=0.092 | G42=0.13
+Row44: A44='Maintenance expenses'
+Row45: A45='10% increase in maintenance expenses' | C45=-0.058 | E45=-0.055 | F45=-0.035 | G45=-0.036
+Row46: A46='10% decrease in maintenance expenses' | C46=0.058 | E46=0.054 | F46=0.035 | G46=0.036
+Row48: A48='persistency'
+Row49: A49='10% increase (multiplicative) in the policy / premium discontinuance rates and partial withdrawal rates' | C49=-0.16 | E49=-0.106 | F49=-0.086 | G49=-0.085
+Row50: A50='10% decrease (multiplicative) in the policy / premium discontinuance rates and partial withdrawal rates' | C50=0.18 | E50=0.109 | F50=0.091 | G50=0.089
+Row52: A52='Mortality/Morbidity'
+Row53: A53='An increase of 10% (multiplicative) in the mortality / morbidity rates' | C53=-0.059 | E53=-0.061 | F53=-0.054 | G53=-0.094
+Row54: A54='A decrease of 10% (multiplicative) in the mortality / morbidity rates' | C54=0.059 | E54=0.061 | F54=0.055 | G54=0.094
+Row56: A56='Taxation'
+Row57: A57='Assumed tax rate increased to 25%' | F57=-0.079 | G57=-0.075
+Row61: A61='Economic assumptions' | B61=[=+B4]->FY14 | C61=[=+C4]->FY15 | D61=[=+D4]->FY16 | E61=[=+E4]->FY17 | F61=[=+F4]->FY18 | G61=[=+G4]->FY19 | H61=[=+H4]->FY20E | I61=[=+I4]->FY21E
+Row62: A62='Tenor (years)/Reference rate (one year forward rates)'
+Row63: A63=1 | B63=0.0889 | C63=0.0828 | D63=0.0724 | E63=0.0635 | F63=0.0657 | G63=0.0666
+Row64: A64=3 | B64=0.0903 | C64=0.0816
+Row65: A65=5 | B65=0.0935 | C65=0.0813 | D65=0.0822 | E65=0.0778 | F65=0.0821 | G65=0.0783
+Row66: A66=7 | B66=0.0957 | C66=0.0812
+Row67: A67=10 | B67=0.0976 | C67=0.0811 | D67=0.0834 | E67=0.0802 | F67=0.0831 | G67=0.0835
+Row68: A68=15 | D68=0.084 | E68=0.0803 | F68=0.0811 | G68=0.0835
+Row69: A69=20 | D69=0.0846 | E69=0.0803 | F69=0.0797 | G69=0.0822
+Row70: A70=25 | D70=0.085 | E70=0.0803 | F70=0.0791 | G70=0.0811
+Row71: A71=30 | D71=0.0852 | E71=0.0803 | F71=0.0788 | G71=0.0805
+Row75: A75='Sensitivities' | B75=[=+B4]->FY14 | C75=[=+C4]->FY15 | D75=[=+D4]->FY16 | E75=[=+E4]->FY17 | F75=[=+F4]->FY18 | G75=[=+G4]->FY19 | H75=[=+H4]->FY20E | I75=[=+I4]->FY21E

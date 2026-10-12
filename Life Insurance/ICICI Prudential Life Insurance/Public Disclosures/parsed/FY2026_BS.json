@@ -1,0 +1,138 @@
+{
+ "Share Capital L-8, L-9,L-9A": [
+  144928.0,
+  144532.0
+ ],
+ "Share Application Money Pending Allotment": [
+  170.0,
+  0.0
+ ],
+ "Reserves And Surplus L-10": [
+  1231120.0,
+  1056260.0
+ ],
+ "Credit/[Debit] Fair Value Change Account": [
+  -13103.0,
+  -6662.0
+ ],
+ "Sub-Total": [
+  1363115.0,
+  1194130.0
+ ],
+ "Borrowings L-11": [
+  259500.0,
+  260000.0
+ ],
+ "Credit/[Debit] Fair Value Change Account*": [
+  195566.0,
+  444661.0
+ ],
+ "Policy liabilities": [
+  14155095.0,
+  12733598.0
+ ],
+ "(ii) Others": [
+  344.0,
+  426.0
+ ],
+ "Insurance Reserves": [
+  0.0,
+  0.0
+ ],
+ "Provision for Linked Liabilities": [
+  14527436.0,
+  15565766.0
+ ],
+ "Sub-Total (2)": [
+  29715399.0,
+  29562249.0
+ ],
+ "Linked": [
+  3188.0,
+  1487.0
+ ],
+ "Non-Linked (Non-Par)": [
+  0.0,
+  0.0
+ ],
+ "Non-Linked (Par)": [
+  190820.0,
+  126831.0
+ ],
+ "Deferred Tax Liabilities (Net)": [
+  0.0,
+  0.0
+ ],
+ "Total": [
+  31272522.0,
+  30884697.0
+ ],
+ "Shareholders’ L-12": [
+  1572759.0,
+  1405496.0
+ ],
+ "Policyholders’ L-13": [
+  14129952.0,
+  12869875.0
+ ],
+ "Assets Held To Cover Linked Liablities L-14,L-14A": [
+  15105238.0,
+  16123990.0
+ ],
+ "Loans L-15": [
+  300623.0,
+  241908.0
+ ],
+ "Fixed Assets - net block L-16": [
+  71100.0,
+  84506.0
+ ],
+ "Deferred Tax Assets (Net)": [
+  0.0,
+  0.0
+ ],
+ "Cash And Bank Balances L-17": [
+  113770.0,
+  100644.0
+ ],
+ "Advances And Other Assets L-18": [
+  680051.0,
+  597603.0
+ ],
+ "Sub-Total (A)": [
+  793821.0,
+  698247.0
+ ],
+ "Current Liabilities L-19": [
+  696631.0,
+  535243.0
+ ],
+ "Provisions L-20": [
+  4340.0,
+  4082.0
+ ],
+ "Sub-Total (B)": [
+  700971.0,
+  539325.0
+ ],
+ "Net Current Assets (C) = (A–B)": [
+  92850.0,
+  158922.0
+ ],
+ "Miscellaneous Expenditure (to the extent not written off or adjusted) L-21": [
+  0.0,
+  0.0
+ ],
+ "Debit Balance In Profit & Loss Account (Shareholders’ Account)": [
+  0.0,
+  0.0
+ ],
+ "Defict In Revenue Account (Policyholders' Account)": [
+  0.0,
+  0.0
+ ],
+ "Total (2)": [
+  31272522.0,
+  30884697.0
+ ]
+}

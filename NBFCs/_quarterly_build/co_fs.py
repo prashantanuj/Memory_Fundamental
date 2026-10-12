@@ -1,0 +1,115 @@
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qbuild import Sheet, old_commentary, old_vals
+from blocks import add_mix, growth, stage_section, bs_section, car_section
+
+PATH = "D:/AI Work/NBFCs/Five-Star Business Finance Ltd/Financial Model/Five-Star Business Finance - Financial Model.xlsx"
+O = old_vals("Five-Star Business Finance Ltd")
+S = Sheet("QUARTERLY TREND - FIVE-STAR BUSINESS FINANCE (standalone, Ind AS; secured small-business loans) - detailed", "(Rs Cr unless stated; deck in Rs Mn shown as =x/10 where hard-coded in Rs Mn)")
+ND = "n.d."
+D = 10
+
+S.section("1. INCOME STATEMENT")
+S.inp("int_inc", "Interest income (deck gross, incl. penal/other interest)", O["Interest Income (deck, gross)"])
+S.inp("fv", "Net gain on fair-value changes", O["Net Gain on Fair Value Changes"])
+S.inp("fee", "Fee & other income (incl. bad-debt recoveries)", O["Fee & Other Income (incl. bad-debt recoveries)"])
+S.calc("ti", "Total income", "=[int_inc]+[fv]+[fee]", hl=True)
+S.inp("fin", "Interest expense", [-x for x in O["Interest Expense"]])
+S.calc("nii", "Net interest income (total income - interest expense)", "=[ti]-[fin]", hl=True)
+S.inp("opex", "Operating expenses (employee + D&A + lease interest + other)", O["Operating Expenses"])
+S.calc("ppop", "Pre-provision operating profit (PPOP)", "=[nii]-[opex]", hl=True)
+S.inp("cc", "Credit cost (impairment)", O["Credit Cost"])
+S.calc("pbt", "Profit before tax", "=[ppop]-[cc]", hl=True)
+S.inp("pat", "Profit after tax (reported)", O["Profit After Tax"], hl=True)
+S.calc("tax", "Implied tax (PBT - PAT)", "=[pbt]-[pat]")
+S.calc("taxr", "Effective tax rate", "=[tax]/[pbt]", fmt="p1")
+S.inp("pbt_rep", "PBT as reported (check)", O["Profit Before Tax"])
+S.calc("pbt_chk", "Check: computed PBT - reported PBT (rounding)", "=ROUND([pbt]-[pbt_rep],1)", fmt="n1")
+S.inp("eps", "EPS - basic (Rs, not annualised)", O["EPS - Basic (Rs, non-annualised)"], fmt="n2")
+growth(S, [("int_inc", "Interest income"), ("ti", "Total income"), ("nii", "NII (deck definition)"), ("opex", "Operating expenses"), ("ppop", "PPOP"), ("cc", "Credit cost"), ("pat", "PAT")])
+S.calc("c2i", "Operating cost / income (computed: opex / total income)", "=[opex]/[ti]", fmt="p1", bold=True)
+S.calc("cc_ti", "Credit cost / income (computed)", "=[cc]/[ti]", fmt="p1")
+S.calc("tc2i", "Total cost to income (opex + credit cost) / total income", "=([opex]+[cc])/[ti]", fmt="p1", bold=True)
+S.calc("nonint_ti", "Non-interest income (FV gain + fee) as % of total income", "=([fv]+[fee])/[ti]", fmt="p1")
+S.calc("fin_ti", "Interest expense as % of total income", "=[fin]/[ti]", fmt="p1")
+S.calc("pat_m", "PAT margin (PAT / total income)", "=[pat]/[ti]", fmt="p1")
+S.sub("Ratios on average loan portfolio (annualised; computed from the lines above)")
+S.calc("r_int", "Interest income / average portfolio", "=[int_inc]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF")
+S.calc("r_nii", "NII / average portfolio", "=[nii]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF")
+S.calc("r_opex", "Opex / average portfolio", "=[opex]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF")
+S.calc("r_cc", "Credit cost / average portfolio", "=[cc]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF", bold=True)
+S.calc("r_roa", "PAT / average portfolio (RoAA)", "=[pat]*4/(([aum]+[aum@p])/2)", fmt="p2", cols="CDEF", bold=True)
+S.calc("roe_c", "RoE - computed (PAT x4 / average equity)", "=[pat]*4/(([nw]+[nw@p])/2)", fmt="p1", cols="CDEF", bold=True)
+S.sub("Ratios as reported in decks (latest basis)")
+for k, lab, v in (("rr_int", "Interest income % of average loan portfolio", [0.2351, 0.2320, 0.2301, 0.2258, 0.2246]), ("rr_fin", "Interest expense % of average borrowings (book cost of funds)", [0.0954, 0.0927, 0.0912, 0.0895, 0.0880]), ("rr_nii", "Net interest income % (deck)", [0.1397, 0.1393, 0.1389, 0.1363, 0.1366]), ("rr_nim", "Net interest margin % (on average AUM)", [0.1999, ND, 0.1957, 0.2007, 0.1997]), ("rr_opex", "Opex % of average loan portfolio", [0.0669, ND, 0.0644, 0.0710, 0.0731]), ("rr_loss", "Loan losses & provisions % of average loan portfolio", [0.0158, ND, 0.0176, 0.0188, 0.0185]), ("rr_roa", "Return on average loan portfolio (PAT %)", [0.0880, ND, 0.0853, 0.0837, 0.0811]), ("rr_roe", "Return on equity", [0.1657, ND, 0.1580, 0.1509, 0.1446]), ("rr_c2i", "Total cost to income", [0.4134, ND, 0.4193, 0.4471, 0.4586])):
+    S.inp(k, lab, v, fmt="p2")
+S.note("Interest-income / expense / NII ratios are comparable across all five quarters; NIM and the %-of-average-portfolio ratios are on the Q4FY26/Q1FY27 deck basis (Q2FY26 deck used a different total-assets denominator, so n.d.).")
+
+S.section("2. AUM & BUSINESS")
+S.inp("aum", "Loan portfolio / AUM (gross, on-book; period-end; Rs Cr)", [12457.8, 12847.1, 12964.1, 13224.6, 13721.8], hl=True)
+S.qoq("aum_q", "AUM - QoQ %", "aum")
+S.yoy("aum_y", "AUM - YoY % (Q1FY27 vs Q1FY26)", "aum")
+S.calc("aum_add", "Net AUM addition in quarter (Rs Cr)", "=[aum]-[aum@p]", fmt="n0", cols="CDEF")
+S.inp("disb", "Loan disbursements (quarter)", [976.4, 1195.9, 1213.3, 1290.1, 1496.4], hl=True)
+S.qoq("disb_q", "Disbursements - QoQ %", "disb")
+S.yoy("disb_y", "Disbursements - YoY %", "disb")
+S.calc("disb_aum", "Disbursement / opening AUM (quarterly)", "=[disb]/[aum@p]", fmt="p1", cols="CDEF")
+S.calc("runoff", "Implied run-off & prepayments = opening AUM + disbursement - closing AUM (Rs Cr)", "=[aum@p]+[disb]-[aum]", fmt="n0", cols="CDEF")
+S.calc("runoff_pct", "Run-off as % of opening AUM (quarterly)", "=[runoff]/[aum@p]", fmt="p1", cols="CDEF")
+S.inp("br", "Branches (Q1FY26 = Q1FY27 less 89 y/y; Q3FY26 = Q4FY26 less 9)", [767, ND, 835, 844, 856], fmt="n0")
+S.calc("br_add", "Net branch additions in quarter", "=[br]-[br@p]", fmt="n0", cols="EF")
+S.calc("aum_br", "AUM per branch (Rs Cr)", "=[aum]/[br]", fmt="n1", cols="BDEF")
+S.calc("disb_br", "Disbursement per branch in quarter (Rs Cr)", "=[disb]/[br]", fmt="n2", cols="BDEF")
+
+S.section("3. FUNDING")
+S.calc("borr", "Total borrowings (debt securities + other borrowings)", "=[b_ds]+[b_bor]", hl=True)
+S.qoq("borr_q", "Borrowings - QoQ %", "borr")
+S.calc("de", "Borrowings / equity (x, computed)", "=[borr]/[nw]", fmt="x2", hl=True)
+S.inp("de_rep", "Debt / equity as reported (x)", [1.20, ND, 1.16, 1.11, 1.03], fmt="x2")
+S.inp("lev_rep", "Leverage (total assets / net worth, reported)", [2.24, ND, 2.19, 2.14, 2.07], fmt="x2")
+S.calc("b_aum", "Borrowings / AUM", "=[borr]/[aum]", fmt="p1")
+S.calc("int_cost_c", "Interest expense x4 / average borrowings (computed book cost)", "=[fin]*4/(([borr]+[borr@p])/2)", fmt="p2", cols="CDEF")
+S.inp("m_bank", "Mix - bank term loans (% of borrowings outstanding)", [0.58, 0.55, 0.57, 0.57, 0.53], fmt="p1")
+S.calc("m_nonbank", "Mix - non-bank (DFI, NCD, securitisation, ECB, others)", "=1-[m_bank]", fmt="p1")
+S.calc("m_nbk_amt", "Non-bank borrowings (Rs Cr)", "=[m_nonbank]*[borr]", fmt="n0", indent=1)
+S.inp("inc_cof", "Cost of incremental borrowings (deck chart)", [0.0856, 0.0853, 0.0859, 0.0833, 0.0819], fmt="p2")
+S.calc("cof_gap", "Book cost of funds less incremental cost (bps) - repricing runway", "=([rr_fin]-[inc_cof])*10000", fmt="bp")
+S.inp("inc_amt", "Incremental borrowings (Rs Cr; chart read)", [450, 460, 450, 1068, 928.3], fmt="n0")
+S.note("Incremental-borrowing amounts and cost are read off the 'Liability Franchise' chart of the Q1FY27 deck; bank-term-loan share from the lender-mix chart. Lender-type split beyond banks is not legible in the extracted text.")
+
+S.section("4. ASSET QUALITY - STAGE-WISE (Ind AS) & ECL")
+stage_section(S, [("s1", "Stage 1 (gross loans)", [110487, 112838, 113037, 115468, 120223]), ("s2", "Stage 2", [11021, 12245, 12486, 12317, 12243]), ("s3", "Stage 3 (GNPA)", [3070, 3388, 4119, 4461, 4752])],
+              [("e1", "ECL - Stage 1", [319, 295, 235, 158, 162]), ("e2", "ECL - Stage 2", [557, 605, 494, 427, 373]), ("e3", "ECL - Stage 3", [1536, 1531, 1641, 1847, 1907])], div=D, fmt="n1", cc="cc")
+S.calc("pcr_tot", "Total ECL % of gross loans (reported as 'PCR on overall AUM')", "=[etot]/[s_tot]", fmt="p2")
+S.inp("gnpa_rep", "Gross NPA % (reported)", O["Gross NPA / Stage 3 (%)"], fmt="p2")
+S.inp("nnpa_rep", "Net NPA % (reported)", O["Net NPA / Stage 3 (%)"], fmt="p2")
+S.inp("pcr_rep", "PCR on GNPA (reported)", O["PCR - Stage 3 (%)"], fmt="p1")
+S.inp("dpd30", "30+ DPD %", O["30+ DPD (%)"], fmt="p2")
+S.inp("dpd1", "1+ DPD %", O["1+ DPD (%)"], fmt="p2")
+S.calc("s2s3", "Stage 2 + Stage 3 as % of gross loans", "=([s2]+[s3])/[s_tot]", fmt="p2")
+S.calc("pcr_gap", "Stage-3 PCR - change vs Q1FY26 (pp)", "=([c3]-[c3@y])*100", fmt="n1", cols="F")
+S.note("Stage-3 PCR fell from 50% to ~40% as the Stage-3 pool grew 55% on a secured, collateral-backed book; Stage-1 coverage was released from 0.29% to 0.14% in FY26 (model keeps these as-reported).")
+
+S.section("5. BALANCE SHEET (period-end)")
+bs_section(S,
+           [("b_eq", "Total equity", [65742, 68067, 70830, 73802, 76534])],
+           [("b_tp", "Trade payables", [273, 291, 281, 318, 383]), ("b_ds", "Debt securities", [7763, 7945, 7699, 7832, 5539]), ("b_bor", "Borrowings other than debt securities", [70955, 75815, 74285, 74172, 73121]), ("b_ofl", "Other financial liabilities", [1484, 991, 939, 1059, 1622]), ("b_nfl", "Non-financial liabilities", [1079, 1239, 881, 715, 1110])],
+           [("a_cash", "Cash & cash equivalents", [14726, 15230, 17138, 16179, 15965]), ("a_bank", "Bank balances other than cash", [4439, 7017, 4163, 5311, 935]), ("loans", "Loans (net of ECL; incl. ICDs)", [122198, 126072, 127305, 129848, 134809]), ("a_inv", "Investments", [2159, 2197, 2235, 2271, 2311]), ("a_ofa", "Other financial assets", [872, 997, 962, 1408, 1342]), ("a_nfa", "Non-financial assets", [2902, 2835, 3113, 2882, 2948])],
+           div=D, fmt="n1")
+S.calc("liq", "Cash + bank + investments as % of total assets", "=([a_cash]+[a_bank]+[a_inv])/[ta]", fmt="p1", bold=True)
+S.calc("liq_borr", "Cash + bank + investments as % of borrowings", "=([a_cash]+[a_bank]+[a_inv])/[borr]", fmt="p1")
+S.calc("loan_chk", "Net loans less (gross loans - ECL) = inter-corporate deposits (~Rs 3 Cr)", "=[loans]-([s_tot]-[etot])", fmt="n1")
+S.inp("bv_rep", "Book value per share as reported (Rs)", O["Book Value per Share (Rs)"], fmt="n2")
+S.calc("shares_impl", "Implied shares (Cr) = PAT / EPS", "=[pat]/[eps]", fmt="n2")
+S.calc("bvps", "Book value per share (Rs, computed)", "=[nw]/[shares_impl]", fmt="n1", bold=True)
+
+S.sub("Capital adequacy")
+S.inp("crar", "CRAR (%; disclosed at year-end only)", [ND, ND, ND, O["CRAR (%)"][3], ND], fmt="p1")
+S.note("Five-Star discloses CRAR only in the annual / year-end filing; the deck carries leverage (total assets / net worth ~2.1x) instead.")
+
+add_mix(S, "Five-Star")
+S.note("Source: Q1FY26-Q1FY27 investor presentations (P&L, balance sheet, ECL provisioning, financial ratios, liability franchise, loan book & disbursement). P&L carried over from the earlier build in Rs Cr; balance sheet and stage tables in Rs Mn converted /10.")
+
+if __name__ == "__main__":
+    last, errs = S.write(PATH, carry_note=old_commentary(PATH))
+    print("rows to", last, "errors:", errs)

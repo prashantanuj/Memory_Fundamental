@@ -1,0 +1,1158 @@
+=====PAGE 3=====
+FORM L-1-A-RA
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Revenue Account for the quarter ended March 31, 2024
+ | Policyholders’ Account (Technical Account)
+ | (₹ Lakhs)
+Non-Linked Business
+ | Schedule
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Ref. Form |  | Grand Total
+Variable | Variable | Variable
+ | No. |  | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Premiums earned – net
+ | (a) Premium |   | L-4 |   | 621,790 |   | 12,999 |   | 2,156 |   | - |   | 636,945 |   | 187,540 |   | - |   | 2,516 |   | - |   | - |   | 190,056 |   | 572,921 |   | 108,718 |   | 5,257 |   | 1,078 |   | 27 |   | 688,001 |   | 1,515,002
+ | (b) Reinsurance ceded |   | (642) |   | - |   | (1,299) |   | - |   | (1,941) |   | (297) |   | - |   | - |   | - |   | - |   | (297) |   | (33,647) |   | (5) |   | - |   | (266) |   | - |   | (33,918) |   | (36,156)
+ | (c) Reinsurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Income from Investments
+ | (a) Interest, Dividends & Rent – Gross |   | 69,464 |   | 9,600 |   | 942 |   | - |   | 80,006 |   | 49,851 |   | - |   | 2,757 |   | - |   | - |   | 52,608 |   | 94,641 |   | 23,727 |   | 2,631 |   | 142 |   | 241 |   | 121,382 |   | 253,996
+ | (b) Profit on sale/redemption of investments |   | 388,554 |   | 42,344 |   | 8,952 |   | - |   | 439,850 |   | 9,923 |   | - |   | 136 |   | - |   | - |   | 10,059 |   | 3,588 |   | 73 |   | 1 |   | - |   | - |   | 3,662 |   | 453,571
+ | (c) (Loss on sale/ redemption of investments) |   | (15,855) |   | (1,522) |   | (122) |   | - |   | (17,499) |   | (443) |   | - |   | - |   | - |   | - |   | (443) |   | (1,441) |   | (24) |   | (1) |   | - |   | - |   | (1,466) |   | (19,408)
+ | (d)Transfer/Gain on revaluation/change in fair value* |   | 39,536 |   | (17,352) |   | (5,381) |   | - |   | 16,803 |   | - |   | - |   | - |   | - |   | - |   | - |   | 8,770 |   | 44 |   | - |   | - |   | - |   | 8,814 |   | 25,617
+ | (e) (Amortisation of Premium)/ Discount on investments |   | 15,098 |   | 1,100 |   | (79) |   | - |   | 16,119 |   | 277 |   | - |   | (11) |   | - |   | - |   | 266 |   | (3,523) |   | (178) |   | 84 |   | - |   | (14) |   | (3,631) |   | 12,754
+ | Other Income
+ | (a) Income on unclaimed amount of policyholders |  
+1,567 |   | - |   | - |   | - |   | 1,567 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 1,567
+ | (b) Fees and charges |   | 3 |   | - |   | - |   | - |   | 3 |   | 2,200 |   | - |   | - |   | - |   | - |   | 2,200 |   | 1,485 |   | 7 |   | - |   | - |   | - |   | 1,492 |   | 3,695
+ | (c) Miscellaneous income |   | 83 |   | 3 |   | - |   | - |   | 86 |   | 29 |   | - |   | 1 |   | - |   | - |   | 30 |   | 94 |   | 16 |   | 1 |   | - |   | - |   | 111 |   | 227
+ | Contribution from Shareholders' A/c |   | - |   | - |   | - |   | -
+ | (a) Towards Excess Expenses of Management |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (b) Towards deficit funding and others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 14,170 |   | 29,462 |   | (31) |   | 4,681 |   | (1) |   | 48,281 |   | 48,281
+ | Total (A) |   | 1,119,598 |   | 47,172 |   | 5,169 |   | - |   | 1,171,939 |   | 249,080 |   | - |   | 5,399 |   | - |   | - |   | 254,479 |   | 657,058 |   | 161,840 |   | 7,942 |   | 5,635 |   | 253 |   | 832,728 |   | 2,259,146
+ | Commission |   | L-5 |   | 21,682 |   | 30 |   | 14 |   | - |   | 21,726 |   | 35,680 |   | - |   | 954 |   | - |   | - |   | 36,634 |   | 85,155 |   | 12,991 |   | (2) |   | 87 |   | - |   | 98,231 |   | 156,591
+ | Operating Expenses related to Insurance Business |   | L-6 |   | 27,800 |   | 287 |   | 138 |   | - |   | 28,225 |   | 15,678 |   | - |   | 274 |   | - |   | - |   | 15,952 |   | 44,941 |   | 8,902 |   | 30 |   | 341 |   | 2 |   | 54,216 |   | 98,393
+ | Provision for doubtful debts |   | (41) |   | (1) |   | (1) |   | - |   | (43) |   | (23) |   | - |   | - |   | - |   | - |   | (23) |   | (28) |   | (11) |   | - |   | (3) |   | - |   | (42) |   | (108)
+ | Bad debts written off |   | 57 |   | - |   | - |   | - |   | 57 |   | 28 |   | - |   | 1 |   | - |   | - |   | 29 |   | 34 |   | 21 |   | - |   | - |   | - |   | 55 |   | 141
+ | Provisions (other than taxation)
+ | (a) For diminution in the value of investments (Net) |   | - |   | - |   | - |   | - |   | - |   | (3,202) |   | - |   | (44) |   | - |   | - |   | (3,246) |   | (1,822) |   | - |   | - |   | - |   | - |   | (1,822) |   | (5,068)
+ | (b) For others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Goods and Services Tax on ULIP Charges |   | 16,427 |   | 761 |   | 511 |   | - |   | 17,699 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 17,699
+ | Total (B) |   | 65,925 |   | 1,077 |   | 662 |   | - |   | 67,664 |   | 48,161 |   | - |   | 1,185 |   | - |   | - |   | 49,346 |   | 128,280 |   | 21,903 |   | 28 |   | 425 |   | 2 |   | 150,638 |   | 267,648
+ | Benefits Paid (Net) |   | L-7 |   | 977,652 |   | 54,669 |   | 1,388 |   | - |   | 1,033,709 |   | 83,740 |   | - |   | 4,573 |   | - |   | - |   | 88,313 |   | 93,145 |   | 23,946 |   | 1,289 |   | 152 |   | 442 |   | 118,974 |   | 1,240,996
+ | Interim & Terminal Bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 10,613 |   | - |   | 9 |   | - |   | - |   | 10,622 |   | - |   | - |   | - |   | - |   | - |   | - |   | 10,622
+ | Change in valuation of liability in respect of life policies
+ | (a) Gross** |   | 3,702 |   | (3,622) |   | 463 |   | - |   | 543 |   | 100,954 |   | - |   | 1,937 |   | - |   | - |   | 102,891 |   | 420,978 |   | 115,991 |   | 6,625 |   | 6,324 |   | (215) |   | 549,703 |   | 653,137
+ | (b) Amount ceded in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 14,655 |   | - |   | - |   | (1,266) |   | - |   | 13,389 |   | 13,389
+ | (c) Amount accepted in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) Fund Reserve for Linked Policies |   | 139,301 |   | (8,590) |   | 2,330 |   | - |   | 133,041 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 133,041
+ | (e) Fund for Discontinued Policies |   | (83,838) |   | (68) |   | - |   | - |   | (83,906) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (83,906)
+ | Total (C) |   | 1,036,817 |   | 42,389 |   | 4,181 |   | - |   | 1,083,387 |   | 195,307 |   | - |   | 6,519 |   | - |   | - |   | 201,826 |   | 528,778 |   | 139,937 |   | 7,914 |   | 5,210 |   | 227 |   | 682,066 |   | 1,967,279
+ | Surplus/(deficit) (D) =(A)-(B)-(C) |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 5,612 |   | - |   | (2,305) |   | - |   | - |   | 3,307 |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 24,219
+ | Provision for taxation
+ | (a) Current tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | (3,629) |   | - |   | - |   | - |   | - |   | (3,629) |   | - |   | - |   | - |   | - |   | - |   | - |   | (3,629)
+ | (b) Deferred tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Surplus/(deficit) after tax |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 1,983 |   | - |   | (2,305) |   | - |   | - |   | (322) |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 20,590
+ | Amount transferred from Shareholders' Account (Non-technical Account) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Amount available for appropriation |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 1,983 |   | - |   | (2,305) |   | - |   | - |   | (322) |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 20,590
+ | Appropriations
+ | Transfer to Shareholders’ Account |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 10,425 |   | - |   | 444 |   | - |   | - |   | 10,869 |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 31,781
+ | Transfer to Other Reserves |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Balance being Funds for Future Appropriations |   | - |   | - |   | - |   | - |   | - |   | (8,442) |   | - |   | (2,749) |   | - |   | - |   | (11,191) |   | - |   | - |   | - |   | - |   | - |   | - |   | (11,191)
+ | Total |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 1,983 |   | - |   | (2,305) |   | - |   | - |   | (322) |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 20,590
+ | Funds for future appropriation
+ | Opening balance as at January 1, 2024 |   | - |   | - |   | - |   | - |   | - |   | 87,922 |   | - |   | 51,927 |   | - |   | - |   | 139,849 |   | - |   | - |   | - |   | - |   | - |   | - |   | 139,849
+ | Add: Current period appropriation |   | - |   | - |   | - |   | - |   | - |   | (8,442) |   | - |   | (2,749) |   | - |   | - |   | (11,191) |   | - |   | - |   | - |   | - |   | - |   | - |   | (11,191)
+ | Balance carried forward to Balance Sheet |   | - |   | - |   | - |   | - |   | - |   | 79,480 |   | - |   | 49,178 |   | - |   | - |   | 128,658 |   | - |   | - |   | - |   | - |   | - |   | - |   | 128,658
+ | The total surplus as mentioned below :
+ | (a) Interim & Terminal bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 10,613 |   | - |   | 9 |   | - |   | - |   | 10,622 |   | - |   | - |   | - |   | - |   | - |   | - |   | 10,622
+ | (b) Allocation of bonus to Policyholders |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) Surplus shown in the Revenue account |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 1,983 |   | - |   | (2,305) |   | - |   | - |   | (322) |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 20,590
+ | (d) Total Surplus :[(a)+(b)+( c)] |   | 16,856 |   | 3,706 |   | 326 |   | - |   | 20,888 |   | 12,596 |   | - |   | (2,296) |   | - |   | - |   | 10,300 |   | - |   | - |   | - |   | - |   | 24 |   | 24 |   | 31,212
+ | * Represents the deemed realised gain as per norms specified by the Authority
+ | ** Represents Mathematical Reserves after allocation of bonus
+ | The schedules referred to herein form an integral part of the Standalone Revenue Account.
+
+=====PAGE 4=====
+FORM L-1-A-RA
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Revenue Account for the year ended March 31, 2024
+ | Policyholders’ Account (Technical Account)
+ | (₹ Lakhs)
+Non-Linked Business
+ | Schedule
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Ref. Form |  | Grand Total
+Variable | Variable | Variable
+ | No. |  | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Premiums earned – net
+ | (a) Premium |   | L-4 |   | 1,908,516 |   | 44,765 |   | 5,804 |   | - |   | 1,959,085 |   | 526,093 |   | - |   | 3,039 |   | - |   | - |   | 529,132 |   | 1,541,228 |   | 253,059 |   | 35,579 |   | 3,859 |   | 1,622 |   | 1,835,347 |   | 4,323,564
+ | (b) Reinsurance ceded |   | (2,266) |   | (1) |   | (5,230) |   | - |   | (7,497) |   | (974) |   | - |   | - |   | - |   | - |   | (974) |   | (138,117) |   | (5) |   | - |   | (1,004) |   | - |   | (139,126) |   | (147,597)
+ | (c) Reinsurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Income from Investments
+ | (a) Interest, Dividends & Rent – Gross |   | 327,335 |   | 39,611 |   | 3,839 |   | - |   | 370,785 |   | 189,910 |   | - |   | 11,127 |   | - |   | - |   | 201,037 |   | 347,593 |   | 89,086 |   | 10,037 |   | 556 |   | 1,100 |   | 448,372 |   | 1,020,194
+ | (b) Profit on sale/redemption of investments |   | 1,228,144 |   | 97,401 |   | 14,986 |   | - |   | 1,340,531 |   | 92,906 |   | - |   | 366 |   | - |   | - |   | 93,272 |   | 75,566 |   | 634 |   | 10 |   | - |   | - |   | 76,210 |   | 1,510,013
+ | (c) (Loss on sale/ redemption of investments) |   | (104,407) |   | (7,965) |   | (886) |   | - |   | (113,258) |   | (2,404) |   | - |   | (261) |   | - |   | - |   | (2,665) |   | (3,595) |   | (58) |   | (1) |   | - |   | - |   | (3,654) |   | (119,577)
+ | (d)Transfer/Gain on revaluation/change in fair value* |   | 2,082,127 |   | 75,627 |   | 9,698 |   | - |   | 2,167,452 |   | - |   | - |   | - |   | - |   | - |   | - |   | 1,178 |   | (609) |   | - |   | - |   | - |   | 569 |   | 2,168,021
+ | (e) (Amortisation of Premium)/ Discount on investments |   | 61,932 |   | 4,737 |   | 96 |   | - |   | 66,765 |   | 1,570 |   | - |   | (155) |   | - |   | - |   | 1,415 |   | 4,682 |   | 3,363 |   | 212 |   | (1) |   | (54) |   | 8,202 |   | 76,382
+ | Other Income
+ | (a) Income on unclaimed amount of policyholders |  
+6,541 |   | - |   | - |   | - |   | 6,541 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 6,541
+ | (b) Fees and charges |   | 6 |   | - |   | - |   | - |   | 6 |   | 8,077 |   | - |   | 1 |   | - |   | - |   | 8,078 |   | 5,574 |   | 21 |   | - |   | 1 |   | - |   | 5,596 |   | 13,680
+ | (c) Miscellaneous income |   | 92 |   | 3 |   | - |   | - |   | 95 |   | 31 |   | - |   | 1 |   | - |   | - |   | 32 |   | 99 |   | 17 |   | 1 |   | - |   | - |   | 117 |   | 244
+ | Contribution from Shareholders' A/c |   | - |   | - |   | - |   | -
+ | (a) Towards Excess Expenses of Management |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (b) Towards deficit funding and others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 120,854 |   | 53,487 |   | 135 |   | 4,786 |   | 2 |   | 179,264 |   | 179,264
+ | Total (A) |   | 5,508,020 |   | 254,178 |   | 28,307 |   | - |   | 5,790,505 |   | 815,209 |   | - |   | 14,118 |   | - |   | - |   | 829,327 |   | 1,955,062 |   | 398,995 |   | 45,973 |   | 8,197 |   | 2,670 |   | 2,410,897 |   | 9,030,729
+ | Commission |   | L-5 |   | 54,651 |   | 72 |   | 22 |   | - |   | 54,745 |   | 85,163 |   | - |   | 960 |   | - |   | - |   | 86,123 |   | 208,607 |   | 22,457 |   | 10 |   | 254 |   | - |   | 231,328 |   | 372,196
+ | Operating Expenses related to Insurance Business |   | L-6 |   | 100,867 |   | 1,286 |   | 512 |   | - |   | 102,665 |   | 62,767 |   | - |   | 339 |   | - |   | - |   | 63,106 |   | 225,175 |   | 19,863 |   | 255 |   | 1,508 |   | 27 |   | 246,828 |   | 412,599
+ | Provision for doubtful debts |   | (88) |   | (2) |   | (1) |   | - |   | (91) |   | (41) |   | - |   | - |   | - |   | - |   | (41) |   | (47) |   | (14) |   | - |   | (4) |   | - |   | (65) |   | (197)
+ | Bad debts written off |   | 305 |   | 1 |   | - |   | - |   | 306 |   | 123 |   | - |   | 1 |   | - |   | - |   | 124 |   | 176 |   | 51 |   | - |   | 1 |   | - |   | 228 |   | 658
+ | Provisions (other than taxation)
+ | (a) For diminution in the value of investments (Net) |   | - |   | - |   | - |   | - |   | - |   | (2,897) |   | - |   | (44) |   | - |   | - |   | (2,941) |   | (1,822) |   | - |   | - |   | - |   | - |   | (1,822) |   | (4,763)
+ | (b) For others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Goods and Services Tax on ULIP Charges |   | 60,991 |   | 3,056 |   | 1,984 |   | - |   | 66,031 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 66,031
+ | Total (B) |   | 216,726 |   | 4,413 |   | 2,517 |   | - |   | 223,656 |   | 145,115 |   | - |   | 1,256 |   | - |   | - |   | 146,371 |   | 432,089 |   | 42,357 |   | 265 |   | 1,759 |   | 27 |   | 476,497 |   | 846,524
+ | Benefits Paid (Net) |   | L-7 |   | 3,151,781 |   | 178,334 |   | 5,095 |   | - |   | 3,335,210 |   | 234,866 |   | - |   | 20,563 |   | - |   | - |   | 255,429 |   | 278,722 |   | 81,229 |   | 18,634 |   | 452 |   | 4,915 |   | 383,952 |   | 3,974,591
+ | Interim Bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 25,975 |   | - |   | 33 |   | - |   | - |   | 26,008 |   | - |   | - |   | - |   | - |   | - |   | - |   | 26,008
+ | Change in valuation of liability in respect of life policies
+ | (a) Gross** |   | 17,847 |   | (1,343) |   | 423 |   | - |   | 16,927 |   | 428,067 |   | - |   | (9,930) |   | - |   | - |   | 418,137 |   | 1,220,113 |   | 275,409 |   | 27,074 |   | 7,716 |   | (2,314) |   | 1,527,998 |   | 1,963,062
+ | (b) Amount ceded in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 24,198 |   | - |   | - |   | (1,730) |   | - |   | 22,468 |   | 22,468
+ | (c) Amount accepted in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (60) |   | - |   | - |   | - |   | - |   | (60) |   | (60)
+ | (d) Fund Reserve for Linked Policies |   | 2,191,483 |   | 59,793 |   | 17,216 |   | - |   | 2,268,492 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 2,268,492
+ | (e) Fund for Discontinued Policies |   | (190,162) |   | 106 |   | - |   | - |   | (190,056) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (190,056)
+ | Total (C) |   | 5,170,949 |   | 236,890 |   | 22,734 |   | - |   | 5,430,573 |   | 688,908 |   | - |   | 10,666 |   | - |   | - |   | 699,574 |   | 1,522,973 |   | 356,638 |   | 45,708 |   | 6,438 |   | 2,601 |   | 1,934,358 |   | 8,064,505
+ | Surplus/(deficit) (D) =(A)-(B)-(C) |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (18,814) |   | - |   | 2,196 |   | - |   | - |   | (16,618) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 119,700
+ | Provision for taxation
+ | (a) Current tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | (10,782) |   | - |   | - |   | - |   | - |   | (10,782) |   | - |   | - |   | - |   | - |   | - |   | - |   | (10,782)
+ | (b) Deferred tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Surplus/(deficit) after tax |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (29,596) |   | - |   | 2,196 |   | - |   | - |   | (27,400) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 108,918
+ | Amount transferred from Shareholders' Account (Non-technical Account) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Amount available for appropriation |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (29,596) |   | - |   | 2,196 |   | - |   | - |   | (27,400) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 108,918
+ | Appropriations
+ | Transfer to Shareholders’ Account |  
+120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | 10,426 |   | - |   | 444 |   | - |   | - |   | 10,870 |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 147,188
+ | Transfer to Other Reserves |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Balance being Funds for Future Appropriations |   | - |   | - |   | - |   | - |   | - |   | (40,021) |   | - |   | 1,752 |   | - |   | - |   | (38,269) |   | - |   | - |   | - |   | - |   | - |   | - |   | (38,269)
+ | Total |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (29,595) |   | - |   | 2,196 |   | - |   | - |   | (27,399) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 108,919
+ | Funds for future appropriation
+ | Opening balance as at April 1, 2023 |   | - |   | - |   | - |   | - |   | - |   | 119,502 |   | - |   | 47,425 |   | - |   | - |   | 166,927 |   | - |   | - |   | - |   | - |   | - |   | - |   | 166,927
+ | Add: Current period appropriation |   | - |   | - |   | - |   | - |   | - |   | (40,021) |   | - |   | 1,752 |   | - |   | - |   | (38,269) |   | - |   | - |   | - |   | - |   | - |   | - |   | (38,269)
+ | Balance carried forward to Balance Sheet |   | - |   | - |   | - |   | - |   | - |   | 79,481 |   | - |   | 49,177 |   | - |   | - |   | 128,658 |   | - |   | - |   | - |   | - |   | - |   | - |   | 128,658
+ | The total surplus as mentioned below :
+ | (a) Interim & Terminal bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 25,975 |   | - |   | 33 |   | - |   | - |   | 26,008 |   | - |   | - |   | - |   | - |   | - |   | - |   | 26,008
+ | (b) Allocation of bonus to Policyholders |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) Surplus shown in the Revenue account |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (29,596) |   | - |   | 2,196 |   | - |   | - |   | (27,400) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 108,918
+ | (d) Total Surplus :[(a)+(b)+( c)] |   | 120,345 |   | 12,875 |   | 3,056 |   | - |   | 136,276 |   | (3,621) |   | - |   | 2,229 |   | - |   | - |   | (1,392) |   | - |   | - |   | - |   | - |   | 42 |   | 42 |   | 134,926
+ | * Represents the deemed realised gain as per norms specified by the Authority
+ | ** Represents Mathematical Reserves after allocation of bonus
+ | The schedules referred to herein form an integral part of the Standalone Revenue Account.
+
+=====PAGE 5=====
+FORM L-1-A-RA
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Revenue Account for the quarter ended March 31, 2023
+ | Policyholders’ Account (Technical Account)
+ | ( | ₹ |   | Lakhs)
+Non-Linked Business
+ | Schedule
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Ref. Form |  | Grand Total
+Variable | Variable | Variable
+ | No. |  | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Premiums earned – net
+ | (a) Premium |   | L-4 |   | 529,628 |   | 13,763 |   | 2,375 |   | - |   | 545,766 |   | 164,176 |   | - |   | 572 |   | - |   | - |   | 164,748 |   | 509,522 |   | 60,732 |   | 17,336 |   | 1,073 |   | 26 |   | 588,689 |   | 1,299,203
+ | (b) Reinsurance ceded |   | (328) |   | - |   | (1,300) |   | - |   | (1,628) |   | (164) |   | - |   | - |   | - |   | - |   | (164) |   | (34,336) |   | (1) |   | - |   | (231) |   | - |   | (34,568) |   | (36,360)
+ | (c) Reinsurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 68 |   | - |   | - |   | - |   | - |   | 68 |   | 68
+ | Income from Investments
+ | (a) Interest, Dividends & Rent – Gross |   | 71,304 |   | 9,135 |   | 835 |   | - |   | 81,274 |   | 42,451 |   | - |   | 2,733 |   | - |   | - |   | 45,184 |   | 72,245 |   | 20,072 |   | 1,960 |   | 132 |   | 278 |   | 94,687 |   | 221,145
+ | (b) Profit on sale/redemption of investments |   | 209,269 |   | 16,124 |   | 989 |   | - |   | 226,382 |   | 2,630 |   | - |   | 3 |   | - |   | - |   | 2,633 |   | 4,942 |   | - |   | - |   | - |   | 1 |   | 4,943 |   | 233,958
+ | (c) (Loss on sale/ redemption of investments) |   | (46,966) |   | (4,843) |   | (530) |   | - |   | (52,339) |   | (521) |   | - |   | - |   | - |   | - |   | (521) |   | (1,049) |   | - |   | - |   | - |   | - |   | (1,049) |   | (53,909)
+ | (d)Transfer/Gain on revaluation/change in fair value* |   | (576,314) |   | (31,031) |   | (2,793) |   | - |   | (610,138) |   | - |   | - |   | - |   | - |   | - |   | - |   | (1,148) |   | (122) |   | - |   | - |   | - |   | (1,270) |   | (611,408)
+ | (e) (Amortisation of Premium)/ Discount on investments |   | 16,841 |   | 1,319 |   | 77 |   | - |   | 18,237 |   | (534) |   | - |   | (93) |   | - |   | - |   | (627) |   | 1,315 |   | 735 |   | 38 |   | (2) |   | (13) |   | 2,073 |   | 19,683
+ | Other Income
+ | (a) Income on unclaimed amount of policyholders |  
+1,522 |   | - |   | - |   | - |   | 1,522 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 1,522
+ | (b) Fees and charges |   | 1 |   | - |   | - |   | - |   | 1 |   | 1,610 |   | - |   | - |   | - |   | - |   | 1,610 |   | 1,205 |   | 5 |   | - |   | - |   | - |   | 1,210 |   | 2,821
+ | (c) Miscellaneous income |   | 7 |   | - |   | - |   | - |   | 7 |   | 3 |   | - |   | - |   | - |   | - |   | 3 |   | 9 |   | 1 |   | - |   | - |   | - |   | 10 |   | 20
+ | Contribution from Shareholders' A/c |   | - |   | - |   | - |   | -
+ | (a) Towards Excess Expenses of Management |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 26,377 |   | - |   | - |   | 183 |   | - |   | 26,560 |   | 26,560
+ | (b) Towards deficit funding and others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 52,191 |   | (6,405) |   | 905 |   | - |   | (10) |   | 46,681 |   | 46,681
+ | Total (A) |   | 204,964 |   | 4,467 |   | (347) |   | - |   | 209,084 |   | 209,651 |   | - |   | 3,215 |   | - |   | - |   | 212,866 |   | 631,341 |   | 75,017 |   | 20,239 |   | 1,155 |   | 282 |   | 728,034 |   | 1,149,984
+ | Commission |   | L-5 |   | 13,790 |   | 19 |   | 2 |   | - |   | 13,811 |   | 17,185 |   | - |   | 6 |   | - |   | - |   | 17,191 |   | 42,855 |   | 1,446 |   | - |   | 48 |   | - |   | 44,349 |   | 75,351
+ | Operating Expenses related to Insurance Business |   | L-6 |   | 21,477 |   | 348 |   | 123 |   | - |   | 21,948 |   | 14,365 |   | - |   | 39 |   | - |   | - |   | 14,404 |   | 117,396 |   | 2,546 |   | 75 |   | 312 |   | 3 |   | 120,332 |   | 156,684
+ | Provision for doubtful debts |   | (2) |   | - |   | - |   | - |   | (2) |   | - |   | - |   | - |   | - |   | - |   | - |   | (7) |   | (2) |   | - |   | (1) |   | - |   | (10) |   | (12)
+ | Bad debts written off |   | 66 |   | - |   | - |   | - |   | 66 |   | 53 |   | - |   | - |   | - |   | - |   | 53 |   | 130 |   | 10 |   | - |   | 1 |   | - |   | 141 |   | 260
+ | Provisions (other than taxation)
+ | (a) For diminution in the value of investments (Net) |   | - |   | - |   | - |   | - |   | - |   | 2,404 |   | - |   | - |   | - |   | - |   | 2,404 |   | 929 |   | - |   | - |   | - |   | - |   | 929 |   | 3,333
+ | (b) For others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Goods and Services Tax on ULIP Charges |   | 15,759 |   | 748 |   | 459 |   | - |   | 16,966 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 16,966
+ | Total (B) |   | 51,090 |   | 1,115 |   | 584 |   | - |   | 52,789 |   | 34,007 |   | - |   | 45 |   | - |   | - |   | 34,052 |   | 161,303 |   | 4,000 |   | 75 |   | 360 |   | 3 |   | 165,741 |   | 252,582
+ | Benefits Paid (Net) |   | L-7 |   | 680,169 |   | 58,128 |   | 1,282 |   | - |   | 739,579 |   | 46,626 |   | - |   | 5,027 |   | - |   | - |   | 51,653 |   | 57,644 |   | 18,574 |   | 2,391 |   | 41 |   | 192 |   | 78,842 |   | 870,074
+ | Interim Bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 5,986 |   | - |   | 7 |   | - |   | - |   | 5,993 |   | - |   | - |   | - |   | - |   | - |   | - |   | 5,993
+ | Change in valuation of liability in respect of life policies
+ | (a) Gross** |   | (2,909) |   | (2,808) |   | (4,326) |   | - |   | (10,043) |   | 104,231 |   | - |   | (1,582) |   | - |   | - |   | 102,649 |   | 275,195 |   | 52,443 |   | 17,773 |   | (88) |   | 58 |   | 345,381 |   | 437,987
+ | (b) Amount ceded in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 110,872 |   | - |   | - |   | 112 |   | - |   | 110,984 |   | 110,984
+ | (c) Amount accepted in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (50) |   | - |   | - |   | - |   | - |   | (50) |   | (50)
+ | (d) Fund Reserve for Linked Policies |   | (503,356) |   | (53,944) |   | (2,968) |   | - |   | (560,268) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (560,268)
+ | (e) Fund for Discontinued Policies |   | (56,981) |   | (974) |   | - |   | - |   | (57,955) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (57,955)
+ | Total (C) |   | 116,923 |   | 402 |   | (6,012) |   | - |   | 111,313 |   | 156,843 |   | - |   | 3,452 |   | - |   | - |   | 160,295 |   | 443,661 |   | 71,017 |   | 20,164 |   | 65 |   | 250 |   | 535,157 |   | 806,765
+ | Surplus/(deficit) (D) =(A)-(B)-(C) |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 18,801 |   | - |   | (282) |   | - |   | - |   | 18,519 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 90,637
+ | Provision for taxation
+ | (a) Current tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | (4,707) |   | - |   | - |   | - |   | - |   | (4,707) |   | - |   | - |   | - |   | - |   | - |   | - |   | (4,707)
+ | (b) Deferred tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Surplus/(deficit) after tax |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 14,094 |   | - |   | (282) |   | - |   | - |   | 13,812 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 85,930
+ | Amount transferred from Shareholders' Account (Non-technical Account) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Amount available for appropriation |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 14,094 |   | - |   | (282) |   | - |   | - |   | 13,812 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 85,930
+ | Appropriations
+ | Transfer to Shareholders’ Account |  
+36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 9,569 |   | - |   | 540 |   | - |   | - |   | 10,109 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 82,227
+ | Transfer to Other Reserves |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Balance being Funds for Future Appropriations |   | - |   | - |   | - |   | - |   | - |   | 4,525 |   | - |   | (822) |   | - |   | - |   | 3,703 |   | - |   | - |   | - |   | - |   | - |   | - |   | 3,703
+ | Total |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 14,094 |   | - |   | (282) |   | - |   | - |   | 13,812 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 85,930
+ | Funds for future appropriation
+ | Opening balance as at January 1, 2023 |   | - |   | - |   | - |   | - |   | - |   | 114,978 |   | - |   | 48,246 |   | - |   | - |   | 163,224 |   | - |   | - |   | - |   | - |   | - |   | - |   | 163,224
+ | Add: Current period appropriation |   | - |   | - |   | - |   | - |   | - |   | 4,525 |   | - |   | (822) |   | - |   | - |   | 3,703 |   | - |   | - |   | - |   | - |   | - |   | - |   | 3,703
+ | Balance carried forward to Balance Sheet |   | - |   | - |   | - |   | - |   | - |   | 119,503 |   | - |   | 47,424 |   | - |   | - |   | 166,927 |   | - |   | - |   | - |   | - |   | - |   | - |   | 166,927
+ | The total surplus as mentioned below :
+ | (a) Interim & Terminal bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 5,986 |   | - |   | 7 |   | - |   | - |   | 5,993 |   | - |   | - |   | - |   | - |   | - |   | - |   | 5,993
+ | (b) Allocation of bonus to Policyholders |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) Surplus shown in the Revenue account |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 14,094 |   | - |   | (282) |   | - |   | - |   | 13,812 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 85,930
+ | (d) Total Surplus :[(a)+(b)+( c)] |   | 36,951 |   | 2,950 |   | 5,081 |   | - |   | 44,982 |   | 20,080 |   | - |   | (275) |   | - |   | - |   | 19,805 |   | 26,377 |   | - |   | - |   | 730 |   | 29 |   | 27,136 |   | 91,923
+ | * Represents the deemed realised gain as per norms specified by the Authority
+ | ** Represents Mathematical Reserves after allocation of bonus
+ | The schedules referred to herein form an integral part of the Standalone Revenue Account.
+
+=====PAGE 6=====
+FORM L-1-A-RA
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Revenue Account for the year ended March 31, 2023
+ | Policyholders’ Account (Technical Account)
+ | (₹ Lakhs)
+Non-Linked Business
+ | Schedule
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Ref. Form |  | Grand Total
+Variable | Variable | Variable
+ | No. |  | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Premiums earned – net
+ | (a) Premium |   | L-4 |   | 1,813,782 |   | 43,414 |   | 6,263 |   | - |   | 1,863,459 |   | 472,294 |   | - |   | 1,689 |   | - |   | - |   | 473,983 |   | 1,319,589 |   | 245,443 |   | 85,945 |   | 3,834 |   | 1,025 |   | 1,655,836 |   | 3,993,278
+ | (b) Reinsurance ceded |   | (2,395) |   | (1) |   | (5,346) |   | - |   | (7,742) |   | (624) |   | - |   | - |   | - |   | - |   | (624) |   | (128,318) |   | (4) |   | - |   | (921) |   | - |   | (129,243) |   | (137,609)
+ | (c) Reinsurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 284 |   | - |   | - |   | - |   | - |   | 284 |   | 284
+ | Income from Investments
+ | (a) Interest, Dividends & Rent – Gross |   | 318,508 |   | 35,786 |   | 3,226 |   | - |   | 357,520 |   | 161,390 |   | - |   | 11,631 |   | - |   | - |   | 173,021 |   | 259,967 |   | 74,129 |   | 6,034 |   | 516 |   | 1,653 |   | 342,299 |   | 872,840
+ | (b) Profit on sale/redemption of investments |   | 923,046 |   | 63,890 |   | 6,503 |   | - |   | 993,439 |   | 30,840 |   | - |   | 3,977 |   | - |   | - |   | 34,817 |   | 36,143 |   | 501 |   | - |   | 3 |   | 217 |   | 36,864 |   | 1,065,120
+ | (c) (Loss on sale/ redemption of investments) |   | (231,341) |   | (22,719) |   | (3,246) |   | - |   | (257,306) |   | (14,970) |   | - |   | (466) |   | - |   | - |   | (15,436) |   | (3,908) |   | (2,623) |   | (41) |   | - |   | (362) |   | (6,934) |   | (279,676)
+ | (d)Transfer/Gain on revaluation/change in fair value* |   | (670,741) |   | (51,836) |   | (4,809) |   | - |   | (727,386) |   | - |   | - |   | - |   | - |   | - |   | - |   | (8,074) |   | (122) |   | - |   | - |   | - |   | (8,196) |   | (735,582)
+ | (e) (Amortisation of Premium)/ Discount on investments |   | 57,682 |   | 6,015 |   | 352 |   | - |   | 64,049 |   | (1,609) |   | - |   | (307) |   | - |   | - |   | (1,916) |   | 8,221 |   | 3,419 |   | 44 |   | (3) |   | (58) |   | 11,623 |   | 73,756
+ | Other Income
+ | (b) Income on unclaimed amount of policyholders |  
+5,186 |   | - |   | - |   | - |   | 5,186 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 5,186
+ | (c) Fees and charges |   | 3 |   | - |   | - |   | - |   | 3 |   | 5,532 |   | - |   | 1 |   | - |   | - |   | 5,533 |   | 4,354 |   | 20 |   | - |   | 1 |   | - |   | 4,375 |   | 9,911
+ | (d) Miscellaneous income |   | 28 |   | - |   | - |   | - |   | 28 |   | 8 |   | - |   | - |   | - |   | - |   | 8 |   | 21 |   | 4 |   | 1 |   | - |   | - |   | 26 |   | 62
+ | Contribution from Shareholders' A/c |   | - |   | - |   | - |   | -
+ | (a) Towards Excess Expenses of Management |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 26,377 |   | - |   | - |   | 183 |   | - |   | 26,560 |   | 26,560
+ | (b) Towards deficit funding and others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 141,962 |   | 10,632 |   | 947 |   | - |   | 142 |   | 153,683 |   | 153,683
+ | Total (A) |   | 2,213,758 |   | 74,549 |   | 2,943 |   | - |   | 2,291,250 |   | 652,861 |   | - |   | 16,525 |   | - |   | - |   | 669,386 |   | 1,656,618 |   | 331,399 |   | 92,930 |   | 3,613 |   | 2,617 |   | 2,087,177 |   | 5,047,813
+ | Commission |   | L-5 |   | 48,797 |   | 57 |   | 10 |   | - |   | 48,864 |   | 38,913 |   | - |   | 11 |   | - |   | - |   | 38,924 |   | 93,002 |   | 5,417 |   | 10 |   | 172 |   | - |   | 98,601 |   | 186,389
+ | Operating Expenses related to Insurance Business |   | L-6 |   | 95,533 |   | 1,294 |   | 485 |   | - |   | 97,312 |   | 44,367 |   | - |   | 157 |   | - |   | - |   | 44,524 |   | 303,764 |   | 11,011 |   | 388 |   | 1,300 |   | 24 |   | 316,487 |   | 458,323
+ | Provision for doubtful debts |   | 52 |   | (2) |   | 1 |   | - |   | 51 |   | 40 |   | - |   | - |   | - |   | - |   | 40 |   | 50 |   | 3 |   | - |   | 2 |   | - |   | 55 |   | 146
+ | Bad debts written off |   | 256 |   | 4 |   | - |   | - |   | 260 |   | 115 |   | - |   | - |   | - |   | - |   | 115 |   | 265 |   | 38 |   | - |   | 1 |   | - |   | 304 |   | 679
+ | Provisions (other than taxation)
+ | (a) For diminution in the value of investments (Net) |   | - |   | - |   | - |   | - |   | - |   | 3,918 |   | - |   | 30 |   | - |   | - |   | 3,948 |   | 1,489 |   | - |   | - |   | - |   | - |   | 1,489 |   | 5,437
+ | (b) For others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Goods and Services Tax on ULIP Charges |   | 61,186 |   | 3,105 |   | 1,800 |   | - |   | 66,091 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 66,091
+ | Total (B) |   | 205,824 |   | 4,458 |   | 2,296 |   | - |   | 212,578 |   | 87,353 |   | - |   | 198 |   | - |   | - |   | 87,551 |   | 398,570 |   | 16,469 |   | 398 |   | 1,475 |   | 24 |   | 416,936 |   | 717,065
+ | Benefits Paid (Net) |   | L-7 |   | 2,430,620 |   | 160,027 |   | 4,813 |   | - |   | 2,595,460 |   | 171,198 |   | - |   | 27,876 |   | - |   | - |   | 199,074 |   | 194,592 |   | 64,489 |   | 2,776 |   | 427 |   | 22,049 |   | 284,333 |   | 3,078,867
+ | Interim Bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 21,510 |   | - |   | 39 |   | - |   | - |   | 21,549 |   | - |   | - |   | - |   | - |   | - |   | - |   | 21,549
+ | Change in valuation of liability in respect of life policies
+ | (a) Gross** |   | 3,307 |   | 609 |   | (4,029) |   | - |   | (113) |   | 332,391 |   | - |   | (28,306) |   | - |   | - |   | 304,085 |   | 926,705 |   | 250,441 |   | 89,756 |   | 1,136 |   | (19,641) |   | 1,248,397 |   | 1,552,369
+ | (b) Amount ceded in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 110,320 |   | - |   | - |   | (222) |   | - |   | 110,098 |   | 110,098
+ | (c) Amount accepted in Reinsurance |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 55 |   | - |   | - |   | - |   | - |   | 55 |   | 55
+ | (d) Fund Reserve for Linked Policies |   | (424,460) |   | (99,806) |   | (6,642) |   | - |   | (530,908) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (530,908)
+ | (e) Fund for Discontinued Policies |   | (147,322) |   | (2,596) |   | - |   | - |   | (149,918) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (149,918)
+ | Total (C) |   | 1,862,145 |   | 58,234 |   | (5,858) |   | - |   | 1,914,521 |   | 525,099 |   | - |   | (391) |   | - |   | - |   | 524,708 |   | 1,231,672 |   | 314,930 |   | 92,532 |   | 1,341 |   | 2,408 |   | 1,642,883 |   | 4,082,112
+ | Surplus/(deficit) (D) =(A)-(B)-(C) |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 40,409 |   | - |   | 16,718 |   | - |   | - |   | 57,127 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 248,636
+ | Provision for taxation
+ | (a) Current tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | (18,423) |   | - |   | - |   | - |   | - |   | (18,423) |   | - |   | - |   | - |   | - |   | - |   | - |   | (18,423)
+ | (b) Deferred tax credit/(charge) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Surplus/(deficit) after tax |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 21,986 |   | - |   | 16,718 |   | - |   | - |   | 38,704 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 230,213
+ | Amount transferred from Shareholders' Account (Non-technical Account) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Amount available for appropriation |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 21,986 |   | - |   | 16,718 |   | - |   | - |   | 38,704 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 230,213
+ | Appropriations
+ | Transfer to Shareholders’ Account |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 9,569 |   | - |   | 540 |   | - |   | - |   | 10,109 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 201,618
+ | Transfer to Other Reserves |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Balance being Funds for Future Appropriations |   | - |   | - |   | - |   | - |   | - |   | 12,417 |   | - |   | 16,178 |   | - |   | - |   | 28,595 |   | - |   | - |   | - |   | - |   | - |   | - |   | 28,595
+ | Total |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 21,986 |   | - |   | 16,718 |   | - |   | - |   | 38,704 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 230,213
+ | Funds for future appropriation
+ | Opening balance as at April 1, 2022 |   | - |   | - |   | - |   | - |   | - |   | 107,086 |   | - |   | 31,246 |   | - |   | - |   | 138,332 |   | - |   | - |   | - |   | - |   | - |   | - |   | 138,332
+ | Add: Current period appropriation |   | - |   | - |   | - |   | - |   | - |   | 12,417 |   | - |   | 16,178 |   | - |   | - |   | 28,595 |   | - |   | - |   | - |   | - |   | - |   | - |   | 28,595
+ | Balance carried forward to Balance Sheet |   | - |   | - |   | - |   | - |   | - |   | 119,503 |   | - |   | 47,424 |   | - |   | - |   | 166,927 |   | - |   | - |   | - |   | - |   | - |   | - |   | 166,927
+ | The total surplus as mentioned below :
+ | (a) Interim & Terminal bonuses Paid |   | - |   | - |   | - |   | - |   | - |   | 21,510 |   | - |   | 39 |   | - |   | - |   | 21,549 |   | - |   | - |   | - |   | - |   | - |   | - |   | 21,549
+ | (b) Allocation of bonus to Policyholders |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) Surplus shown in the Revenue account |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 21,986 |   | - |   | 16,718 |   | - |   | - |   | 38,704 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 230,213
+ | (d) Total Surplus :[(a)+(b)+( c)] |   | 145,789 |   | 11,857 |   | 6,505 |   | - |   | 164,151 |   | 43,496 |   | - |   | 16,757 |   | - |   | - |   | 60,253 |   | 26,376 |   | - |   | - |   | 797 |   | 185 |   | 27,358 |   | 251,762
+ | * Represents the deemed realised gain as per norms specified by the Authority
+ | ** Represents Mathematical Reserves after allocation of bonus
+ | The schedules referred to herein form an integral part of the Standalone Revenue Account.
+
+=====PAGE 7=====
+FORM L-2-A-PL
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Profit & Loss Account for the quarter and year ended March 31, 2024
+ | Shareholders’ Account (Non-technical Account) |  | (₹ Lakhs)
+Schedule
+Quarter ended March | Year ended March 31, | Quarter ended March | Year ended March 31,
+ | Particulars | Ref. Form
+31, 2024 | 2024 | 31, 2023 | 2023
+No.
+ | Amounts transferred from the Policyholders Account (Technical Account) |   | 31,781 |   | 147,188 |   | 82,227 |   | 201,618
+ | Income From Investments
+ | (a) Interest, Dividends & Rent – Gross |  
+17,203 |   | 64,858 |   | 14,550 |   | 60,676
+ | (b) Profit on sale/redemption of investments |   | 25,104 |   | 81,700 |   | 11,769 |   | 29,719
+ | (c) (Loss on sale/ redemption of investments) |   | (323) |   | (9,324) |   | (67) |   | (1,544)
+ | (d) Amortisation of Premium / Discount on Investments (Net) |   | 707 |   | (313) |   | (348) |   | (1,243)
+ | Other Income |   | 46 |   | 1,431 |   | 42 |   | 129
+ | Total (A) |   | 74,519 |   | 285,540 |   | 108,173 |   | 289,355
+ | Expense other than those directly related to the insurance business |   | 165 |   | 910 |   | 449 |   | 1,055
+L-6A |  
+ | Contribution to Policyholders' A/c
+ | (a) Towards Excess Expenses of Management |   | - |   | - |   | 26,560 |   | 26,560
+ | (b) towards deficit funding and others |   | 48,281 |   | 179,264 |   | 46,681 |   | 153,683
+ | Managerial Remuneration* |   | 505 |   | 958 |   | 135 |   | 546
+ | Interest on subordinated debt |   | 2,044 |   | 8,233 |   | 2,027 |   | 8,220
+ | Expenses towards CSR activities |   | 90 |   | 265 |   | 228 |   | 396
+ | Penalties |   | - |   | - |   | - |   | -
+ | Bad debts written off |   | - |   | - |   | - |   | -
+ | Amount Transferred to Policyholders' Account |   | - |   | - |   | - |   | -
+ | Provisions (Other than taxation)
+ | (a) For diminution in the value of investments (Net) |   | - |   | 3,587 |   | 412 |   | 9,205
+ | (b) Provision for doubtful debts |   | - |   | - |   | - |   | -
+ | (c) Others |   | - |   | - |   | - |   | -
+ | Total (B) |   | 51,085 |   | 193,217 |   | 76,492 |   | 199,665
+ | Profit/ (Loss) before tax |   | 23,434 |   | 92,323 |   | 31,681 |   | 89,690
+ | Provision for Taxation
+ | (a) Current tax credit/(charge) |   | (6,058) |   | (7,084) |   | (8,194) |   | (8,623)
+ | (b) Deferred tax credit/(charge) |   | - |   | - |   | - |   | -
+ | Profit / (Loss) after tax |   | 17,376 |   | 85,239 |   | 23,487 |   | 81,067
+Appropriations
+ | (a) Balance at the beginning of the period |   | 540,150 |   | 480,921 |   | 457,434 |   | 407,760
+ | (b) Interim dividend paid |   | - |   | - |   | - |   | -
+ | (c) Final dividend paid |   | - |   | 8,634 |   | - |   | 7,906
+ | (d) Transfer to reserves/ other accounts |   | - |   | - |   | - |   | -
+ | Profit/Loss carried forward to Balance Sheet |   | 557,526 |   | 557,526 |   | 480,921 |   | 480,921
+ | *in excess of the allowable limits as prescribed by IRDAI
+ | The Schedules referred to herein form an integral part of the Standalone Profit and Loss Account.
+
+=====PAGE 8=====
+FORM L-3-A-BS
+ | Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Regn.No. 105 dated 24.11.2000
+ | Standalone Balance Sheet as at March 31, 2024
+ | (₹ Lakhs)
+Schedule Ref. | As at March 31, | As at March 31,
+ | Particulars |  
+Form No. | 2024 | 2023
+Sources Of Funds
+ | Shareholders’ Funds:
+144,062 |   | 143,857
+ | Share Capital |   | L-8, L-9,L-9A |  
+ | Share Application Money Pending Allotment |   | 35 |   | 19
+922,232 |   | 837,295
+ | Reserves And Surplus |   | L-10 |  
+34,529 |   | 28,007
+ | Credit/[Debit] Fair Value Change Account |  
+ | Sub-Total |   | 1,100,858 |   | 1,009,178
+120,000 |   | 120,000
+ | Borrowings |   | L-11 |  
+ | Policyholders’ Funds:
+502,730 |   | 283,269
+ | Credit/[Debit] Fair Value Change Account* |  
+ | Policy liabilities |   | 11,016,205 |   | 9,030,735
+ | Funds for discontinued policies
+ | (i) Discontinued on account of non-payment of premium |   | 691,323 |   | 880,087
+ | (ii) Others |   | 1,190 |   | 2,484
+ | Insurance Reserves |   | - |   | -
+ | Provision for Linked Liabilities |   | 15,791,727 |   | 13,523,235
+ | Sub-Total |   | 28,123,175 |   | 23,839,810
+ | Funds For Future Appropriations
+- |   | -
+ | Linked |  
+- |   | -
+ | Non-Linked (Non-Par) |  
+128,658 |   | 166,927
+ | Non-Linked (Par) |  
+- |   | -
+ | Deferred Tax Liabilities (Net) |  
+ | Total |   | 29,352,691 |   | 25,015,915
+Application Of Funds
+ | Investments
+1,057,549 |   | 985,141
+ | Shareholders’ |   | L-12 |  
+11,431,821 |   | 9,431,095
+ | Policyholders’ |   | L-13 |  
+16,484,240 |   | 14,405,806
+ | Assets Held To Cover Linked Liablities |   | L-14,L-14A |  
+176,064 |   | 131,412
+ | Loans |   | L-15 |  
+71,801 |   | 59,555
+ | Fixed Assets - net block |   | L-16 |  
+- |   | -
+ | Deferred Tax Assets (Net) |  
+ | Current Assets
+83,691 |   | 77,086
+ | Cash And Bank Balances |   | L-17 |  
+594,810 |   | 494,625
+ | Advances And Other Assets |   | L-18 |  
+678,501 |   | 571,711
+ | Sub-Total (A) |  
+544,032 |   | 566,244
+ | Current Liabilities |   | L-19 |  
+3,253 |   | 2,561
+ | Provisions |   | L-20 |  
+547,285 |   | 568,805
+ | Sub-Total (B) |  
+131,216 |   | 2,906
+ | Net Current Assets (C) = (A–B) |  
+- |   | -
+ | Miscellaneous Expenditure (To The Extent Not Written Off Or Adjusted) |   | L-21 |  
+- |   | -
+ | Debit Balance In Profit & Loss Account (Shareholders’ Account) |  
+- |   | -
+ | Defict In Revenue Account (Policyholders' Account) |  
+ | Total |   | 29,352,691 |   | 25,015,915
+ | *Includes Revaluation reserve on Investment property
+ | The Schedules referred to herein form an integral part of the Standalone Balance Sheet.
+Contingent Liabilities
+(₹ Lakhs)
+As at March 31, | As at March 31,
+Particulars |  
+2024 | 2023
+ | Partly paid-up investments* |   | 34,808 |   | 47,776
+ | Claims, other than against policies, not acknowledged as debts by the company comprising of:
+ | -Claims made by vendors for disputed payments |   | 1 |   | 5
+ | -Claims for damages made by landlords (of premises taken on lease) |   | 59 |   | 59
+ | -Claims made by employees and advisors for disputed dues and compensation |   | 42 |   | 48
+ | Underwriting commitments outstanding (in respect of shares and securities) |   | - |   | -
+ | Guarantees given by or on behalf of the Company by various banks in favour of government
+ | authorities, hospital and court |   | - |   | -
+ | Statutory demands/ liabilities in dispute, not provided for |   | 49,273 |   | 67
+ | Reinsurance obligations to the extent not provided for in accounts |   | - |   | -
+ | Others
+ | (a) Policy related claims under litigation in different consumer forums:
+ | -Claims for service deficiency |   | 983 |   | 881
+ | -Claims against repudiation |   | 24,419 |   | 20,933
+ | Total |   | 109,585 |   | 69,769
+ | *in respect of partly paid debentures & equity shares
+
+=====PAGE 9=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-4-PREMIUM SCHEDULE
+ | PREMIUM
+ | For the quarter ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | First year premiums |   | 138,917 |   | 52 |   | - |   | - |   | 138,969 |   | 49,998 |   | - |   | 2,022 |   | - |   | - |   | 52,020 |   | 46,932 |   | 56,584 |   | - |   | 135 |   | - |   | 103,651 |   | 294,640
+ | Renewal premiums |   | 413,451 |   | 5,895 |   | 2,156 |   | - |   | 421,502 |   | 137,542 |   | - |   | 489 |   | - |   | - |   | 138,031 |   | 271,618 |   | 10,717 |   | - |   | 937 |   | - |   | 283,272 |   | 842,805
+ | Single premiums |   | 69,422 |   | 7,052 |   | - |   | - |   | 76,474 |   | - |   | - |   | 5 |   | - |   | - |   | 5 |   | 254,371 |   | 41,417 |   | 5,257 |   | 6 |   | 27 |   | 301,078 |   | 377,557
+ | Total Premium |   | 621,790 |   | 12,999 |   | 2,156 |   | - |   | 636,945 |   | 187,540 |   | - |   | 2,516 |   | - |   | - |   | 190,056 |   | 572,921 |   | 108,718 |   | 5,257 |   | 1,078 |   | 27 |   | 688,001 |   | 1,515,002
+ | Premium Income from business written:
+ | In India |   | 621,790 |   | 12,999 |   | 2,156 |   | - |   | 636,945 |   | 187,540 |   | - |   | 2,516 |   | - |   | - |   | 190,056 |   | 572,921 |   | 108,718 |   | 5,257 |   | 1,078 |   | 27 |   | 688,001 |   | 1,515,002
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Total Premium |   | 621,790 |   | 12,999 |   | 2,156 |   | - |   | 636,945 |   | 187,540 |   | - |   | 2,516 |   | - |   | - |   | 190,056 |   | 572,921 |   | 108,718 |   | 5,257 |   | 1,078 |   | 27 |   | 688,001 |   | 1,515,002
+ | For the year ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | First year premiums |   | 352,445 |   | 420 |   | - |   | - |   | 352,865 |   | 125,657 |   | - |   | 2,022 |   | - |   | - |   | 127,679 |   | 144,028 |   | 78,127 |   | - |   | 455 |   | - |   | 222,610 |   | 703,154
+ | Renewal premiums |   | 1,372,769 |   | 19,518 |   | 5,804 |   | - |   | 1,398,091 |   | 400,436 |   | - |   | 1,012 |   | - |   | - |   | 401,448 |   | 628,171 |   | 24,610 |   | - |   | 3,362 |   | - |   | 656,143 |   | 2,455,682
+ | Single premiums |   | 183,302 |   | 24,827 |   | - |   | - |   | 208,129 |   | - |   | - |   | 5 |   | - |   | - |   | 5 |   | 769,029 |   | 150,322 |   | 35,579 |   | 42 |   | 1,622 |   | 956,594 |   | 1,164,728
+ | Total Premium |   | 1,908,516 |   | 44,765 |   | 5,804 |   | - |   | 1,959,085 |   | 526,093 |   | - |   | 3,039 |   | - |   | - |   | 529,132 |   | 1,541,228 |   | 253,059 |   | 35,579 |   | 3,859 |   | 1,622 |   | 1,835,347 |   | 4,323,564
+ | Premium Income from business written:
+ | In India |   | 1,908,516 |   | 44,765 |   | 5,804 |   | - |   | 1,959,085 |   | 526,093 |   | - |   | 3,039 |   | - |   | - |   | 529,132 |   | 1,541,228 |   | 253,059 |   | 35,579 |   | 3,859 |   | 1,622 |   | 1,835,347 |   | 4,323,564
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Total Premium |   | 1,908,516 |   | 44,765 |   | 5,804 |   | - |   | 1,959,085 |   | 526,093 |   | - |   | 3,039 |   | - |   | - |   | 529,132 |   | 1,541,228 |   | 253,059 |   | 35,579 |   | 3,859 |   | 1,622 |   | 1,835,347 |   | 4,323,564
+ | For the quarter ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | First year premiums |   | 80,409 |   | 249 |   | - |   | - |   | 80,658 |   | 47,150 |   | - |   | - |   | - |   | - |   | 47,150 |   | 124,120 |   | 11,245 |   | - |   | 111 |   | - |   | 135,476 |   | 263,284
+ | Renewal premiums |   | 426,925 |   | 6,725 |   | 2,375 |   | - |   | 436,025 |   | 117,026 |   | - |   | 572 |   | - |   | - |   | 117,598 |   | 168,458 |   | 3 |   | - |   | 944 |   | - |   | 169,405 |   | 723,028
+ | Single premiums |   | 22,294 |   | 6,789 |   | - |   | - |   | 29,083 |   | - |   | - |   | - |   | - |   | - |   | - |   | 216,944 |   | 49,484 |   | 17,336 |   | 18 |   | 26 |   | 283,808 |   | 312,891
+ | Total Premium |   | 529,628 |   | 13,763 |   | 2,375 |   | - |   | 545,766 |   | 164,176 |   | - |   | 572 |   | - |   | - |   | 164,748 |   | 509,522 |   | 60,732 |   | 17,336 |   | 1,073 |   | 26 |   | 588,689 |   | 1,299,203
+ | Premium Income from business written:
+ | In India |   | 529,628 |   | 13,763 |   | 2,375 |   | - |   | 545,766 |   | 164,176 |   | - |   | 572 |   | - |   | - |   | 164,748 |   | 509,522 |   | 60,732 |   | 17,336 |   | 1,073 |   | 26 |   | 588,689 |   | 1,299,203
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Total Premium |   | 529,628 |   | 13,763 |   | 2,375 |   | - |   | 545,766 |   | 164,176 |   | - |   | 572 |   | - |   | - |   | 164,748 |   | 509,522 |   | 60,732 |   | 17,336 |   | 1,073 |   | 26 |   | 588,689 |   | 1,299,203
+ | For the year ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | First year premiums |   | 282,607 |   | 882 |   | (1) |   | - |   | 283,488 |   | 95,169 |   | - |   | - |   | - |   | - |   | 95,169 |   | 243,421 |   | 26,913 |   | - |   | 392 |   | - |   | 270,726 |   | 649,383
+ | Renewal premiums |   | 1,409,034 |   | 21,569 |   | 6,264 |   | - |   | 1,436,867 |   | 377,125 |   | - |   | 1,689 |   | - |   | - |   | 378,814 |   | 432,979 |   | 3 |   | - |   | 3,363 |   | - |   | 436,345 |   | 2,252,026
+ | Single premiums |   | 122,141 |   | 20,963 |   | - |   | - |   | 143,104 |   | - |   | - |   | - |   | - |   | - |   | - |   | 643,189 |   | 218,527 |   | 85,945 |   | 79 |   | 1,025 |   | 948,765 |   | 1,091,869
+ | Total Premium |   | 1,813,782 |   | 43,414 |   | 6,263 |   | - |   | 1,863,459 |   | 472,294 |   | - |   | 1,689 |   | - |   | - |   | 473,983 |   | 1,319,589 |   | 245,443 |   | 85,945 |   | 3,834 |   | 1,025 |   | 1,655,836 |   | 3,993,278
+ | Premium Income from business written:
+1,813,782 |   | 43,414 |   | 6,263 |   | - |   | 1,863,459 |   | 472,294 |   | - |   | 1,689 |   | - |   | - |   | 473,983 |   | 1,319,589 |   | 245,443 |   | 85,945 |   | 3,834 |   | 1,025 |   | 1,655,836 |   | 3,993,278
+ | In India |  
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Total Premium |   | 1,813,782 |   | 43,414 |   | 6,263 |   | - |   | 1,863,459 |   | 472,294 |   | - |   | 1,689 |   | - |   | - |   | 473,983 |   | 1,319,589 |   | 245,443 |   | 85,945 |   | 3,834 |   | 1,025 |   | 1,655,836 |   | 3,993,278
+
+=====PAGE 10=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-5-COMMISSION SCHEDULE
+ | COMMISSION EXPENSES
+ | For the quarter ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |  | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Commission
+ | Direct – First year premiums |   | 11,277 |   | 1 |   | - |   | - |   | 11,278 |   | 21,957 |   | - |   | 487 |   | - |   | - |   | 22,444 |   | 20,275 |   | 7,628 |   | - |   | 37 |   | - |   | 27,940 |   | 61,662
+ | – Renewal premiums |   | 4,085 |   | 10 |   | 1 |   | - |   | 4,096 |   | 5,018 |   | - |   | 5 |   | - |   | - |   | 5,023 |   | 7,296 |   | 178 |   | - |   | 25 |   | - |   | 7,499 |   | 16,618
+ | – Single premiums |  
+135 |   | 1 |   | - |   | - |   | 136 |   | - |   | - |   | - |   | - |   | - |   | - |   | 48,567 |   | 243 |   | - |   | - |   | - |   | 48,810 |   | 48,946
+ | Gross Commission |   | 15,497 |   | 12 |   | 1 |   | - |   | 15,510 |   | 26,975 |   | - |   | 492 |   | - |   | - |   | 27,467 |   | 76,138 |   | 8,049 |   | - |   | 62 |   | - |   | 84,249 |   | 127,226
+ | Add: Commission on re-insurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Less: Commission on re-insurance ceded |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission |   | 15,497 |   | 12 |   | 1 |   | - |   | 15,510 |   | 26,975 |   | - |   | 492 |   | - |   | - |   | 27,467 |   | 76,138 |   | 8,049 |   | - |   | 62 |   | - |   | 84,249 |   | 127,226
+ | Rewards |   | 6,185 |   | 18 |   | 13 |   | - |   | 6,216 |   | 8,705 |   | - |   | 462 |   | - |   | - |   | 9,167 |   | 9,017 |   | 4,942 |   | (2) |   | 25 |   | - |   | 13,982 |   | 29,365
+ | Net Commission including rewards |   | 21,682 |   | 30 |   | 14 |   | - |   | 21,726 |   | 35,680 |   | - |   | 954 |   | - |   | - |   | 36,634 |   | 85,155 |   | 12,991 |   | (2) |   | 87 |   | - |   | 98,231 |   | 156,591
+ | Channel wise break-up of Commission and Rewards (Excluding
+ | Reinsurance commission):
+ | Individual agents |   | 8,634 |   | 29 |   | 14 |   | - |   | 8,677 |   | 10,240 |   | - |   | 122 |   | - |   | - |   | 10,362 |   | 8,622 |   | 7,423 |   | (2) |   | 44 |   | - |   | 16,087 |   | 35,126
+ | Corporate Agents -Others |   | 11,140 |   | 1 |   | - |   | - |   | 11,141 |   | 19,653 |   | - |   | 803 |   | - |   | - |   | 20,456 |   | 61,044 |   | 2,925 |   | - |   | 40 |   | - |   | 64,009 |   | 95,606
+ | Brokers |   | 1,906 |   | - |   | - |   | - |   | 1,906 |   | 5,590 |   | - |   | 19 |   | - |   | - |   | 5,609 |   | 15,255 |   | 2,637 |   | - |   | 2 |   | - |   | 17,894 |   | 25,409
+ | Micro Agents |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 71 |   | - |   | - |   | - |   | - |   | 71 |   | 71
+ | Direct Business - Online |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Direct Business - Others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Common Service Centre (CSC) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Web Aggregators |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 19 |   | - |   | - |   | - |   | - |   | 19 |   | 19
+ | Insurance Marketing Firm |   | 4 |   | - |   | - |   | - |   | 4 |   | 197 |   | - |   | 11 |   | - |   | - |   | 208 |   | 142 |   | 5 |   | - |   | - |   | - |   | 147 |   | 359
+ | Others
+ | -Point of sale (POS) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 1 |   | - |   | - |   | - |   | 1 |   | 1
+ | Net Commission including rewards |   | 21,684 |   | 30 |   | 14 |   | - |   | 21,728 |   | 35,680 |   | - |   | 955 |   | - |   | - |   | 36,635 |   | 85,153 |   | 12,991 |   | (2) |   | 86 |   | - |   | 98,228 |   | 156,591
+ | Commission and Rewards on (Excluding Reinsurance) Business
+ | written :
+ | In India |   | 21,684 |   | 30 |   | 14 |   | - |   | 21,728 |   | 35,680 |   | - |   | 955 |   | - |   | - |   | 36,635 |   | 85,153 |   | 12,991 |   | (2) |   | 86 |   | - |   | 98,228 |   | 156,591
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission including rewards |   | 21,684 |   | 30 |   | 14 |   | - |   | 21,728 |   | 35,680 |   | - |   | 955 |   | - |   | - |   | 36,635 |   | 85,153 |   | 12,991 |   | (2) |   | 86 |   | - |   | 98,228 |   | 156,591
+ | For the year ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Commission
+ | Direct – First year premiums |  
+29,735 |   | 9 |   | - |   | - |   | 29,744 |   | 50,870 |   | - |   | 487 |   | - |   | - |   | 51,357 |   | 59,409 |   | 13,567 |   | - |   | 116 |   | - |   | 73,092 |   | 154,193
+ | – Renewal premiums |  
+13,879 |   | 29 |   | 3 |   | - |   | 13,911 |   | 14,736 |   | - |   | 9 |   | - |   | - |   | 14,745 |   | 17,342 |   | 412 |   | - |   | 92 |   | - |   | 17,846 |   | 46,502
+ | – Single premiums |   | 353 |   | 2 |   | - |   | - |   | 355 |   | - |   | - |   | - |   | - |   | - |   | - |   | 107,910 |   | 1,455 |   | 10 |   | - |   | - |   | 109,375 |   | 109,730
+ | Gross Commission |   | 43,967 |   | 40 |   | 3 |   | - |   | 44,010 |   | 65,606 |   | - |   | 496 |   | - |   | - |   | 66,102 |   | 184,661 |   | 15,434 |   | 10 |   | 208 |   | - |   | 200,313 |   | 310,425
+ | Add: Commission on re-insurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Less: Commission on re-insurance ceded |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission |   | 43,967 |   | 40 |   | 3 |   | - |   | 44,010 |   | 65,606 |   | - |   | 496 |   | - |   | - |   | 66,102 |   | 184,661 |   | 15,434 |   | 10 |   | 208 |   | - |   | 200,313 |   | 310,425
+ | Rewards |   | 10,684 |   | 32 |   | 19 |   | - |   | 10,735 |   | 19,557 |   | - |   | 463 |   | - |   | - |   | 20,020 |   | 23,946 |   | 7,024 |   | - |   | 46 |   | - |   | 31,016 |   | 61,771
+ | Net Commission including rewards |   | 54,651 |   | 72 |   | 22 |   | - |   | 54,745 |   | 85,163 |   | - |   | 959 |   | - |   | - |   | 86,122 |   | 208,607 |   | 22,458 |   | 10 |   | 254 |   | - |   | 231,329 |   | 372,196
+ | Channel wise break-up of Commission and Rewards (Excluding
+ | Reinsurance commission):
+ | Individual agents |   | 18,366 |   | 67 |   | 22 |   | - |   | 18,455 |   | 28,062 |   | - |   | 126 |   | - |   | - |   | 28,188 |   | 23,875 |   | 10,481 |   | - |   | 122 |   | - |   | 34,478 |   | 81,121
+ | Corporate Agents -Others |   | 34,089 |   | 4 |   | - |   | - |   | 34,093 |   | 42,629 |   | - |   | 803 |   | - |   | - |   | 43,432 |   | 142,449 |   | 5,874 |   | 10 |   | 126 |   | - |   | 148,459 |   | 225,984
+ | Brokers |   | 2,187 |   | - |   | - |   | - |   | 2,187 |   | 14,069 |   | - |   | 19 |   | - |   | - |   | 14,088 |   | 41,336 |   | 6,005 |   | - |   | 7 |   | - |   | 47,348 |   | 63,623
+ | Micro Agents |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 322 |   | - |   | - |   | - |   | - |   | 322 |   | 322
+ | Direct Business - Online |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Direct Business - Others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Common Service Centre (CSC) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Web Aggregators |   | 1 |   | - |   | - |   | - |   | 1 |   | 1 |   | - |   | - |   | - |   | - |   | 1 |   | 84 |   | - |   | - |   | - |   | - |   | 84 |   | 86
+ | Insurance Marketing Firm |   | 8 |   | - |   | - |   | - |   | 8 |   | 401 |   | - |   | 11 |   | - |   | - |   | 412 |   | 541 |   | 36 |   | - |   | - |   | - |   | 577 |   | 997
+ | Others
+ | -Point of sale (POS) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 63 |   | - |   | - |   | - |   | 63 |   | 63
+ | Net Commission including rewards |   | 54,651 |   | 71 |   | 22 |   | - |   | 54,744 |   | 85,162 |   | - |   | 959 |   | - |   | - |   | 86,121 |   | 208,607 |   | 22,459 |   | 10 |   | 255 |   | - |   | 231,331 |   | 372,196
+ | Commission and Rewards on (Excluding Reinsurance) Business
+ | written :
+ | In India |   | 54,651 |   | 71 |   | 22 |   | - |   | 54,744 |   | 85,162 |   | - |   | 959 |   | - |   | - |   | 86,121 |   | 208,607 |   | 22,459 |   | 10 |   | 255 |   | - |   | 231,331 |   | 372,196
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission including rewards |   | 54,651 |   | 71 |   | 22 |   | - |   | 54,744 |   | 85,162 |   | - |   | 959 |   | - |   | - |   | 86,121 |   | 208,607 |   | 22,459 |   | 10 |   | 255 |   | - |   | 231,331 |   | 372,196
+
+=====PAGE 11=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-5-COMMISSION SCHEDULE
+ | COMMISSION EXPENSES
+ | For the quarter ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Commission
+ | Direct – First year premiums |   | 8,370 |   | 3 |   | - |   | - |   | 8,373 |   | 12,183 |   | - |   | - |   | - |   | - |   | 12,183 |   | 31,712 |   | 768 |   | - |   | 21 |   | - |   | 32,501 |   | 53,057
+ | – Renewal premiums |   | 4,843 |   | 13 |   | 1 |   | - |   | 4,857 |   | 4,270 |   | - |   | 6 |   | - |   | - |   | 4,276 |   | 4,867 |   | - |   | - |   | 26 |   | - |   | 4,893 |   | 14,026
+ | – Single premiums |  
+80 |   | - |   | - |   | - |   | 80 |   | - |   | - |   | - |   | - |   | - |   | - |   | 3,482 |   | 541 |   | - |   | - |   | - |   | 4,023 |   | 4,103
+ | Gross Commission |   | 13,293 |   | 16 |   | 1 |   | - |   | 13,310 |   | 16,453 |   | - |   | 6 |   | - |   | - |   | 16,459 |   | 40,061 |   | 1,309 |   | - |   | 47 |   | - |   | 41,417 |   | 71,186
+ | Add: Commission on re-insurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Less: Commission on re-insurance ceded |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission |   | 13,293 |   | 16 |   | 1 |   | - |   | 13,310 |   | 16,453 |   | - |   | 6 |   | - |   | - |   | 16,459 |   | 40,061 |   | 1,309 |   | - |   | 47 |   | - |   | 41,417 |   | 71,186
+ | Rewards |   | 497 |   | 3 |   | 1 |   | - |   | 501 |   | 732 |   | - |   | - |   | - |   | - |   | 732 |   | 2,793 |   | 138 |   | - |   | 1 |   | - |   | 2,932 |   | 4,165
+ | Net Commission including rewards |   | 13,790 |   | 19 |   | 2 |   | - |   | 13,811 |   | 17,185 |   | - |   | 6 |   | - |   | - |   | 17,191 |   | 42,854 |   | 1,447 |   | - |   | 48 |   | - |   | 44,349 |   | 75,351
+ | Channel wise break-up of Commission and Rewards (Excluding
+ | Reinsurance commission):
+ | Individual agents |   | 3,689 |   | 17 |   | 2 |   | - |   | 3,708 |   | 8,205 |   | - |   | 5 |   | - |   | - |   | 8,210 |   | 14,661 |   | 536 |   | - |   | 27 |   | - |   | 15,224 |   | 27,142
+ | Corporate Agents -Others |   | 10,053 |   | 2 |   | - |   | - |   | 10,055 |   | 7,100 |   | - |   | 1 |   | - |   | - |   | 7,101 |   | 18,834 |   | 592 |   | - |   | 20 |   | - |   | 19,446 |   | 36,602
+ | Brokers |   | 52 |   | - |   | - |   | - |   | 52 |   | 1,821 |   | - |   | - |   | - |   | - |   | 1,821 |   | 8,968 |   | 291 |   | - |   | 1 |   | - |   | 9,260 |   | 11,133
+ | Micro Agents |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 130 |   | - |   | - |   | - |   | - |   | 130 |   | 130
+ | Direct Business - Online |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Direct Business - Others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Common Service Centre (CSC) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Web Aggregators |   | (4) |   | - |   | - |   | - |   | (4) |   | (3) |   | - |   | - |   | - |   | - |   | (3) |   | 8 |   | - |   | - |   | - |   | - |   | 8 |   | 1
+ | Insurance Marketing Firm |   | - |   | - |   | - |   | - |   | - |   | 62 |   | - |   | - |   | - |   | - |   | 62 |   | 254 |   | 4 |   | - |   | - |   | - |   | 258 |   | 320
+ | Others
+ | -Point of sale (POS) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 23 |   | - |   | - |   | - |   | 23 |   | 23
+ | Net Commission including rewards |   | 13,790 |   | 19 |   | 2 |   | - |   | 13,811 |   | 17,185 |   | - |   | 6 |   | - |   | - |   | 17,191 |   | 42,855 |   | 1,446 |   | - |   | 48 |   | - |   | 44,349 |   | 75,351
+ | Commission and Rewards on (Excluding Reinsurance) Business
+ | written :
+ | In India |   | 13,790 |   | 19 |   | 2 |   | - |   | 13,811 |   | 17,185 |   | - |   | 6 |   | - |   | - |   | 17,191 |   | 42,855 |   | 1,446 |   | - |   | 48 |   | - |   | 44,349 |   | 75,351
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission including rewards |   | 13,790 |   | 19 |   | 2 |   | - |   | 13,811 |   | 17,185 |   | - |   | 6 |   | - |   | - |   | 17,191 |   | 42,855 |   | 1,446 |   | - |   | 48 |   | - |   | 44,349 |   | 75,351
+ | For the year ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Commission
+ | Direct – First year premiums |   | 30,042 |   | 9 |   | - |   | - |   | 30,051 |   | 23,183 |   | - |   | - |   | - |   | - |   | 23,183 |   | 61,478 |   | 1,868 |   | - |   | 69 |   | - |   | 63,415 |   | 116,649
+ | – Renewal premiums |   | 16,152 |   | 37 |   | 7 |   | - |   | 16,196 |   | 13,911 |   | - |   | 11 |   | - |   | - |   | 13,922 |   | 12,557 |   | - |   | - |   | 97 |   | - |   | 12,654 |   | 42,772
+ | – Single premiums |   | 272 |   | 2 |   | - |   | - |   | 274 |   | - |   | - |   | - |   | - |   | - |   | - |   | 12,323 |   | 3,145 |   | 10 |   | - |   | - |   | 15,478 |   | 15,752
+ | Gross Commission |   | 46,466 |   | 48 |   | 7 |   | - |   | 46,521 |   | 37,094 |   | - |   | 11 |   | - |   | - |   | 37,105 |   | 86,358 |   | 5,013 |   | 10 |   | 166 |   | - |   | 91,547 |   | 175,173
+ | Add: Commission on re-insurance accepted |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Less: Commission on re-insurance ceded |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission |   | 46,466 |   | 48 |   | 7 |   | - |   | 46,521 |   | 37,094 |   | - |   | 11 |   | - |   | - |   | 37,105 |   | 86,358 |   | 5,013 |   | 10 |   | 166 |   | - |   | 91,547 |   | 175,173
+ | Rewards |   | 2,331 |   | 9 |   | 3 |   | - |   | 2,343 |   | 1,819 |   | - |   | - |   | - |   | - |   | 1,819 |   | 6,644 |   | 404 |   | - |   | 6 |   | - |   | 7,054 |   | 11,216
+ | Net Commission including rewards |   | 48,797 |   | 57 |   | 10 |   | - |   | 48,864 |   | 38,913 |   | - |   | 11 |   | - |   | - |   | 38,924 |   | 93,002 |   | 5,417 |   | 10 |   | 172 |   | - |   | 98,601 |   | 186,389
+ | Channel wise break-up of Commission and Rewards (Excluding
+ | Reinsurance commission):
+ | Individual agents |   | 12,043 |   | 52 |   | 10 |   | - |   | 12,105 |   | 21,025 |   | - |   | 9 |   | - |   | - |   | 21,034 |   | 30,877 |   | 2,210 |   | 10 |   | 83 |   | - |   | 33,180 |   | 66,319
+ | Corporate Agents -Others |   | 36,566 |   | 5 |   | - |   | - |   | 36,571 |   | 13,045 |   | - |   | 2 |   | - |   | - |   | 13,047 |   | 41,652 |   | 2,609 |   | - |   | 85 |   | - |   | 44,346 |   | 93,964
+ | Brokers |   | 187 |   | - |   | - |   | - |   | 187 |   | 4,694 |   | - |   | - |   | - |   | - |   | 4,694 |   | 19,548 |   | 529 |   | - |   | 4 |   | - |   | 20,081 |   | 24,962
+ | Micro Agents |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 360 |   | - |   | - |   | - |   | - |   | 360 |   | 360
+ | Direct Business - Online |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Direct Business - Others |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Common Service Centre (CSC) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Web Aggregators |   | (4) |   | - |   | - |   | - |   | (4) |   | (1) |   | - |   | - |   | - |   | - |   | (1) |   | 78 |   | - |   | - |   | - |   | - |   | 78 |   | 73
+ | Insurance Marketing Firm |   | 5 |   | - |   | - |   | - |   | 5 |   | 150 |   | - |   | - |   | - |   | - |   | 150 |   | 487 |   | 26 |   | - |   | - |   | - |   | 513 |   | 668
+ | Others
+ | -Point of sale (POS) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 43 |   | - |   | - |   | - |   | 43 |   | 43
+ | Net Commission including rewards |   | 48,797 |   | 57 |   | 10 |   | - |   | 48,864 |   | 38,913 |   | - |   | 11 |   | - |   | - |   | 38,924 |   | 93,002 |   | 5,417 |   | 10 |   | 172 |   | - |   | 98,601 |   | 186,389
+ | Commission and Rewards on (Excluding Reinsurance) Business
+ | written :
+ | In India |   | 48,797 |   | 57 |   | 10 |   | - |   | 48,864 |   | 38,913 |   | - |   | 11 |   | - |   | - |   | 38,924 |   | 93,002 |   | 5,417 |   | 10 |   | 172 |   | - |   | 98,601 |   | 186,389
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Net Commission including rewards |   | 48,797 |   | 57 |   | 10 |   | - |   | 48,864 |   | 38,913 |   | - |   | 11 |   | - |   | - |   | 38,924 |   | 93,002 |   | 5,417 |   | 10 |   | 172 |   | - |   | 98,601 |   | 186,389
+
+=====PAGE 12=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-6-OPERATING EXPENSES SCHEDULE
+ | OPERATING EXPENSES RELATED TO INSURANCE BUSINESS
+ | For the quarter ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Employees’ remuneration and welfare benefits |  
+14,688 |   | 139 |   | 59 |   | - |   | 14,886 |   | 10,378 |   | - |   | 204 |   | - |   | - |   | 10,582 |   | 13,472 |   | 5,285 |   | 17 |   | 143 |   | - |   | 18,917 |   | 44,385
+ | Travel, conveyance and vehicle running expenses |   | 916 |   | 7 |   | 3 |   | - |   | 926 |   | 321 |   | - |   | 7 |   | - |   | - |   | 328 |   | 564 |   | 248 |   | 1 |   | 6 |   | - |   | 819 |   | 2,073
+ | Training expenses |   | 216 |   | - |   | - |   | - |   | 216 |   | 89 |   | - |   | 3 |   | - |   | - |   | 92 |   | 113 |   | 72 |   | - |   | 3 |   | - |   | 188 |   | 496
+ | Rents, rates and taxes |   | 869 |   | 5 |   | 2 |   | - |   | 876 |   | 301 |   | - |   | 9 |   | - |   | - |   | 310 |   | 505 |   | 278 |   | - |   | 4 |   | - |   | 787 |   | 1,973
+ | Repairs |   | 541 |   | 3 |   | 2 |   | - |   | 546 |   | 177 |   | - |   | 4 |   | - |   | - |   | 181 |   | 332 |   | 150 |   | - |   | 4 |   | - |   | 486 |   | 1,213
+ | Printing and stationery |   | 51 |   | 1 |   | 1 |   | - |   | 53 |   | 30 |   | - |   | - |   | - |   | - |   | 30 |   | 49 |   | 8 |   | - |   | 2 |   | - |   | 59 |   | 142
+ | Communication expenses |   | 985 |   | 29 |   | 21 |   | - |   | 1,035 |   | 579 |   | - |   | 5 |   | - |   | - |   | 584 |   | 941 |   | 148 |   | - |   | 44 |   | - |   | 1,133 |   | 2,752
+ | Legal and professional charges |   | 2,014 |   | 22 |   | 12 |   | - |   | 2,048 |   | 1,337 |   | - |   | 21 |   | - |   | - |   | 1,358 |   | 1,736 |   | 1,075 |   | 6 |   | 32 |   | - |   | 2,849 |   | 6,255
+ | Medical fees |   | 111 |   | - |   | - |   | - |   | 111 |   | 27 |   | - |   | - |   | - |   | - |   | 27 |   | 1,109 |   | - |   | - |   | - |   | - |   | 1,109 |   | 1,247
+ | Auditors' fees, expenses etc.
+ | (a) as auditor |   | 34 |   | 1 |   | - |   | - |   | 35 |   | 14 |   | - |   | - |   | - |   | - |   | 14 |   | 21 |   | 3 |   | - |   | 1 |   | - |   | 25 |   | 74
+ | (b) as advisor or in any other capacity, in respect of
+ | (i) Taxation matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (ii) Insurance matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (iii) Management Services; and |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) in any other capacity (for Certification) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Advertisement and publicity |   | 1,585 |   | 5 |   | 1 |   | - |   | 1,591 |   | 827 |   | - |   | 26 |   | - |   | - |   | 853 |   | 17,916 |   | 571 |   | 1 |   | 2 |   | - |   | 18,490 |   | 20,934
+ | Interest and bank charges |   | 664 |   | 8 |   | 3 |   | - |   | 675 |   | 214 |   | - |   | 3 |   | - |   | - |   | 217 |   | 344 |   | 123 |   | - |   | 2 |   | - |   | 469 |   | 1,361
+ | Depreciation |   | 1,440 |   | 8 |   | 4 |   | - |   | 1,452 |   | 484 |   | - |   | 11 |   | - |   | - |   | 495 |   | 851 |   | 393 |   | 1 |   | 7 |   | - |   | 1,252 |   | 3,199
+ | Brand/Trade Mark usage fee/charges |   | 87 |   | 2 |   | - |   | - |   | 89 |   | 26 |   | - |   | - |   | - |   | - |   | 26 |   | 79 |   | 15 |   | 1 |   | - |   | - |   | 95 |   | 210
+ | Business Development and Sales Promotion Expenses |   | 325 |   | 1 |   | 1 |   | - |   | 327 |   | (127) |   | - |   | (33) |   | - |   | - |   | (160) |   | 1,223 |   | 3 |   | - |   | 1 |   | - |   | 1,227 |   | 1,394
+ | Stamp duty on policies |   | 401 |   | 1 |   | - |   | - |   | 402 |   | 131 |   | - |   | 4 |   | - |   | - |   | 135 |   | 4,212 |   | 124 |   | - |   | 6 |   | - |   | 4,342 |   | 4,879
+ | Information Technology Expenses |   | 1,795 |   | 18 |   | 12 |   | - |   | 1,825 |   | 906 |   | - |   | 7 |   | - |   | - |   | 913 |   | 1,377 |   | 346 |   | - |   | 58 |   | - |   | 1,781 |   | 4,519
+ | Goods and Services Tax (GST) |   | 47 |   | 1 |   | 1 |   | - |   | 49 |   | 27 |   | - |   | - |   | - |   | - |   | 27 |   | 38 |   | 8 |   | - |   | 2 |   | 2 |   | 50 |   | 126
+ | Others
+ | Business conferences and meetings |   | (342) |   | (2) |   | - |   | - |   | (344) |   | (517) |   | - |   | (3) |   | - |   | - |   | (520) |   | (961) |   | (124) |   | - |   | (2) |   | - |   | (1,087) |   | (1,951)
+ | Office running expenses |   | 321 |   | 2 |   | 1 |   | - |   | 324 |   | 113 |   | - |   | 3 |   | - |   | - |   | 116 |   | 195 |   | 89 |   | - |   | 2 |   | - |   | 286 |   | 726
+ | Data entry related expenses |   | 481 |   | 18 |   | 10 |   | - |   | 509 |   | 282 |   | - |   | 2 |   | - |   | - |   | 284 |   | 577 |   | 61 |   | 3 |   | 23 |   | - |   | 664 |   | 1,457
+ | Miscellaneous expenses |   | 571 |   | 18 |   | 5 |   | - |   | 594 |   | 59 |   | - |   | 1 |   | - |   | - |   | 60 |   | 248 |   | 26 |   | - |   | 1 |   | - |   | 275 |   | 929
+ | Total |   | 27,800 |   | 287 |   | 138 |   | - |   | 28,225 |   | 15,678 |   | - |   | 274 |   | - |   | - |   | 15,952 |   | 44,941 |   | 8,902 |   | 30 |   | 341 |   | 2 |   | 54,216 |   | 98,393
+ | Operating Expenses Related To Insurance Business
+ | In India |   | 27,799 |   | 287 |   | 138 |   | - |   | 28,224 |   | 15,677 |   | - |   | 274 |   | - |   | - |   | 15,951 |   | 44,938 |   | 8,902 |   | 30 |   | 341 |   | 2 |   | 54,213 |   | 98,388
+ | Outside India |   | 1 |   | - |   | - |   | - |   | 1 |   | 1 |   | - |   | - |   | - |   | - |   | 1 |   | 3 |   | - |   | - |   | - |   | - |   | 3 |   | 5
+ | Total |   | 27,800 |   | 287 |   | 138 |   | - |   | 28,225 |   | 15,678 |   | - |   | 274 |   | - |   | - |   | 15,952 |   | 44,941 |   | 8,902 |   | 30 |   | 341 |   | 2 |   | 54,216 |   | 98,393
+ | For the year ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Employees’ remuneration and welfare benefits |   | 54,030 |   | 658 |   | 245 |   | - |   | 54,933 |   | 34,798 |   | - |   | 235 |   | - |   | - |   | 35,033 |   | 60,360 |   | 11,271 |   | 162 |   | 671 |   | 12 |   | 72,476 |   | 162,442
+ | Travel, conveyance and vehicle running expenses |   | 2,937 |   | 29 |   | 9 |   | - |   | 2,975 |   | 1,040 |   | - |   | 8 |   | - |   | - |   | 1,048 |   | 2,033 |   | 483 |   | 9 |   | 22 |   | - |   | 2,547 |   | 6,570
+ | Training expenses |   | 583 |   | 2 |   | 1 |   | - |   | 586 |   | 255 |   | - |   | 3 |   | - |   | - |   | 258 |   | 381 |   | 122 |   | - |   | 12 |   | - |   | 515 |   | 1,359
+ | Rents, rates and taxes |   | 3,662 |   | 26 |   | 9 |   | - |   | 3,697 |   | 1,298 |   | - |   | 10 |   | - |   | - |   | 1,308 |   | 2,406 |   | 608 |   | 4 |   | 21 |   | - |   | 3,039 |   | 8,044
+ | Repairs |   | 1,820 |   | 15 |   | 6 |   | - |   | 1,841 |   | 726 |   | - |   | 5 |   | - |   | - |   | 731 |   | 1,252 |   | 303 |   | 2 |   | 17 |   | 1 |   | 1,575 |   | 4,147
+ | Printing and stationery |   | 160 |   | 4 |   | 3 |   | - |   | 167 |   | 99 |   | - |   | 1 |   | - |   | - |   | 100 |   | 169 |   | 23 |   | - |   | 9 |   | - |   | 201 |   | 468
+ | Communication expenses |   | 3,365 |   | 100 |   | 48 |   | - |   | 3,513 |   | 2,054 |   | - |   | 12 |   | - |   | - |   | 2,066 |   | 4,556 |   | 392 |   | 2 |   | 131 |   | - |   | 5,081 |   | 10,660
+ | Legal and professional charges |   | 6,007 |   | 88 |   | 45 |   | - |   | 6,140 |   | 4,311 |   | - |   | 27 |   | - |   | - |   | 4,338 |   | 10,377 |   | 1,816 |   | 28 |   | 126 |   | 1 |   | 12,348 |   | 22,826
+ | Medical fees |   | 357 |   | - |   | - |   | - |   | 357 |   | 124 |   | - |   | - |   | - |   | - |   | 124 |   | 4,219 |   | - |   | - |   | - |   | - |   | 4,219 |   | 4,700
+ | Auditors' fees, expenses etc.
+ | (a) as auditor |   | 100 |   | 2 |   | 2 |   | - |   | 104 |   | 57 |   | - |   | - |   | - |   | - |   | 57 |   | 93 |   | 12 |   | - |   | 5 |   | - |   | 110 |   | 271
+ | (b) as advisor or in any other capacity, in respect of |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (i) Taxation matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (ii) Insurance matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (iii) Management Services; and |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) in any other capacity (for Certification) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Advertisement and publicity |   | 3,432 |   | 15 |   | 4 |   | - |   | 3,451 |   | 5,384 |   | - |   | 25 |   | - |   | - |   | 5,409 |   | 97,303 |   | 893 |   | 1 |   | 8 |   | - |   | 98,205 |   | 107,065
+ | Interest and bank charges |   | 2,173 |   | 26 |   | 9 |   | - |   | 2,208 |   | 622 |   | - |   | 5 |   | - |   | - |   | 627 |   | 886 |   | 285 |   | 2 |   | 6 |   | - |   | 1,179 |   | 4,014
+ | Depreciation |   | 5,185 |   | 38 |   | 13 |   | - |   | 5,236 |   | 1,785 |   | - |   | 12 |   | - |   | - |   | 1,797 |   | 3,390 |   | 832 |   | 5 |   | 29 |   | - |   | 4,256 |   | 11,289
+ | Brand/Trade Mark usage fee/charges |   | 378 |   | 10 |   | 1 |   | - |   | 389 |   | 102 |   | - |   | - |   | - |   | - |   | 102 |   | 299 |   | 48 |   | 8 |   | 1 |   | - |   | 356 |   | 847
+ | Business Development and Sales Promotion Expenses |   | 1,970 |   | 7 |   | 3 |   | - |   | 1,980 |   | 2,181 |   | - |   | (33) |   | - |   | - |   | 2,148 |   | 2,950 |   | 513 |   | - |   | 7 |   | - |   | 3,470 |   | 7,598
+ | Stamp duty on policies |   | 954 |   | 2 |   | 1 |   | - |   | 957 |   | 328 |   | - |   | 4 |   | - |   | - |   | 332 |   | 14,836 |   | 181 |   | - |   | 19 |   | - |   | 15,036 |   | 16,325
+ | Information Technology Expenses |   | 7,236 |   | 86 |   | 53 |   | - |   | 7,375 |   | 3,890 |   | - |   | 13 |   | - |   | - |   | 3,903 |   | 6,401 |   | 1,075 |   | 1 |   | 284 |   | - |   | 7,761 |   | 19,039
+ | Goods and Services Tax (GST) |   | 470 |   | 13 |   | 9 |   | - |   | 492 |   | 281 |   | - |   | 3 |   | - |   | - |   | 284 |   | 445 |   | 54 |   | - |   | 23 |   | 10 |   | 532 |   | 1,308
+ | Others
+ | Business conferences and meetings |   | 1,566 |   | 7 |   | 2 |   | - |   | 1,575 |   | 1,770 |   | - |   | (3) |   | - |   | - |   | 1,767 |   | 9,447 |   | 390 |   | - |   | 5 |   | - |   | 9,842 |   | 13,184
+ | Office running expenses |   | 1,174 |   | 9 |   | 4 |   | - |   | 1,187 |   | 441 |   | - |   | 3 |   | - |   | - |   | 444 |   | 819 |   | 191 |   | 1 |   | 13 |   | - |   | 1,024 |   | 2,655
+ | Data entry related expenses |   | 1,804 |   | 81 |   | 41 |   | - |   | 1,926 |   | 1,085 |   | - |   | 7 |   | - |   | - |   | 1,092 |   | 2,319 |   | 197 |   | 30 |   | 94 |   | 3 |   | 2,643 |   | 5,661
+ | Miscellaneous expenses |   | 1,504 |   | 68 |   | 4 |   | - |   | 1,576 |   | 136 |   | - |   | 3 |   | - |   | - |   | 139 |   | 234 |   | 173 |   | - |   | 5 |   | - |   | 412 |   | 2,127
+ | Total |   | 100,867 |   | 1,286 |   | 512 |   | - |   | 102,665 |   | 62,767 |   | - |   | 340 |   | - |   | - |   | 63,107 |   | 225,175 |   | 19,862 |   | 255 |   | 1,508 |   | 27 |   | 246,827 |   | 412,599
+ | Operating Expenses Related To Insurance Business
+ | In India |   | 100,729 |   | 1,284 |   | 511 |   | - |   | 102,524 |   | 62,681 |   | - |   | 340 |   | - |   | - |   | 63,021 |   | 224,868 |   | 19,835 |   | 255 |   | 1,506 |   | 27 |   | 246,491 |   | 412,036
+ | Outside India |   | 138 |   | 2 |   | 1 |   | - |   | 141 |   | 86 |   | - |   | - |   | - |   | - |   | 86 |   | 307 |   | 27 |   | - |   | 2 |   | - |   | 336 |   | 563
+ | Total |   | 100,867 |   | 1,286 |   | 512 |   | - |   | 102,665 |   | 62,767 |   | - |   | 340 |   | - |   | - |   | 63,107 |   | 225,175 |   | 19,862 |   | 255 |   | 1,508 |   | 27 |   | 246,827 |   | 412,599
+
+=====PAGE 13=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-6-OPERATING EXPENSES SCHEDULE
+ | OPERATING EXPENSES RELATED TO INSURANCE BUSINESS
+ | For the quarter ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Employees’ remuneration and welfare benefits |  
+11,051 |   | 175 |   | 63 |   | - |   | 11,289 |   | 6,527 |   | - |   | 11 |   | - |   | - |   | 6,538 |   | 19,624 |   | 1,246 |   | 42 |   | 134 |   | - |   | 21,046 |   | 38,873
+ | Travel, conveyance and vehicle running expenses |   | 677 |   | 11 |   | 4 |   | - |   | 692 |   | 294 |   | - |   | 1 |   | - |   | - |   | 295 |   | 852 |   | 87 |   | 4 |   | 9 |   | - |   | 952 |   | 1,939
+ | Training expenses |   | 122 |   | 1 |   | - |   | - |   | 123 |   | 75 |   | - |   | - |   | - |   | - |   | 75 |   | 174 |   | 23 |   | - |   | 3 |   | - |   | 200 |   | 398
+ | Rents, rates and taxes |   | 638 |   | 7 |   | 3 |   | - |   | 648 |   | 246 |   | - |   | 4 |   | - |   | - |   | 250 |   | 783 |   | 82 |   | 1 |   | 5 |   | - |   | 871 |   | 1,769
+ | Repairs |   | 354 |   | 4 |   | 2 |   | - |   | 360 |   | 160 |   | - |   | 9 |   | - |   | - |   | 169 |   | 448 |   | 47 |   | 1 |   | 4 |   | - |   | 500 |   | 1,029
+ | Printing and stationery |   | 32 |   | 2 |   | 1 |   | - |   | 35 |   | 22 |   | - |   | - |   | - |   | - |   | 22 |   | 56 |   | 4 |   | 2 |   | 2 |   | - |   | 64 |   | 121
+ | Communication expenses |   | 844 |   | 34 |   | 6 |   | - |   | 884 |   | 592 |   | - |   | 4 |   | - |   | - |   | 596 |   | 2,119 |   | 84 |   | 6 |   | 27 |   | - |   | 2,236 |   | 3,716
+ | Legal and professional charges |   | 967 |   | 23 |   | 10 |   | - |   | 1,000 |   | 814 |   | - |   | 4 |   | - |   | - |   | 818 |   | 9,371 |   | 134 |   | 4 |   | 25 |   | 1 |   | 9,535 |   | 11,353
+ | Medical fees |   | 44 |   | - |   | - |   | - |   | 44 |   | 31 |   | - |   | - |   | - |   | - |   | 31 |   | 751 |   | - |   | (1) |   | - |   | - |   | 750 |   | 825
+ | Auditors' fees, expenses etc.
+ | (a) as auditor |   | 21 |   | 1 |   | - |   | - |   | 22 |   | 15 |   | - |   | - |   | - |   | - |   | 15 |   | 25 |   | 3 |   | - |   | 1 |   | - |   | 29 |   | 66
+ | (b) as advisor or in any other capacity, in respect of |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (i) Taxation matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (ii) Insurance matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (iii) Management Services; and |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) in any other capacity (for Certification) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Advertisement and publicity |   | 1,521 |   | 9 |   | 1 |   | - |   | 1,531 |   | 2,231 |   | - |   | - |   | - |   | - |   | 2,231 |   | 70,112 |   | 230 |   | - |   | 2 |   | - |   | 70,344 |   | 74,106
+ | Interest and bank charges |   | 506 |   | 6 |   | (2) |   | - |   | 510 |   | 162 |   | - |   | 1 |   | - |   | - |   | 163 |   | 271 |   | 57 |   | - |   | 2 |   | - |   | 330 |   | 1,003
+ | Depreciation |   | 855 |   | 10 |   | 3 |   | - |   | 868 |   | 326 |   | - |   | - |   | - |   | - |   | 326 |   | 1,052 |   | 110 |   | 1 |   | 6 |   | - |   | 1,169 |   | 2,363
+ | Brand/Trade Mark usage fee/charges |   | 82 |   | 2 |   | - |   | - |   | 84 |   | 25 |   | - |   | - |   | - |   | - |   | 25 |   | 76 |   | 9 |   | 2 |   | - |   | - |   | 87 |   | 196
+ | Business Development and Sales Promotion Expenses |   | 663 |   | 4 |   | 1 |   | - |   | 668 |   | 725 |   | - |   | - |   | - |   | - |   | 725 |   | 1,860 |   | 67 |   | - |   | 2 |   | - |   | 1,929 |   | 3,322
+ | Stamp duty on policies |   | 190 |   | 1 |   | - |   | - |   | 191 |   | 115 |   | - |   | - |   | - |   | - |   | 115 |   | 4,620 |   | 28 |   | - |   | 5 |   | - |   | 4,653 |   | 4,959
+ | Information Technology Expenses |   | 1,128 |   | 23 |   | 10 |   | - |   | 1,161 |   | 724 |   | - |   | 3 |   | - |   | - |   | 727 |   | 1,401 |   | 179 |   | 1 |   | 49 |   | - |   | 1,630 |   | 3,518
+ | Goods and Services Tax (GST) |   | 95 |   | 3 |   | 2 |   | - |   | 100 |   | 63 |   | - |   | - |   | - |   | - |   | 63 |   | 105 |   | 11 |   | - |   | 5 |   | 2 |   | 123 |   | 286
+ | Others
+ | Business conferences and meetings |   | 874 |   | 4 |   | 2 |   | - |   | 880 |   | 809 |   | - |   | - |   | - |   | - |   | 809 |   | 2,694 |   | 96 |   | - |   | 2 |   | - |   | 2,792 |   | 4,481
+ | Office running expenses |   | 196 |   | 2 |   | 1 |   | - |   | 199 |   | 87 |   | - |   | - |   | - |   | - |   | 87 |   | 255 |   | 26 |   | - |   | 3 |   | - |   | 284 |   | 570
+ | Data entry related expenses |   | 456 |   | 23 |   | 11 |   | - |   | 490 |   | 302 |   | - |   | 2 |   | - |   | - |   | 304 |   | 666 |   | 52 |   | 12 |   | 25 |   | - |   | 755 |   | 1,549
+ | Miscellaneous expenses |   | 161 |   | 3 |   | 5 |   | - |   | 169 |   | 20 |   | - |   | - |   | - |   | - |   | 20 |   | 81 |   | (29) |   | - |   | 1 |   | - |   | 53 |   | 242
+ | Total |   | 21,477 |   | 348 |   | 123 |   | - |   | 21,948 |   | 14,365 |   | - |   | 39 |   | - |   | - |   | 14,404 |   | 117,396 |   | 2,546 |   | 75 |   | 312 |   | 3 |   | 120,332 |   | 156,684
+ | Operating Expenses Related To Insurance Business
+ | In India |   | 21,425 |   | 347 |   | 123 |   | - |   | 21,895 |   | 14,330 |   | - |   | 39 |   | - |   | - |   | 14,369 |   | 117,113 |   | 2,540 |   | 75 |   | 311 |   | 3 |   | 120,042 |   | 156,306
+ | Outside India |   | 52 |   | 1 |   | - |   | - |   | 53 |   | 35 |   | - |   | - |   | - |   | - |   | 35 |   | 283 |   | 6 |   | - |   | 1 |   | - |   | 290 |   | 378
+ | Total |   | 21,477 |   | 348 |   | 123 |   | - |   | 21,948 |   | 14,365 |   | - |   | 39 |   | - |   | - |   | 14,404 |   | 117,396 |   | 2,546 |   | 75 |   | 312 |   | 3 |   | 120,332 |   | 156,684
+ | For the year ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | Employees’ remuneration and welfare benefits |   | 53,018 |   | 728 |   | 254 |   | - |   | 54,000 |   | 21,362 |   | - |   | 50 |   | - |   | - |   | 21,412 |   | 62,253 |   | 6,078 |   | 244 |   | 593 |   | 6 |   | 69,174 |   | 144,586
+ | Travel, conveyance and vehicle running expenses |   | 2,727 |   | 37 |   | 12 |   | - |   | 2,776 |   | 824 |   | - |   | 2 |   | - |   | - |   | 826 |   | 2,400 |   | 320 |   | 17 |   | 27 |   | - |   | 2,764 |   | 6,366
+ | Training expenses |   | 530 |   | 2 |   | 1 |   | - |   | 533 |   | 241 |   | - |   | - |   | - |   | - |   | 241 |   | 478 |   | 85 |   | - |   | 12 |   | - |   | 575 |   | 1,349
+ | Rents, rates and taxes |   | 3,134 |   | 33 |   | 10 |   | - |   | 3,177 |   | 832 |   | - |   | 16 |   | - |   | - |   | 848 |   | 2,586 |   | 363 |   | 7 |   | 18 |   | - |   | 2,974 |   | 6,999
+ | Repairs |   | 1,607 |   | 16 |   | 6 |   | - |   | 1,629 |   | 516 |   | - |   | 30 |   | - |   | - |   | 546 |   | 1,390 |   | 194 |   | 3 |   | 17 |   | - |   | 1,604 |   | 3,779
+ | Printing and stationery |   | 163 |   | 6 |   | 3 |   | - |   | 172 |   | 100 |   | - |   | 1 |   | - |   | - |   | 101 |   | 179 |   | 20 |   | 2 |   | 9 |   | - |   | 210 |   | 483
+ | Communication expenses |   | 3,815 |   | 119 |   | 23 |   | - |   | 3,957 |   | 2,449 |   | - |   | 12 |   | - |   | - |   | 2,461 |   | 7,525 |   | 392 |   | 8 |   | 123 |   | - |   | 8,048 |   | 14,466
+ | Legal and professional charges |   | 6,778 |   | 110 |   | 42 |   | - |   | 6,930 |   | 3,045 |   | - |   | 18 |   | - |   | - |   | 3,063 |   | 27,775 |   | 911 |   | 12 |   | 99 |   | 4 |   | 28,801 |   | 38,794
+ | Medical fees |   | 209 |   | 2 |   | 3 |   | - |   | 214 |   | 111 |   | - |   | - |   | - |   | - |   | 111 |   | 2,622 |   | - |   | 2 |   | - |   | - |   | 2,624 |   | 2,949
+ | Auditors' fees, expenses etc.
+ | (a) as auditor |   | 91 |   | 3 |   | 2 |   | - |   | 96 |   | 58 |   | - |   | - |   | - |   | - |   | 58 |   | 91 |   | 11 |   | - |   | 5 |   | - |   | 107 |   | 261
+ | (b) as advisor or in any other capacity, in respect of |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (i) Taxation matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (ii) Insurance matters |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (iii) Management Services; and |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) in any other capacity (for Certification) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Advertisement and publicity |   | 3,433 |   | 18 |   | 3 |   | - |   | 3,454 |   | 5,958 |   | - |   | - |   | - |   | - |   | 5,958 |   | 164,341 |   | 605 |   | 1 |   | 5 |   | - |   | 164,952 |   | 174,364
+ | Interest and bank charges |   | 1,720 |   | 25 |   | 4 |   | - |   | 1,749 |   | 461 |   | - |   | 3 |   | - |   | - |   | 464 |   | 656 |   | 221 |   | 1 |   | 6 |   | - |   | 884 |   | 3,097
+ | Depreciation |   | 3,724 |   | 37 |   | 12 |   | - |   | 3,773 |   | 988 |   | - |   | 1 |   | - |   | - |   | 989 |   | 3,126 |   | 432 |   | 8 |   | 22 |   | - |   | 3,588 |   | 8,350
+ | Brand/Trade Mark usage fee/charges |   | 365 |   | 9 |   | 1 |   | - |   | 375 |   | 92 |   | - |   | - |   | - |   | - |   | 92 |   | 257 |   | 51 |   | 19 |   | 1 |   | - |   | 328 |   | 795
+ | Business Development and Sales Promotion Expenses |   | 2,051 |   | 8 |   | 3 |   | - |   | 2,062 |   | 1,371 |   | - |   | - |   | - |   | - |   | 1,371 |   | 3,539 |   | 265 |   | - |   | 5 |   | - |   | 3,809 |   | 7,242
+ | Stamp duty on policies |   | 678 |   | 3 |   | 1 |   | - |   | 682 |   | 225 |   | - |   | - |   | - |   | - |   | 225 |   | 14,538 |   | 84 |   | - |   | 17 |   | - |   | 14,639 |   | 15,546
+ | Information Technology Expenses |   | 5,744 |   | 105 |   | 45 |   | - |   | 5,894 |   | 3,046 |   | - |   | 12 |   | - |   | - |   | 3,058 |   | 5,255 |   | 811 |   | 4 |   | 221 |   | - |   | 6,291 |   | 15,243
+ | Goods and Services Tax (GST) |   | 460 |   | 17 |   | 10 |   | - |   | 487 |   | 276 |   | - |   | 2 |   | - |   | - |   | 278 |   | 492 |   | 50 |   | 1 |   | 23 |   | 13 |   | 579 |   | 1,344
+ | Others
+ | Business conferences and meetings |   | 2,132 |   | 10 |   | 3 |   | - |   | 2,145 |   | 1,043 |   | - |   | - |   | - |   | - |   | 1,043 |   | 1,110 |   | (208) |   | 7 |   | 5 |   | - |   | 914 |   | 4,102
+ | Office running expenses |   | 997 |   | 10 |   | 4 |   | - |   | 1,011 |   | 301 |   | - |   | - |   | - |   | - |   | 301 |   | 856 |   | 120 |   | 2 |   | 11 |   | - |   | 989 |   | 2,301
+ | Data entry related expenses |   | 1,814 |   | 86 |   | 41 |   | - |   | 1,941 |   | 1,078 |   | - |   | 8 |   | - |   | - |   | 1,086 |   | 2,140 |   | 184 |   | 50 |   | 92 |   | 1 |   | 2,467 |   | 5,494
+ | Miscellaneous expenses |   | 343 |   | (90) |   | 2 |   | - |   | 255 |   | (10) |   | - |   | 2 |   | - |   | - |   | (8) |   | 155 |   | 22 |   | - |   | (11) |   | - |   | 166 |   | 413
+ | Total |   | 95,533 |   | 1,294 |   | 485 |   | - |   | 97,312 |   | 44,367 |   | - |   | 157 |   | - |   | - |   | 44,524 |   | 303,764 |   | 11,011 |   | 388 |   | 1,300 |   | 24 |   | 316,487 |   | 458,323
+ | Operating Expenses Related To Insurance Business
+ | In India |   | 95,314 |   | 1,291 |   | 484 |   | - |   | 97,089 |   | 44,265 |   | - |   | 157 |   | - |   | - |   | 44,422 |   | 303,067 |   | 10,986 |   | 387 |   | 1,297 |   | 24 |   | 315,761 |   | 457,272
+ | Outside India |   | 219 |   | 3 |   | 1 |   | - |   | 223 |   | 102 |   | - |   | - |   | - |   | - |   | 102 |   | 697 |   | 25 |   | 1 |   | 3 |   | - |   | 726 |   | 1,051
+ | Total |   | 95,533 |   | 1,294 |   | 485 |   | - |   | 97,312 |   | 44,367 |   | - |   | 157 |   | - |   | - |   | 44,524 |   | 303,764 |   | 11,011 |   | 388 |   | 1,300 |   | 24 |   | 316,487 |   | 458,323
+
+=====PAGE 14=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-6A-OPERATING EXPENSES SCHEDULE
+ | EXPENSES OTHER THAN THOSE DIRECTLY RELATED TO THE INSURANCE BUSINESS
+ | ( | ₹ Lakhs)
+ | For the quarter |  | For the year |  | For the quarter |  | For the year
+ | Particulars |  | ended March 31, |  | ended March 31, |  | ended March 31, |  | ended March 31,
+ | 2024 |  | 2024 |  | 2023 |  | 2023
+ | Employees’ remuneration and welfare benefits |  
+21 |   | 92 |   | 24 |   | 96
+ | Travel, conveyance and vehicle running expenses |   | - |   | 1 |   | - |   | 2
+ | Rents, rates and taxes |   | 46 |   | 180 |   | 39 |   | 177
+ | Repairs |   | (2) |   | 74 |   | 26 |   | 116
+ | Legal and professional charges |   | 33 |   | 180 |   | 36 |   | 145
+ | Interest and bank charges |   | 3 |   | 12 |   | 3 |   | 11
+ | Depreciation |   | - |   | 1 |   | - |   | 1
+ | Information Technology Expenses |   | - |   | 11 |   | 6 |   | 24
+ | Others
+ | - Miscellaneous expenses |   | 65 |   | 350 |   | 305 |   | 474
+ | Total |   | 166 |   | 910 |   | 449 |   | 1,056
+
+=====PAGE 15=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-7-BENEFITS PAID SCHEDULE
+ | BENEFITS PAID [NET]
+ | For the quarter ended March 31, 2024 |  | (₹ Lakhs)
+ | Non-Linked Business
+ | Linked Business
+ | Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | 1 |   | Insurance claims
+ | (a) |   | Claims by death |   | 13,079 |   | 591 |   | 92 |   | - |   | 13,762 |   | 7,699 |   | - |   | 32 |   | - |   | - |   | 7,731 |   | 103,474 |   | 3,992 |   | - |   | - |   | 9 |   | 107,475 |   | 128,968
+ | (b) |   | Claims by maturity |   | 144,650 |   | 20,162 |   | - |   | - |   | 164,812 |   | 36,334 |   | - |   | 3,721 |   | - |   | - |   | 40,055 |   | 149 |   | - |   | - |   | - |   | - |   | 149 |   | 205,016
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 18,046 |   | - |   | - |   | - |   | 18,046 |   | 18,046
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | 22,642 |   | - |   | - |   | - |   | - |   | 22,642 |   | 5,392 |   | - |   | - |   | - |   | - |   | 5,392 |   | 28,034
+ | (e) |   | Health |   | - |   | - |   | 2,196 |   | - |   | 2,196 |   | - |   | - |   | - |   | - |   | - |   | - |   | 912 |   | - |   | - |   | 494 |   | - |   | 1,406 |   | 3,602
+ | (f) |   | Surrenders/Withdrawal |   | 818,457 |   | 33,916 |   | - |   | - |   | 852,373 |   | 17,213 |   | - |   | 820 |   | - |   | - |   | 18,033 |   | 18,864 |   | 1,909 |   | 1,289 |   | - |   | 433 |   | 22,495 |   | 892,901
+ | (g) |   | Others
+ | - Rider |   | 182 |   | - |   | - |   | - |   | 182 |   | 36 |   | - |   | - |   | - |   | - |   | 36 |   | (8) |   | - |   | - |   | - |   | - |   | (8) |   | 210
+ | - Interest on unclaimed amounts |   | 1,513 |   | - |   | - |   | - |   | 1,513 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 1,513
+ | Sub Total (A) |   | 977,881 |   | 54,669 |   | 2,288 |   | - |   | 1,034,838 |   | 83,924 |   | - |   | 4,573 |   | - |   | - |   | 88,497 |   | 128,783 |   | 23,947 |   | 1,289 |   | 494 |   | 442 |   | 154,955 |   | 1,278,290
+ | Benefits Paid (Gross)
+ | In India |   | 977,881 |   | 54,669 |   | 2,288 |   | - |   | 1,034,838 |   | 83,924 |   | - |   | 4,573 |   | - |   | - |   | 88,497 |   | 128,783 |   | 23,947 |   | 1,289 |   | 494 |   | 442 |   | 154,955 |   | 1,278,290
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits Paid (Gross) |   | 977,881 |   | 54,669 |   | 2,288 |   | - |   | 1,034,838 |   | 83,924 |   | - |   | 4,573 |   | - |   | - |   | 88,497 |   | 128,783 |   | 23,947 |   | 1,289 |   | 494 |   | 442 |   | 154,955 |   | 1,278,290
+ | 2 |   | (Amount ceded in reinsurance)
+ | (a) |   | Claims by death |   | (219) |   | - |   | - |   | - |   | (219) |   | (184) |   | - |   | - |   | - |   | - |   | (184) |   | (34,880) |   | - |   | - |   | - |   | - |   | (34,880) |   | (35,283)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | (900) |   | - |   | (900) |   | 5 |   | - |   | - |   | - |   | - |   | 5 |   | (728) |   | (1) |   | - |   | (342) |   | - |   | (1,071) |   | (1,966)
+ | (f) |   | Others
+ | - Rider |   | (10) |   | - |   | - |   | - |   | (10) |   | (5) |   | - |   | - |   | - |   | - |   | (5) |   | - |   | - |   | - |   | - |   | - |   | - |   | (15)
+ | Sub Total (B) |   | (229) |   | - |   | (900) |   | - |   | (1,129) |   | (184) |   | - |   | - |   | - |   | - |   | (184) |   | (35,608) |   | (1) |   | - |   | (342) |   | - |   | (35,951) |   | (37,264)
+ | 3 |   | Amount accepted in reinsurance
+ | (a) |   | Claims by death |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (30) |   | - |   | - |   | - |   | - |   | (30) |   | (30)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (f) |   | Others
+ | - Rider |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Sub Total (C) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (30) |   | - |   | - |   | - |   | - |   | (30) |   | (30)
+ | Total (A) + (B) + (C) |   | 977,652 |   | 54,669 |   | 1,388 |   | - |   | 1,033,709 |   | 83,740 |   | - |   | 4,573 |   | - |   | - |   | 88,313 |   | 93,145 |   | 23,946 |   | 1,289 |   | 152 |   | 442 |   | 118,974 |   | 1,240,996
+ | Benefits paid (Net)
+ | In India |   | 977,652 |   | 54,669 |   | 1,388 |   | - |   | 1,033,709 |   | 83,740 |   | - |   | 4,573 |   | - |   | - |   | 88,313 |   | 93,145 |   | 23,946 |   | 1,289 |   | 152 |   | 442 |   | 118,974 |   | 1,240,996
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits paid (Net) |   | 977,652 |   | 54,669 |   | 1,388 |   | - |   | 1,033,709 |   | 83,740 |   | - |   | 4,573 |   | - |   | - |   | 88,313 |   | 93,145 |   | 23,946 |   | 1,289 |   | 152 |   | 442 |   | 118,974 |   | 1,240,996
+
+=====PAGE 16=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-7-BENEFITS PAID SCHEDULE
+ | BENEFITS PAID [NET]
+ | For the year ended March 31, 2024 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | 1 |   | Insurance claims
+ | (a) |   | Claims by death |   | 48,792 |   | 2,246 |   | 280 |   | - |   | 51,318 |   | 26,370 |   | - |   | 121 |   | - |   | - |   | 26,491 |   | 350,815 |   | 11,327 |   | - |   | 3 |   | 14 |   | 362,159 |   | 439,968
+ | (b) |   | Claims by maturity |   | 378,193 |   | 42,163 |   | - |   | - |   | 420,356 |   | 87,716 |   | - |   | 7,253 |   | - |   | - |   | 94,969 |   | 609 |   | - |   | - |   | - |   | - |   | 609 |   | 515,934
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 64,209 |   | - |   | - |   | - |   | 64,209 |   | 64,209
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | 61,634 |   | - |   | - |   | - |   | - |   | 61,634 |   | 13,522 |   | - |   | - |   | - |   | - |   | 13,522 |   | 75,156
+ | (e) |   | Health |   | - |   | - |   | 8,398 |   | - |   | 8,398 |   | - |   | - |   | - |   | - |   | - |   | - |   | 3,104 |   | - |   | - |   | 1,478 |   | - |   | 4,582 |   | 12,980
+ | (f) |   | Surrenders/Withdrawal |   | 2,719,492 |   | 133,924 |   | - |   | - |   | 2,853,416 |   | 59,750 |   | - |   | 13,186 |   | - |   | - |   | 72,936 |   | 41,945 |   | 5,683 |   | 18,634 |   | - |   | 4,901 |   | 71,163 |   | 2,997,515
+ | (g) |   | Others
+ | - Rider |   | 686 |   | - |   | (14) |   | - |   | 672 |   | 189 |   | - |   | 2 |   | - |   | - |   | 191 |   | 10 |   | 11 |   | - |   | (1) |   | - |   | 20 |   | 883
+ | - Interest on unclaimed amounts |   | 6,311 |   | - |   | - |   | - |   | 6,311 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 6,311
+ | Sub Total (A) |   | 3,153,474 |   | 178,333 |   | 8,664 |   | - |   | 3,340,471 |   | 235,659 |   | - |   | 20,562 |   | - |   | - |   | 256,221 |   | 410,005 |   | 81,230 |   | 18,634 |   | 1,480 |   | 4,915 |   | 516,264 |   | 4,112,956
+ | Benefits Paid (Gross)
+ | In India |   | 3,153,474 |   | 178,333 |   | 8,664 |   | - |   | 3,340,471 |   | 235,659 |   | - |   | 20,562 |   | - |   | - |   | 256,221 |   | 410,005 |   | 81,230 |   | 18,634 |   | 1,480 |   | 4,915 |   | 516,264 |   | 4,112,956
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits Paid (Gross) |   | 3,153,474 |   | 178,333 |   | 8,664 |   | - |   | 3,340,471 |   | 235,659 |   | - |   | 20,562 |   | - |   | - |   | 256,221 |   | 410,005 |   | 81,230 |   | 18,634 |   | 1,480 |   | 4,915 |   | 516,264 |   | 4,112,956
+ | 2 |   | (Amount ceded in reinsurance)
+ | (a) |   | Claims by death |   | (1,652) |   | - |   | - |   | - |   | (1,652) |   | (787) |   | - |   | - |   | - |   | - |   | (787) |   | (129,733) |   | - |   | - |   | - |   | - |   | (129,733) |   | (132,172)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | (3,569) |   | - |   | (3,569) |   | - |   | - |   | - |   | - |   | - |   | - |   | (1,520) |   | - |   | - |   | (1,028) |   | - |   | (2,548) |   | (6,117)
+ | (f) |   | Others
+ | - Rider |   | (41) |   | - |   | - |   | - |   | (41) |   | (5) |   | - |   | - |   | - |   | - |   | (5) |   | - |   | - |   | - |   | - |   | - |   | - |   | (46)
+ | Sub Total (B) |   | (1,693) |   | - |   | (3,569) |   | - |   | (5,262) |   | (792) |   | - |   | - |   | - |   | - |   | (792) |   | (131,253) |   | - |   | - |   | (1,028) |   | - |   | (132,281) |   | (138,335)
+ | 3 |   | Amount accepted in reinsurance
+ | (a) |   | Claims by death |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (30) |   | - |   | - |   | - |   | - |   | (30) |   | (30)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (f) |   | Others
+ | - Rider |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Sub Total (C) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (30) |   | - |   | - |   | - |   | - |   | - |   | (30)
+ | Total (A) + (B) + (C) |   | 3,151,781 |   | 178,333 |   | 5,095 |   | - |   | 3,335,209 |   | 234,867 |   | - |   | 20,562 |   | - |   | - |   | 255,429 |   | 278,722 |   | 81,230 |   | 18,634 |   | 452 |   | 4,915 |   | 383,983 |   | 3,974,591
+ | Benefits paid (Net)
+ | In India |   | 3,151,781 |   | 178,333 |   | 5,095 |   | - |   | 3,335,209 |   | 234,867 |   | - |   | 20,562 |   | - |   | - |   | 255,429 |   | 278,722 |   | 81,230 |   | 18,634 |   | 452 |   | 4,915 |   | 383,953 |   | 3,974,591
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits paid (Net) |   | 3,151,781 |   | 178,333 |   | 5,095 |   | - |   | 3,335,209 |   | 234,867 |   | - |   | 20,562 |   | - |   | - |   | 255,429 |   | 278,722 |   | 81,230 |   | 18,634 |   | 452 |   | 4,915 |   | 383,953 |   | 3,974,591
+
+=====PAGE 17=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-7-BENEFITS PAID SCHEDULE
+ | BENEFITS PAID [NET]
+ | For the quarter ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+Participating |  | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | 1 |   | Insurance claims
+ | (a) |   | Claims by death |   | 13,288 |   | 602 |   | 67 |   | - |   | 13,957 |   | 5,603 |   | - |   | 32 |   | - |   | - |   | 5,635 |   | 78,893 |   | 1,914 |   | - |   | - |   | - |   | 80,807 |   | 100,399
+ | (b) |   | Claims by maturity |   | 100,413 |   | 21,446 |   | - |   | - |   | 121,859 |   | 14,789 |   | - |   | 4,446 |   | - |   | - |   | 19,235 |   | 247 |   | - |   | - |   | - |   | - |   | 247 |   | 141,341
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 15,562 |   | - |   | - |   | - |   | 15,562 |   | 15,562
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | 12,866 |   | - |   | - |   | - |   | - |   | 12,866 |   | 3,472 |   | - |   | - |   | - |   | - |   | 3,472 |   | 16,338
+ | (e) |   | Health |   | - |   | - |   | 2,059 |   | - |   | 2,059 |   | - |   | - |   | - |   | - |   | - |   | - |   | 357 |   | (3) |   | - |   | 63 |   | - |   | 417 |   | 2,476
+ | (f) |   | Surrenders/Withdrawal |   | 565,163 |   | 36,079 |   | - |   | - |   | 601,242 |   | 13,596 |   | - |   | 549 |   | - |   | - |   | 14,145 |   | 8,984 |   | 1,101 |   | 2,391 |   | - |   | 190 |   | 12,666 |   | 628,053
+ | (g) |   | Others
+ | - Rider |   | 276 |   | - |   | 2 |   | - |   | 278 |   | 44 |   | - |   | - |   | - |   | - |   | 44 |   | 4 |   | - |   | - |   | - |   | - |   | 4 |   | 326
+ | - Interest on unclaimed amounts |   | 1,461 |   | - |   | - |   | - |   | 1,461 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 1,461
+ | Sub Total (A) |   | 680,601 |   | 58,127 |   | 2,128 |   | - |   | 740,856 |   | 46,898 |   | - |   | 5,027 |   | - |   | - |   | 51,925 |   | 91,957 |   | 18,574 |   | 2,391 |   | 63 |   | 190 |   | 113,175 |   | 905,956
+ | Benefits Paid (Gross)
+ | In India |   | 680,601 |   | 58,127 |   | 2,128 |   | - |   | 740,856 |   | 46,898 |   | - |   | 5,027 |   | - |   | - |   | 51,925 |   | 91,957 |   | 18,574 |   | 2,391 |   | 63 |   | 190 |   | 113,175 |   | 905,956
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits Paid (Gross) |   | 680,601 |   | 58,127 |   | 2,128 |   | - |   | 740,856 |   | 46,898 |   | - |   | 5,027 |   | - |   | - |   | 51,925 |   | 91,957 |   | 18,574 |   | 2,391 |   | 63 |   | 190 |   | 113,175 |   | 905,956
+ | 2 |   | (Amount ceded in reinsurance)
+ | (a) |   | Claims by death |   | (391) |   | - |   | - |   | - |   | (391) |   | (272) |   | - |   | - |   | - |   | - |   | (272) |   | (34,103) |   | - |   | - |   | - |   | - |   | (34,103) |   | (34,766)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | (845) |   | - |   | (845) |   | - |   | - |   | - |   | - |   | - |   | - |   | (238) |   | - |   | - |   | (22) |   | - |   | (260) |   | (1,105)
+ | (f) |   | Others
+ | - Rider |   | (40) |   | - |   | - |   | - |   | (40) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (40)
+ | Sub Total (B) |   | (431) |   | - |   | (845) |   | - |   | (1,276) |   | (272) |   | - |   | - |   | - |   | - |   | (272) |   | (34,341) |   | - |   | - |   | (22) |   | - |   | (34,363) |   | (35,911)
+ | 3 |   | Amount accepted in reinsurance
+ | (a) |   | Claims by death |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 29 |   | - |   | - |   | - |   | - |   | 29 |   | 29
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (f) |   | Others
+ | - Rider |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Sub Total (C) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 29 |   | - |   | - |   | - |   | - |   | - |   | 29
+ | Total (A) + (B) + (C) |   | 680,170 |   | 58,127 |   | 1,283 |   | - |   | 739,580 |   | 46,626 |   | - |   | 5,027 |   | - |   | - |   | 51,653 |   | 57,645 |   | 18,574 |   | 2,391 |   | 41 |   | 190 |   | 78,812 |   | 870,074
+ | Benefits paid (Net)
+ | In India |   | 680,170 |   | 58,127 |   | 1,283 |   | - |   | 739,580 |   | 46,626 |   | - |   | 5,027 |   | - |   | - |   | 51,653 |   | 57,645 |   | 18,574 |   | 2,391 |   | 41 |   | 190 |   | 78,841 |   | 870,074
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits paid (Net) |   | 680,170 |   | 58,127 |   | 1,283 |   | - |   | 739,580 |   | 46,626 |   | - |   | 5,027 |   | - |   | - |   | 51,653 |   | 57,645 |   | 18,574 |   | 2,391 |   | 41 |   | 190 |   | 78,841 |   | 870,074
+
+=====PAGE 18=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-7-BENEFITS PAID SCHEDULE
+ | BENEFITS PAID [NET]
+ | For the year ended March 31, 2023 |  | (₹ Lakhs)
+Non-Linked Business
+ | Linked Business |  
+Participating |   | Non-Participating
+ | Particulars |  | Grand Total
+Variable | Variable | Variable
+ | Life |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total |   | Life |   | Annuity |   | Pension |   | Health |   | Total
+ | Insurance |   |  | Insurance |   |  | Insurance |  
+ | 1 |   | Insurance claims
+ | (a) |   | Claims by death |   | 49,491 |   | 2,453 |   | 223 |   | - |   | 52,167 |   | 19,996 |   | - |   | 164 |   | - |   | - |   | 20,160 |   | 265,044 |   | 8,808 |   | - |   | 2 |   | 4 |   | 273,858 |   | 346,185
+ | (b) |   | Claims by maturity |   | 265,936 |   | 38,439 |   | - |   | - |   | 304,375 |   | 55,861 |   | - |   | 9,521 |   | - |   | - |   | 65,382 |   | 891 |   | - |   | - |   | - |   | - |   | 891 |   | 370,648
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 53,766 |   | - |   | - |   | - |   | 53,766 |   | 53,766
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | 45,799 |   | - |   | - |   | - |   | - |   | 45,799 |   | 7,859 |   | - |   | - |   | - |   | - |   | 7,859 |   | 53,658
+ | (e) |   | Health |   | - |   | - |   | 8,044 |   | - |   | 8,044 |   | - |   | - |   | - |   | - |   | - |   | - |   | 2,045 |   | - |   | - |   | 1,229 |   | - |   | 3,274 |   | 11,318
+ | (f) |   | Surrenders/Withdrawal |   | 2,111,390 |   | 119,135 |   | - |   | - |   | 2,230,525 |   | 51,628 |   | - |   | 18,185 |   | - |   | - |   | 69,813 |   | 28,137 |   | 1,915 |   | 2,776 |   | - |   | 22,045 |   | 54,873 |   | 2,355,211
+ | (g) |   | Others
+ | - Rider |   | 705 |   | 1 |   | 12 |   | - |   | 718 |   | 173 |   | - |   | 6 |   | - |   | - |   | 179 |   | 68 |   | - |   | - |   | 1 |   | - |   | 69 |   | 966
+ | - Interest on unclaimed amounts |   | 4,929 |   | - |   | - |   | - |   | 4,929 |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 4,929
+ | Sub Total (A) |   | 2,432,451 |   | 160,028 |   | 8,279 |   | - |   | 2,600,758 |   | 173,457 |   | - |   | 27,876 |   | - |   | - |   | 201,333 |   | 304,044 |   | 64,489 |   | 2,776 |   | 1,232 |   | 22,049 |   | 394,590 |   | 3,196,681
+ | Benefits Paid (Gross)
+ | In India |   | 2,432,451 |   | 160,028 |   | 8,279 |   | - |   | 2,600,758 |   | 173,457 |   | - |   | 27,876 |   | - |   | - |   | 201,333 |   | 304,044 |   | 64,489 |   | 2,776 |   | 1,232 |   | 22,049 |   | 394,590 |   | 3,196,681
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits Paid (Gross) |   | 2,432,451 |   | 160,028 |   | 8,279 |   | - |   | 2,600,758 |   | 173,457 |   | - |   | 27,876 |   | - |   | - |   | 201,333 |   | 304,044 |   | 64,489 |   | 2,776 |   | 1,232 |   | 22,049 |   | 394,590 |   | 3,196,681
+ | 2 |   | (Amount ceded in reinsurance)
+ | (a) |   | Claims by death |   | (1,787) |   | - |   | - |   | - |   | (1,787) |   | (2,259) |   | - |   | - |   | - |   | - |   | (2,259) |   | (108,441) |   | - |   | - |   | - |   | - |   | (108,441) |   | (112,487)
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | (3,466) |   | - |   | (3,466) |   | - |   | - |   | - |   | - |   | - |   | - |   | (1,041) |   | - |   | - |   | (805) |   | - |   | (1,846) |   | (5,312)
+ | (f) |   | Others
+ | - Rider |   | (45) |   | - |   | - |   | - |   | (45) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | (45)
+ | Sub Total (B) |   | (1,832) |   | - |   | (3,466) |   | - |   | (5,298) |   | (2,259) |   | - |   | - |   | - |   | - |   | (2,259) |   | (109,482) |   | - |   | - |   | (805) |   | - |   | (110,287) |   | (117,844)
+ | 3 |   | Amount accepted in reinsurance
+ | (a) |   | Claims by death |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 30 |   | - |   | - |   | - |   | - |   | 30 |   | 30
+ | (b) |   | Claims by maturity |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (c) |   | Annuities/Pension payment |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (d) |   | Periodical Benefit |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (e) |   | Health |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | (f) |   | Others
+ | - Rider |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Sub Total (C) |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | 30 |   | - |   | - |   | - |   | - |   | - |   | 30
+ | Total (A) + (B) + (C) |   | 2,430,619 |   | 160,028 |   | 4,813 |   | - |   | 2,595,460 |   | 171,198 |   | - |   | 27,876 |   | - |   | - |   | 199,074 |   | 194,592 |   | 64,489 |   | 2,776 |   | 427 |   | 22,049 |   | 284,303 |   | 3,078,867
+ | Benefits paid (Net)
+ | In India |   | 2,430,619 |   | 160,028 |   | 4,813 |   | - |   | 2,595,460 |   | 171,198 |   | - |   | 27,876 |   | - |   | - |   | 199,074 |   | 194,592 |   | 64,489 |   | 2,776 |   | 427 |   | 22,049 |   | 284,333 |   | 3,078,867
+ | Outside India |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | - |   | -
+ | Benefits paid (Net) |   | 2,430,619 |   | 160,028 |   | 4,813 |   | - |   | 2,595,460 |   | 171,198 |   | - |   | 27,876 |   | - |   | - |   | 199,074 |   | 194,592 |   | 64,489 |   | 2,776 |   | 427 |   | 22,049 |   | 284,333 |   | 3,078,867
+
+=====PAGE 19=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L-8- SHARE CAPITAL SCHEDULE
+ | SHARE CAPITAL
+ | ( | ₹ Lakhs)
+ | Particulars |   | As at March 31, 2024 |   | As at March 31, 2023
+Authorised capital
+ | 1,500,000,000 Equity shares of |   | ₹ 10/- each |   | 150,000 |   | 150,000
+ | Preference shares of |   | ₹ ….. each |   | - |   | -
+ | Issued Capital
+ | 1,440,616,221 Equity shares of ₹ 10/- each fully paid up
+(March 31, 2023: 1,438,571,396) |   | 144,062 |   | 143,857
+Preference shares of ₹ ….. each |   | - |   | -
+ | Subscribed Capital
+ | 1,440,616,221 Equity shares of ₹ 10/- each fully paid up
+(March 31, 2023: 1,438,571,396) |   | 144,062 |   | 143,857
+Preference shares of ₹ ….. each |   | - |   | -
+ | Called up Capital
+ | 1,440,616,221 Equity shares of ₹ 10/- each fully paid up
+(March 31, 2023: 1,438,571,396) |   | 144,062 |   | 143,857
+Less : Calls unpaid |   | - |   | -
+Add : Shares forfeited (Amount originally paid up) |   | - |   | -
+Less : Par value of Equity Shares bought back |   | - |   | -
+Less : Preliminary Expenses |   | - |   | -
+Less : Expenses including commission or brokerage on |   | - |   | -
+Underwriting or subscription of shares |   | - |   | -
+Preference shares of ₹ ….. Each |   | - |   | -
+ | Total |   | 144,062 |   | 143,857
+ | Out of the total equity share capital 737,605,504 equity shares (March 31, 2023 - 737,605,504 equity shares) of ₹ 10 each are
+held by the holding company, ICICI Bank Limited.
+
+=====PAGE 20=====
+Name of the Insurer: ICICI Prudential Life Insurance Company Limited
+ | Schedules forming part of standalone financial statements
+ | FORM L9- PATTERN OF SHAREHOLDING SCHEDULE
+ | PATTERN OF SHAREHOLDING
+ | [As certified by the Management]
+ | As at March 31, 2024 |   | As at March 31, 2023
+ | Particular
+ | Number of |   | % of |   | Number of |   | % of
+ | Shares |   | Holding |   | Shares |   | Holding
+ | Promoters
+ | Indian (ICICI Bank Limited) |   | 737,605,504 |   | 51.20 |   | 737,605,504 |   | 51.27
+ | Foreign (Prudential Corporation Holdings Limited) |   | 317,517,279 |   | 22.04 |   | 317,517,279 |   | 22.07
+ | Investors
+ | Indian |   | 161,737,285 |   | 11.23 |   | 132,941,853 |   | 9.24
+ | Foreign |   | 223,756,153 |   | 15.53 |   | 250,506,760 |   | 17.42
+ | Others |   | - |   | - |   | - |   | -
+ | Total |   | 1,440,616,221 |   | 100.00 |   | 1,438,571,396 |   | 100.00
