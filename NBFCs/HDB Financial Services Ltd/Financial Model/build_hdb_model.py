@@ -2,10 +2,8 @@
 """
 Builds "HDB Financial Services - Financial Model.xlsx"
 
-Mirrors the 9-tab house pattern (Executive Summary, Ratios, Segment Profile, PL, BS,
-Disbursement-AUM, Quarterly, Asset Quality, Capital Adequacy) used for the Northern Arc,
-Manappuram, Bajaj Finance, Tata Capital, Five-Star ... models, adapted to HDB Financial
-Services Ltd's STANDALONE disclosure set.
+Nine tabs (Executive Summary, Ratios, Segment Profile, PL, BS, Disbursement-AUM, Quarterly,
+Asset Quality, Capital Adequacy) built on HDB Financial Services Ltd's STANDALONE disclosure set.
 
 HDB: ~74% owned by HDFC Bank (promoter group 74.1% Sep-26); RBI-classified NBFC-UL (Upper
 Layer); NON-deposit-taking; CRISIL/CARE AAA. Three lending verticals (Enterprise Lending,
@@ -1246,8 +1244,8 @@ note(ws, 124, 'KEY JUDGEMENTS: (1) Credit-cost normalisation is the earnings lev
 ws = new_sheet('Executive Summary')
 set_title(ws, 'HDB FINANCIAL SERVICES LTD - STANDALONE FINANCIAL MODEL - EXECUTIVE SUMMARY')
 ws['A3'] = ('An independently-built standalone financial model for HDB Financial Services Ltd (NSE: HDBFS / BSE: 544429; ~74% subsidiary of HDFC Bank), '
-            'mirroring the structure and methodology of the companion Northern Arc, Manappuram, Bajaj Finance, Cholamandalam, Tata Capital, '
-            'Five-Star and other NBFC models. Built from the FY2023-FY2026 Annual Reports (standalone Ind-AS + RBI disclosure notes), '
+            'with a nine-tab structure (summary, ratios, segments, P&L, balance sheet, AUM, quarterly, asset quality, capital adequacy). '
+            'Built from the FY2023-FY2026 Annual Reports (standalone Ind-AS + RBI disclosure notes), '
             'the Q1FY26-Q2FY27 investor PPTs and the Q1FY26-Q2FY27 result filings - all local source PDFs. See HDB_Financial_Data_Extract.md '
             'for sourcing. HDB reports in Rs Crore; every tab here is Rs Crore (Ratios tab: Rs Million). STANDALONE is the SOLE basis (no '
             'subsidiary / associate / JV). FY27E-30E drivers are calibrated to the H1FY27 run-rate + FY23A-26A ratio history; NO management '
@@ -1324,7 +1322,7 @@ tabmap = {
  36: ('PL', 'Full standalone Ind-AS P&L FY23A-26A (every line hardcoded) + FY27E-30E; lending vs BPO reconciliation to deck PPOP. NO exceptional items.'),
  37: ('BS', 'Standalone balance sheet with Cash & Bank as the balancing item (CHECK = 0.00 every forecast year); ties to reported Total Assets.'),
  38: ('Disbursement-AUM', 'Gross AUM build, disbursements / branches / employees / customers, 5-yr annual history.'),
- 39: ('Quarterly', 'Deep formula-driven Q1FY26-Q2FY27 tab (~410 rows): statutory P&L with check rows, deck lending P&L + BPO reconciliation, Ind AS 108 segments, vertical / product book, stage & ECL, vertical NPAs, balance sheet, funding mix, ALM, CRAR, H1 cash flow. Built by _quarterly_build/co_hdb.py.'),
+ 39: ('Quarterly', 'Detailed Q1FY26-Q2FY27 tab (~370 rows): statutory income statement in NII-first flow with YoY / QoQ growth and check rows, lending-business view (ex-BPO), yield / margin / returns, Ind AS 108 segments, vertical / product book, stage & ECL, vertical NPAs, balance sheet, funding mix, ALM, CRAR, H1 cash flow. Built by _quarterly_build/co_hdb.py.'),
  40: ('Asset Quality', 'GNPA / NNPA / PCR on TRUE gross advances; FY23A-26A Ind-AS Stage 1/2/3 table; Stage-3 flow & write-offs.'),
  41: ('Capital Adequacy', 'Tier I / Tier II / RWA / CRAR - absolutes DERIVED from disclosed %s (PDI-% method); model reproduces reported CRAR.'),
 }
