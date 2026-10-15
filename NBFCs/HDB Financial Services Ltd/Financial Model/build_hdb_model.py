@@ -1026,85 +1026,13 @@ note(ws, 31, 'AUM 3-yr CAGR (FY23A-26A) 19.2%, 10-yr 16.4%; PAT 3-yr CAGR 9.1% (
              'cycle (credit cost 5.1% FY21, GNPA 4.5%, PAT Rs 391 Cr FY21) is the reference stress case; FY22A PAT Rs 1,011 Cr.')
 
 ###############################################################################
-# Quarterly sheet
+# Quarterly sheet - placeholder. The deep, formula-driven 6-quarter tab (Q1FY26-Q2FY27) is
+# written by D:/AI Work/NBFCs/_quarterly_build/co_hdb.py via Excel COM:
+#     cd D:/AI Work/NBFCs/_quarterly_build ; QN=6 python -I co_hdb.py
+# RE-RUN co_hdb.py AFTER every run of this script (this script recreates the workbook).
 ###############################################################################
-QCOLS = ['B', 'C', 'D', 'E', 'F', 'G']
-QLAB = ['Q1FY26', 'Q2FY26', 'Q3FY26', 'Q4FY26', 'Q1FY27', 'Q2FY27']
 ws = new_sheet('Quarterly')
-set_title(ws, 'QUARTERLY TREND - HDB FINANCIAL SERVICES (Rs Cr) - company investor-deck presentation basis (LENDING P&L + net BPO)')
-set_years(ws, 3, QCOLS, QLAB)
-note(ws, 4, 'Source: Q1FY26-Q2FY27 investor PPTs "Profit & Loss Statement" pages and stage-wise loan-book pages. The deck P&L is the LENDING business '
-            '(interest income + other financial charges folded into non-interest income; BPO shown as one net line) - it will NOT foot to the '
-            'statutory PL tab line-for-line, but deck lending PPOP ties to PL row 35 and FY26 quarterly PAT sums to Rs 2,544 Cr. Q3FY26 '
-            'employee cost includes Rs 61 Cr (Rs 56 Cr lending) New-Labour-Codes provision (ex-impact: lending PPOP Rs 1,611 Cr, PAT Rs 686 Cr). '
-            'Q2FY27 PAT Rs 780 Cr = Rs 781 Cr by arithmetic (rounding).')
-
-def qrow(r, lab, vals, fmt=NUMFMT0):
-    label(ws, r, lab)
-    for c, v in zip(QCOLS, vals):
-        if v is not None: put(ws, f'{c}{r}', v, numfmt=fmt)
-
-qrow(6, 'Gross Loan Book (Rs Cr)', [109342, 111409, 114577, 118493, 121846, 124469])
-qrow(7, 'Disbursements (Rs Cr)', [15171, 15599, 17917, 19922, 17629, 18522])
-qrow(8, 'Interest Income', [3832, 3887, 3989, 4081, 4262, 4351])
-qrow(9, 'Finance Cost', [1740, 1694, 1704, 1682, 1753, 1817])
-label(ws, 10, 'Net Interest Income', bold=True)
-qrow(11, 'Non-Interest Income (lending: fees, other financial charges, FV)', [330, 339, 378, 371, 363, 357])
-label(ws, 12, 'Net Income (lending)', bold=True)
-qrow(13, 'Employee Cost (lending)', [685, 679, 750, 709, 759, 747])
-qrow(14, 'Other Operating Expenses (lending)', [349, 350, 359, 385, 386, 389])
-label(ws, 15, 'Total Operating Expenses (lending)')
-label(ws, 16, 'Pre-Provisioning Operating Profit (lending)', bold=True)
-qrow(17, 'Credit Cost', [670, 748, 712, 685, 697, 730])
-label(ws, 18, 'Profit Before Tax - Lending', bold=True)
-qrow(19, 'BPO Income (Net)', [14, 29, 18, 21, 26, 18])
-label(ws, 20, 'Profit Before Tax - Total')
-qrow(21, 'Tax Expense', [165, 201, 216, 261, 270, 263])
-qrow(22, 'Profit After Tax (reported)', [568, 581, 644, 751, 785, 780])
-qrow(23, 'EPS - Basic (Rs, non-annualised)', [7.1, 7.0, 7.8, 9.0, 9.5, 9.4], NUMFMT)
-qrow(24, 'Book Value per Share (Rs)', [225.4, 233.1, 239.0, 248.9, 256.7, 266.7], NUMFMT)
-for c in QCOLS:
-    put(ws, f'{c}10', f'={c}8-{c}9', 'formula', numfmt=NUMFMT0, bold=True)
-    put(ws, f'{c}12', f'={c}10+{c}11', 'formula', numfmt=NUMFMT0, bold=True)
-    put(ws, f'{c}15', f'={c}13+{c}14', 'formula', numfmt=NUMFMT0)
-    put(ws, f'{c}16', f'={c}12-{c}15', 'formula', numfmt=NUMFMT0, bold=True)
-    put(ws, f'{c}18', f'={c}16-{c}17', 'formula', numfmt=NUMFMT0, bold=True)
-    put(ws, f'{c}20', f'={c}18+{c}19', 'formula', numfmt=NUMFMT0)
-
-section(ws, 26, 'Stage-wise Loan Book (Rs Cr)')
-qrow(27, 'Stage 1 - Gross', [104106, 105794, 109103, 113823, 116704, 118876])
-qrow(28, 'Stage 2 - Gross', [2442, 2489, 2260, 1774, 2290, 2571])
-qrow(29, 'Stage 3 - Gross', [2794, 3126, 3215, 2896, 2852, 3022])
-qrow(30, 'Stage 1 - ECL', [1521, 1441, 1450, 1837, 1872, 1937])
-qrow(31, 'Stage 2 - ECL', [497, 498, 448, 359, 454, 490])
-qrow(32, 'Stage 3 - ECL', [1584, 1711, 1787, 1608, 1589, 1662])
-section(ws, 34, 'Ratios')
-label(ws, 35, 'Gross NPA / Stage 3 (%)')
-label(ws, 36, 'Net NPA (%, Net Stage 3 / gross loans)')
-label(ws, 37, 'PCR - Stage 3 (%)')
-for c in QCOLS:
-    put(ws, f'{c}35', f'={c}29/({c}27+{c}28+{c}29)', 'formula', numfmt=PCTFMT)
-    put(ws, f'{c}36', f'=({c}29-{c}32)/({c}27+{c}28+{c}29)', 'formula', numfmt=PCTFMT)
-    put(ws, f'{c}37', f'={c}32/{c}29', 'formula', numfmt=PCTFMT)
-qrow(38, 'Credit Cost (%, annualised, % avg loan book, deck)', [0.0248, 0.0271, 0.0250, 0.0235, 0.0232, 0.0237], PCTFMT)
-qrow(39, 'NIM (%, annualised, on avg gross loans, deck)', [0.0774, 0.0795, 0.0809, 0.0823, 0.0835, 0.0823], PCTFMT)
-qrow(40, 'Cost to Income - lending (%, deck; Q3FY26 reported)', [0.427, 0.407, 0.416, 0.395, 0.399, 0.393], PCTFMT)
-qrow(41, 'RoA (%, annualised, deck)', [0.0194, 0.0193, 0.022, 0.0248, 0.0250, 0.0242], PCTFMT)
-qrow(42, 'RoE (%, annualised, deck)', [0.1316, 0.1223, 0.132, 0.1483, 0.1496, 0.144], PCTFMT)
-qrow(43, 'CRAR (%)', [0.2018, 0.2182, 0.2181, 0.2140, 0.2129, 0.2137], PCTFMT)
-qrow(44, 'Tier I (%)', [0.1571, 0.1726, 0.1728, 0.1706, 0.1715, 0.1736], PCTFMT)
-qrow(45, 'Cost of Borrowings (%, quarterly annualised)', [0.0757, 0.0727, 0.0728, 0.0693, 0.0697, 0.0704], PCTFMT)
-qrow(46, 'Total Borrowings (Rs Cr)', [94077, 92230, 95113, 99230, 102134, 104441])
-qrow(47, 'Debt / Equity (x)', [5.3, 5.0, 5.0, 5.0, 5.0, 4.9], XRAT)
-qrow(48, 'Customers (MM)', [20.1, 21.0, 22.0, 22.9, 23.9, 24.8], '0.0')
-qrow(49, 'Branches (nos.)', [1771, 1749, 1744, 1730, 1710, 1701])
-qrow(50, 'Lending Employees (nos.)', [60719, 61332, 61269, 62192, 63546, 61522])
-ws.column_dimensions['A'].width = 56
-note(ws, 52, 'The quarterly shape: after a Q1-Q2FY26 profit trough (PAT Rs 568 / 581 Cr; credit cost 2.5-2.7%), PAT stepped up to Rs 751 Cr Q4FY26 and '
-             'Rs 785 / 780 Cr in Q1 / Q2FY27 (+38% / +34% YoY). NII +15.6% YoY in Q2FY27 vs book +11.7% - NIM widened 7.74% -> 8.23-8.35% '
-             'on funding cost 7.57% -> 6.93-7.04% while yields held. Lending cost-to-income fell 42.7% -> 39.3%. Stage 3 peaked Q3FY26 '
-             '(Rs 3,215 Cr, 2.81%) and is ~2.3-2.4% now; Q2FY27 stage 2 up Rs 281 Cr QoQ and stage 3 up Rs 170 Cr QoQ -> watch item. CRAR '
-             '~21.4% post IPO. H1FY27 PAT Rs 1,565 Cr (+36% YoY) = 62% of FY26A.')
+set_title(ws, 'QUARTERLY TREND - run _quarterly_build/co_hdb.py (QN=6) to populate')
 
 ###############################################################################
 # Ratios sheet (Rs Mn = Rs Cr x 10)
@@ -1396,7 +1324,7 @@ tabmap = {
  36: ('PL', 'Full standalone Ind-AS P&L FY23A-26A (every line hardcoded) + FY27E-30E; lending vs BPO reconciliation to deck PPOP. NO exceptional items.'),
  37: ('BS', 'Standalone balance sheet with Cash & Bank as the balancing item (CHECK = 0.00 every forecast year); ties to reported Total Assets.'),
  38: ('Disbursement-AUM', 'Gross AUM build, disbursements / branches / employees / customers, 5-yr annual history.'),
- 39: ('Quarterly', 'Q1FY26-Q2FY27 deck-basis lending P&L, stage-wise book, margin / return / capital ratios.'),
+ 39: ('Quarterly', 'Deep formula-driven Q1FY26-Q2FY27 tab (~410 rows): statutory P&L with check rows, deck lending P&L + BPO reconciliation, Ind AS 108 segments, vertical / product book, stage & ECL, vertical NPAs, balance sheet, funding mix, ALM, CRAR, H1 cash flow. Built by _quarterly_build/co_hdb.py.'),
  40: ('Asset Quality', 'GNPA / NNPA / PCR on TRUE gross advances; FY23A-26A Ind-AS Stage 1/2/3 table; Stage-3 flow & write-offs.'),
  41: ('Capital Adequacy', 'Tier I / Tier II / RWA / CRAR - absolutes DERIVED from disclosed %s (PDI-% method); model reproduces reported CRAR.'),
 }
@@ -1422,3 +1350,4 @@ wb.active = 0
 wb.save(OUTFILE)
 print("saved:", OUTFILE)
 print("sheets:", wb.sheetnames)
+print("NOTE: now run  QN=6 python -I co_hdb.py  in D:/AI Work/NBFCs/_quarterly_build to populate the Quarterly tab")

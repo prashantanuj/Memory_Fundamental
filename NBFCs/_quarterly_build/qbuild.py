@@ -4,8 +4,10 @@ Formula tokens: [key] same column, [key@p] previous column, [key@y] column B (Yo
 import re, os, sys
 import win32com.client, pythoncom
 
-QTRS = ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27"]
-COLS = "BCDEF"
+N = int(os.environ.get("QN", "5"))   # 5 = Q1FY26..Q1FY27 (house default); 6 adds Q2FY27
+QTRS = ["Q1FY26", "Q2FY26", "Q3FY26", "Q4FY26", "Q1FY27", "Q2FY27"][:N]
+COLS = "BCDEFG"[:N]
+LASTC = COLS[-1]
 FMT = {
     "n0": '#,##0;\\(#,##0\\);"-"',
     "n1": '#,##0.0;\\(#,##0.0\\);"-"',
@@ -59,24 +61,26 @@ class Sheet:
 
     def inp(self, key, label, vals, fmt="n1", bold=False, hl=False, div=None, indent=0):
         """hard-coded values from filings (blue). div -> written as =v/div so the source unit stays visible."""
-        assert len(vals) == 5, key
+        assert len(vals) == N, key
         return self._add(Row("inp", key, label, vals, fmt, bold, hl, div, indent))
 
-    def calc(self, key, label, tmpl, fmt="n1", bold=False, hl=False, cols="BCDEF", indent=0):
+    def calc(self, key, label, tmpl, fmt="n1", bold=False, hl=False, cols=None, indent=0):
+        cols = cols or COLS
         vals = [tmpl if c in cols else None for c in COLS]
         return self._add(Row("calc", key, label, vals, fmt, bold, hl, None, indent))
 
     def qoq(self, key, label, src, fmt="g1", indent=1):
-        return self.calc(key, label, f'=IFERROR([{src}]/[{src}@p]-1,"n.a.")', fmt, cols="CDEF", indent=indent)
+        return self.calc(key, label, f'=IFERROR([{src}]/[{src}@p]-1,"n.a.")', fmt, cols=COLS[1:], indent=indent)
 
     def yoy(self, key, label, src, fmt="g1", indent=1):
-        return self.calc(key, label, f'=IFERROR([{src}]/[{src}@y]-1,"n.a.")', fmt, cols="F", indent=indent)
+        return self.calc(key, label, f'=IFERROR([{src}]/[{src}@y]-1,"n.a.")', fmt, cols=COLS[4:], indent=indent)
 
-    def bps(self, key, label, src, cols="CDEF", indent=1):
+    def bps(self, key, label, src, cols=None, indent=1):
+        cols = cols or COLS[1:]
         return self.calc(key, label, f'=IFERROR(([{src}]-[{src}@p])*10000,"n.a.")', "bp", cols=cols, indent=indent)
 
     def bpsy(self, key, label, src, indent=1):
-        return self.calc(key, label, f'=IFERROR(([{src}]-[{src}@y])*10000,"n.a.")', "bp", cols="F", indent=indent)
+        return self.calc(key, label, f'=IFERROR(([{src}]-[{src}@y])*10000,"n.a.")', "bp", cols=COLS[4:], indent=indent)
 
     # ---- resolve + write
     def _formula(self, tmpl, ci):
@@ -88,7 +92,7 @@ class Sheet:
             if mod == "p":
                 return f"{COLS[ci-1]}{r}"
             if mod == "y":
-                return f"B{r}"
+                return f"{COLS[ci-4]}{r}"
             return f"{COLS[ci]}{r}"
         return re.sub(r"\[([a-z0-9_]+)(?:@([py]))?\]", rep, tmpl)
 
@@ -101,9 +105,9 @@ class Sheet:
         last = r - 1
         grid = []
         for row in self.rows:
-            line = [row.label] + [None] * 5
+            line = [row.label] + [None] * N
             if row.kind in ("inp", "calc"):
-                for ci in range(5):
+                for ci in range(N):
                     v = row.vals[ci]
                     if v is None:
                         if getattr(row, "nd", None) and row.nd[ci]:
@@ -131,32 +135,32 @@ class Sheet:
             ws.Cells.Font.Name = "Arial"
             ws.Cells.Font.Size = 10
             ws.Columns("A").ColumnWidth = 74
-            ws.Columns("B:F").ColumnWidth = 13
+            ws.Columns(f"B:{LASTC}").ColumnWidth = 13
             ws.Range("A1").Value = self.title
             ws.Range("A1").Font.Bold = True
             ws.Range("A1").Font.Size = 12
             ws.Range("A2").Value = ("Blue = hard-coded from filings/decks; black = formula; shaded bold = key lines. "
-                                    "QoQ from Q2FY26; YoY = Q1FY27 vs Q1FY26. n.d. = not disclosed.")
+                                    f"QoQ from Q2FY26; YoY = {QTRS[4]} vs {QTRS[0]}" + (f" and {QTRS[5]} vs {QTRS[1]}" if N == 6 else "") + ". n.d. = not disclosed.")
             ws.Range("A2").Font.Italic = True
             ws.Range("A2").Font.Color = GREY
             ws.Range("A3").Value = self.unit
             for i, q in enumerate(QTRS):
                 ws.Cells(3, 2 + i).Value = q
-            h = ws.Range("A3:F3")
+            h = ws.Range(f"A3:{LASTC}3")
             h.Interior.Color = NAVY
             h.Font.Color = 0xFFFFFF
             h.Font.Bold = True
-            ws.Range("B3:F3").HorizontalAlignment = -4152
+            ws.Range(f"B3:{LASTC}3").HorizontalAlignment = -4152
             # values
             n = len(grid)
             data = tuple(tuple("" if c is None else c for c in line) for line in grid)
-            rng = ws.Range(ws.Cells(5, 1), ws.Cells(4 + n, 6))
+            rng = ws.Range(ws.Cells(5, 1), ws.Cells(4 + n, N + 1))
             rng.Formula = data
             # formats
             for row in self.rows:
                 rr = row.r
-                rowrng = ws.Range(ws.Cells(rr, 1), ws.Cells(rr, 6))
-                num = ws.Range(ws.Cells(rr, 2), ws.Cells(rr, 6))
+                rowrng = ws.Range(ws.Cells(rr, 1), ws.Cells(rr, N + 1))
+                num = ws.Range(ws.Cells(rr, 2), ws.Cells(rr, N + 1))
                 if row.kind == "sec":
                     rowrng.Interior.Color = NAVY
                     rowrng.Font.Color = 0xFFFFFF
@@ -175,7 +179,7 @@ class Sheet:
                         ws.Cells(rr, 1).IndentLevel = row.indent
                     if row.kind == "inp":
                         num.Font.Color = BLUE
-                        for ci in range(5):
+                        for ci in range(N):
                             if isinstance(row.vals[ci], str) and not row.vals[ci].startswith("="):
                                 ws.Cells(rr, 2 + ci).Font.Color = 0
                     if row.bold or row.hl:
@@ -201,7 +205,7 @@ class Sheet:
             xl.ScreenUpdating = True
             for row in self.rows:
                 if row.kind == "calc":
-                    for ci in range(5):
+                    for ci in range(N):
                         if row.vals[ci] is not None:
                             t = ws.Cells(row.r, 2 + ci).Text
                             if t.startswith("#"):

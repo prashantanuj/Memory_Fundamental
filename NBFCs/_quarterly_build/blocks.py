@@ -1,7 +1,7 @@
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import addmix
-from qbuild import QTRS
+from qbuild import QTRS, COLS
 
 
 def add_mix(S, key):
@@ -59,9 +59,9 @@ def stage_section(S, s_rows, e_rows, div=None, cc="cc", fmt="n0", s3_label="Stag
     S.calc("ctot", "Total ECL / gross loans", "=[etot]/[s_tot]", fmt="p2", indent=1)
     S.calc("nnpa_a", "Net Stage 3 (Rs Cr) = Stage 3 - Stage 3 ECL", "=[s3]-[e3]", fmt="n1")
     S.calc("nnpa_c", "Net Stage 3 % of net loans (computed NNPA %)", "=[nnpa_a]/([s_tot]-[etot])", fmt="p2", bold=True)
-    S.calc("ecl_chg", "Change in total ECL during the quarter", "=[etot]-[etot@p]", fmt="n1", cols="CDEF")
+    S.calc("ecl_chg", "Change in total ECL during the quarter", "=[etot]-[etot@p]", fmt="n1", cols=COLS[1:])
     if cc:
-        S.calc("wo", "Implied write-offs / other adj. (credit cost - change in ECL)", f"=[{cc}]-[ecl_chg]", fmt="n1", cols="CDEF")
+        S.calc("wo", "Implied write-offs / other adj. (credit cost - change in ECL)", f"=[{cc}]-[ecl_chg]", fmt="n1", cols=COLS[1:])
     if extra_note:
         S.note(extra_note)
 
