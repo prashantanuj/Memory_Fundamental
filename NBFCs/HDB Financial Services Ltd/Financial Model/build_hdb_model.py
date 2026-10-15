@@ -343,8 +343,8 @@ ofc_g    = [0.14, 0.14, 0.14, 0.13]
 fv_abs   = [55.00, 55.00, 58.00, 58.00]
 sos_g    = [0.02, 0.03, 0.03, 0.03]
 bpo_m    = [0.068, 0.068, 0.068, 0.068]
-cti_l    = [0.3980, 0.3880, 0.3800, 0.3750]
-cc_rate  = [0.0235, 0.0210, 0.0195, 0.0185]
+cti_l    = [0.3950, 0.3880, 0.3800, 0.3750]
+cc_rate  = [0.0230, 0.0230, 0.0220, 0.0210]
 tax_rate = [0.2520, 0.2520, 0.2520, 0.2520]
 dps_f    = [5.00, 5.75, 6.50, 7.25]
 dep_r    = [0.27, 0.27, 0.27, 0.27]
@@ -378,10 +378,9 @@ for c in ALLC:
         put(ws, f'{c}84', f'={c}77*{c}83', 'formula')
 
 note(ws, 87, 'Drivers calibrated to the H1FY27 run-rate (Q1+Q2FY27 PAT Rs 1,565 Cr, +36% YoY; lending cost-to-income 39.9% / 39.3%; '
-             'annualised credit cost 2.32% / 2.37%; NIM 8.35% / 8.23%) and the FY23A-26A ratio history. NO explicit management guidance is '
-             'available in the local sources (investor PPTs carry no outlook slide; no concall transcript) - FY27E-30E are analyst '
-             'assumptions. Lending cost-to-income 41.1% FY26A -> 39.8% FY27E -> 37.5% FY30E (operating leverage from a flat branch base, '
-             'AI / Shikhar productivity programme). Credit cost 2.50% FY26A -> 2.35% FY27E -> 1.85% FY30E: still above the 1.3% FY24 trough '
+             'annualised credit cost 2.32% / 2.37%; NIM 8.35% / 8.23%) and the FY23A-26A ratio history. Q2FY27 call (14-Oct-2026) guidance: NIM 8.2%+ near term / 8%+ long term, RoA 2.5%+, credit cost 2.3% plus-minus, cost-to-income to improve slightly, hopeful of 17-18% growth in FY28. FY27E-30E are analyst '
+             'assumptions anchored to that. Lending cost-to-income 41.1% FY26A -> 39.5% FY27E -> 37.5% FY30E (operating leverage from a flat branch base, '
+             'AI / Shikhar productivity programme). Credit cost 2.50% FY26A -> 2.30% FY27E-28E (management range 2.3% plus-minus) -> 2.10% FY30E: still above the 1.3% FY24 trough '
              '(through-cycle for a ~26% unsecured book is ~1.8-2.0%). Net BPO margin held ~6.8%. DPS Rs 5.00 -> 7.25 (payout ~12-13%, in '
              'line with FY26A 13.1%).')
 
@@ -481,7 +480,7 @@ ws['E44'] = 'Rs 10'; ws['E44'].font = f_input()
 ws['E45'] = 'Promoter Group (HDFC Bank) 74.1%; Institutional investors 16.0%; Retail & others 9.9%'; ws['E45'].font = f_input()
 ws['E46'] = 'RBI - systemically important NBFC, classified Upper Layer (NBFC-UL) 16-Jan-2025 (hence the Jul-2025 IPO). Non-deposit-taking.'; ws['E46'].font = f_input()
 ws['E47'] = 'CRISIL AAA/Stable; CARE AAA/Stable (long-term); A1+ (short-term)'; ws['E47'].font = f_input()
-note(ws, 48, 'Ratios!B3 carries a manually-entered CMP (preserved across rebuilds). Default = IPO issue price Rs 740 (listed 2-Jul-2025) as a '
+note(ws, 48, 'Ratios!B3 carries a manually-entered CMP (preserved across rebuilds). Default = Rs 586.55 (9-Oct-2026 close per a public web quote - refresh); IPO price was Rs 740 (listed 2-Jul-2025). Placeholder note: '
              'placeholder - replace with a live quote. IPO: 16.89 Cr shares = fresh 3.38 Cr (Rs 2,500 Cr) + OFS 13.51 Cr (Rs 10,000 Cr) by '
              'HDFC Bank and other holders; share capital Rs 795.78 Cr -> Rs 830.33 Cr (83.03 Cr shares).')
 
@@ -494,7 +493,7 @@ label(ws, 55, 'Investments (% of Total Borrowings)')
 label(ws, 56, 'Other Assets (% of Net Advances)')
 label(ws, 57, 'Fixed Assets Growth Rate (% p.a.)')
 put(ws, 'B52', 10)
-loan_g   = [0.125, 0.140, 0.150, 0.150]
+loan_g   = [0.125, 0.150, 0.150, 0.150]
 bor_mult = [0.855, 0.855, 0.860, 0.860]
 olp_pct  = [0.032, 0.032, 0.032, 0.032]
 inv_pct  = [0.035, 0.034, 0.033, 0.032]
@@ -519,7 +518,7 @@ for c in HIST:
 note(ws, 59, 'Net Advances growth 12.5% FY27E (FY26A +11.0%; Sep-26 gross book +11.7% YoY, +2.2% QoQ; disbursements +18.7% YoY Q2FY27, '
              '+16.2% Q1) stepping up to 14-15% FY28E-30E as the New-Labour-Code / credit-cost clean-up ends and the Rs 20,664 Cr post-IPO '
              'equity base supports ~15% growth at constant leverage (borrowings / net advances held ~0.855-0.86x vs 0.865x FY26A, 0.868x '
-             'FY25A, 0.826x FY23A). No explicit management AUM guidance in the local sources. Other Liabilities 3.2% of Net Advances (FY26A '
+             'FY25A, 0.826x FY23A). Management is hopeful of 17-18% growth in FY28 (Q2FY27 call); 15% is modelled as a haircut. Other Liabilities 3.2% of Net Advances (FY26A '
              '3.28%). Investments 3.5% -> 3.2% of borrowings (IPO liquidity normalises). Other Assets 2.4% -> 2.0% of Net Advances (FY26A 2.79% '
              'incl. Rs 1,337 Cr derivative MTM). Fixed assets +10%/yr. Equity share capital held flat (no raise; ESOP dilution not modelled). '
              'Cash & Bank is the balancing plug.')
@@ -820,7 +819,7 @@ for c in ALLC:
 note(ws, 20, 'Credit cost ran 2.00% / 1.33% / 2.14% / 2.50% FY23A-26A (deck: 2.0 / 1.3 / 2.1 / 2.5%; Rs 1,330 / 1,067 / 2,113 / 2,815 Cr). The FY25-26 '
              'surge reflects stress in the unsecured MSME business-loan, personal-loan and micro books and in used-CV (Stage 3 +41% FY25, +20% '
              'FY26). Quarterly annualised credit cost has now eased: 2.71% (Q2FY26 peak) -> 2.35% -> 2.32% -> 2.37% (Q2FY27). FY27E-30E '
-             '2.35% -> 1.85%.')
+             '2.30% -> 2.10% (management: 2.3% plus-minus).')
 
 section(ws, 22, '3. Ind-AS Stage 1/2/3 Detail (Rs Cr; AR2024 p183 / AR2026 p285-286 credit-quality tables) - all four years disclosed')
 label(ws, 23, 'Stage 1 (0-30 dpd) - Gross Carrying')
@@ -1037,12 +1036,12 @@ set_title(ws, 'QUARTERLY TREND - run _quarterly_build/co_hdb.py (QN=6) to popula
 ###############################################################################
 ws = new_sheet('Ratios')
 set_title(ws, 'HDB FINANCIAL SERVICES - RATIO ANALYSIS (STANDALONE)')
-_cmp = EXISTING_CMP if EXISTING_CMP is not None else 740
+_cmp = EXISTING_CMP if EXISTING_CMP is not None else 586.55
 ws['A3'] = 'CMP (Rs)'; ws['A3'].font = f_formula()
 put(ws, 'B3', _cmp, numfmt=NUMFMT)
 ws['A4'] = ('UNITS: all absolute Rs figures on THIS TAB ONLY are in Rs MILLION (Mn) = Rs Crore x 10 - every other tab is in Rs Crore. '
             'Percentages, x-ratios and per-share (Rs) values are unaffected. CMP (B3) is a manual reference price (default = IPO price '
-            'Rs 740) - edit for a live quote; preserved across rebuilds.')
+            'Rs 586.55, 9-Oct-2026 close) - edit for a live quote; preserved across rebuilds.')
 ws['A4'].font = f_note()
 
 section(ws, 6, 'Profit & Loss Account (Rs Mn)')
@@ -1173,7 +1172,7 @@ for c in ALLC:
         put(ws, f'{c}95', f'={c}17/AVERAGE({p}22,{c}22)', 'formula', numfmt=PCTFMT)
     put(ws, f'{c}96', f'=+PL!{c}60', 'formula')
     put(ws, f'{c}97', f'=IF(ISNUMBER($B$3),{c}96/$B$3,"n.m.")', 'formula', numfmt=PCTFMT)
-note(ws, 99, 'CMP (B3) is a manual reference price (default Rs 740 IPO price). EPS ties as-reported basic (Rs 24.78 / 31.08 / 27.40 / 30.97 FY23A-26A; FV Rs '
+note(ws, 99, 'CMP (B3) is a manual reference price (default Rs 586.55, 9-Oct-2026 close). EPS ties as-reported basic (Rs 24.78 / 31.08 / 27.40 / 30.97 FY23A-26A; FV Rs '
              '10, no split). Book Value per share FY26A Rs 248.9 (net worth Rs 20,664 Cr / 83.03 Cr shares). ROAE ties close to the company RoE '
              '(18.7 / 19.5 / 14.7 / 13.9%); FY26A is diluted by the Rs 2,500 Cr IPO primary raised in Jul-2025 (average-equity RoE uses the '
              'pre-IPO opening balance). Dividend yield uses the full-year DPS.')
@@ -1226,13 +1225,12 @@ ref = {
       'origination; AI-enabled "Shikhar" productivity programme. Lending employees 61,522.',
  121: 'CRAR 21.37% (Tier I 17.36%); D/E 4.9x; LCR 164%. Interim dividend Rs 2.00/sh declared for FY27 (FY26 total Rs 4.00 = 13.1% payout). '
       'RBI NBFC-UL dividend directions (Nov-2025) frame the pay-out.',
- 122: 'The local sources contain NO explicit forward guidance (investor PPTs have no outlook slide; no earnings-call transcript was provided). '
-      'FY27E-30E are analyst assumptions calibrated to the H1FY27 run-rate - treat as scenarios, not management targets.',
+ 122: 'Q2FY27 call (14-Oct-2026): NIM 8.2%+ near term, 8%+ long term (minor Q3 impact from the 25 bp repo hike; 55-60% of bank borrowings repo-linked, LAP book floating); RoA 2.5%+; credit cost 2.3% plus-minus; cost-to-income to improve slightly; disbursement growth to build through Q3/Q4, hopeful of 17-18% growth in FY28; IRDAI insurance-commission proposal ~Rs 455 Cr (~0.3% of RoA), mitigation planned. FY27E-30E are analyst assumptions anchored to this.',
 }
 for r, v in ref.items():
     put(ws, f'B{r}', v, numfmt='General'); ws[f'B{r}'].font = f_input()
 ws.column_dimensions['B'].width = 48
-note(ws, 124, 'KEY JUDGEMENTS: (1) Credit-cost normalisation is the earnings lever - 2.50% FY26A -> 2.35% FY27E -> 1.85% FY30E; a 25 bp slower path '
+note(ws, 124, 'KEY JUDGEMENTS: (1) Credit-cost normalisation is the earnings lever - 2.50% FY26A -> 2.30% FY27E-28E -> 2.10% FY30E; a 25 bp slower path '
               'costs ~Rs 300 Cr PAT/yr. PL row 78 is the lever. (2) Lending cost-to-income 41.1% -> 37.5%: needs flat headcount against ~14% '
               'book growth. PL row 77. (3) Leverage held ~0.855x borrowings / net advances (BS row 53) so the Rs 2,500 Cr IPO equity does not '
               'dilute RoE further than it already has. (4) NIM ~8.0-8.2% assumes funding cost stays ~7% (no further rate cuts) and unsecured '
@@ -1248,8 +1246,8 @@ ws['A3'] = ('An independently-built standalone financial model for HDB Financial
             'Built from the FY2023-FY2026 Annual Reports (standalone Ind-AS + RBI disclosure notes), '
             'the Q1FY26-Q2FY27 investor PPTs and the Q1FY26-Q2FY27 result filings - all local source PDFs. See HDB_Financial_Data_Extract.md '
             'for sourcing. HDB reports in Rs Crore; every tab here is Rs Crore (Ratios tab: Rs Million). STANDALONE is the SOLE basis (no '
-            'subsidiary / associate / JV). FY27E-30E drivers are calibrated to the H1FY27 run-rate + FY23A-26A ratio history; NO management '
-            'guidance exists in the local sources.')
+            'subsidiary / associate / JV). FY27E-30E drivers are calibrated to the H1FY27 run-rate + FY23A-26A ratio history; management '
+            'guidance is limited to the Q2FY27 call commentary.')
 ws['A3'].font = f_note()
 
 section(ws, 5, '1. Key Strategic Snapshot (source: AR2026 + Q2FY27 PPT)')
@@ -1332,8 +1330,7 @@ for r, (lab, desc) in tabmap.items():
     ws.merge_cells(f'B{r}:I{r}'); ws.row_dimensions[r].height = 30
 
 note(ws, 44, 'Built from local source PDFs only. FY23A-FY26A are hardcoded audited standalone actuals; every BS column ties to reported Total Assets; BS '
-             'CHECK = 0.00 for all forecast years. KEY JUDGEMENT FLAGS: (1) NO management guidance in the local sources - all FY27E-30E drivers '
-             'are analyst assumptions anchored to the H1FY27 run-rate; (2) credit-cost normalisation (2.50% -> 1.85%) and lending C/I leverage '
+             'CHECK = 0.00 for all forecast years. KEY JUDGEMENT FLAGS: (1) FY27E-30E drivers are analyst assumptions anchored to the H1FY27 run-rate and the Q2FY27 call guidance (NIM 8.2%+, RoA 2.5%+, credit cost 2.3% plus-minus); (2) credit-cost normalisation (2.50% -> 2.30% -> 2.10%) and lending C/I leverage '
              '(41% -> 37.5%) drive the EPS path - PL rows 77-78 are the levers; (3) Capital adequacy absolutes are DERIVED from disclosed %s '
              '(Tier I = perpetual debt / PDI-%), good to ~0.1%; (4) Asset Quality is on TRUE gross advances (BS loans + ECL), not the net proxy '
              'used in low-ECL models; (5) statutory NTI/opex includes the BPO pass-through (Rs 1,224 Cr) - the deck "Lending" P&L (Quarterly '
