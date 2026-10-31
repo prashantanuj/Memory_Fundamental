@@ -23,3 +23,5 @@ Done Oct-2026: 22 of 23 NBFC models got a deep, formula-driven Quarterly tab (co
 **Known gaps/caveats:** 8 models have mix block all "n.d." (nothing disclosed); Shriram Q2/Q3FY26 decks absent (n.d.); Tata Capital Jun-25/Sep-25 BS n.d.; PNB results-only; Manappuram no Q1FY26 deck; Aptus Jun-25 loan assets don't foot (used balancing 10,873 vs printed 10,824, noted on tab); Sundaram "NII" in deck is company-defined and exceeds int+lease-fin (shown as gap row); Tata borrowing-mix chart %s are whole-percent rounded; Tata implied Motor Finance P&L = consolidated minus ex-MF.
 
 See [[nbfc-financial-model-workflow]], [[nbfc-screener-preserve-user-columns]].
+
+Update: HDB Financial Services done with QN=6 (six quarters incl. Q2FY27) — see [[hdb-financial-services-model-notes]]. qbuild.py supports N=5 (default) or 6 via env var QN; yoy compares col F->B and G->C.

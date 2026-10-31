@@ -35,3 +35,23 @@
 - [Result Update Q2FY27 setup](result-update-q2fy27-setup.md) — folder layout, per-model Q2 column layouts (sequential / dual-column / fiscal-notation), CanFin Q2 specifics, edit via Excel COM
 - [NBFC Quarterly deep rebuild](nbfc-quarterly-deep-rebuild.md) — Canfin-style formula Quarterly tabs (Q1FY26-Q1FY27) on 22 NBFC models via _quarterly_build/ COM builder; freeze-pane B4 gotcha, n.d. gaps, per-company caveats
 - [Git sync to Memory_Fundamental](feedback-git-memory-fundamental-sync.md) — standing rule: commit+push all work/notes/preferences to private repo at frequent intervals; NEVER add Co-Authored-By trailers
+- [HDB Financial Services model notes](hdb-financial-services-model-notes.md) — HDFC Bank 74% NBFC-UL sub (IPO Jul-2025); BPO "sale of services" pass-through vs deck lending P&L; AR2026 re-presented FY25 BS; CapAdq absolutes derived via PDI%; true-gross-advances AQ (ECL ~3.3%); no guidance in sources
+- [Karur Vysya Bank model notes](kvb-model-notes.md) — bank model Q2FY27 guidance update: driver cells, closing-balance yield convention, borrowings plug fix, guidance map sheet, FY27E/28E results
+- [Concall transcript location](concall-transcript-location.md) — transcripts filed quarter-wise under D:\AI Work\Result Update\Con Call Transcript\<QxFYyy> ...; check there first
+- [Concall write-up save location](feedback-concall-writeup-save-location.md) — save in Result Update\<Quarter>\<Company>\<Company> <Q> Concall Key Takeaways.docx, NOT One Pager Note
+- [ICICI Bank model notes](icici-bank-model-notes.md) — Q2FY27 projection update: driver cells, column offsets, PAT 60.1k/70.6k cr
+- [Federal Bank model notes](federal-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 5,571/6,908 cr, NNPA/PCR quirk
+- [South Indian Bank model notes](sib-model-notes.md) — Q2FY27 projection update: driver cells, FY26 deposit-interest typo fix, PAT 17.35/21.75bn (RoA 1.14/1.25), TP 62.6 @1.1x ABV, CMP 51.4
+- [RU note file naming](feedback-ru-note-naming.md) — name write-ups <Full Company Name>_<Q>RU_Sunidhi<DDMMYYYY>.docx, no ticker abbreviations
+- [Write-up style rules](feedback-writeup-style-rules.md) — never 'an analyst on the call…', no P/E in text (table column OK, use P/ABV in text)
+- [HDFC Bank model notes](hdfc-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 796/934bn, TP 1,142, CMP caveat, RU file
+- [Central Bank of India model notes](central-bank-model-notes.md) — Q2FY27 update: Quarterly col T, FY27E/28E driver cells, PL!K7 formula change, opening-prov & Tier-1 typo fixes, PAT 57.4/69.2bn
+- [Union Bank of India model notes](ubi-model-notes.md) — Q2FY27 update: Quarterly col CZ, Model-tab FY27E/28E drivers (AD/AE), fixes, PAT 224/259bn, ECL not modelled
+- [NBFC concall transcript location](nbfc-concall-transcript-location.md) — NBFC transcripts from Q2FY27 on: Result Update NBFC\Concall Transcript\<Q> Concall Transcript\<Company>; takeaways save in Result Update NBFC\<Q> Result Update\<Company>
+- [NBFC/bank Guidance Map tab rule](feedback-nbfc-guidance-map-tab.md) — always add a '<Q> Guidance Map' sheet (KVB layout, live formulas) when updating a model for guidance; Bajaj Q2FY27 recipe + git-identity blocker
+- [Shriram Finance Q2FY27 update](shriram-finance-model-q2fy27-update.md) — Quarterly to 6 cols, drivers recalibrated to H1FY27, Guidance Map tab; sheet-move + git identity gotchas
+- [DCB Bank model notes](dcb-bank-model-notes.md) — Q2FY27 projection update: driver cells, solved yield/TD-rate convention, PAT 9.7/12.3bn, RoE 13.9/15.3%, capital raise not modelled
+- [DCB conversation record](dcb-bank-model-notes.md) — see appended section: concall takeaways file, live-Excel-edit rule, Axis/DCB mix-up
+- [City Union Bank model notes](cub-model-notes.md) � Q2FY27 projection update: driver cells, borrowings hardcode, PAT 16.6/20.0bn, Guidance Map tab, PL Q2/H2 columns
+- [Equitas SFB model notes](equitas-sfb-model-notes.md) — Q2FY27 projection update: driver cells, PAT 9.07/11.70bn (RoA 1.34% = raised 1.35% guide), provisions re-base fix, stale CMP/TP, Guidance Map tab
+- [Document locations (updated)](document-locations-updated.md) — NEW folder paths for Q2FY27 bank PPTs/results, NBFCs Model, Result Update, Annual Report; supersedes older paths
