@@ -1,0 +1,806 @@
+[
+ [
+  "D:\\AI Work\\Insurance Companies\\HDFC Life Insurance Company Ltd\\Annual Reports\\HDFC Life Insurance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\HDFC Life Insurance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\HDFC Life Insurance Company Ltd\\Annual Reports\\HDFC Life Insurance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\HDFC Life Insurance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\HDFC Life Insurance Company Ltd\\Annual Reports\\HDFC Life Insurance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\HDFC Life Insurance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\HDFC Life Insurance Company Ltd\\Annual Reports\\HDFC Life Insurance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\HDFC Life Insurance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\HDFC Life Insurance Company Ltd\\Annual Reports\\HDFC Life Insurance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\HDFC Life Insurance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\ICICI Prudential Life Insurance\\Annual Reports\\ICICI Prudential Life Insurance AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\ICICI Prudential Life Insurance AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\ICICI Prudential Life Insurance\\Annual Reports\\ICICI Prudential Life Insurance AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\ICICI Prudential Life Insurance AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\ICICI Prudential Life Insurance\\Annual Reports\\ICICI Prudential Life Insurance AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\ICICI Prudential Life Insurance AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\ICICI Prudential Life Insurance\\Annual Reports\\ICICI Prudential Life Insurance AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\ICICI Prudential Life Insurance AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\ICICI Prudential Life Insurance\\Annual Reports\\ICICI Prudential Life Insurance AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\ICICI Prudential Life Insurance AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\New India Assurance Company Ltd\\Annual Reports\\New India Assurance Company Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\New India Assurance Company Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\New India Assurance Company Ltd\\Annual Reports\\New India Assurance Company Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\New India Assurance Company Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\New India Assurance Company Ltd\\Annual Reports\\New India Assurance Company Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\New India Assurance Company Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\New India Assurance Company Ltd\\Annual Reports\\New India Assurance Company Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\New India Assurance Company Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\New India Assurance Company Ltd\\Annual Reports\\New India Assurance Company Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\New India Assurance Company Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\Niva Bupa Health Insurance Ltd\\Annual Reports\\Niva Bupa Health Insurance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Niva Bupa Health Insurance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\Niva Bupa Health Insurance Ltd\\Annual Reports\\Niva Bupa Health Insurance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Niva Bupa Health Insurance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\Niva Bupa Health Insurance Ltd\\Annual Reports\\Niva Bupa Health Insurance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Niva Bupa Health Insurance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\Niva Bupa Health Insurance Ltd\\Annual Reports\\Niva Bupa Health Insurance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Niva Bupa Health Insurance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\Niva Bupa Health Insurance Ltd\\Annual Reports\\Niva Bupa Health Insurance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Niva Bupa Health Insurance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\SBI Life Insurance Company Ltd\\Annual Reports\\SBI Life Insurance Company Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\SBI Life Insurance Company Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\SBI Life Insurance Company Ltd\\Annual Reports\\SBI Life Insurance Company Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\SBI Life Insurance Company Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\SBI Life Insurance Company Ltd\\Annual Reports\\SBI Life Insurance Company Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\SBI Life Insurance Company Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\SBI Life Insurance Company Ltd\\Annual Reports\\SBI Life Insurance Company Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\SBI Life Insurance Company Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Insurance Companies\\SBI Life Insurance Company Ltd\\Annual Reports\\SBI Life Insurance Company Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\SBI Life Insurance Company Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aadhar Housing Finance Ltd\\Annual Reports\\Aadhar Housing Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Aadhar Housing Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aadhar Housing Finance Ltd\\Annual Reports\\Aadhar Housing Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Aadhar Housing Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aadhar Housing Finance Ltd\\Annual Reports\\Aadhar Housing Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Aadhar Housing Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aadhar Housing Finance Ltd\\Annual Reports\\Aadhar Housing Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Aadhar Housing Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aadhar Housing Finance Ltd\\Annual Reports\\Aadhar Housing Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Aadhar Housing Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aavas Financiers Ltd\\Annual Reports\\Aavas Financiers Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Aavas Financiers Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aavas Financiers Ltd\\Annual Reports\\Aavas Financiers Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Aavas Financiers Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aavas Financiers Ltd\\Annual Reports\\Aavas Financiers Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Aavas Financiers Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aavas Financiers Ltd\\Annual Reports\\Avas Financiers Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Avas Financiers Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aavas Financiers Ltd\\Annual Reports\\Avas Financiers Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Avas Financiers Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aditya Birla Capital Ltd\\Annual Reports\\Aditya Birla Capital Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Aditya Birla Capital Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aditya Birla Capital Ltd\\Annual Reports\\Aditya Birla Capital Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Aditya Birla Capital Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aditya Birla Capital Ltd\\Annual Reports\\Aditya Birla Capital Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Aditya Birla Capital Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aditya Birla Capital Ltd\\Annual Reports\\Aditya Birla Capital Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Aditya Birla Capital Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aditya Birla Capital Ltd\\Annual Reports\\Aditya Birla Capital Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Aditya Birla Capital Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aptus Value Housing Finance Ltd\\Annual Reports\\Aptus Value Housing Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Aptus Value Housing Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aptus Value Housing Finance Ltd\\Annual Reports\\Aptus Value Housing Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Aptus Value Housing Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aptus Value Housing Finance Ltd\\Annual Reports\\Aptus Value Housing Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Aptus Value Housing Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aptus Value Housing Finance Ltd\\Annual Reports\\Aptus Value Housing Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Aptus Value Housing Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Aptus Value Housing Finance Ltd\\Annual Reports\\Aptus Value Housing Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Aptus Value Housing Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Finance Ltd\\Annual Reports\\Bajaj Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Bajaj Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Finance Ltd\\Annual Reports\\Bajaj Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Bajaj Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Finance Ltd\\Annual Reports\\Bajaj Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Bajaj Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Finance Ltd\\Annual Reports\\Bajaj Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Bajaj Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Finance Ltd\\Annual Reports\\Bajaj Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Bajaj Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Housing Finance Ltd\\Annual Reports\\Bajaj Housing Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Bajaj Housing Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Housing Finance Ltd\\Annual Reports\\Bajaj Housing Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Bajaj Housing Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Housing Finance Ltd\\Annual Reports\\Bajaj Housing Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Bajaj Housing Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Housing Finance Ltd\\Annual Reports\\Bajaj Housing Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Bajaj Housing Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Bajaj Housing Finance Ltd\\Annual Reports\\Bajaj Housing Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Bajaj Housing Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Capri Global Capital Ltd\\Annual Reports\\Capri Global Capital Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Capri Global Capital Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Capri Global Capital Ltd\\Annual Reports\\Capri Global Capital Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Capri Global Capital Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Capri Global Capital Ltd\\Annual Reports\\Capri Global Capital Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Capri Global Capital Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Capri Global Capital Ltd\\Annual Reports\\Capri Global Capital Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Capri Global Capital Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Capri Global Capital Ltd\\Annual Reports\\Capri Global Capital Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Capri Global Capital Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Cholamandalam Investment & Finance Company Ltd\\Annual Reports\\Cholamandalam Investments AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Cholamandalam Investments AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Cholamandalam Investment & Finance Company Ltd\\Annual Reports\\Cholamandalam Investments AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Cholamandalam Investments AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Cholamandalam Investment & Finance Company Ltd\\Annual Reports\\Cholamandalam Investments AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Cholamandalam Investments AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Cholamandalam Investment & Finance Company Ltd\\Annual Reports\\Cholamandalam Investments AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Cholamandalam Investments AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Cholamandalam Investment & Finance Company Ltd\\Annual Reports\\Cholamandalam Investments AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Cholamandalam Investments AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\CreditAccess Grameen Ltd\\Annual Reports\\CreditAccess Grameen Ltd AR 2021.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\CreditAccess Grameen Ltd AR 2021.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\CreditAccess Grameen Ltd\\Annual Reports\\CreditAccess Grameen Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\CreditAccess Grameen Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\CreditAccess Grameen Ltd\\Annual Reports\\CreditAccess Grameen Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\CreditAccess Grameen Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\CreditAccess Grameen Ltd\\Annual Reports\\CreditAccess Grameen Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\CreditAccess Grameen Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\CreditAccess Grameen Ltd\\Annual Reports\\CreditAccess Grameen Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\CreditAccess Grameen Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Five-Star Business Finance Ltd\\Annual Report\\Five-Star Business Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Five-Star Business Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Five-Star Business Finance Ltd\\Annual Report\\Five-Star Business Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Five-Star Business Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Five-Star Business Finance Ltd\\Annual Report\\Five-Star Business Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Five-Star Business Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Five-Star Business Finance Ltd\\Annual Report\\Five-Star Business Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Five-Star Business Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2021.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\HDB Financial services Ltd AR FY 2021.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\HDB Financial services Ltd AR FY 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\HDB Financial services Ltd AR FY 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\HDB Financial services Ltd AR FY 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\HDB Financial services Ltd AR FY 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\HDB Financial Services Ltd\\Annual Reports\\HDB Financial services Ltd AR FY 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\HDB Financial services Ltd AR FY 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Home First Finance Company India Ltd\\Annual Reports\\Home First Finance Company India Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Home First Finance Company India Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Home First Finance Company India Ltd\\Annual Reports\\Home First Finance Company India Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Home First Finance Company India Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Home First Finance Company India Ltd\\Annual Reports\\Home First Finance Company India Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Home First Finance Company India Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Home First Finance Company India Ltd\\Annual Reports\\Home First Finance Company India Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Home First Finance Company India Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Home First Finance Company India Ltd\\Annual Reports\\Home First Finance Company India Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Home First Finance Company India Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\IIFL Finance Ltd\\Annual Reports\\IIFL Finance AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\IIFL Finance AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\IIFL Finance Ltd\\Annual Reports\\IIFL Finance AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\IIFL Finance AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\IIFL Finance Ltd\\Annual Reports\\IIFL Finance AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\IIFL Finance AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\IIFL Finance Ltd\\Annual Reports\\IIFL Finance AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\IIFL Finance AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\IIFL Finance Ltd\\Annual Reports\\IIFL Finance AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\IIFL Finance AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\India Shelter Finance Corporation Ltd\\Annual Reports\\India Shelter Finance Corporation Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\India Shelter Finance Corporation Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\India Shelter Finance Corporation Ltd\\Annual Reports\\India Shelter Finance Corporation Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\India Shelter Finance Corporation Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\India Shelter Finance Corporation Ltd\\Annual Reports\\India Shelter Finance Corporation Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\India Shelter Finance Corporation Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\India Shelter Finance Corporation Ltd\\Annual Reports\\India Shelter Finance Corporation Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\India Shelter Finance Corporation Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\India Shelter Finance Corporation Ltd\\Annual Reports\\India Shelter Finance Corporation Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\India Shelter Finance Corporation Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Annual Reports\\Jio Financial Services AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Jio Financial Services AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Annual Reports\\Jio Financial Services AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Jio Financial Services AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Annual Reports\\Jio Financial Services AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Jio Financial Services AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Annual Reports\\Jio Financial Services AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Jio Financial Services AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Annual Reports\\Jio Financial Services AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Jio Financial Services AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Jio Credit\\Annual Reports\\Jio Credit AR FY25.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Jio Credit AR FY25.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Jio Financial Services Ltd\\Jio Credit\\Annual Reports\\Jio Credit AR FY26.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Jio Credit AR FY26.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\L&T Finance Ltd\\Annual Reports\\L&T Finance AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\L&T Finance AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\L&T Finance Ltd\\Annual Reports\\L&T Finance AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\L&T Finance AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\L&T Finance Ltd\\Annual Reports\\L&T Finance AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\L&T Finance AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\L&T Finance Ltd\\Annual Reports\\L&T Finance AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\L&T Finance AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\L&T Finance Ltd\\Annual Reports\\L&T Finance AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\L&T Finance AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Mahindra & Mahindra Financial Services Ltd\\Annual Reports\\M&M Financial Services AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\M&M Financial Services AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Mahindra & Mahindra Financial Services Ltd\\Annual Reports\\M&M Financial Services AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\M&M Financial Services AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Mahindra & Mahindra Financial Services Ltd\\Annual Reports\\M&M Financial Services AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\M&M Financial Services AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Mahindra & Mahindra Financial Services Ltd\\Annual Reports\\M&M Financial Services AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\M&M Financial Services AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Mahindra & Mahindra Financial Services Ltd\\Annual Reports\\M&M Financial Services AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\M&M Financial Services AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY19.pdf",
+  "D:\\AI Work\\Annual Report\\FY19\\Manappuram Finance AR FY19.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY20.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\Manappuram Finance AR FY20.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY21.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\Manappuram Finance AR FY21.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY22.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Manappuram Finance AR FY22.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY23.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Manappuram Finance AR FY23.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY24.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Manappuram Finance AR FY24.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY25.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Manappuram Finance AR FY25.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Manappuram Finance AR FY26.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Manappuram Finance AR FY26.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Asirvad Micro Finance\\Asirvad Micro Finance Annual Report 2019-20.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\Asirvad Micro Finance Annual Report 2019-20.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Asirvad Micro Finance\\Asirvad Micro Finance Annual Report 2020-21.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\Asirvad Micro Finance Annual Report 2020-21.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Asirvad Micro Finance\\Asirvad Micro Finance Annual Report 2021-22.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Asirvad Micro Finance Annual Report 2021-22.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Manappuram Finance\\Asirvad Micro Finance\\Asirvad Micro Finance Annual Report 2022-23.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Asirvad Micro Finance Annual Report 2022-23.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Muthoot Finance Ltd\\Annual Reports\\Muthoot Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Muthoot Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Muthoot Finance Ltd\\Annual Reports\\Muthoot Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Muthoot Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Muthoot Finance Ltd\\Annual Reports\\Muthoot Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Muthoot Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Muthoot Finance Ltd\\Annual Reports\\Muthoot Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Muthoot Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Muthoot Finance Ltd\\Annual Reports\\Muthoot Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Muthoot Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Northern Arc Capital Ltd\\Annual Reports\\Northern Arc Capital Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Northern Arc Capital Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Northern Arc Capital Ltd\\Annual Reports\\Northern Arc Capital Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Northern Arc Capital Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Northern Arc Capital Ltd\\Annual Reports\\Northern Arc Capital Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Northern Arc Capital Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Piramal Finance Ltd\\Annual Reports\\Piramal Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Piramal Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Piramal Finance Ltd\\Annual Reports\\Piramal Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Piramal Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Piramal Finance Ltd\\Annual Reports\\Piramal Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Piramal Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Piramal Finance Ltd\\Annual Reports\\Piramal Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Piramal Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Piramal Finance Ltd\\Annual Reports\\Piramal Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Piramal Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\PNB Housing Finance Ltd\\Annual Reports\\PNB Housing Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\PNB Housing Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\PNB Housing Finance Ltd\\Annual Reports\\PNB Housing Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\PNB Housing Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\PNB Housing Finance Ltd\\Annual Reports\\PNB Housing Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\PNB Housing Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\PNB Housing Finance Ltd\\Annual Reports\\PNB Housing Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\PNB Housing Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\PNB Housing Finance Ltd\\Annual Reports\\PNB Housing Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\PNB Housing Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Poonawalla Fincorp Ltd\\Annual Reports\\Poonawalla Fincorp Ltd AR FY 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Poonawalla Fincorp Ltd AR FY 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Poonawalla Fincorp Ltd\\Annual Reports\\Poonawalla Fincorp Ltd AR FY 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Poonawalla Fincorp Ltd AR FY 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Poonawalla Fincorp Ltd\\Annual Reports\\Poonawalla Fincorp Ltd AR FY 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Poonawalla Fincorp Ltd AR FY 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Poonawalla Fincorp Ltd\\Annual Reports\\Poonawalla Fincorp Ltd AR FY 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Poonawalla Fincorp Ltd AR FY 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Poonawalla Fincorp Ltd\\Annual Reports\\Poonawalla Fincorp Ltd AR FY 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Poonawalla Fincorp Ltd AR FY 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY18.pdf",
+  "D:\\AI Work\\Annual Report\\FY18\\Indiabulls Housing Finance AR FY18.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY19.pdf",
+  "D:\\AI Work\\Annual Report\\FY19\\Indiabulls Housing Finance AR FY19.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY20.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\Indiabulls Housing Finance AR FY20.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY21.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\Indiabulls Housing Finance AR FY21.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY22.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Indiabulls Housing Finance AR FY22.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Indiabulls Housing Finance AR FY23.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Indiabulls Housing Finance AR FY23.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Sammaan Capital AR FY24.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Sammaan Capital AR FY24.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sammaan Capital Ltd\\Annual Reports\\Sammaan Capital AR FY25.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Sammaan Capital AR FY25.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR  2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\SBI Cards & Payment Services Ltd AR  2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2020.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\SBI Cards & Payment Services Ltd AR 2020.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2021.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\SBI Cards & Payment Services Ltd AR 2021.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\SBI Cards & Payment Services Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\SBI Cards & Payment Services Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\SBI Cards & Payment Services Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\SBI Cards & Payment Services Ltd\\Annual Reports\\SBI Cards & Payment Services Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\SBI Cards & Payment Services Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY 21.pdf",
+  "D:\\AI Work\\Annual Report\\FY21\\Sriram Finance AR FY 21.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY 24.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Sriram Finance AR FY 24.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY20.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\Sriram Finance AR FY20.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY22.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Sriram Finance AR FY22.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY23.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Sriram Finance AR FY23.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY25.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Sriram Finance AR FY25.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Shriram Finance Ltd\\Annual Reports\\Sriram Finance AR FY26.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Sriram Finance AR FY26.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sundaram Finance Ltd\\Annual Reports\\Sundaram Finance Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Sundaram Finance Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sundaram Finance Ltd\\Annual Reports\\Sundaram Finance Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Sundaram Finance Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sundaram Finance Ltd\\Annual Reports\\Sundaram Finance Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Sundaram Finance Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sundaram Finance Ltd\\Annual Reports\\Sundaram Finance Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Sundaram Finance Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Sundaram Finance Ltd\\Annual Reports\\Sundaram Finance Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Sundaram Finance Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Tata Capital Ltd\\Annual Reports\\Tata Capital Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Tata Capital Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Tata Capital Ltd\\Annual Reports\\Tata Capital Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Tata Capital Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Tata Capital Ltd\\Annual Reports\\Tata Capital Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Tata Capital Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Tata Capital Ltd\\Annual Reports\\Tata Capital Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Tata Capital Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\NBFCs\\Tata Capital Ltd\\Annual Reports\\Tata Capital Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Tata Capital Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\360 One WAM Ltd\\Annual Reports\\360 One WAM Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\360 One WAM Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\360 One WAM Ltd\\Annual Reports\\360 One WAM Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\360 One WAM Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\360 One WAM Ltd\\Annual Reports\\360 One WAM Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\360 One WAM Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\360 One WAM Ltd\\Annual Reports\\360 One WAM Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\360 One WAM Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\360 One WAM Ltd\\Annual Reports\\360 One WAM Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\360 One WAM Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Angel One Ltd\\Annual Reports\\Angel One Ltd AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\Angel One Ltd AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Angel One Ltd\\Annual Reports\\Angel One Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Angel One Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Angel One Ltd\\Annual Reports\\Angel One Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Angel One Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Angel One Ltd\\Annual Reports\\Angel One Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Angel One Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Angel One Ltd\\Annual Reports\\Angel One Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Angel One Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\CARE Ratings AR 2019-20.pdf",
+  "D:\\AI Work\\Annual Report\\FY20\\CARE Ratings AR 2019-20.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\Annual Reports\\CARE Ratings AR 2022.pdf",
+  "D:\\AI Work\\Annual Report\\FY22\\CARE Ratings AR 2022.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\Annual Reports\\CARE Ratings AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\CARE Ratings AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\Annual Reports\\CARE Ratings AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\CARE Ratings AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\Annual Reports\\CARE Ratings AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\CARE Ratings AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\CARE Rartings\\Annual Reports\\CARE Ratinsg AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\CARE Ratinsg AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Nuvama Wealth Management Ltd\\Annual Reports\\Nuvama Wealth Management Ltd AR 2023.pdf",
+  "D:\\AI Work\\Annual Report\\FY23\\Nuvama Wealth Management Ltd AR 2023.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Nuvama Wealth Management Ltd\\Annual Reports\\Nuvama Wealth Management Ltd AR 2024.pdf",
+  "D:\\AI Work\\Annual Report\\FY24\\Nuvama Wealth Management Ltd AR 2024.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Nuvama Wealth Management Ltd\\Annual Reports\\Nuvama Wealth Management Ltd AR 2025.pdf",
+  "D:\\AI Work\\Annual Report\\FY25\\Nuvama Wealth Management Ltd AR 2025.pdf"
+ ],
+ [
+  "D:\\AI Work\\Non Lending NBFCs\\Nuvama Wealth Management Ltd\\Annual Reports\\Nuvama Wealth Management Ltd AR 2026.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Nuvama Wealth Management Ltd AR 2026.pdf"
+ ],
+ [
+  "D:\\AI Work\\One Pager Note\\Repco Home Finance\\Repco Annual Report 2018-19.pdf",
+  "D:\\AI Work\\Annual Report\\FY19\\Repco Annual Report 2018-19.pdf"
+ ],
+ [
+  "D:\\AI Work\\Result Update\\Q1FY27 Result Update\\Bank of Maharashtra\\Bank of Maharashtra AR FY26.pdf",
+  "D:\\AI Work\\Annual Report\\FY26\\Bank of Maharashtra AR FY26.pdf"
+ ]
+]
