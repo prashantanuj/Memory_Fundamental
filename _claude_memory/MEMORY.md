@@ -58,3 +58,4 @@
 - [Document locations (updated)](document-locations-updated.md) — NEW folder paths for Q2FY27 bank PPTs/results, NBFCs Model, Result Update, Annual Report; supersedes older paths
 - [LIC Housing Finance model notes](lic-housing-finance-model-notes.md) — Q2FY27 disbursement-led AUM build, BS borrowings-plug gotcha, RU .doc structure + Word-COM rewrite method
 - [Life insurer 3-way comparison](life-insurer-comparison-icici-hdfc-sbi.md) — ICICI Pru / HDFC Life / SBI Life FY26 + Q1FY27 comparison xlsx in Insurance Companies folder; basis-difference gotchas (cost ratio, APE, RoEV)
+- [Capri QIP scenario model](capri-qip-scenario-model.md) — Rs 4,000 Cr QIP dilution/CRAR copy in Misc Research WorkCapri Global QIP; QIP Scenario tab, wiring, results
