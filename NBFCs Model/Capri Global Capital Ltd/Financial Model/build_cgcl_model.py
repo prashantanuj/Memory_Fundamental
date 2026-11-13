@@ -1,5 +1,9 @@
 # -*- coding: utf-8 -*-
 """
+BASELINE BUILD ONLY (Sep-2026). The live workbook has since been edited in Excel and recalibrated to Q2FY27
+(13-Nov-2026: FY27E drivers, reference blocks, new 'Q2FY27 Guidance Map' tab). Do NOT re-run this script over it -
+make surgical edits to the live file via Excel COM instead.
+
 Capri Global Capital Limited - Consolidated Financial Model
 Mirrors the structure / methodology of the companion Manappuram Finance &
 Northern Arc Capital models.
@@ -562,7 +566,7 @@ for ci in (4, 5, 6, 7):
     put(bs, f"{col}23", f"={prev}23*(1+{col}{A_FA})", "num")
     put(bs, f"{col}24", f"={col}{A_OAST}*{col}21", "num")
     put(bs, f"{col}25", f"={col}18-{col}21-{col}22-{col}23-{col}24", "num")
-put(bs, "A63", "Source: FY23A/FY24A [AR24 Consolidated BS p.165]; FY25A/FY26A [AR26 Consolidated BS p.394], cross-checked to the Q1FY27 result-deck balance sheet. Each historical column ties to reported Total Assets. 'Other Liabilities & Provisions' folds trade & other payables + lease liability + other financial liabilities + provisions + current-tax liability + other non-financial liabilities (= Total Assets - Equity - Total Borrowings). 'Fixed Assets' = PP&E + CWIP + intangibles + intangibles under development. FY25A->FY26A equity step-up = the Jun-2025 QIP (Rs 20,000 mn / 13.65 Cr shares at Rs 146.50) plus retained profit. FY27E-30E: Net Advances grow with Total AUM (row 52, ~77% of AUM stays on-book, co-lending flat per Q1FY27 RBI-guideline commentary); Total Borrowings = Net Advances x multiple (FY26A 0.86x, rising to ~0.94x as post-QIP leverage normalises toward the 4.0-4.5x D/E comfort band); instrument mix frozen at FY26A; Cash & Bank is the balancing plug; CHECK (row 28) = 0.00 every year.", "note")
+put(bs, "A63", "Source: FY23A/FY24A [AR24 Consolidated BS p.165]; FY25A/FY26A [AR26 Consolidated BS p.394], cross-checked to the Q1FY27 result-deck balance sheet. Each historical column ties to reported Total Assets. 'Other Liabilities & Provisions' folds trade & other payables + lease liability + other financial liabilities + provisions + current-tax liability + other non-financial liabilities (= Total Assets - Equity - Total Borrowings). 'Fixed Assets' = PP&E + CWIP + intangibles + intangibles under development. FY25A->FY26A equity step-up = the Jun-2025 QIP (Rs 20,000 mn / 13.65 Cr shares at Rs 146.50) plus retained profit. FY27E-30E: Net Advances grow with Total AUM (row 52, ~77% of AUM stays on-book, co-lending flat per Q1FY27 RBI-guideline commentary); Total Borrowings = Net Advances x multiple (FY26A 0.86x, rising to ~0.94x as post-QIP leverage normalises (model D/E reaches ~4.5x by FY30E - a modelling assumption; management states no D/E ceiling)); instrument mix frozen at FY26A; Cash & Bank is the balancing plug; CHECK (row 28) = 0.00 every year.", "note")
 
 # =====================================================================
 # ASSET QUALITY  (Consolidated, Rs Cr)
@@ -701,12 +705,12 @@ for col in COLS:
     put(ca, f"{col}18", f"={col}5/{col}14", "pct")
     put(ca, f"{col}19", f"={col}6/{col}14", "pct")
     put(ca, f"{col}20", f"={col}18+{col}19", "pct")
-put(ca, "A23", "Reported CGCL standalone CRAR: FY23A 39.86% / FY24A 26.62% / FY25A 22.84% / FY26A 25.85% [AR23/AR24/AR25/AR26 CRAR notes]. Tier I: 39.35% / 26.15% / 22.43% / 25.31%. FY23A spike = Rs 14.4bn rights issue; FY26A recovery = Rs 20bn QIP. Historical RWA here is back-solved from the reported ratio and the Tier-I proxy; FY27E-30E RWA modelled at ~0.86-0.90x consolidated total assets and Tier I rolls forward as prior + PAT - Dividend (no fresh equity modelled post-QIP). Model CRAR holds ~19-22% across the forecast - above the RBI 15% NBFC minimum. Consolidated D/E FY26A 3.3x rising toward the 4.0-4.5x management-comfort band [Q1FY27 call].", "note")
+put(ca, "A23", "Reported CGCL standalone CRAR: FY23A 39.86% / FY24A 26.62% / FY25A 22.84% / FY26A 25.85% [AR23/AR24/AR25/AR26 CRAR notes]. Tier I: 39.35% / 26.15% / 22.43% / 25.31%. FY23A spike = Rs 14.4bn rights issue; FY26A recovery = Rs 20bn QIP. Historical RWA here is back-solved from the reported ratio and the Tier-I proxy; FY27E-30E RWA modelled at ~0.86-0.90x consolidated total assets and Tier I rolls forward as prior + PAT - Dividend (no fresh equity modelled post-QIP). Model CRAR holds ~19-22% across the forecast - above the RBI 15% NBFC minimum. Consolidated D/E FY26A 3.3x rising to ~4.5x by FY30E in the model (a modelling assumption - management describes leverage as comfortable but states no ceiling) [Q1FY27 call].", "note")
 put(ca, "A25", "4. Q1FY27A Reference & Leverage", "sec")
 put(ca, "A26", "CRAR - CGCL standalone (Q1FY27A)", "lbl"); put(ca, "B26", 0.247, "inp")
 put(ca, "A27", "Debt / Equity (x, consolidated Q1FY27A)", "lbl"); put(ca, "B27", 3.7, "inp")
 put(ca, "A28", "Consolidated Net Worth (Rs Cr, Q1FY27A)", "lbl"); put(ca, "B28", 7469, "inp0")
-put(ca, "A29", "Reference only [Q1FY27 PPT p.24 / call]. USD 1bn GMTN programme set up; NCD/CP ~10% of borrowings; no near-term equity raise implied.", "note")
+put(ca, "A29", "Reference only [Q1FY27 PPT p.24 / call]. USD 1bn GMTN programme set up; NCD/CP ~10% of borrowings; no fresh equity is modelled post-QIP (modelling assumption; the calls do not address an equity raise).", "note")
 
 # =====================================================================
 # DISBURSEMENT-AUM
@@ -979,7 +983,7 @@ for i, (k, v) in enumerate([
  ("Gold loan", "Yield +50-75 bps from ~18.5%; gold to ~55% of AUM medium term; +400 branches FY27"),
  ("Spreads / Cost of funds", "Spreads stable 7.8-8.0% (8% if gold >52-53% of AUM); CoF stable through FY27"),
  ("Cost-to-Income", "44-45% over the next 12-18 months"),
- ("Capital / Leverage", "Post-QIP D/E 3.7x; 4.0-4.5x comfort; USD 1bn GMTN programme; no near-term raise"),
+ ("Capital / Leverage", "Post-QIP D/E 3.7x ('comfortable leverage' per mgmt; no ceiling stated); USD 1bn GMTN programme"),
 ]):
     put(ra, f"A{102+i}", k, "lbl"); put(ra, f"B{102+i}", v, "inpt")
 put(ra, "A108", "This model's own FY27E-FY30E output (see Executive Summary): Total AUM growth ~38% easing to ~25%; NIM ~9.5-9.8%; cost-to-income easing toward ~44%; credit cost ~0.85-0.90%; RoAA ~4.3-4.6% and RoAE ~19-21% - i.e. reaching the management target band by FY27E-FY28E and holding. Source: [Q1FY27 earnings-call summary, 29-Jul-2026].", "note")
@@ -1001,7 +1005,7 @@ snap = [
  ("Cost of Borrowings (Q1FY27A)", "9.1% (stable for rest of FY27)"),
  ("Cost-to-Income (Q1FY27A) / Guidance", "44.2% / 44-45% over 12-18 months"),
  ("GNPA / NNPA (Q1FY27A)", "1.1% / 0.6%; 100% secured book"),
- ("CRAR - CGCL standalone (Q1FY27A) / D/E", "24.7% / 3.7x (4.0-4.5x comfort)"),
+ ("CRAR - CGCL standalone (Q1FY27A) / D/E", "24.7% / 3.7x"),
  ("RoAA / RoAE (Q1FY27A) / Target by FY28", "4.1% / 19.1% -- target RoAA 4.2-4.7%, RoAE 19-21%"),
  ("Capital raise", "Rs 20bn QIP completed Jun-2025 (13.65 Cr shares at Rs 146.50); USD 1bn GMTN set up"),
  ("Segments", "Gold, MSME (incl Micro-LAP), Housing (CGHFL), Construction Finance + fee businesses (car-loan distribution, insurance)"),

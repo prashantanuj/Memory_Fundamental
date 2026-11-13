@@ -172,7 +172,7 @@ Credit cost (P&L impairment ÷ avg assets, [Q1FY27 PPT RoAA tree]): FY22 0.7% / 
 | Tier II (%) | 0.62% | 0.51% | 0.47% | 0.41% | 0.54% |
 | RBI minimum CRAR | 15% | 15% | 15% | 15% | 15% |
 
-Sources: [AR23 Note 56.1] (FY22/FY23), [AR24 Note 59.01] (FY23/FY24), [AR25 Note 59.01] (FY24/FY25), [AR26 Note 58.01] (FY25/FY26). CGHFL (housing subsidiary) is separately capitalised (HFC norms). FY23 spike = ₹14.4bn rights issue; FY26 recovery = ₹20bn QIP. D/E (consolidated): FY22 2.5 / FY23 2.1 / FY24 2.7 / FY25 3.6 / FY26 3.3 / Q1FY27 3.7 [Q1FY27 PPT p.24]. Management comfort level for D/E is 4.0–4.5x [Q1FY27 Call].
+Sources: [AR23 Note 56.1] (FY22/FY23), [AR24 Note 59.01] (FY23/FY24), [AR25 Note 59.01] (FY24/FY25), [AR26 Note 58.01] (FY25/FY26). CGHFL (housing subsidiary) is separately capitalised (HFC norms). FY23 spike = ₹14.4bn rights issue; FY26 recovery = ₹20bn QIP. D/E (consolidated): FY22 2.5 / FY23 2.1 / FY24 2.7 / FY25 3.6 / FY26 3.3 / Q1FY27 3.7 [Q1FY27 PPT p.24]. Management describes leverage as "comfortable" but states no D/E ceiling [Q1FY27 Call].
 
 ---
 
@@ -236,5 +236,35 @@ Quarterly ratios: AUM Q1FY26 247,538 / Q4FY26 366,233 / Q1FY27 401,116 (₹ mn).
 - **Spreads**: stable **7.8–8.0%**, could reach 8% if gold >52–53% of AUM.
 - **Cost of funds**: stable for the rest of FY27, limited scope for further reduction. NCD/CP now ~10% of borrowings; USD 1bn GMTN programme set up.
 - **Cost-to-Income**: **44–45%** over the next 12–18 months.
-- **Capital**: post-QIP (₹20bn, Jun-25); D/E 3.7x with 4.0–4.5x comfort — no near-term equity raise implied.
+- **Capital**: post-QIP (₹20bn, Jun-25); D/E 3.7x, described as "comfortable" (no ceiling stated); the calls do not address an equity raise.
 - Credit-cost commentary: gold-price correction pushed some gold loans into Stage 2; risk-management measures deemed effective; asset quality "under control", 100% secured.
+
+
+---
+
+## 11. Q2FY27 update (quarter ended 30-Sep-2026) — Q2FY27 call (29-Oct-2026), revised investor deck (29-Oct-2026), press release (28-Oct-2026)
+
+**Consolidated actuals (₹ Cr unless stated)**
+
+| | Q2FY27 | Q1FY27 | Q2FY26 | H1FY27 | H1FY26 |
+|---|---:|---:|---:|---:|---:|
+| Total AUM | 43,878 | 40,112 | 27,040 | | |
+| Interest earned | 1,464.6 | 1,322.9 | 885.4 | 2,787.4 | 1,691.8 |
+| Interest expense | 652.1 | 586.5 | 405.9 | 1,238.7 | 799.8 |
+| NII | 812.5 | 736.3 | 479.5 | 1,548.8 | 892.0 |
+| Non-interest income | 273.0 | 214.1 | 203.4 | 487.1 | 372.7 |
+| Operating expenses | 449.2 | 418.4 | 337.7 | 867.5 | 607.9 |
+| Operating profit (PPOP) | 636.3 | 532.1 | 345.3 | 1,168.3 | 656.7 |
+| Total provisions | 79.3 | 62.2 | 31.2 | 141.5 | 112.6 |
+| PBT | 557.0 | 469.9 | 314.1 | 1,026.9 | 544.1 |
+| PAT | 418.3 | 353.4 | 236.0 | 771.7 | 410.9 |
+
+Ratios Q2FY27: yield on net advances 17.5% (Q1 17.0%), cost of borrowings 9.2% (9.1%), spread 8.3% (7.9%), NIM 9.6% (9.7%), cost-to-income 41.4% (H1 42.6%), RoAA 4.4%, RoAE 21.6% (H1 20.4%), EPS Rs 4.35, BVPS Rs 82.8. Segment yields: gold 19.1%, construction 18.6%, MSME 16.7%, housing 13.7%.
+
+AUM by segment (₹ Cr): Gold 21,004 (+102% YoY), Housing 8,325 (+39%), Construction Finance 7,503 (+51%; press-release table shows 7,534 - typo), MSME 7,016 (+25%), Others 31. Co-lending/DA AUM 9,083 (+60% YoY, 20.7%); co-lending income Rs 72 Cr (-11% YoY under the 1-Jan-2026 RBI co-lending norms). Disbursements 13,309 (+49%). Branches 1,609 (1,154 gold); employees 15,408.
+
+Asset quality (₹ Cr): Stage 1 gross 31,888; Stage 2 2,472 (7.1% of gross; 1,206 in Q1, entire rise in gold); Stage 3 gross 433.7 (338.7 in Q1); total gross 34,794; total ECL 463.4 (1.33%); Stage-3 PCR 33.3% (43.2%); GNPA 1.2%, NNPA 0.8%. Credit cost Rs 79 Cr (ECL 21 + write-offs 58), ~0.8% of avg assets annualised.
+
+Balance sheet / capital: borrowings 30,489 (+82% YoY; debt securities 4,994 incl. USD 300mn senior-secured bond, bank 25,496); total equity 7,958 (+19%); total assets 40,040; net loans 34,079; D/E 3.8x; standalone CRAR 22.7% (24.7% Q1), CGHFL 27.8%; liquidity Rs 6,057 Cr.
+
+**Guidance (Q2FY27 call):** FY27 AUM ~Rs 50,000 Cr (maintained); **FY27 PAT ~Rs 1,600 Cr (new)**; FY28 AUM Rs 65,000 Cr, RoAE 19-21%, RoAA 4.2-4.7%; Rs 1,25,000 Cr+ by FY31; ~1,500 gold branches by Mar-27 (~500 adds, Board approved 600); credit cost 0.6-0.9% sustainable; gold delinquencies expected to fall significantly by end-Q3; IRDAI draft = FY28-FY29 consolidated RoAE ~1pt lower if implemented as drafted (FY27 largely unaffected). No cost-of-funds number was guided (the "25-30 bps" in the Bloomberg summary was a questioner's assumption).
