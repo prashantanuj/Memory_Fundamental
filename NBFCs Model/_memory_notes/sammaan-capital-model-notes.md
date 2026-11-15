@@ -8,7 +8,7 @@ metadata:
   modified: 2026-11-15T08:20:47.443Z
 ---
 
-Model: `D:\AI Work\NBFCs Model\Sammaan Capital Ltd\Sammaan Capital - New Financial Model.xlsx` (tabs: FY27E Rebase, Executive Summary, Ratios, Loan profile, PL, BS, Disbursement-AUM, Quarterly, Asset Quality, Capital Adequacy). `Samman Capital - Model Old.xlsx` = source of old quarterly history (Q4FY19-Q2FY27, patchy BS: only Mar/Sep quarters). A `... v2 (DA in interest income).xlsx` duplicate is identical to the main file. Consolidated basis, Rs Cr. Last done 14-Nov-2026.
+Model: `D:\AI Work\NBFCs Model\Sammaan Capital Ltd\Sammaan Capital - New Financial Model v2.xlsx` (tabs: FY27E Rebase, Executive Summary, Ratios, Loan profile, PL, BS, Disbursement-AUM, Quarterly, Asset Quality, Capital Adequacy). v2 is the ONLY live file (old model + pre-v2 duplicate deleted 15-Nov-2026 at user's request; recoverable from git history - the old model held quarterly history Q4FY19-Q2FY27, patchy BS only Mar/Sep). Consolidated basis, Rs Cr. Last done 14-Nov-2026.
 
 **Quarterly tab (rebuilt, ~160 rows, Q4FY22-Q2FY27):** P&L detail with formulas, BS (half-yearly only; Q1FY27 headline from prior pull), ratios, stage table (Q1/Q2FY27 only), AUM by product, disbursals, CRAR, CoF, branches. Sources: old model + investor decks under `D:\AI Work\Banks Investor Presentation & Results\<Q>\Sammaan Capital Ltd`. Gotchas: old model Q4FY26 total assets/other liabilities used financial-assets subtotal (68,644) - corrected to 74,243; deck GNPA% is on AUM (91/59,188=0.15%); FY26 AUM 53,160 is post-de-risking opening AUM (not like-for-like with Q3FY26 64,200).
 
@@ -23,3 +23,6 @@ Model: `D:\AI Work\NBFCs Model\Sammaan Capital Ltd\Sammaan Capital - New Financi
 **Why/how-to-apply:** (1) when editing with Excel COM always wrap in try/finally and `xl.Quit()` - a crashed run left a hidden Excel holding the file lock, later saves silently failed read-only; check `~$` lock file and Process list before assuming a save worked, and re-verify by reopening. (2) COM Cut/Insert row moves adjust cross-sheet refs but can widen SUM ranges (a SUM(E22:E25) became SUM(E9:E24)) - re-set totals explicitly. (3) Bash heredocs with apostrophes break - use the Write tool for scripts. (4) FY28E+ economics now rest on assumptions (FV gains 9%->6% of investments, DA 3.1% of sold volume, credit cost -0.4% FY28E) - revisit after Q3FY27.
 
 See [[nbfc-financial-model-workflow]], [[nbfc-quarterly-deep-rebuild]], [[feedback-concall-writeup-save-location]], [[feedback-git-memory-fundamental-sync]].
+
+
+**Projection scenarios (15-Nov-2026):** BS!B113 switch (1 Base / 2 Funded, default 2). Funded = equity raise sized to hold CRAR 18% (BS!B119), issued at CMP Rs 135, proceeds replace borrowings (assets unchanged): raises Rs 1,600 / 6,080 / 6,720 / 5,620 Cr FY28E-31E; PAT 1,167 / 1,933 / 2,714 / 4,124; EPS 7.4 / 9.5 / 10.7 / 14.0; shares 147 -> 295 Cr; D/E ~2.7x; ROAE only ~8.5% FY31E. Base (no raise) breaches guardrails (CRAR 11.6%, D/E ~5x). Comparison table on `FY27E Rebase` tab (pasted values). Wiring: BS rows 7, 11, 17, 90, 113-119. If the user has the workbook open in Excel, COM saves go read-only - check `wb.ReadOnly` and wait/ask.
