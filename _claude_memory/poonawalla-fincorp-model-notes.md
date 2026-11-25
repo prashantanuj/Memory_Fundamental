@@ -34,3 +34,5 @@ Q2 transcript misprints: gold branches added "19" (network 460->550 = 90); credi
 **RU write-up** written 25-Nov-2026 (1 page, Home First RU docx as template):
 `...\Poonawalla Fincorp Ltd\Poonawalla Fincorp_Q2FY27RU_write up.docx`. At Rs 517 (NSE close 24-Nov-2026): 3.2x / 2.5x
 FY27E / FY28E ABV (Rs 161 / 211); no rating or target price (left for the user). Table reads Ratios tab live at build.
+
+**25-Nov-2026 later:** RU write-up expanded to a full page (six sections, ~1,080 words, 94% fill) per [[feedback-writeup-style-rules]].
