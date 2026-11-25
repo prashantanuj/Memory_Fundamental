@@ -5,8 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 069de4fa-7a57-4433-8868-d3fddb81e170
-  modified: 2026-09-08T08:10:28.263Z
+  modified: 2026-11-25T10:47:37.879Z
 ---
+
+**25-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
+`D:\AI Work\NBFCs Model\Five-Star Business Finance Ltd\Financial Model\` (the paths below are old).
+Sources: `D:\AI Work\Banks Investor Presentation & Results\Q2FY27\Five-Star Business Finance Ltd\`
+(results 26-Oct-2026). Fixed chart-read values that sat in the wrong quarters: disbursements
+Q1/Q3/Q4FY26, incremental borrowing amount+cost (all quarters), bank-TL share Mar/Jun-26. CRAR is
+disclosed every quarter (Reg 52(4) annexure). Q2 PAT 299.3 Cr includes a Rs 18.75 Cr prior-year tax
+reversal. Do NOT rerun `_quarterly_build/co_fs.py` - it holds the old wrong values.
+**Pending:** FY27E-30E not yet re-projected for Q2FY27; no Q2FY27 transcript in the Con Call
+folder; no write-ups.
 
 Five-Star Business Finance Ltd (NSE FIVESTAR / BSE 543663) model lives at
 `D:\AI Work\NBFCs\Five-Star Business Finance Ltd\Financial Model\` — `build_fivestar_model.py` +
