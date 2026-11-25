@@ -67,4 +67,5 @@
 - [Indian Bank model notes](indian-bank-model-notes.md) — Q2FY27 update: Qtrly col T, FY27E/28E driver cells (annual cols H/I), PAT 139.9/167.7bn, Guidance Map tab, deck-chart ordering trap
 - [Bank of Maharashtra model notes](bom-model-notes.md) — Q2FY27 projection update: driver cells (cols K/L), PAT 93.4/105.5bn, borrowings plug, CoD 4.63% vs CEO's 4.38%, Guidance Map tab
 - [Transcript fallback via BSE](feedback-transcript-fallback-bse.md) — if transcript missing from Con Call Transcript folder, get it from bseindia.com/corporates/ann and save in folder
+- [Model Update Status files](model-update-status-files.md) — "update per earlier instruction": rescan model save dates vs result dates; NBFC 25-Nov: 20 worked / 11 pending
 - [Home First Finance model notes](home-first-model-notes.md) — new model 25-Nov-2026: key-based builder, scan-PDF gotchas, insurance-circular swing, PAT 694/817 Cr FY27E/28E
