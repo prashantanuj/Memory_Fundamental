@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 3bd6c1ea-e5f2-4709-b8c7-20c310f423a4
-  modified: 2026-11-25T05:00:03.058Z
+  modified: 2026-11-25T05:06:50.564Z
 ---
 
 Model at `D:\AI Work\NBFCs Model\Home First Finance Company India Ltd\Financial Model\`:
@@ -26,5 +26,9 @@ recalc + save via Excel COM (DispatchEx) so cached values exist.
 
 **Outputs (Rs Cr):** PAT FY27E 694 / FY28E 817 / FY29E 982 / FY30E 1,178; AUM FY27E 20,085; RoE 14.8% -> 16.0%;
 CRAR 38.7% -> 31.5%, no raise. FY28E RoE ~15.0% sits below the 16% exit target (flagged). CMP Rs 1,050 is indicative
-aggregator price. Spread FY27E 5.33% model basis vs 5.0-5.25% guide. Not yet added to [[nbfc-valuation-screener]];
-no concall/RU note written. Latest paths per [[document-locations-updated]].
+aggregator price. Spread FY27E 5.33% model basis vs 5.0-5.25% guide. Not yet added to [[nbfc-valuation-screener]].
+Latest paths per [[document-locations-updated]].
+
+Q2FY27 concall takeaways written 25-Nov-2026 (2 pages, Aavas Q2FY27 docx used as the layout template):
+`D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Home First Finance Company India Ltd\Home First Finance Q2FY27 Concall Key Takeaways.docx`.
+Bloomberg transcript misprints co-lending as "1.28 crore"; the deck figure is Rs 18 mn. No RU note yet.
