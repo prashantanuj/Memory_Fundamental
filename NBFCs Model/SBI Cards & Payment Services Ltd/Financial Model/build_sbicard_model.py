@@ -426,8 +426,8 @@ sp.row('nim_m', 'NIM (interest on receivables - finance cost) / avg receivables'
        f='=([PL!int_loans]-[PL!fc])/[DA!avg_rec]', fmt=PCT, bold=True, shade=True)
 sp.row('nim_rep', 'Memo: NIM as reported', h=pc([12.1, 11.1, 10.8, 11.2]), k=pc(13.9), fmt=PCT)
 sp.note('Daily weighted-average cost of funds 7.3% / 6.8% / 6.7% / 6.6% in Q1-Q4FY26, 6.6% / 6.8% in Q1-Q2FY27 '
-        '(+18 bps QoQ). Management expects at least a further 50 bps of repo-rate increase and T-bill rates already up '
-        '50-55 bps, with a 60-75 day repricing lag; NIM guided "range-bound". The model carries ~6.85% blended in FY27E '
+        '(+18 bps QoQ). Management expects at least a further 50 bps of repo-rate increase and notes T-bill rates have also '
+        'risen, with a 60-75 day repricing lag; NIM guided "range-bound". The model carries ~6.85% blended in FY27E '
         '(H1 6.6%) and ~7.2% in FY28E-29E. FY24A figures use the restated ratios in the FY25 annual report.')
 
 sp.section('5. Borrowing Composition at Year-end (Rs Cr)', years=True, k='FY22A memo')
@@ -1408,7 +1408,7 @@ items = [
      ('DA', 'mix_r'), ('DA', 'iea'), PCT1, 'Output shown is interest-earning share (revolver + EMI).'),
     ('Portfolio yield', 'EMI rates raised (~16% to ~17%); pass higher cost on to incremental EMI book (Q2 16.1%)',
      ('SP', 'calib'), ('SP', 'yld'), PCT, 'Two-point average basis, ~30 bp above the company basis.'),
-    ('Cost of funds', 'Rising: at least +50 bp repo expected; T-bills +50-55 bp; 60-75 day lag (Q2 6.6%)',
+    ('Cost of funds', 'Rising: at least +50 bp repo expected; T-bill rates also up; 60-75 day lag (Q2 6.6%)',
      ('SP', 'r_bank'), ('SP', 'cof'), PCT, 'Blended ~6.85% FY27E, ~7.2% FY28E.'),
     ('NIM', 'Range-bound; defended through borrowing mix and EMI build (Q2 10.8%)', ('SP', 'calib'), ('SP', 'nim_m'),
      PCT, 'Company definition on a two-point average (~15-20 bp above reported basis).'),
