@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: f3e5f5a7-3064-42a4-ae57-254a0e0d916e
-  modified: 2026-09-09T11:04:47.858Z
+  modified: 2026-11-25T09:51:45.658Z
 ---
 
 CreditAccess Grameen Ltd (NSE CREDITACC / BSE 541770) model lives at `D:\AI Work\NBFCs\CreditAccess Grameen Ltd\Financial Model\` — `build_cagl_model.py` + `CAGL_Financial_Data_Extract.md` + `CreditAccess Grameen - Financial Model.xlsx`. Built 09-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone + FY27E-FY30E forecast; FY22A opening hardcoded.
@@ -25,4 +25,6 @@ Gotchas:
 - **FY27 guidance (Q1FY27 PPT p13):** AUM growth 20-25%; NIM 12.8-13.2%; Cost-to-Income 33-35%; credit cost 3.0-4.0%; RoA 4.0-4.8%; RoE 16-20%. Medium-term **INR 50,000 Cr Gross AUM by CY2028**. Cross-cycle RoA 4.5% / RoE 18-20%. Possible 50 bps lending-rate cut H2FY27, passed to customers. Model forecast: credit cost 6.5%→3.25% FY27E→2.25% FY30E is the RoE-rebuild driver (NOT margin, NOT leverage); RoE ~19%, RoA ~4.6%, EPS INR 104→186, AUM reaches ~INR 50k at FY29E.
 - **Karnataka = 29% of AUM** and was the FY25 trigger — the key tail risk is any repeat state-level regulatory action. Retail-Finance book (individual/secured) is the strategic pivot: INR 1,543 Cr FY25 → INR 5,362 Cr FY26 (18.1% → 20.6% Q1FY27 of AUM).
 - **AR PDFs are all abridged** (printed page count > PDF page count) but carry the full standalone statements + RBI notes. AR2024/AR2023/AR2025 pdfplumber scans are slow (~2 min) — SOCIE pages render rotated/reversed.
+- **Q2FY27 update (25-Nov-2026):** model now at `D:\AI Work\NBFCs Model\CreditAccess Grameen Ltd\Financial Model\`. Quarterly tab col G = Q2FY27 (added via Excel COM by copying col F; PAT 501.6, AUM 30,946, GNPA 1.79%, CRAR 26.9%). ONLY the Quarterly tab was updated; FY27E-30E drivers, Q1FY27 reference blocks/narrative on other tabs and a `Q2FY27 Guidance Map` tab ([[feedback-nbfc-guidance-map-tab]]) are still pending. Revised FY27 guidance: AUM 20-25%, NIM 14.4-14.7%, C/I 29-30%, credit cost 3-4%, RoA 5.2-5.8%, RoE 21-24%.
+- The earlier build had mis-keyed quarterly history (disbursements shifted one quarter; some NNPA/PAR90 approximated with "~"), fixed on the tab 25-Nov-2026. `build_cagl_model.py` / data extract still hold the wrong values - do NOT re-run them or `_quarterly_build/co_cagl.py` over the live file. Check history against the latest deck's 5-quarter trend page.
 - Historical ties verified via `formulas` engine (key format `'[CreditAccess Grameen - Financial Model.xlsx]SHEETNAME'!A1` — filename ORIGINAL case, sheet UPPERCASED): BS CHECK = 0 every year; PL NTI/PPOP/PBT/PAT tie EXACTLY to reported/deck all 4 years; EPS 52.04/90.88/33.32/48.63 exact; CRAR 23.58/23.13/25.43(→25.42)/24.41(→24.40) to <1 bp; Segment yield/CoF calibration 99.9-100.0%; zero Excel errors.
