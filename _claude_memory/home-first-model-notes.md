@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 3bd6c1ea-e5f2-4709-b8c7-20c310f423a4
-  modified: 2026-11-25T05:06:50.564Z
+  modified: 2026-11-25T05:17:26.685Z
 ---
 
 Model at `D:\AI Work\NBFCs Model\Home First Finance Company India Ltd\Financial Model\`:
@@ -31,4 +31,9 @@ Latest paths per [[document-locations-updated]].
 
 Q2FY27 concall takeaways written 25-Nov-2026 (2 pages, Aavas Q2FY27 docx used as the layout template):
 `D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Home First Finance Company India Ltd\Home First Finance Q2FY27 Concall Key Takeaways.docx`.
-Bloomberg transcript misprints co-lending as "1.28 crore"; the deck figure is Rs 18 mn. No RU note yet.
+Bloomberg transcript misprints co-lending as "1.28 crore"; the deck figure is Rs 18 mn.
+
+Q2FY27 RU write-up written 25-Nov-2026 (1 page, Aavas RU docx as template):
+`...\Home First Finance Company India Ltd\Home First Finance_Q2FY27RU_write up.docx`. Priced at Rs 1,024 (NSE close
+24-Nov-2026): 2.2x / 1.9x FY27E / FY28E ABV; no rating or target price (left for the user, as on peer notes).
+Model Ratios!B3 still held 1,050 (file was open in Excel, not edited).
