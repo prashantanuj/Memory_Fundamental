@@ -39,3 +39,5 @@ Rs 17,172 Cr; spend share 18.2% for the quarter vs 19.0% FY27 YTD in the deck.
 
 NSE was closed 24-Nov-2026 (Guru Nanak Jayanti), so 23-Nov is the last close before 25-Nov; the Home First and
 Poonawalla files label their prices "NSE close 24-Nov-2026" (flagged to the user, not changed).
+
+**25-Nov-2026 later:** RU write-up expanded to a full page (six sections, ~1,090 words, 95% fill) per [[feedback-writeup-style-rules]].
