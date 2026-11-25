@@ -90,3 +90,9 @@ Gotchas:
   calibration = 100.00%; Capital Adequacy model CRAR = reported. `formulas` key format:
   `'[Aavas Financiers - Financial Model.xlsx]SHEETNAME'!A1` (filename original case, sheet
   UPPERCASED).
+
+## Q2FY27 update (23-Nov-2026)
+- Quarterly tab: col G = Q2FY27 (copy F then overwrite inputs); also filled RoA/RoE C:E from deck p20. Transcript is `Con Call Transcript\Q2FY27 Con Call Transcripts\Aavas Financiers Ltd Earnings Call Q2FY27.pdf`; takeaways docx in `Result Update NBFC\Q2FY27 Result Update\Aavas Financiers Ltd`.
+- Drivers recalibrated to H1FY27 + call (guidance REVERSED vs Q1: spread kept >5% and expected to improve after the Oct-26 repo +25bps; FY27 AUM 16-17%, disbursement 20%+, credit cost <=25bps, C/I <40% & opex/assets <3% medium term, insurance commission regulation 1-Apr-2027 ~4% of PBT ~50% recouped): BS F50:I50 loans .178/.185/.19/.19; BS51 multiple .86->.89; BS53 2.6%, BS54 1.9%; PL73 fees +8/0/10/10%; PL74 DA +9/10/11/10%; PL77 cost/NTI 43.0/42.3/41.2/40.2%; PL78 credit cost .24/.26%; PL79 tax 22.8%; Segment Profile 16 yield 12.87/12.90/12.85/12.75%, 28/29 CoF 7.95 & 7.20-7.30%; Disbursement-AUM row 15 growth (row 14 now FORMULA off it) 23/19/17/16%, gap growth 11.5/9/8/8%; Asset Quality PCR 38->39.5%; Capital Adequacy RWA/assets .55->.57.
+- Outputs: FY27E/28E PAT Rs 739/845 Cr (was 746/860), AUM 27,306 Cr (+16.4%), RoE ~13.6%, CRAR 41.8% -> 36.4% FY30E. H1FY27 PAT 352.8 Cr. Cash plug ~Rs 390 Cr FY27E -> 1,220 Cr FY30E (tamer than before). Added 'Q2FY27 Guidance Map' tab (live links). Fixed FY26A employees 7000 -> 7649.
+- Gotchas: deck interest income is GROSS (adds reversal income back) vs statutory; statutory H1FY27 interest = loans+FD less reversal. Deck prints Stage-3 PCR 36.80% but ECL table computes 38.1%. CMP in Ratios!B3 = 1300 (manual, not refreshed). Heredocs with quotes can break the Bash tool - write scripts with the Write tool.

@@ -1,0 +1,30 @@
+---
+name: home-first-model-notes
+description: "Home First Finance model (built 25-Nov-2026) - location, key-based builder, source gotchas, FY27E-30E outputs and judgements"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 3bd6c1ea-e5f2-4709-b8c7-20c310f423a4
+  modified: 2026-11-25T05:00:03.058Z
+---
+
+Model at `D:\AI Work\NBFCs Model\Home First Finance Company India Ltd\Financial Model\`:
+`build_homefirst_model.py` + `HOMEFIRST_Financial_Data_Extract.md` + `Home First Finance - Financial Model.xlsx`.
+Built 25-Nov-2026 (references Aadhar / Aavas / Northern Arc); 9 house tabs + 'Q2FY27 Guidance Map';
+already rebased to H1FY27 + Q2FY27 call. Standalone only (no subsidiary), FV Rs 2, source units Rs mn.
+
+**How the builder differs (reuse for the next new NBFC):** rows addressed by KEY with `[key]`, `[key@p]`,
+`[SHEETCODE!key]` formula templates resolved after layout (no hard-coded row numbers); FY22A memo sits in col K;
+Quarterly is formula-driven (6 quarters + QoQ/YoY/H1) per [[nbfc-quarterly-deep-rebuild]]. After openpyxl build,
+recalc + save via Excel COM (DispatchEx) so cached values exist.
+
+**Gotchas**
+- Quarterly result PDFs are scans (read P&L pages as images); PPT text extracts well and gives quarter-end BS + stage table every quarter.
+- FY23A uses AR2024 restated BS. FY24 CRAR 39.48% as reported (AR2025 restates 38.63%).
+- Insurance commission split only FY25A/26A; draft insurance-distribution circular is the main FY28E swing (mgmt: ~35 bp RoA hit; model 55% commission haircut).
+- Opex / credit-cost drivers are on loans (not assets) to avoid circularity with the cash plug; guided metrics shown as outputs.
+
+**Outputs (Rs Cr):** PAT FY27E 694 / FY28E 817 / FY29E 982 / FY30E 1,178; AUM FY27E 20,085; RoE 14.8% -> 16.0%;
+CRAR 38.7% -> 31.5%, no raise. FY28E RoE ~15.0% sits below the 16% exit target (flagged). CMP Rs 1,050 is indicative
+aggregator price. Spread FY27E 5.33% model basis vs 5.0-5.25% guide. Not yet added to [[nbfc-valuation-screener]];
+no concall/RU note written. Latest paths per [[document-locations-updated]].

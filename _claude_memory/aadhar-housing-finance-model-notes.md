@@ -73,3 +73,10 @@ Gotchas:
   CRAR = reported. `formulas` key format:
   `'[Aadhar Housing Finance - Financial Model.xlsx]SHEETNAME'!A1` (filename original case,
   sheet UPPERCASED).
+
+## Q2FY27 update (2026-11-23)
+- **Quarterly tab:** col G = Q2FY27 (copied F then overwrote inputs, via Excel COM; consolidated deck basis). Q2FY27 PAT Rs 308.3 Cr, AUM Rs 32,643 Cr, CRAR 42.2%.
+- **Forecast rebased to H1FY27 STANDALONE actuals** (result PDF p3/p6, Rs lakhs): drivers BS!F50 19%, F51 0.775x->0.81x, F53 3.0%, F54 3.2%, F56 14%; PL!F78 fees 3.5%, F79 DA +24%, F80 FVTPL 21-22, F82 cost/NTI 35.7/34.8/33.9/33.2%, F83 credit cost 34/30/28/27bp; Segment Profile F16:I16 yield 13.83->13.50%, F29:I29 other-borrowing rate 7.53->7.35%; Disbursement-AUM C10:F10 gap growth 14/13/12/11%, C14:F18; Asset Quality F6 1.18%, F9:I9 PCR 34.5->37%; Capital Adequacy F15:I15 RWA/TA 0.61->0.64.
+- **Result:** FY27E PAT Rs 1,250 Cr (+14.1% reported, ~+17% ex-ESOP) vs ~20% mgmt guide (deliberate ~3pt conservatism: H1 on-book only +6.9%, credit cost kept above 25bp guide); FY28E 1,470 / FY30E 1,980; RoE ~15.3%; CRAR 41.1% -> 38.1%; AUM Rs 36.1k Cr (+18%). No equity raise, NIL dividend unchanged.
+- **Guidance Map tab** 'Q2FY27 Guidance Map' added (live formulas + H1FY27A-vs-implied-H2 block). Gotcha: Sheets.Add(After=...) put it FIRST; fix with `g.Move(None, wb.Sheets('Capital Adequacy'))` (Move(After=Worksheets(Count)) silently spawned a new workbook and lost the sheet).
+- Backups in Financial Model\_backup (pre-Q2FY27, pre-projection-rebase). Concall takeaways docx saved in Result Update NBFC\Q2FY27 Result Update\Aadhar Housing Finance Ltd. Model NCD share still 19% of borrowings vs 15.5% actual (blended unaffected). Not committed to git.

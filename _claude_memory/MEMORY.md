@@ -38,7 +38,7 @@
 - [Git sync to Memory_Fundamental](feedback-git-memory-fundamental-sync.md) — standing rule: commit+push all work/notes/preferences to private repo at frequent intervals; NEVER add Co-Authored-By trailers
 - [HDB Financial Services model notes](hdb-financial-services-model-notes.md) — HDFC Bank 74% NBFC-UL sub (IPO Jul-2025); BPO "sale of services" pass-through vs deck lending P&L; AR2026 re-presented FY25 BS; CapAdq absolutes derived via PDI%; true-gross-advances AQ (ECL ~3.3%); no guidance in sources
 - [Karur Vysya Bank model notes](kvb-model-notes.md) — bank model Q2FY27 guidance update: driver cells, closing-balance yield convention, borrowings plug fix, guidance map sheet, FY27E/28E results
-- [Concall transcript location](concall-transcript-location.md) — transcripts filed quarter-wise under D:\AI Work\Result Update\Con Call Transcript\<QxFYyy> ...; check there first
+- [Concall transcript location](concall-transcript-location.md) — ALL transcripts (banks+NBFCs) in D:\AI Work\Con Call Transcript\<QxFYyy> Con Call Transcripts (Q2FY27: ...\Q2FY27 Con Call Transcripts); old Result Update paths obsolete
 - [Concall write-up save location](feedback-concall-writeup-save-location.md) — save in Result Update\<Quarter>\<Company>\<Company> <Q> Concall Key Takeaways.docx, NOT One Pager Note
 - [ICICI Bank model notes](icici-bank-model-notes.md) — Q2FY27 projection update: driver cells, column offsets, PAT 60.1k/70.6k cr
 - [Federal Bank model notes](federal-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 5,571/6,908 cr, NNPA/PCR quirk
@@ -47,8 +47,8 @@
 - [Write-up style rules](feedback-writeup-style-rules.md) — never 'an analyst on the call…', no P/E in text (table column OK, use P/ABV in text)
 - [HDFC Bank model notes](hdfc-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 796/934bn, TP 1,142, CMP caveat, RU file
 - [Central Bank of India model notes](central-bank-model-notes.md) — Q2FY27 update: Quarterly col T, FY27E/28E driver cells, PL!K7 formula change, opening-prov & Tier-1 typo fixes, PAT 57.4/69.2bn
-- [Union Bank of India model notes](ubi-model-notes.md) — Q2FY27 update: Quarterly col CZ, Model-tab FY27E/28E drivers (AD/AE), fixes, PAT 224/259bn, ECL not modelled
-- [NBFC concall transcript location](nbfc-concall-transcript-location.md) — BHFL is in the OLD Con Call Transcript tree - check both trees; NBFC transcripts from Q2FY27 on: Result Update NBFC\Concall Transcript\<Q> Concall Transcript\<Company>; takeaways save in Result Update NBFC\<Q> Result Update\<Company>
+- [Union Bank of India model notes](ubi-model-notes.md) — RESUME-HERE status section at bottom: Q2FY27 actuals verified, FY27E/28E re-projected (PAT 225.2/262.1bn), div-yield + FY23 employee #VALUE fixes, leftovers list, RU/concall files done, uncommitted edits
+- [NBFC concall transcript location](nbfc-concall-transcript-location.md) — Result Update NBFC\Concall Transcript deleted 2026-11-15; NBFC transcripts now in D:\AI Work\Con Call Transcript\Q2FY27 Con Call Transcripts; takeaways save in Result Update NBFC\<Q> Result Update\<Company>
 - [NBFC/bank Guidance Map tab rule](feedback-nbfc-guidance-map-tab.md) — always add a '<Q> Guidance Map' sheet (KVB layout, live formulas) when updating a model for guidance; Bajaj Q2FY27 recipe + git-identity blocker
 - [Shriram Finance Q2FY27 update](shriram-finance-model-q2fy27-update.md) — Quarterly to 6 cols, drivers recalibrated to H1FY27, Guidance Map tab; sheet-move + git identity gotchas
 - [DCB Bank model notes](dcb-bank-model-notes.md) — Q2FY27 projection update: driver cells, solved yield/TD-rate convention, PAT 9.7/12.3bn, RoE 13.9/15.3%, capital raise not modelled
@@ -59,3 +59,10 @@
 - [LIC Housing Finance model notes](lic-housing-finance-model-notes.md) — Q2FY27 disbursement-led AUM build, BS borrowings-plug gotcha, RU .doc structure + Word-COM rewrite method
 - [Life insurer 3-way comparison](life-insurer-comparison-icici-hdfc-sbi.md) — ICICI Pru / HDFC Life / SBI Life FY26 + Q1FY27 comparison xlsx in Insurance Companies folder; basis-difference gotchas (cost ratio, APE, RoEV)
 - [Capri QIP scenario model](capri-qip-scenario-model.md) — Rs 4,000 Cr QIP dilution/CRAR copy in Misc Research WorkCapri Global QIP; QIP Scenario tab, wiring, results
+- [Sammaan Capital model notes](sammaan-capital-model-notes.md) — Q2FY27 session: deep Quarterly tab, derecog gain moved into interest income (NIM rows core vs incl), FY27E-FY31E re-based to H1 actuals + Rs 1,400 Cr PAT guide (not self-funding: D/E ~5x, CRAR ~12%), CMP 135, FY27E Rebase tab, Excel COM lock/try-finally gotcha, Q2 concall takeaways
+- [Bank of Baroda model notes](bob-model-notes.md) — Q2FY27 update: Quarterly col DC, FY27E/28E drivers cols AF/AG, PAT 183.5/233.9bn, caveats
+- [Bank of India model notes](boi-model-notes.md) — Q2FY27 update: Quarterly col CM, Model AE/AF drivers, PAT 123.2/140.8bn, ECL placeholder, Guidance Map tab
+- [Indian Bank model notes](indian-bank-model-notes.md) — Q2FY27 update: Qtrly col T, FY27E/28E driver cells (annual cols H/I), PAT 139.9/167.7bn, Guidance Map tab, deck-chart ordering trap
+- [Bank of Maharashtra model notes](bom-model-notes.md) — Q2FY27 projection update: driver cells (cols K/L), PAT 93.4/105.5bn, borrowings plug, CoD 4.63% vs CEO's 4.38%, Guidance Map tab
+- [Transcript fallback via BSE](feedback-transcript-fallback-bse.md) — if transcript missing from Con Call Transcript folder, get it from bseindia.com/corporates/ann and save in folder
+- [Home First Finance model notes](home-first-model-notes.md) — new model 25-Nov-2026: key-based builder, scan-PDF gotchas, insurance-circular swing, PAT 694/817 Cr FY27E/28E
