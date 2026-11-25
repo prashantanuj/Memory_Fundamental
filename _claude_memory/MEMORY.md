@@ -46,7 +46,7 @@
 - [Federal Bank model notes](federal-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 5,571/6,908 cr, NNPA/PCR quirk
 - [South Indian Bank model notes](sib-model-notes.md) — Q2FY27 projection update: driver cells, FY26 deposit-interest typo fix, PAT 17.35/21.75bn (RoA 1.14/1.25), TP 62.6 @1.1x ABV, CMP 51.4
 - [RU note file naming](feedback-ru-note-naming.md) — name write-ups <Full Company Name>_<Q>RU_Sunidhi<DDMMYYYY>.docx, no ticker abbreviations
-- [Write-up style rules](feedback-writeup-style-rules.md) — never 'an analyst on the call…', no P/E in text (table column OK, use P/ABV in text)
+- [Write-up style rules](feedback-writeup-style-rules.md) — RU must FILL one page (~1,100 words, 6 sections); never 'an analyst on the call…', no P/E in text (table column OK, use P/ABV in text)
 - [HDFC Bank model notes](hdfc-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 796/934bn, TP 1,142, CMP caveat, RU file
 - [Central Bank of India model notes](central-bank-model-notes.md) — Q2FY27 update: Quarterly col T, FY27E/28E driver cells, PL!K7 formula change, opening-prov & Tier-1 typo fixes, PAT 57.4/69.2bn
 - [Union Bank of India model notes](ubi-model-notes.md) — RESUME-HERE status section at bottom: Q2FY27 actuals verified, FY27E/28E re-projected (PAT 225.2/262.1bn), div-yield + FY23 employee #VALUE fixes, leftovers list, RU/concall files done, uncommitted edits
