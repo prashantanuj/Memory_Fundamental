@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 069de4fa-7a57-4433-8868-d3fddb81e170
-  modified: 2026-11-25T10:47:37.879Z
+  modified: 2026-11-25T10:53:21.889Z
 ---
 
 **25-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
@@ -15,8 +15,15 @@ Sources: `D:\AI Work\Banks Investor Presentation & Results\Q2FY27\Five-Star Busi
 Q1/Q3/Q4FY26, incremental borrowing amount+cost (all quarters), bank-TL share Mar/Jun-26. CRAR is
 disclosed every quarter (Reg 52(4) annexure). Q2 PAT 299.3 Cr includes a Rs 18.75 Cr prior-year tax
 reversal. Do NOT rerun `_quarterly_build/co_fs.py` - it holds the old wrong values.
-**Pending:** FY27E-30E not yet re-projected for Q2FY27; no Q2FY27 transcript in the Con Call
-folder; no write-ups.
+**Same day: FY27E-30E re-projected** from the 26-Oct-2026 call (transcript downloaded from BSE into
+`Con Call Transcript\Q2FY27 Con Call Transcripts` with the user's OK) + `Q2FY27 Guidance Map` tab
+(last sheet). PAT 1,183 / 1,434 / 1,799 / 2,183 Cr; EPS 40.1 / 48.6; RoE 14.9 -> 17.4%; AUM
+16,313 / 20,060 Cr; CRAR 47 -> 43%. **This replaces the "re-levering to 2x D/E" call below**:
+borrowings/advances now 0.60-0.66x (cash ~8-9% of assets), D/E ~1.4x FY30E; 2x needs faster growth
+than modelled (flagged to user). Drivers cols F..I: BS r49/50/51/54/55; Segment Profile r16/28/29;
+PL r73-78; Asset Quality r6/9; Capital Adequacy r15; Disbursement-AUM C..F r10/14/16-18.
+Model CoF FY27E reads 8.1% (two-point average) = ~8.8% company basis.
+**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 525 (not refreshed).
 
 Five-Star Business Finance Ltd (NSE FIVESTAR / BSE 543663) model lives at
 `D:\AI Work\NBFCs\Five-Star Business Finance Ltd\Financial Model\` — `build_fivestar_model.py` +

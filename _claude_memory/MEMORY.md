@@ -19,7 +19,7 @@
 - [Aptus Value Housing Finance model notes](aptus-value-housing-model-notes.md) — consolidated-primary HFC, DA-gain swing, CRAR ~71%, Q1FY27 guidance
 - [Aavas Financiers model notes](aavas-financiers-model-notes.md) — CVC control, derived capital adequacy, DA-gain basis, spread-compression thesis
 - [Piramal Finance model notes](piramal-finance-model-notes.md) — reverse-merger, consolidated-primary, one-offs in FY26, two Rs 4,000 Cr raises
-- [Five-Star Business Finance model notes](five-star-business-finance-model-notes.md) — Rs Lakhs, FV Re 1, FY26 credit-cost spike, re-levering forecast, FY27 guidance
+- [Five-Star Business Finance model notes](five-star-business-finance-model-notes.md) — Rs Lakhs, FV Re 1, FY26 credit-cost spike; Q2FY27 added and FY27E-30E re-projected (25-Nov), slower D/E glide
 - [Capri Global Capital model notes](capri-global-capital-model-notes.md) — consolidated CGCL model: conventions (modelled yields, standalone-CRAR proxy, C/I basis), Q2FY27 recalibration to the Rs 1,600 Cr PAT guide (cost envelope = balancing driver; guide looks conservative), D/E 'comfort band' mis-attribution fixed, Bloomberg-summary traps, Quarterly tab rolled to Q2FY27 (MSME/gold row swap fixed)
 - [Tata Capital model notes](tata-capital-model-notes.md) — two mergers (basis changes), standalone-primary, IPO/rights, Rs 7,000 Cr raise FY29E
 - [CreditAccess Grameen model notes](creditaccess-grameen-model-notes.md) — NBFC-MFI; FY25 MFI crisis drives the model, no basis change, zero payout, FY27 guidance
