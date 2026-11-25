@@ -24,9 +24,13 @@ itself. 9 house tabs + 'Q2FY27 Guidance Map'. Standalone, Rs Cr source units, FV
 40% insurance-commission haircut FY28E; RoAA ~2.9% FY29E-30E, deliberately just below the 3.0-3.5% June-2028 exit guide.
 
 **Outputs (Rs Cr):** PAT FY27E 1,595 / FY28E 2,671 / FY29E 4,010 / FY30E 5,139; AUM FY27E 86,815; RoE 12.8% -> 17.1%.
-CMP Rs 517.40 (NSE close 24-Nov-2026). Not yet added to [[nbfc-valuation-screener]]; no RU note written yet. See [[document-locations-updated]].
+CMP Rs 517.40 (NSE close 24-Nov-2026). Not yet added to [[nbfc-valuation-screener]]; RU note written (below). See [[document-locations-updated]].
 
 **Concall takeaways** written 25-Nov-2026 (2 pages, Home First docx as layout template):
 `D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Poonawalla Fincorp Ltd\Poonawalla Fincorp Q2FY27 Concall Key Takeaways.docx`.
 Q2 transcript misprints: gold branches added "19" (network 460->550 = 90); credit-cost fall "25 bp" (2.40->2.19 = 21);
 "ROE crossed 2%" means RoA; insurance answer says yield "14.8%" (reported 14.08%). RoA 3.0-3.5% figures are from the Q1 call.
+
+**RU write-up** written 25-Nov-2026 (1 page, Home First RU docx as template):
+`...\Poonawalla Fincorp Ltd\Poonawalla Fincorp_Q2FY27RU_write up.docx`. At Rs 517 (NSE close 24-Nov-2026): 3.2x / 2.5x
+FY27E / FY28E ABV (Rs 161 / 211); no rating or target price (left for the user). Table reads Ratios tab live at build.
