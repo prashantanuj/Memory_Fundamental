@@ -37,3 +37,5 @@ Q2FY27 RU write-up written 25-Nov-2026 (1 page, Aavas RU docx as template):
 `...\Home First Finance Company India Ltd\Home First Finance_Q2FY27RU_write up.docx`. Priced at Rs 1,024 (NSE close
 24-Nov-2026): 2.2x / 1.9x FY27E / FY28E ABV; no rating or target price (left for the user, as on peer notes).
 Model Ratios!B3 set to 1,024 on 25-Nov-2026 via the user's open Excel instance (COM, only because wb.Saved was True).
+
+**25-Nov-2026 later:** RU write-up topped up to a full page (six sections, ~1,080 words, 94% fill) per [[feedback-writeup-style-rules]].
