@@ -1,6 +1,7 @@
 # Memory Index
 
 - [NBFC financial model workflow](nbfc-financial-model-workflow.md) — how the user builds the 9-tab openpyxl NBFC models under D:\AI Work\NBFCs (Northern Arc / Manappuram are the reference pattern)
+- [Poonawalla Fincorp model](poonawalla-fincorp-model-notes.md) - new model 25-Nov-2026: restatements, derived Tier I, 2 raises, PAT 1,595/2,671 Cr FY27E/28E
 - [NBFC valuation screener](nbfc-valuation-screener.md) — the consolidated 21-company screener (Prashant-Monthly Valuation Estimates Format.xlsx, NBFCs sheet): layout, 14 metric blocks, extraction mechanics, per-company caveats, PENDING live-link decision (A vs B)
 - [NBFC screener — preserve user columns](nbfc-screener-preserve-user-columns.md) — feedback: H/I are Excel Stocks data-type + =H.Price; openpyxl destroys them — never round-trip that workbook through openpyxl, edit via raw XML or a user paste
 - [Sundaram Finance model notes](sundaram-finance-model-notes.md) — company-specific gotchas (mis-filed AR2025, single segment, no guidance, RUM vs AUM, CRAR watch, ROE-vs-CoreRoE)
