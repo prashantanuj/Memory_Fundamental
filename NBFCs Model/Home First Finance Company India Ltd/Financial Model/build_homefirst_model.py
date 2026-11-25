@@ -907,10 +907,10 @@ qt.ws.column_dimensions['I'].width = 11
 rt = Sheet('RT', 'HOME FIRST FINANCE - RATIO ANALYSIS (STANDALONE)')
 rt.ws['A3'] = 'CMP (Rs)'
 rt.ws['A3'].font = F('x', True)
-rt.ws['B3'] = EXISTING_CMP if EXISTING_CMP is not None else 1050
+rt.ws['B3'] = EXISTING_CMP if EXISTING_CMP is not None else 1024
 rt.ws['B3'].font = F('input', True)
 rt.ws['B3'].number_format = NUM
-rt.ws['C3'] = '<- manual, indicative (late-Nov-2026); update with a live quote'
+rt.ws['C3'] = '<- manual: NSE close 24-Nov-2026 (Rs 1,023.80); update with a live quote'
 rt.ws['C3'].font = F('note')
 rt.ws['A4'] = 'Absolute Rs figures on this tab only are in Rs MILLION (= Rs Crore x 10); every other tab is Rs Crore.'
 rt.ws['A4'].font = F('note')

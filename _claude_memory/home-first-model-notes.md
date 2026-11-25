@@ -25,8 +25,8 @@ recalc + save via Excel COM (DispatchEx) so cached values exist.
 - Opex / credit-cost drivers are on loans (not assets) to avoid circularity with the cash plug; guided metrics shown as outputs.
 
 **Outputs (Rs Cr):** PAT FY27E 694 / FY28E 817 / FY29E 982 / FY30E 1,178; AUM FY27E 20,085; RoE 14.8% -> 16.0%;
-CRAR 38.7% -> 31.5%, no raise. FY28E RoE ~15.0% sits below the 16% exit target (flagged). CMP Rs 1,050 is indicative
-aggregator price. Spread FY27E 5.33% model basis vs 5.0-5.25% guide. Not yet added to [[nbfc-valuation-screener]].
+CRAR 38.7% -> 31.5%, no raise. FY28E RoE ~15.0% sits below the 16% exit target (flagged). CMP Rs 1,024 (NSE close
+24-Nov-2026). Spread FY27E 5.33% model basis vs 5.0-5.25% guide. Not yet added to [[nbfc-valuation-screener]].
 Latest paths per [[document-locations-updated]].
 
 Q2FY27 concall takeaways written 25-Nov-2026 (2 pages, Aavas Q2FY27 docx used as the layout template):
@@ -36,4 +36,4 @@ Bloomberg transcript misprints co-lending as "1.28 crore"; the deck figure is Rs
 Q2FY27 RU write-up written 25-Nov-2026 (1 page, Aavas RU docx as template):
 `...\Home First Finance Company India Ltd\Home First Finance_Q2FY27RU_write up.docx`. Priced at Rs 1,024 (NSE close
 24-Nov-2026): 2.2x / 1.9x FY27E / FY28E ABV; no rating or target price (left for the user, as on peer notes).
-Model Ratios!B3 still held 1,050 (file was open in Excel, not edited).
+Model Ratios!B3 set to 1,024 on 25-Nov-2026 via the user's open Excel instance (COM, only because wb.Saved was True).

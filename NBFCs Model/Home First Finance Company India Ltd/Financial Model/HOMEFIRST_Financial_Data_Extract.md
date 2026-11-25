@@ -116,5 +116,6 @@ Opex and credit cost are driven off loans (not total assets) to avoid a circular
 
 ## 9. Market data
 
-CMP Rs 1,050 in Ratios!B3 is **indicative only**, from public price aggregators for late November 2026
-(quotes seen ranged about Rs 1,050-1,082 in November). Not a filed source; overwrite with a live quote.
+CMP Rs 1,024 in Ratios!B3 = NSE previous close of 24-Nov-2026 (Rs 1,023.80), as shown on Google Finance on
+25-Nov-2026. Not a filed source; overwrite with a live quote. (The model was first built with an indicative Rs 1,050.)
+The Q2FY27 result-update note is priced at the same Rs 1,024.
