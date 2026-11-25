@@ -42,3 +42,5 @@ Gotchas:
 - Rs 5,000 Cr QIP in FY28E, all equity, price = Ratios!B3 CMP (1,800, stale manual), BS rows 59-62.
 - Outputs: PAT FY27E 6,991 / FY28E 8,660 Cr (old 6,494 / 8,043; about 214 Cr of the FY27E change is the bug fix), EPS 81.7 / 98.6, RoE 20.4 / 19.3%, CRAR 19.75 / 21.0%, AUM 2,98,606 / 3,62,282.
 - Open: no concall takeaways / RU write-up; CMP and target price not set.
+
+**Write-ups (25-Nov-2026)** in `D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Cholamandalam Investment & Finance Company Ltd\` (SBI Card docx as layout templates): `Cholamandalam Investment & Finance Q2FY27 Concall Key Takeaways.docx` (2 pages) and `Cholamandalam Investment & Finance_Q2FY27RU_write up.docx` (1 page; Rs 1,831 NSE close 23-Nov-2026, 4.6x / 3.5x FY27E / FY28E ABV Rs 394 / 525; rating and target price left for the user). Model Ratios!B3 now 1,831, so FY28E QIP = 2.73 Cr shares, EPS 98.6, ABV 524.7. Screener price chart is a quick source for the last close. This closes the "open" write-up and CMP items above.
