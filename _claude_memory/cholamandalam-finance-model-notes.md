@@ -34,3 +34,11 @@ Gotchas:
 - Sources: `D:\AI Work\Banks Investor Presentation & Results\Q2FY27\Cholamandalam...\`; transcript in `Con Call Transcript\Q2FY27 Con Call Transcripts`. Result Update NBFC Chola folder was empty.
 - **Not yet done:** annual FY27E-FY30E tabs still on Q1FY27 guidance and the build-date memo on CCDs; no concall takeaways / RU write-up / Guidance Map tab.
 - **New for the forecast:** board approved QIP up to Rs 5,000 Cr (28-Oct-2026; CFO: enabling, ~6-9 months); CCD conversion now complete; FY27 targets not revised (H1: 25% growth, 1.4% credit cost), steady-state growth 20-23%, CoF ~+15bp, ~10bp NIM pressure, PBT-RoTA 3.5%, opex 3.0-3.1% of assets.
+
+**Q2FY27 forecast re-base (25-Nov-2026) - supersedes the Q1FY27 driver values and CCD memo above.** Edited via Excel COM; pre-change copy `_backup\... (pre-forecast-update 25Nov2026).xlsx`; new tab `Q2FY27 Guidance Map` (with H1/H2 bridge).
+- **Bug fixed:** PL rows 20, 21, 29 and 35 pointed at BS row 23 (cash) instead of row 24 (total assets); FY27E employee cost had been Rs 292 Cr and other income Rs 29 Cr. `build_cifc_model.py` was NOT patched (do not re-run it).
+- Also fixed: rating was shown AAA (deck: AA+; A1+ short-term); customers "47.5 mn" is 47.5 lakh.
+- Drivers FY27E-30E: advances 24/22/21/20%; borrowings/advances 0.96/.945/.94/.935 split on Sep-26 mix (BS B67:B69); yield 14.35/14.40/14.35/14.30; CoF blended 7.60/7.70; fee +32/17/17/16%; assignment 0.12%; employee 2.25->2.05% of assets; C/I 37.8->36.3%; credit cost 1.45% flat; tax 25.4%; RWA density 0.79.
+- Rs 5,000 Cr QIP in FY28E, all equity, price = Ratios!B3 CMP (1,800, stale manual), BS rows 59-62.
+- Outputs: PAT FY27E 6,991 / FY28E 8,660 Cr (old 6,494 / 8,043; about 214 Cr of the FY27E change is the bug fix), EPS 81.7 / 98.6, RoE 20.4 / 19.3%, CRAR 19.75 / 21.0%, AUM 2,98,606 / 3,62,282.
+- Open: no concall takeaways / RU write-up; CMP and target price not set.
