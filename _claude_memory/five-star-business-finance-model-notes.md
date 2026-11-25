@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 069de4fa-7a57-4433-8868-d3fddb81e170
-  modified: 2026-11-25T10:53:21.889Z
+  modified: 2026-11-25T10:56:34.239Z
 ---
 
 **25-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
@@ -23,7 +23,10 @@ borrowings/advances now 0.60-0.66x (cash ~8-9% of assets), D/E ~1.4x FY30E; 2x n
 than modelled (flagged to user). Drivers cols F..I: BS r49/50/51/54/55; Segment Profile r16/28/29;
 PL r73-78; Asset Quality r6/9; Capital Adequacy r15; Disbursement-AUM C..F r10/14/16-18.
 Model CoF FY27E reads 8.1% (two-point average) = ~8.8% company basis.
-**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 525 (not refreshed).
+**Write-ups done 25-Nov-2026** in `Result Update NBFC\Q2FY27 Result Update\Five-Star Business
+Finance Ltd\` (CreditAccess docx as layouts): Concall Key Takeaways (2 pages) and
+`_Q2FY27RU_write up.docx` (1 page, ~1,100 words); rating / target price left for the user.
+Ratios!B3 CMP = 424.55 (NSE close 25-Nov-2026, Screener) -> P/ABV 1.5x FY27E / 1.3x FY28E.
 
 Five-Star Business Finance Ltd (NSE FIVESTAR / BSE 543663) model lives at
 `D:\AI Work\NBFCs\Five-Star Business Finance Ltd\Financial Model\` — `build_fivestar_model.py` +
