@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b5cb6c8b-868d-4fa0-bc4d-beae9e0e1239
-  modified: 2026-11-26T09:27:58.710Z
+  modified: 2026-11-26T09:39:10.889Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -26,9 +26,13 @@ calls + `Q2FY27 Guidance Map` tab. PAT 2,418 / 2,658 / 3,004 / 3,440 Cr (earlier
 25.8 -> 22.3%; D/E 4.1 -> 4.8x. Drivers cols F..I: BS r49-53; Segment Profile r16, r30-33; PL
 r66-70; Asset Quality r6, r9; Capital Adequacy r9, r15; Disbursement-AUM C..F r10, r14-20.
 Fixed formula bugs: PL r16/r27 pointed at the cash row, Ratios r70 at a memo row; old drivers took
-cash negative FY29E-30E. **OPEN ISSUE (flagged to user, not changed):** PL FY25A/FY26A PPOP, PBT,
-tax, PAT are CONSOLIDATED figures (PAT 2,291 / 1,936 vs standalone 2,328 / 1,949) while interest
-lines and BS are standalone - restating needs the user's OK.
+cash negative FY29E-30E.
+**Same day, with user's OK: P&L FY23A-26A restated to filed standalone** (earlier profit lines were
+consolidated, FY23A-24A interest lines derived). PAT 1,056.27 / 1,527.42 / 1,948.95 / 2,327.88;
+sources AR2024 p.197 and Q4FY26 result p.12; BS was already standalone. Segment Profile C16 and
+C30-33 recalibrated. Forecast now PAT 2,416 / 2,656 / 3,002 / 3,438. This supersedes the "FY23/24
+P&L derived" gotcha below. PNBHF_Financial_Data_Extract.md and the build script still carry the
+old figures. FY25A/26A Tier I is still derived from consolidated net worth (immaterial).
 **Pending:** concall takeaways / RU note, status-file refresh; Ratios!B3 CMP 1,176 (4-Sep) stale.
 
 Built [[nbfc-financial-model-workflow]]-pattern 9-tab model for PNB Housing Finance Ltd (NSE: PNBHOUSING) at `D:\AI Work\NBFCs\PNB Housing Finance Ltd\Financial Model\` (build_pnbhf_model.py + PNBHF_Financial_Data_Extract.md), completed 2026-09-05.
