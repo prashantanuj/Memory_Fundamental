@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: de984201-47cd-4f8d-8ce0-c57d442813e8
-  modified: 2026-11-26T10:12:51.556Z
+  modified: 2026-11-26T10:17:06.612Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G, now 6 quarters); model now at
@@ -17,7 +17,15 @@ Sep-26). Excl-Motor-Finance P&L is not published for FY27 quarters (rows 95-100 
 consol PAT 1,660 (+51% YoY), net AUM 3,08,030 (+26%), GNPA 1.9% / NNPA 0.8%, Motor Finance GNPA
 8.7%, credit cost 0.9%, CRAR 17.3%, D/E 5.5x. Q2FY27 transcript is in the Q2 transcript folder.
 Do NOT rerun `build_tatacap_model.py` or the old `_quarterly_build` script.
-**Pending:** FY27E-30E re-projection + Guidance Map, write-ups, status-file refresh.
+**Same day: FY27E-30E re-projected** (standalone) from H1FY27 + Q2FY27 (27-Oct) call +
+`Q2FY27 Guidance Map` tab. PAT 4,633 / 6,085 / 7,639 / 9,169 Cr (earlier 4,205 / 5,397 / 6,873 /
+8,580); EPS 10.91 / 13.69; RoA 2.01 -> 2.26%; RoE 11.2 -> 13.7%; CRAR 17.2 / 18.2 / 17.2 / 16.6%;
+loans +25/23/20/18%. Rs 7,000 Cr raise MOVED FY29E -> FY28E (call: raise in 2H FY28; amount/price
+Rs 350 are placeholders). Dividend cells were EMPTY though notes said 10% FY28E-30E - entered.
+Drivers cols F..I: BS r35-42; Segment Profile r8, r16-19; PL r14/16/18/20, r69, r80-83; Asset
+Quality r7, r19, r29; Capital Adequacy r14. Cash is the plug - multiples solved to keep ~Rs
+2,000-3,000 Cr. Ratios!B3 CMP 360 stale.
+**Pending:** concall takeaways / RU note, status-file refresh.
 
 Built the Tata Capital Ltd model 09-Sep-2026 under `D:\AI Work\NBFCs\Tata Capital Ltd\Financial Model\`
 (`build_tatacap_model.py` + `TATACAP_Financial_Data_Extract.md` + `Tata Capital Ltd - Financial Model.xlsx`),
