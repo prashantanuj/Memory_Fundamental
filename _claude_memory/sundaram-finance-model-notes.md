@@ -5,8 +5,21 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 97c78290-d68c-4d8d-8a91-a227453d6a82
-  modified: 2026-09-04T06:24:29.840Z
+  modified: 2026-11-26T09:54:40.666Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\Sundaram Finance Ltd\Financial Model\` (old path below is stale). Source:
+4-Nov results + press release ONLY - **no Q2FY27 investor presentation** in the filings folder,
+on BSE (1-26 Nov) or the company investor page, and no transcript. Deck-only lines (asset /
+region / funding mix, used assets, branches, collections, reported BVPS, Home Finance AUM) are
+n.d.; G113 borrowings is a balance-sheet total. Fixed: consolidated PAT Q2/Q3FY26 were derived
+wrongly-rounded (now 488.12 / 541.36 as filed); FY26 column RoA/RoE 3.6%/21% -> company FY
+3.03%/17.5% (those rows are year-to-date); filled branches 728/748/763, collections, group AUM.
+Q2FY27: PAT 475.07 (+21% YoY), AUM 65,992 (+19%), disbursements 10,355 (+28%, incl. ~Rs 469 Cr
+loans bought from Sundaram Home Finance), GS3 1.84% / NS3 0.91%, CRAR 18.52%, D/E 4.36x. Do NOT
+rerun `build_sfl_model.py`. **Pending:** FY27E-30E re-projection + Guidance Map (no call),
+write-ups, status-file refresh.
 
 Sundaram Finance Ltd (NSE SUNDARMFIN) model lives at `D:\AI Work\NBFCs\Sundaram Finance Ltd\Financial Model\` — `build_sfl_model.py` + `SFL_Financial_Data_Extract.md` + `Sundaram Finance - Financial Model.xlsx`. Built Sep 2026 following [[nbfc-financial-model-workflow]].
 
