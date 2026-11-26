@@ -5,8 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 1410eed5-03ef-4c3f-bccf-3d9764ffcb2d
-  modified: 2026-09-05T17:48:15.995Z
+  modified: 2026-11-26T05:24:42.735Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\L&T Finance Ltd\Financial Model\` (old path below is stale). Source: Q2FY27
+deck. Fixed from each quarter's own deck: Q3FY26 consolidated GS3 was 3.02% (that is ECL / gross
+loans) -> 3.19%; filled consol GS3/NS3/PCR, WACB, published borrowings and distribution points for
+Q1FY26-Q1FY27. Q2FY27: consol PAT 975 Cr, book 1,36,635, NIM 8.88%, credit cost 2.46%, RoA 2.60%,
+RoE 13.56%, retail GS3 2.43%, CRAR 18.67% (Tier II raise + CGTMSE lower SME risk weights), WACB
+6.95%. Deck page 25 mislabels the Q1FY27 distribution column as "Q1 FY26". Transcript is in the
+Q2FY27 transcript folder. Do NOT rerun `_quarterly_build/co_*` for LTF.
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
 
 L&T Finance Ltd (NSE LTF / BSE 533519) model lives at `D:\AI Work\NBFCs\L&T Finance Ltd\Financial Model\` — `build_ltf_model.py` + `LTF_Financial_Data_Extract.md` + `L&T Finance - Financial Model.xlsx`. Built 05-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone (merged Ind-AS) + FY27E-FY30E forecast.
 
