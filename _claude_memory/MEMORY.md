@@ -69,3 +69,4 @@
 - [Transcript fallback via BSE](feedback-transcript-fallback-bse.md) — if transcript missing from Con Call Transcript folder, get it from bseindia.com/corporates/ann and save in folder
 - [Model Update Status files](model-update-status-files.md) — "update per earlier instruction": rescan model save dates vs result dates; NBFC 25-Nov: 20 worked / 11 pending
 - [Home First Finance model notes](home-first-model-notes.md) — new model 25-Nov-2026: key-based builder, scan-PDF gotchas, insurance-circular swing, PAT 694/817 Cr FY27E/28E
+- [Manappuram ECL build](manappuram-ecl-build-notes.md) — memo-only ECL Build tab (PD x LGD x EAD), AR page map, results, never rerun stale build script
