@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 86e532f4-e7fc-43b7-ad4b-cd6c79dedd23
-  modified: 2026-11-26T05:57:18.428Z
+  modified: 2026-11-26T06:10:17.816Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -16,7 +16,17 @@ yield 19.41%, RoA 6.62%, RoE 29.4%, CRAR 19.81%, BIG asset-quality jump (GS3 3.8
 12.5%, impairment 515 Cr) with no explanation in deck/results. Board approved merging Muthoot
 Money into the company (31-Aug-26, pending). Deck p26 has a typo in Sep-25 loans. No Q2FY27
 transcript in the transcript folder as of 26-Nov (BSE fallback needs the user's OK).
-**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
+**Same day: FY27E-30E re-projected** + `Q2FY27 Guidance Map` tab. PAT 11,660 / 13,375 / 14,939 /
+16,630 Cr (earlier 10,191 / 11,376 / 12,916 / 14,433); EPS 290.4 / 333.1; RoA (total assets) 5.71
+-> 5.07%; RoE 27.4 -> 21.9%; CRAR 20.7 -> 24.2%. Sources: 31-Oct press release (FY27 gold growth
+guide raised by "an additional 10%" on ~15%, READ as ~25% - interpretation), 2-Nov GST search
+disclosure (in the filings folder), Q1FY27 call. Not modelled: Muthoot Money merger (appointed
+1-Apr-2027), GST search. Stage 2/3 assumed to unwind FY27-29 (judgement). Drivers cols F..I: BS
+r46-48, r51; Segment Profile r16, r31-35; PL r74, r76, r77, r79, r80, r82; Asset Quality r6/7/16/17
+(r16/17 now inputs); Disbursement-AUM C..F r10 (gap now negative) and r14 formula. Yield/CoF are on
+a two-point average basis, which reads above the company's quarterly basis in FY27E.
+**Pending:** concall takeaways / RU note (no Q2 transcript as of 26-Nov), status-file refresh;
+Ratios!B3 CMP 2900 is stale.
 
 Muthoot Finance Ltd (NSE MUTHOOTFIN / BSE 533398) model lives at `D:\AI Work\NBFCs\Muthoot Finance Ltd\Financial Model\` — `build_muthoot_model.py` + `MUTHOOT_Financial_Data_Extract.md` + `Muthoot Finance - Financial Model.xlsx`. Built 04-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone + FY27E-FY30E forecast.
 
