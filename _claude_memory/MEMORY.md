@@ -3,7 +3,7 @@
 - [NBFC financial model workflow](nbfc-financial-model-workflow.md) — how the user builds the 9-tab openpyxl NBFC models under D:\AI Work\NBFCs (Northern Arc / Manappuram are the reference pattern)
 - [Poonawalla Fincorp model](poonawalla-fincorp-model-notes.md) - new model 25-Nov-2026: restatements, derived Tier I, 2 raises, PAT 1,595/2,671 Cr FY27E/28E
 - [SBI Card model](sbi-card-model-notes.md) — built 25-Nov-2026; card-specific tabs/builds, source gotchas, PAT 3,026/3,513 Cr FY27E/28E
-- [NBFC valuation screener](nbfc-valuation-screener.md) — Valuation Update\NBFC Valuation Estimates.xlsx, all 31 companies (26-Nov-2026): layout, CMP routine, model price cells, extraction gotchas, caveats
+- [Valuation file (Banks + NBFC)](nbfc-valuation-screener.md) — Valuation Update\Banks and NBFC Valuation Estimates.xlsx, 27 banks + 31 NBFCs (26-Nov-2026): layout, live prices, model-to-sheet mapping, target-price rules, caveats
 - [NBFC screener — preserve user columns](nbfc-screener-preserve-user-columns.md) — feedback: H/I are Excel Stocks data-type + =H.Price; openpyxl destroys them — never round-trip that workbook through openpyxl, edit via raw XML or a user paste
 - [Sundaram Finance model notes](sundaram-finance-model-notes.md) — company-specific gotchas (mis-filed AR2025, single segment, no guidance, RUM vs AUM, CRAR watch, ROE-vs-CoreRoE)
 - [Muthoot Finance model notes](muthoot-finance-model-notes.md) — company-specific gotchas (reports in Rs Mn, FY26 yield "windfall", RBI FY25 divergence, structurally-low PCR on gold collateral, CRAR 31.8%→20.75%, consol memo-only)
