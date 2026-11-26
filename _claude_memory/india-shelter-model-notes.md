@@ -5,8 +5,17 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 94292e73-f8e1-4110-bd9a-ca38f91d4992
-  modified: 2026-09-07T07:12:28.422Z
+  modified: 2026-11-26T04:46:49.703Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
+`D:\AI Work\NBFCs Model\India Shelter Finance Corporation Ltd\Financial Model\` (path below is old).
+Sources: `Banks Investor Presentation & Results\Q2FY27\<company>\` (results 5-Nov-2026), call
+transcript in `Con Call Transcript\Q2FY27 Con Call Transcripts`. Corrected: Q3FY26 RoE/RoA had
+9M-style values (now 16.6/5.7%), Q3/Q4FY26 credit cost 0.6/0.3%, Mar-26 CRAR 56.4% (restated).
+Disbursement booking moved to realisation basis in Q1FY27 (641 vs 1,046 clearance); Q2 QoQ uses 1,046.
+Q2: PAT 145.6, gross AUM 11,997, CRAR 53.5%. Do NOT rerun `_quarterly_build/co_ishelter.py`.
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
 
 India Shelter Finance Corporation Ltd (NSE INDIASHLTR / BSE 544044) model lives at
 `D:\AI Work\NBFCs\India Shelter Finance Corporation Ltd\Financial Model\` —
