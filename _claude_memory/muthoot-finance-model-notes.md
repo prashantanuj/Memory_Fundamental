@@ -5,8 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 86e532f4-e7fc-43b7-ad4b-cd6c79dedd23
-  modified: 2026-09-04T07:18:38.576Z
+  modified: 2026-11-26T05:57:18.428Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\Muthoot Finance Ltd\Financial Model\` (old path below is stale). Fixed:
+reported RoA/RoE Q1FY26 and Q4FY26 were SWAPPED; write-offs Q2/Q3FY26 now restated (Q4FY26 deck);
+filled Q2FY26 CRAR 20.89%. Q2FY27: standalone PAT 2,976.6 Cr, loan AUM 1,87,810, gold 204 t,
+yield 19.41%, RoA 6.62%, RoE 29.4%, CRAR 19.81%, BIG asset-quality jump (GS3 3.87%, stage 2
+12.5%, impairment 515 Cr) with no explanation in deck/results. Board approved merging Muthoot
+Money into the company (31-Aug-26, pending). Deck p26 has a typo in Sep-25 loans. No Q2FY27
+transcript in the transcript folder as of 26-Nov (BSE fallback needs the user's OK).
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
 
 Muthoot Finance Ltd (NSE MUTHOOTFIN / BSE 533398) model lives at `D:\AI Work\NBFCs\Muthoot Finance Ltd\Financial Model\` — `build_muthoot_model.py` + `MUTHOOT_Financial_Data_Extract.md` + `Muthoot Finance - Financial Model.xlsx`. Built 04-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone + FY27E-FY30E forecast.
 
