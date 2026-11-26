@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 86e532f4-e7fc-43b7-ad4b-cd6c79dedd23
-  modified: 2026-11-26T06:10:17.816Z
+  modified: 2026-11-26T06:16:07.907Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -25,8 +25,11 @@ disclosure (in the filings folder), Q1FY27 call. Not modelled: Muthoot Money mer
 r46-48, r51; Segment Profile r16, r31-35; PL r74, r76, r77, r79, r80, r82; Asset Quality r6/7/16/17
 (r16/17 now inputs); Disbursement-AUM C..F r10 (gap now negative) and r14 formula. Yield/CoF are on
 a two-point average basis, which reads above the company's quarterly basis in FY27E.
-**Pending:** concall takeaways / RU note (no Q2 transcript as of 26-Nov), status-file refresh;
-Ratios!B3 CMP 2900 is stale.
+**Same day: RU one-pager written** (1,097 words, no Q2 transcript used) as
+`Muthoot Finance_Q2FY27RU_write up.docx` in
+`D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Muthoot Finance\` (folder has no "Ltd");
+Ratios!B3 = 2549.60 (25-Nov close); FY27E/28E ABV 1,030 / 1,301, P/ABV 2.5x / 2.0x; screener
+company id 2168. **Pending:** concall takeaways (needs a Q2 transcript), status-file refresh.
 
 Muthoot Finance Ltd (NSE MUTHOOTFIN / BSE 533398) model lives at `D:\AI Work\NBFCs\Muthoot Finance Ltd\Financial Model\` — `build_muthoot_model.py` + `MUTHOOT_Financial_Data_Extract.md` + `Muthoot Finance - Financial Model.xlsx`. Built 04-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone + FY27E-FY30E forecast.
 
