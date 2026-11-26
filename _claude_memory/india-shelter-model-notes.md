@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 94292e73-f8e1-4110-bd9a-ca38f91d4992
-  modified: 2026-11-26T04:54:24.093Z
+  modified: 2026-11-26T04:57:57.045Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
@@ -22,7 +22,11 @@ sheet). PAT 610 / 730 / 882 / 1,077 Cr; EPS 56.1 / 67.1; RoE 17.7 -> 19.6%; gros
 "Other income" driver (was 0.1% of assets ~Rs 10 Cr vs <Rs 1 Cr actual). Drivers cols F..I: BS
 r50/51; Segment Profile r15/27/28; PL r73-79; Asset Quality r6/9; Capital Adequacy r15;
 Disbursement-AUM C..F r10/14/16-18.
-**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 670 (not refreshed).
+**Write-ups done 26-Nov-2026** in `Result Update NBFC\Q2FY27 Result Update\India Shelter Finance
+Corporation Ltd\` (Five-Star docx as layouts): Concall Key Takeaways (2 pages) and
+`_Q2FY27RU_write up.docx` (1 page); rating / target price left for the user. Ratios!B3 CMP =
+622.75 (NSE close 25-Nov-2026, Screener chart) -> P/ABV 1.9x FY27E / 1.6x FY28E. NBFC Model
+Update Status file not yet refreshed to show India Shelter as worked.
 
 India Shelter Finance Corporation Ltd (NSE INDIASHLTR / BSE 544044) model lives at
 `D:\AI Work\NBFCs\India Shelter Finance Corporation Ltd\Financial Model\` —
