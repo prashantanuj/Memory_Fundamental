@@ -5,14 +5,14 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-26T16:23:22.411Z
+  modified: 2026-11-26T16:52:51.582Z
 ---
 
 File: `D:\AI Work\Valuation Update\NBFC Valuation Estimates.xlsx` (older name/path "Prashant-Monthly Valuation Estimates Format" is gone). The user calls it "word file" / "excel file". Sheet `NBFCs`; hidden `Sheet1` = master ticker list.
 
 **Routine (done 26-Nov-2026, all 31 companies, user asked):** first put the closing price into each model under `D:\AI Work\NBFCs Model`, then write CMP + all estimates into the workbook.
 
-**Merged file (26-Nov-2026, user asked):** `Banks and NBFC Valuation Estimates.xlsx` in the same folder, tabs `Banks`, `NBFCs`, hidden `Sheet1`. Built as a byte copy of the NBFC file + the Banks sheet copied by Excel COM. The two source files were kept and nothing syncs between the three - ask which file is the master before the next update. Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all 27 banks in the MERGED file have live stock cells in H and I = `=H.Price` (user asked); the standalone Banks file still has typed/blank CMP. Canara fixed 26-Nov-2026 (row 25 re-pulled from the fixed model, see [[canara-bank-model-notes]]); its FY27E-28E had been the pre-ECL version, so other bank rows (12-Nov snapshot) may also lag their models. If the user has the merged file open, write into the live instance (win32com GetObject) rather than a second Excel.
+**Merged file (26-Nov-2026, user asked):** `Banks and NBFC Valuation Estimates.xlsx` in the same folder, tabs `Banks`, `NBFCs`, hidden `Sheet1`. Built as a byte copy of the NBFC file + the Banks sheet copied by Excel COM. The two source files were kept and nothing syncs between the three - ask which file is the master before the next update. Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all 27 banks in the MERGED file have live stock cells in H and I = `=H.Price` (user asked); the standalone Banks file still has typed/blank CMP. 26-Nov-2026: whole Banks tab re-read from `Banks Model` (2,700 values tie). Every column comes from each model's Ratios sheet ("Ratios"/"Ratio"/"new ratios"); method = match FY24A-26A history to find the row, then read FY24-FY28 (CD ratio and P/ABV are sheet formulas). Only BoB, BoI, BoM, Central, Indian, UBI had changed (FY27E-28E). Target price J / multiple DS / remarks DU were NOT refreshed (user judgement; model TP cells differ and some are unreviewed). Kotak is not on the tab (model has no forecasts). If the user has the merged file open, write into the live instance (win32com GetObject) rather than a second Excel.
 
 **Layout:** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
 

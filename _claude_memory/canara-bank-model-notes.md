@@ -5,12 +5,12 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-26T16:45:10.086Z
+  modified: 2026-11-26T16:52:53.503Z
 ---
 
 Model: `D:\AI Work\Result Update\Q2FY27 Result Update\Banks\Canara Bank\Canara - 2016.xlsx` (Rs mn; Model!V..Z = FY24..FY28E; has external links and charts, edit via Excel COM).
 
-**26-Nov-2026 fix (user asked):** share count was equity / 10 (pre 1:5 split). Now Model rows 68/69/291 = equity/2, rows 376/377 x2, DPS FY04-FY24 restated /5, Summary J113:W113, Valuation C37:E37, CMP Model!G2 = 132.4, Guidance Map D16/E16 = Model!Y59/Z59 (no more /5). Backup `_backup\Canara - 2016_prePerShareFix_20261126.xlsx`.
+**26-Nov-2026 fix (user asked):** share count was equity / 10 (pre 1:5 split). Now Model rows 68/69/291 = equity/2, rows 376/377 x2, DPS FY04-FY24 restated /5, Summary J113:W113, Valuation C37:E37, CMP Model!G2 = 132.4, Guidance Map D16/E16 = Model!Y59/Z59 (no more /5). Backup `_backup\Canara - 2016_prePerShareFix_20261126.xlsx`. Second pass same day: the model's real Ratios tab is `new ratios` (columns S..X live; I first wrongly treated it as stale) - row 115 now Model!x76/2, both copies. Its own CMP S5 = 125 (used by the RU) differs from Model!G2 = 132.4; its TP S6 (62.83) is not meaningful.
 
 Effect of real dividends (~9,071 mn shares x Rs 5): FY27E ABV 124.5 (was 129.3 on /5 basis), FY28E 138.4 (was 148.2); FY28E PAT 181.3bn (was 182.4); RoE 12.8/14.0%; CRAR 16.5/16.2%.
 
