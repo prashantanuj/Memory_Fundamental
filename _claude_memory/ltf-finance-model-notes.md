@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 1410eed5-03ef-4c3f-bccf-3d9764ffcb2d
-  modified: 2026-11-26T05:24:42.735Z
+  modified: 2026-11-26T05:30:08.208Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -16,7 +16,13 @@ Q1FY26-Q1FY27. Q2FY27: consol PAT 975 Cr, book 1,36,635, NIM 8.88%, credit cost 
 RoE 13.56%, retail GS3 2.43%, CRAR 18.67% (Tier II raise + CGTMSE lower SME risk weights), WACB
 6.95%. Deck page 25 mislabels the Q1FY27 distribution column as "Q1 FY26". Transcript is in the
 Q2FY27 transcript folder. Do NOT rerun `_quarterly_build/co_*` for LTF.
-**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
+**Same day: FY27E-30E re-projected** (standalone) from H1FY27 results + 16-Oct call + `Q2FY27
+Guidance Map` tab. PAT 4,157 / 5,142 / 6,234 / 7,554 Cr (earlier 4,014 / 4,964 / 5,900 / 7,064);
+EPS 16.6 / 20.5; RoA 2.62 -> 2.76%; RoE 14.1 -> 17.6%; CRAR 18.1 -> 16.7%; D/E 4.5 -> 5.3x.
+Drivers cols F..I: BS r50-56 (+F7 shares 250.64); Segment Profile r22 yield, r39-44 CoF; PL
+r81-89; Asset Quality r6/7/15-17; Capital Adequacy r22/23 (RWA 0.85x); Disbursement-AUM C..F
+r10/15. Consolidated PAT memo now = standalone x1.0. H1 FV losses sit in non-interest income.
+**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 315.
 
 L&T Finance Ltd (NSE LTF / BSE 533519) model lives at `D:\AI Work\NBFCs\L&T Finance Ltd\Financial Model\` — `build_ltf_model.py` + `LTF_Financial_Data_Extract.md` + `L&T Finance - Financial Model.xlsx`. Built 05-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone (merged Ind-AS) + FY27E-FY30E forecast.
 
