@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b5cb6c8b-868d-4fa0-bc4d-beae9e0e1239
-  modified: 2026-11-26T09:39:10.889Z
+  modified: 2026-11-26T09:45:44.410Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -33,7 +33,10 @@ sources AR2024 p.197 and Q4FY26 result p.12; BS was already standalone. Segment 
 C30-33 recalibrated. Forecast now PAT 2,416 / 2,656 / 3,002 / 3,438. This supersedes the "FY23/24
 P&L derived" gotcha below. PNBHF_Financial_Data_Extract.md and the build script still carry the
 old figures. FY25A/26A Tier I is still derived from consolidated net worth (immaterial).
-**Pending:** concall takeaways / RU note, status-file refresh; Ratios!B3 CMP 1,176 (4-Sep) stale.
+**Same day: concall takeaways (2 pages) + RU one-pager (~1,030 words) written** in
+`D:\AI Work\Result Update NBFC\Q2FY27 Result Update\PNB Housing Finance Ltd\`; Ratios!B3 =
+1183.30 (25-Nov close); FY27E/28E ABV 800 / 887, P/ABV 1.5x / 1.3x; screener company id 1273561.
+**Pending:** status-file refresh.
 
 Built [[nbfc-financial-model-workflow]]-pattern 9-tab model for PNB Housing Finance Ltd (NSE: PNBHOUSING) at `D:\AI Work\NBFCs\PNB Housing Finance Ltd\Financial Model\` (build_pnbhf_model.py + PNBHF_Financial_Data_Extract.md), completed 2026-09-05.
 
