@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 416b756f-ccae-4bbe-a5d5-fa014c05cfba
-  modified: 2026-11-26T05:11:42.338Z
+  modified: 2026-11-26T05:19:30.738Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -23,7 +23,11 @@ modelled" stance. PAT 2,317 / 2,806 / 3,325 / 3,894 Cr; EPS 52.5 / 57.8; RoE 22.
 Assignment gain cut to ~Rs 74 Cr (co-lending). Model yield/CoF are two-point-average basis.
 Drivers cols F..I: BS r46-51; Segment Profile r16/31-35; PL r83-92; Asset Quality r6/7/17;
 Capital Adequacy r10/16; Disbursement-AUM C..F r10/15.
-**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 500 (price ~Rs 610 on 25-Nov).
+**Same day: concall takeaways (2 pages) + RU one-pager written** in
+`D:\AI Work\Result Update NBFC\Q2FY27 Result Update\IIFL Finance Ltd\`; Ratios!B3 = 610.50
+(25-Nov close). RU headlines are consolidated but table/estimates standalone; standalone P/ABV
+2.3x/1.9x overstates vs ~1.8x on Sep-26 consolidated adjusted book (own computation) - say so in
+any valuation. Screener company id 1424.
 
 Model at `D:\AI Work\NBFCs\IIFL Finance Ltd\Financial Model\` (`build_iifl_model.py`, `IIFL Finance - Financial Model.xlsx`, `IIFL_Financial_Data_Extract.md`). Built 06-Sep-2026 to the [[nbfc-financial-model-workflow]] 9-tab pattern, closely mirroring the MMFSL build.
 
