@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: de984201-47cd-4f8d-8ce0-c57d442813e8
-  modified: 2026-11-26T10:26:45.080Z
+  modified: 2026-11-26T10:28:46.654Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G, now 6 quarters); model now at
@@ -30,7 +30,7 @@ Quality r7, r19, r29; Capital Adequacy r14. Cash is the plug - multiples solved 
 Ratios!B3; table standalone, narrative leads with consolidated). Deck gives Tier I 14.7% while the
 call calls the same figure CET1 - notes use the deck. Stage-3 cover answer on the call (ageing/mix,
 PL/BL) is separate from the SME screen-tightening answer.
-**Pending:** status-file refresh.
+Status file refreshed the same day (31 of 31 NBFCs worked); nothing pending for Q2FY27.
 
 Built the Tata Capital Ltd model 09-Sep-2026 under `D:\AI Work\NBFCs\Tata Capital Ltd\Financial Model\`
 (`build_tatacap_model.py` + `TATACAP_Financial_Data_Extract.md` + `Tata Capital Ltd - Financial Model.xlsx`),
