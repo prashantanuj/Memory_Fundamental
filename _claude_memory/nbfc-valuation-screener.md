@@ -5,14 +5,14 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-26T16:05:09.368Z
+  modified: 2026-11-26T16:08:07.724Z
 ---
 
 File: `D:\AI Work\Valuation Update\NBFC Valuation Estimates.xlsx` (older name/path "Prashant-Monthly Valuation Estimates Format" is gone). The user calls it "word file" / "excel file". Sheet `NBFCs`; hidden `Sheet1` = master ticker list.
 
 **Routine (done 26-Nov-2026, all 31 companies, user asked):** first put the closing price into each model under `D:\AI Work\NBFCs Model`, then write CMP + all estimates into the workbook.
 
-**Merged file (26-Nov-2026, user asked):** `Banks and NBFC Valuation Estimates.xlsx` in the same folder, tabs `Banks`, `NBFCs`, hidden `Sheet1`. Built as a byte copy of the NBFC file + the Banks sheet copied by Excel COM. The two source files were kept and nothing syncs between the three - ask which file is the master before the next update. Banks tab: same A-L layout, H blank (reserved for live price), I CMP typed or blank, J target price; no stock links.
+**Merged file (26-Nov-2026, user asked):** `Banks and NBFC Valuation Estimates.xlsx` in the same folder, tabs `Banks`, `NBFCs`, hidden `Sheet1`. Built as a byte copy of the NBFC file + the Banks sheet copied by Excel COM. The two source files were kept and nothing syncs between the three - ask which file is the master before the next update. Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all 27 banks in the MERGED file have live stock cells in H and I = `=H.Price` (user asked); the standalone Banks file still has typed/blank CMP. Open issue: Canara Bank per-share figures are on the pre-split share count (1,814 mn, ~5x too low), so its P/ABV shows ~0.2x.
 
 **Layout:** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
 
