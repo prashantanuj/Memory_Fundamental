@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-26T17:02:01.677Z
+  modified: 2026-11-26T17:11:12.251Z
 ---
 
 **Only valuation file (since 26-Nov-2026):** `D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx` - tabs `Banks`, `NBFCs`, hidden `Sheet1` (master ticker list). At the user's request the two source files (`NBFC Valuation Estimates.xlsx`, `Banks Valuation Estimates - New.xlsx`) were moved to the Recycle Bin (also in git history); any mention of them below is history. The user calls it the "valuation file" / "word file" / "excel file".
@@ -14,7 +14,9 @@ metadata:
 
 Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all 27 banks in the MERGED file have live stock cells in H and I = `=H.Price` (user asked); the standalone Banks file still has typed/blank CMP. 26-Nov-2026: whole Banks tab re-read from `Banks Model` (2,700 values tie). Every column comes from each model's Ratios sheet ("Ratios"/"Ratio"/"new ratios"); method = match FY24A-26A history to find the row, then read FY24-FY28 (CD ratio and P/ABV are sheet formulas). Only BoB, BoI, BoM, Central, Indian, UBI had changed (FY27E-28E). Then (user: "Update target prices") J and DS were read from each model's Ratios target cell (HDFC Ratios!Q216, ICICI New ratios!V6, others row 6); 22 banks set. Blank on purpose because the model target is broken/stale: IndusInd (FY21 ABV), RBL (FY24), Yes (x0), Canara (old-year), Utkarsh (FY26) - rule: use only targets built on FY27E/28E ABV. PNB's model multiplies book value, not ABV. Later on 26-Nov the user had the last three Banks columns deleted (Target P/ABV Multiple, Upside to Target Price, Remarks) - the tab now ends at DR (Tier 1); do not re-add them. Target Price col J remains. Kotak is not on the tab (model has no forecasts). If the user has the merged file open, write into the live instance (win32com GetObject) rather than a second Excel.
 
-**Layout:** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
+**26-Nov-2026 late:** NBFCs tab now has sector heading rows (styled like Banks, merged A:L) at rows 5, 18, 21, 33, 35, 39, 41 (Diversified, Gold Finance, Housing Finance, MSME, Vehicle, Microfinance, Credit Cards); company data runs rows 6-42 - find rows by company name, never by the old fixed numbers. Add new companies inside their section.
+
+**Layout (before the heading rows):** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
 
 **CMP:** the user wants column I LIVE for all 31 companies: `=H<row>.Price` (26-Nov-2026: I first typed closes over the formulas; user said "Restore live formulas", then "add live stock prices for the other 10 too"). **Why:** the user prefers live prices. **How to apply:** never overwrite column I with values. For a new company, set H to `XNSE:SYMBOL` via COM, call `ConvertToLinkedDataType(268435456, "en-US")`, wait for LinkedDataTypeState=1, then check the ticker. See [[nbfc-screener-preserve-user-columns]]. Edit via Excel COM only (it preserves rich data); Excel rejects COM calls while refreshing stock data, so wrap calls in a retry.
 
