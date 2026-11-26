@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-26T10:55:04.418Z
+  modified: 2026-11-26T10:56:24.802Z
 ---
 
 File: `D:\AI Work\Valuation Update\NBFC Valuation Estimates.xlsx` (older name/path "Prashant-Monthly Valuation Estimates Format" is gone). The user calls it "word file" / "excel file". Sheet `NBFCs`; hidden `Sheet1` = master ticker list.
@@ -14,7 +14,7 @@ File: `D:\AI Work\Valuation Update\NBFC Valuation Estimates.xlsx` (older name/pa
 
 **Layout:** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
 
-**CMP:** the user wants column I LIVE: `=H<row>.Price` on the 21 rows with a stock cell (on 26-Nov-2026 I first typed closes over them; user said "Restore live formulas", so Bajaj, previously typed, got the formula too). The other 10 rows are typed NSE closes. **Why:** the user prefers live prices. **How to apply:** never overwrite those I formulas with values; refresh only the typed rows. See [[nbfc-screener-preserve-user-columns]]. Edit via Excel COM only (it preserves rich data); Excel rejects COM calls while refreshing stock data, so wrap calls in a retry.
+**CMP:** the user wants column I LIVE for all 31 companies: `=H<row>.Price` (26-Nov-2026: I first typed closes over the formulas; user said "Restore live formulas", then "add live stock prices for the other 10 too"). **Why:** the user prefers live prices. **How to apply:** never overwrite column I with values. For a new company, set H to `XNSE:SYMBOL` via COM, call `ConvertToLinkedDataType(268435456, "en-US")`, wait for LinkedDataTypeState=1, then check the ticker. See [[nbfc-screener-preserve-user-columns]]. Edit via Excel COM only (it preserves rich data); Excel rejects COM calls while refreshing stock data, so wrap calls in a retry.
 
 **Model CMP cells:** Ratios!B3 everywhere except CanFin Ratios!I5, Repco Ratios!K5, LIC Ratios!W5; JCL unlisted. ABCL SOTP!E75 and Sammaan BS!B69 now link to B3. Chola QIP price and Sammaan funded-case issue price = CMP, so FY28E+ per-share figures move slightly with price. Price source: Screener chart API and Yahoo daily close agree (Screener rate-limits after ~40 requests).
 
