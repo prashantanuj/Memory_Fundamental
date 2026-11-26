@@ -5,8 +5,17 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 416b756f-ccae-4bbe-a5d5-fa014c05cfba
-  modified: 2026-09-06T06:59:07.644Z
+  modified: 2026-11-26T05:06:02.870Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\IIFL Finance Ltd\Financial Model\`. Source:
+`IIFL Finance Databook Q2FY27.xlsx` (downloaded with the user's OK from iifl.com's data-book page,
+saved beside the model folder) + Q2FY27 deck for consolidated balance sheet / RoA / RoE. Fixed:
+standalone RoE row 64 held annual figures. Databook Sep-26 on+off-book exceeds entity AUM by
+~Rs 200 Cr (check row shows it). Q2: standalone PAT 548.5, consol PAT pre-NCI 805, AUM 124,268,
+standalone CRAR 17.0%. Do NOT rerun `_quarterly_build/co_iifl.py`.
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups (transcript is in the Q2FY27 folder).
 
 Model at `D:\AI Work\NBFCs\IIFL Finance Ltd\Financial Model\` (`build_iifl_model.py`, `IIFL Finance - Financial Model.xlsx`, `IIFL_Financial_Data_Extract.md`). Built 06-Sep-2026 to the [[nbfc-financial-model-workflow]] 9-tab pattern, closely mirroring the MMFSL build.
 
