@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 94292e73-f8e1-4110-bd9a-ca38f91d4992
-  modified: 2026-11-26T04:46:49.703Z
+  modified: 2026-11-26T04:54:24.093Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
@@ -15,7 +15,14 @@ transcript in `Con Call Transcript\Q2FY27 Con Call Transcripts`. Corrected: Q3FY
 9M-style values (now 16.6/5.7%), Q3/Q4FY26 credit cost 0.6/0.3%, Mar-26 CRAR 56.4% (restated).
 Disbursement booking moved to realisation basis in Q1FY27 (641 vs 1,046 clearance); Q2 QoQ uses 1,046.
 Q2: PAT 145.6, gross AUM 11,997, CRAR 53.5%. Do NOT rerun `_quarterly_build/co_ishelter.py`.
-**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
+**Same day: FY27E-30E re-projected** from the Q2FY27 call + `Q2FY27 Guidance Map` tab (last
+sheet). PAT 610 / 730 / 882 / 1,077 Cr; EPS 56.1 / 67.1; RoE 17.7 -> 19.6%; gross AUM 13,804 /
+17,531 / ... / 27,612 (below the Rs 30,000 Cr FY30 target); CRAR 50 -> 37%; FY27E PAT +21% vs
+~25% management aim (flagged). Borrowings/advances now 0.76-0.81x (was 0.88x, piled cash). Fixed
+"Other income" driver (was 0.1% of assets ~Rs 10 Cr vs <Rs 1 Cr actual). Drivers cols F..I: BS
+r50/51; Segment Profile r15/27/28; PL r73-79; Asset Quality r6/9; Capital Adequacy r15;
+Disbursement-AUM C..F r10/14/16-18.
+**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 670 (not refreshed).
 
 India Shelter Finance Corporation Ltd (NSE INDIASHLTR / BSE 544044) model lives at
 `D:\AI Work\NBFCs\India Shelter Finance Corporation Ltd\Financial Model\` —
