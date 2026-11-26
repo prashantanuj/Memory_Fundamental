@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 416b756f-ccae-4bbe-a5d5-fa014c05cfba
-  modified: 2026-11-26T05:06:02.870Z
+  modified: 2026-11-26T05:11:42.338Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -15,7 +15,15 @@ saved beside the model folder) + Q2FY27 deck for consolidated balance sheet / Ro
 standalone RoE row 64 held annual figures. Databook Sep-26 on+off-book exceeds entity AUM by
 ~Rs 200 Cr (check row shows it). Q2: standalone PAT 548.5, consol PAT pre-NCI 805, AUM 124,268,
 standalone CRAR 17.0%. Do NOT rerun `_quarterly_build/co_iifl.py`.
-**Pending:** FY27E-30E re-projection + Guidance Map, write-ups (transcript is in the Q2FY27 folder).
+**Same day: FY27E-30E re-projected** from H1 actuals + 15-Oct call + `Q2FY27 Guidance Map` tab.
+**User chose (26-Nov) to INCLUDE a house-assumed Rs 3,500 Cr equity raise at Rs 600 in FY27**
+(BS rows 56-57; F7/F8, Capital Adequacy F5, PL F77 wired to them) - replaces the old "raise not
+modelled" stance. PAT 2,317 / 2,806 / 3,325 / 3,894 Cr; EPS 52.5 / 57.8; RoE 22.3 -> 18.8%; CRAR
+24.3%; no-raise scenario (static on Guidance Map): PAT 2,174 / 2,549, EPS 50.9 / 59.7, CRAR 17.3%.
+Assignment gain cut to ~Rs 74 Cr (co-lending). Model yield/CoF are two-point-average basis.
+Drivers cols F..I: BS r46-51; Segment Profile r16/31-35; PL r83-92; Asset Quality r6/7/17;
+Capital Adequacy r10/16; Disbursement-AUM C..F r10/15.
+**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 500 (price ~Rs 610 on 25-Nov).
 
 Model at `D:\AI Work\NBFCs\IIFL Finance Ltd\Financial Model\` (`build_iifl_model.py`, `IIFL Finance - Financial Model.xlsx`, `IIFL_Financial_Data_Extract.md`). Built 06-Sep-2026 to the [[nbfc-financial-model-workflow]] 9-tab pattern, closely mirroring the MMFSL build.
 
