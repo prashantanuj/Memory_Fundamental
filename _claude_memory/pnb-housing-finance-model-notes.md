@@ -5,8 +5,23 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b5cb6c8b-868d-4fa0-bc4d-beae9e0e1239
-  modified: 2026-09-05T05:38:11.382Z
+  modified: 2026-11-26T09:22:49.866Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\PNB Housing Finance Ltd\Financial Model\` (old path below is stale).
+SUPERSEDES the "no deck / no transcript" notes below: investor decks Q1FY26-Q2FY27 are in the
+filings folders and the Q1FY27 and Q2FY27 transcripts are in Con Call Transcript. Added Sections
+6-10 (AUM, disbursements, company margins, stage-wise ECL, funding mix, consolidated memo; rows
+100-198) from the decks; latest restatements used (Q4FY26 NIM 3.62%, Q4FY26 30+ DPD, Q1FY27
+affordable yield, branch split). Fixed: BVPS used a fixed 26.05 Cr shares; filled Q3FY26 LCR
+191.67% and floating share Q1-Q3FY26; CRAR note said ~120 bps fall (was 220). Q2FY27: standalone
+PAT 661.44 (incl. Rs 50 Cr sub dividend), loan asset 95,079 (+19%), disbursement 9,609 (+60%),
+GNPA 0.91%, PCR 39.93%, CRAR 27.03%; one-off corporate prepayment charges lift yield (9.74% vs
+9.56% ex). Old `PNB Housing Finance- Model.xlsm` deleted at the user's request (Recycle Bin; also
+in git history before this date). Do NOT rerun `build_pnbhf_model.py`.
+**Pending:** FY27E-30E re-projection (drivers never used decks/calls) + Guidance Map, write-ups,
+status-file refresh.
 
 Built [[nbfc-financial-model-workflow]]-pattern 9-tab model for PNB Housing Finance Ltd (NSE: PNBHOUSING) at `D:\AI Work\NBFCs\PNB Housing Finance Ltd\Financial Model\` (build_pnbhf_model.py + PNBHF_Financial_Data_Extract.md), completed 2026-09-05.
 
