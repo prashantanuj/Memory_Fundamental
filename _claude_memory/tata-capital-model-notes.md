@@ -5,8 +5,19 @@ metadata:
   node_type: memory
   type: project
   originSessionId: de984201-47cd-4f8d-8ce0-c57d442813e8
-  modified: 2026-09-09T10:00:52.756Z
+  modified: 2026-11-26T10:12:51.556Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G, now 6 quarters); model now at
+`D:\AI Work\NBFCs Model\Tata Capital Ltd\Financial Model\` (old path below is stale). Latest
+re-statements applied (Q2FY26 PBT 1,504 and TCHFL lines; Q3FY26 TCHFL; Mar-26 other fin assets
+12,872 / liabilities 7,499 / total assets 290,583). Fixed: AUM-per-customer row unit error (showed
+316,748 for Rs '000 317); row 83 relabelled - it is NOT unsecured retail (company: 10.4% of net AUM
+Sep-26). Excl-Motor-Finance P&L is not published for FY27 quarters (rows 95-100 n.d.). Q2FY27:
+consol PAT 1,660 (+51% YoY), net AUM 3,08,030 (+26%), GNPA 1.9% / NNPA 0.8%, Motor Finance GNPA
+8.7%, credit cost 0.9%, CRAR 17.3%, D/E 5.5x. Q2FY27 transcript is in the Q2 transcript folder.
+Do NOT rerun `build_tatacap_model.py` or the old `_quarterly_build` script.
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups, status-file refresh.
 
 Built the Tata Capital Ltd model 09-Sep-2026 under `D:\AI Work\NBFCs\Tata Capital Ltd\Financial Model\`
 (`build_tatacap_model.py` + `TATACAP_Financial_Data_Extract.md` + `Tata Capital Ltd - Financial Model.xlsx`),
