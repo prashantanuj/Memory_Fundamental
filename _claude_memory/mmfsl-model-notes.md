@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7ba6ca45-304f-47ae-a9fb-bb7afbbfc457
-  modified: 2026-11-26T05:47:36.458Z
+  modified: 2026-11-26T05:52:08.285Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
@@ -22,7 +22,10 @@ tab. PAT 3,770 / 4,161 / 4,809 / 5,505 Cr (earlier 3,759 / 4,320 / 4,800 / 5,337
 15.6%; D/E 5.2 -> 5.9x. MRHFL merger (appointed 1-Apr-2027) NOT modelled. Drivers cols F..I: BS
 r48-55; Segment Profile r18, r34-39; PL r83-92; Asset Quality r6/7/15-17 (coverage now inputs);
 Capital Adequacy r10/16; Disbursement-AUM C..F r15.
-**Pending:** concall takeaways + RU write-up; Ratios!B3 CMP still 375.
+**Same day: concall takeaways (2 pages) + RU one-pager (1,050 words) written** in
+`D:\AI Work\Result Update NBFC\Q2FY27 Result Update\Mahindra & Mahindra Financial Services Ltd\`;
+Ratios!B3 = 292.45 (25-Nov close). FY27E/28E ABV 179.6 / 196.3, P/ABV 1.6x / 1.5x. Table NII is
+interest-only (company NII incl. fees is higher). Screener company id 98567.
 
 Mahindra & Mahindra Financial Services Ltd (NSE M&MFIN / BSE 532720) model lives at `D:\AI Work\NBFCs\Mahindra & Mahindra Financial Services Ltd\Financial Model\` — `build_mmfsl_model.py` + `MMFSL_Financial_Data_Extract.md` + `Mahindra & Mahindra Financial Services - Financial Model.xlsx`. Built 06-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone Ind-AS + FY27E-FY30E forecast.
 
