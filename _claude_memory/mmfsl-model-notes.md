@@ -5,8 +5,18 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7ba6ca45-304f-47ae-a9fb-bb7afbbfc457
-  modified: 2026-09-06T06:08:42.762Z
+  modified: 2026-11-26T05:43:20.626Z
 ---
+
+**26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G); model now at
+`D:\AI Work\NBFCs Model\Mahindra & Mahindra Financial Services Ltd\Financial Model\` (old path
+below is stale). Fixed: shares-outstanding row divided total equity by 2 (BVPS showed Rs 2) ->
+share capital 278/2 = 139 Cr; filled Q2/Q3FY26 asset mix, stage tables, net stage 3, reported
+RoA, funding base, employees. Q2FY27: PAT 882, disbursements 16,499, business assets 1,46,512,
+GS3 3.42%, PCR 56.6%, credit cost 1.6% of avg assets, RoA 2.2%, CRAR 18.0% / Tier I 16.2%,
+D/E 5.49x. Filings in `...\Q2FY27\Mahindra & Mahindra Financial Services Ltd\`, transcript in the
+Q2FY27 transcript folder. Do NOT rerun old `_quarterly_build` script.
+**Pending:** FY27E-30E re-projection + Guidance Map, write-ups.
 
 Mahindra & Mahindra Financial Services Ltd (NSE M&MFIN / BSE 532720) model lives at `D:\AI Work\NBFCs\Mahindra & Mahindra Financial Services Ltd\Financial Model\` — `build_mmfsl_model.py` + `MMFSL_Financial_Data_Extract.md` + `Mahindra & Mahindra Financial Services - Financial Model.xlsx`. Built 06-Sep-2026 following [[nbfc-financial-model-workflow]]. FY23A-FY26A audited standalone Ind-AS + FY27E-FY30E forecast.
 
