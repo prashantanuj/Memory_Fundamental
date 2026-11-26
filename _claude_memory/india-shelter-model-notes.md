@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 94292e73-f8e1-4110-bd9a-ca38f91d4992
-  modified: 2026-11-26T04:57:57.045Z
+  modified: 2026-11-26T04:59:16.299Z
 ---
 
 **26-Nov-2026 - Q2FY27 added** to the Quarterly tab (col G) in
@@ -26,7 +26,7 @@ Disbursement-AUM C..F r10/14/16-18.
 Corporation Ltd\` (Five-Star docx as layouts): Concall Key Takeaways (2 pages) and
 `_Q2FY27RU_write up.docx` (1 page); rating / target price left for the user. Ratios!B3 CMP =
 622.75 (NSE close 25-Nov-2026, Screener chart) -> P/ABV 1.9x FY27E / 1.6x FY28E. NBFC Model
-Update Status file not yet refreshed to show India Shelter as worked.
+Update Status file refreshed 26-Nov-2026 to show India Shelter as worked.
 
 India Shelter Finance Corporation Ltd (NSE INDIASHLTR / BSE 544044) model lives at
 `D:\AI Work\NBFCs\India Shelter Finance Corporation Ltd\Financial Model\` —
