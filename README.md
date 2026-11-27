@@ -10,6 +10,7 @@ Source documents (PDF / PPT / old `.doc`) are deliberately **not** tracked (see 
 | `NBFCs/` | One sub-folder per NBFC (~23 companies: housing finance, vehicle/gold/MFI lenders, diversified). Each has a `Financial Model/` with the 9-tab openpyxl model (IS, BS, ratios, forecast, Quarterly) plus extract `.md` and the `build_*.py` script. Also `_quarterly_build/` (the spec-driven builder that rebuilt every model's Quarterly tab, Q1FY26-Q1FY27) and `_memory_notes/` (older copy of the memory notes). |
 | `Non Lending NBFCs/` | Broking / wealth / ratings names (360 ONE, Angel One, CARE Ratings, Nuvama) - 6-tab template models, data dumps and scripts. |
 | `Banks Model/` | Bank models split into `PSB Model`, `Private Banks Model`, `Small Finance Bank Model` (xlsx / xlsm / xls). |
+| `Banking Industry Data/` | RBI industry workbooks: lending and deposit rates, MCLR, sectoral deployment of bank credit, fortnightly SCB data. |
 | `Banks Investor Presentation & Results/` | Quarter-by-quarter bank source filings (Q1FY21 onwards). Untracked - PDFs only. |
 | `Life Insurance/` | Life / health insurer models (HDFC Life, ICICI Pru, SBI Life, Niva Bupa, earlier work) with IRDAI disclosure extracts, JSON and build scripts. |
 | `Result Review/` | Cross-bank quarterly tracking workbooks (`Bank Wise Quartely Performance.xlsx`, review sheets). |

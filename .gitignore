@@ -3,6 +3,8 @@
 *.ppt
 *.pptx
 *.doc
+# audio recordings (too large; text transcripts are tracked)
+*.m4a
 # temp / lock / download artifacts
 ~$*
 *.tmp
