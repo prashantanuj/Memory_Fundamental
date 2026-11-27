@@ -11,5 +11,5 @@ Arranged 27-Nov-2026 (user asked for work efficiency; rule given: suggest first 
 - NBFC result work now under `Result Update\<Q> Result Update\NBFCs\` (old `Result Update NBFC` left as empty folders pending approval).
 - `Morning Meeting Notes\<YYYY-MM>\` for earlier months; current month at top. `One Pager Note\Earlier Years\<year>\`.
 - Root scratch files in `_Tools\Scratch dumps`; downloaded ECL project in `Misc Research Work\ECL Modeling Project` (git-ignored).
-- Pending user approval: `Suggested Cleanup - for approval.xlsx`; single home for models (working copies in Result Update drift from Banks Model / NBFCs Model); wrong files found (Federal Bank Q2FY27 Result.pdf in Result Update is the Q1 result; some Q2FY27 press releases are identical to the PPT).
+- User approved and cleanup categories 1-3 (empty folders, temp files, same-folder duplicates; 196 items, ~918 MB) went to the Recycle Bin on 27-Nov-2026. Categories 3B, 5-9 of `Suggested Cleanup - for approval.xlsx` are NOT approved. Also pending: single home for models (working copies in Result Update drift from Banks Model / NBFCs Model); wrong files found (Federal Bank Q2FY27 Result.pdf in Result Update is the Q1 result; some Q2FY27 press releases are identical to the PPT).
 - Top-level folders were not renamed: sessions, notes and habits depend on the names.
