@@ -20,7 +20,7 @@ Source documents (PDF / PPT / old `.doc`) are deliberately **not** tracked (see 
 | `Misc Research Work/` | Ad-hoc studies: IRDAI commission-cap notes, bulk-deposit / FD rate comparisons, PSB vs private comparison, conference transcripts, Moneyview. |
 | `IPO Notes/` | IPO write-ups (e.g. Moneyview). |
 | `Client Proposals/` | Client-facing proposal workbooks (e.g. pledge-limit proposal). |
-| `Personal Work/` | Personal documents (images). |
+| `Personal Work/` | Personal documents. Local only: not tracked. |
 | `_claude_memory/` | Claude Code memory notes: per-company model gotchas, workflows and house conventions that let a new session continue the work. Start with `MEMORY.md` (index). |
 
 Root files: `care_model_dump.txt`, `sunidhi_dump.txt`, `sunidhi_styles.json`, `log2024.txt` are scratch dumps used while building templates.

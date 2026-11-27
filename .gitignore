@@ -3,6 +3,11 @@
 *.ppt
 *.pptx
 *.doc
+# personal medical and identity documents (local only, never commit)
+Personal Work/Mediclaim Doc/
+*Aadhar Card*
+*Aadhaar Card*
+*PAN Card*
 # audio recordings (too large; text transcripts are tracked)
 *.m4a
 # temp / lock / download artifacts
