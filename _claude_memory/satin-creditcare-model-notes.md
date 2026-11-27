@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-27T16:53:57.903Z
+  modified: 2026-11-27T16:56:03.108Z
 ---
 
 User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
@@ -32,4 +32,4 @@ Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual re
 
 **Added to the valuation file 27-Nov-2026** (NBFCs row 41, see [[nbfc-valuation-screener]]).
 
-**Not done:** AI Work Index not rebuilt for Satin; rating / target price left to the user.
+**AI Work Index rebuilt 27-Nov-2026** (`_Tools\build_index.py`, no code change; Satin picked up from the folder names). No "Call summary" file exists for Satin. Rating / target price left to the user.
