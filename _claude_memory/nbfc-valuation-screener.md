@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-27T16:53:56.491Z
+  modified: 2026-11-27T17:04:41.897Z
 ---
 
 **Only valuation file (since 26-Nov-2026):** `D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx` - tabs `Banks`, `NBFCs`, hidden `Sheet1` (master ticker list). At the user's request the two source files (`NBFC Valuation Estimates.xlsx`, `Banks Valuation Estimates - New.xlsx`) were moved to the Recycle Bin (also in git history); any mention of them below is history. The user calls it the "valuation file" / "word file" / "excel file".
@@ -16,7 +16,7 @@ Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all
 
 **26-Nov-2026 late:** NBFCs tab now has sector heading rows (styled like Banks, merged A:L) at rows 5, 18, 21, 33, 35, 39, 41 (Diversified, Gold Finance, Housing Finance, MSME, Vehicle, Microfinance, Credit Cards); company data runs rows 6-42 - find rows by company name, never by the old fixed numbers. Add new companies inside their section.
 
-**27-Nov-2026: Satin Creditcare ADDED (user asked) - 32 NBFCs.** Row 41 in Microfinance (No. 31), CREDIT CARDS heading now row 42, SBI Card row 43 (No. 32). Standalone; I41 `=H41.Price` (XNSE:SATIN); J blank; L 110.0 (FY26A, warrants not included). NII = interest-only; NIM = company basis (net total income incl. assignment gain / average AUM: 14.8% / 14.5% FY27E/28E), not NII / interest-earning assets as on CreditAccess. See [[satin-creditcare-model-notes]]. Method that worked: edit a copy with Excel COM (DispatchEx), compare all cells and richData parts, then copy over.
+**27-Nov-2026: Satin Creditcare ADDED (user asked) - 32 NBFCs.** Row 41 in Microfinance (No. 31), CREDIT CARDS heading now row 42, SBI Card row 43 (No. 32). Standalone; I41 `=H41.Price` (XNSE:SATIN); J blank; L 110.0 (FY26A, warrants not included). NII = interest-only; NIM changed later the same day (user: "like CreditAccess") to model Ratios row "NIM (%) = NII / Average Interest Earning Assets" = NII / avg (net loans + investments): FY24A-29E 12.2/12.7/12.4/13.4/13.4/13.4 (not the company-basis 14.8/14.5). See [[satin-creditcare-model-notes]]. Method that worked: edit a copy with Excel COM (DispatchEx), compare all cells and richData parts, then copy over.
 
 **Layout (before the heading rows):** rows 5-35, grouped Diversified NBFC, Gold Loan, HFC, MSME, Vehicle, Microfinance, Credit Card. A-G identifiers, H = Excel Stocks data type (21 old rows only; hyperlink on India Shelter), I = CMP, J = Target Price (blank), K FV, L shares (mn, FY26A). Six-column blocks FY24A-FY29E from M: NII, PAT, EPS, DPS, Net Advances, growth, Adj BVPS, P/ABV (formula on $I), NIM, ROE, ROA, NNPA, C/I, CRAR (M..CR). Rs mn.
 

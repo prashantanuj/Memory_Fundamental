@@ -401,6 +401,8 @@ bs.row('chk', 'CHECK: Total Assets - Total Liabilities & Equity (must = 0)', f='
 bs.row('chk_rep', 'CHECK: model Total Assets - reported (historical, rounding only)', hf='=ROUND([ta]-[ta_rep],2)',
        kf='=ROUND([ta]-[ta_rep],2)')
 bs.row('cash_ta', 'Cash & bank / total assets (liquidity check)', f='=[cash]/[ta]', fmt=PCT)
+bs.row('iea', 'Interest-earning assets = net loans + investments (NIM base, CreditAccess model definition)',
+       f='=[loans]+[inv]', kf='=[loans]+[inv]')
 
 bs.section('Per-Share Inputs')
 bs.row('shares', 'Period-end shares outstanding (Cr, excl. welfare-trust shares)', hf='=([esc]-0.0551)/10',
@@ -965,9 +967,15 @@ rtsec('Yields, Costs & Margins')
 rt.row('yld', 'Yield on average net loans (%, portfolio interest)', f='=[SP!yld]', fmt=PCT)
 rt.row('cof', 'Cost of borrowings (%, interest cost / average borrowings)', f='=[SP!cof]', fmt=PCT)
 rt.row('spr', 'Spread (%)', f='=[yld]-[cof]', fmt=PCT, bold=True)
+rt.row('nim_iea', 'NIM (%) = NII / Average Interest Earning Assets', f='=[nii]/(AVERAGE([BS!iea@p],[BS!iea])*10)', fmt=PCT,
+       bold=True, shade=True)
 rt.row('nim_aum', 'NIM, company basis (net total income / average AUM)', f='=[PL!nim]', fmt=PCT, bold=True)
 rt.row('niita', 'NII / average total assets (%)', f='=[nii]/AVERAGE([ta@p],[ta])', fmt=PCT)
 rt.row('ntita', 'Net total income / average total assets (%)', f='=[nti]/AVERAGE([ta@p],[ta])', fmt=PCT)
+rt.note('The first NIM follows the CreditAccess Grameen model and feeds the valuation file: interest income less interest '
+        'cost (no assignment gain) over average net loans plus all investments. Most of the investments here are equity in '
+        'subsidiaries, which earns no interest (lowers the figure), and cash is left out although its interest is in income '
+        '(raises it). The company-basis NIM includes assignment gains and is the one management guides (about 14.5%).')
 
 rtsec('Operating, Leverage & Capital')
 rt.row('cti', 'Cost to income (%)', f='=[PL!cti]', fmt=PCT)
@@ -1094,7 +1102,8 @@ out('pat', 'PAT (Rs Cr)', 'PL!pat', NUM, True)
 out('patg', 'PAT growth', 'PL!pat_g', PCT)
 out('cpat', 'Consolidated PAT (Rs Cr)', 'SP!c_pat', NUM, True)
 out('nw', 'Net worth (Rs Cr)', 'BS!nw', NUM0)
-out('nim', 'NIM (on average AUM)', 'PL!nim', PCT)
+out('nim_iea', 'NIM (NII / average interest-earning assets)', 'RT!nim_iea', PCT)
+out('nim', 'NIM, company basis (on average AUM)', 'PL!nim', PCT)
 out('opa', 'Opex / average AUM', 'PL!opx_aum', PCT)
 out('cti', 'Cost to income', 'PL!cti', PCT)
 out('cc', 'Credit cost / average AUM', 'PL!cc', PCT)

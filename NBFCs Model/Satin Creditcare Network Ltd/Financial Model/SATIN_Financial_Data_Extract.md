@@ -53,6 +53,10 @@ computed PAT, company NII and consolidated PBT to reported figures; FY26 quarter
    Rs 18 Cr); FY23A-24A were not re-presented. FY22A-24A "effect of exchange-rate changes" is the "other interest expenses" line.
 4. **Company NII** = total income - finance cost including forex. The model's "net total income" reproduces it, as well as
    FY26A NIM 13.62%, opex ratio 6.54%, loan-loss ratio 3.82% and RoA 2.51% on average AUM / assets.
+   **Two NIMs (Ratios tab).** "NIM (%) = NII / Average Interest Earning Assets" follows the CreditAccess Grameen model
+   (interest income less interest cost over average net loans plus all investments) and feeds the valuation file: 12.4%
+   FY26A, 13.4% FY27E-28E. Investments are mostly equity in subsidiaries and cash is excluded. The company-basis NIM
+   (includes assignment gains; guided about 14.5%) is the one used in the write-ups.
 5. **Off-book AUM** in the annual tabs is derived (AUM - Ind-AS gross loans); company-reported principal is shown as a memo.
 6. **Derived figures:** SFL AUM FY23A (consolidated less SCNL and SHFL); standalone MSME inside AUM FY25A (Rs 321 Cr).
 7. **Not extracted:** loan-officer count before Q4FY26 by quarter; quarterly balance sheets for June and December;
