@@ -74,5 +74,5 @@
 - [Manappuram ECL build](manappuram-ecl-build-notes.md) — memo-only ECL Build tab (PD x LGD x EAD), AR page map, results, never rerun stale build script
 - [Banking Industry Data workflow](banking-industry-data-workflow.md) — RBI data to monthly trend deck; YoY base/label/chart errors fixed 27-Nov-2026 via "RBI Base" tabs incl. May/Jul/Aug-26; how to read RBI web data
 - [AI Work folder arrangement](ai-work-folder-arrangement.md) — 27-Nov-2026 layout, company index tool, suggest-before-delete rule, pending cleanup
-- [Satin Creditcare notes](satin-creditcare-model-notes.md) — model built 27-Nov-2026 (PAT 585/666 Cr FY27E/28E), gotchas; write-up pending
+- [Satin Creditcare notes](satin-creditcare-model-notes.md) — model + Q2FY27 RU note done 27-Nov-2026 (PAT 585/666 Cr FY27E/28E), gotchas; concall takeaways not written
 - [Kotak Bank model notes](kotak-bank-model-notes.md) — Q2FY27 update 27-Nov: driver block Assumptions r31-74, PAT 17.6k/21.4k cr, SOTP 514, estimates & gotchas

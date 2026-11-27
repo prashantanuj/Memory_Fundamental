@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-27T16:37:07.336Z
+  modified: 2026-11-27T16:44:25.100Z
 ---
 
 User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
@@ -26,4 +26,6 @@ Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual re
 
 **Judgements to revisit:** FY27E credit cost 2.8% is below the 3.0-3.5% guide and RoA 4.1% above 3.5-4.0%; H2 implied PAT roughly equals H1 (Rs 292 Cr), so possibly conservative.
 
-**Next:** write-up per [[feedback-writeup-style-rules]], [[feedback-ru-note-naming]], saved under `Result Update\Q2FY27 Result Update\NBFCs\Satin Creditcare Network Ltd\`. Not yet added to [[nbfc-valuation-screener]] or AI Work Index.
+**RU note done 27-Nov-2026** (1 page, ~1,076 words, 95% fill, CreditAccess Q2FY27 RU docx as template): `Result Update\Q2FY27 Result Update\NBFCs\Satin Creditcare Network Ltd\Satin Creditcare Network_Q2FY27RU_write up.docx`. Standalone table; both standalone and consolidated P/ABV in text. Company ex-overlay credit cost 0.99% / RoA 6.0% add back the whole Rs 50 Cr stock to Q2 - only Rs 14 Cr was built in the quarter (about 2.1% / 5.2% on that basis); keep this distinction.
+
+**Not done:** concall key-takeaways file; Satin not added to [[nbfc-valuation-screener]] or AI Work Index.
