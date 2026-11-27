@@ -3,29 +3,34 @@
 Working archive of BFSI equity-research work: financial models, result reviews, notes and the scripts that build them.
 Source documents (PDF / PPT / old `.doc`) are deliberately **not** tracked (see `.gitignore`); they live only on the local drive.
 
+## Start here
+Open `AI Work Index.xlsx`: one row per company with links to this quarter's model, results, transcript, call summary, write-ups and annual report, and a flag where the working copy of a model differs from the main one. The `Quick links` tab has the files used every week. To refresh it, run `_Tools/Refresh Index.bat` (close the index first).
+
 ## Folders
 
 | Folder | What it holds |
 |---|---|
-| `NBFCs/` | One sub-folder per NBFC (~23 companies: housing finance, vehicle/gold/MFI lenders, diversified). Each has a `Financial Model/` with the 9-tab openpyxl model (IS, BS, ratios, forecast, Quarterly) plus extract `.md` and the `build_*.py` script. Also `_quarterly_build/` (the spec-driven builder that rebuilt every model's Quarterly tab, Q1FY26-Q1FY27) and `_memory_notes/` (older copy of the memory notes). |
-| `Non Lending NBFCs/` | Broking / wealth / ratings names (360 ONE, Angel One, CARE Ratings, Nuvama) - 6-tab template models, data dumps and scripts. |
-| `Banks Model/` | Bank models split into `PSB Model`, `Private Banks Model`, `Small Finance Bank Model` (xlsx / xlsm / xls). |
-| `Banking Industry Data/` | RBI industry workbooks: lending and deposit rates, MCLR, sectoral deployment of bank credit, fortnightly SCB data. |
-| `Banks Investor Presentation & Results/` | Quarter-by-quarter bank source filings (Q1FY21 onwards). Untracked - PDFs only. |
-| `Life Insurance/` | Life / health insurer models (HDFC Life, ICICI Pru, SBI Life, Niva Bupa, earlier work) with IRDAI disclosure extracts, JSON and build scripts. |
-| `Result Review/` | Cross-bank quarterly tracking workbooks (`Bank Wise Quartely Performance.xlsx`, review sheets). |
-| `Result Update/` | Per-quarter result-update files (Q1FY27, Q2FY27): updated model workbooks and result notes. |
-| `One Pager Note/` | Management-call / result one-pagers and thematic notes (Word), named `<Company> <date>.docx`. |
-| `Morning Meeting Notes/` | Daily "BFSI Morning Briefing" Word notes (from Sep-2026). |
-| `Misc Research Work/` | Ad-hoc studies: IRDAI commission-cap notes, bulk-deposit / FD rate comparisons, PSB vs private comparison, conference transcripts, Moneyview. |
-| `IPO Notes/` | IPO write-ups (e.g. Moneyview). |
-| `Client Proposals/` | Client-facing proposal workbooks (e.g. pledge-limit proposal). |
-| `Personal Work/` | Personal documents. Local only: not tracked. |
-| `_claude_memory/` | Claude Code memory notes: per-company model gotchas, workflows and house conventions that let a new session continue the work. Start with `MEMORY.md` (index). |
+| `Banks Investor Presentation & Results/<quarter>/<company>/` | Source filings: result, PPT, press release. Untracked - PDFs only. |
+| `Con Call Transcript/<quarter> .../` | Transcripts and call summaries, flat, one folder per quarter. |
+| `Banks Model/` | Main bank models: `PSB Model`, `Private Banks Model`, `Small Finance Bank Model`. |
+| `NBFCs Model/<company>/` | Main NBFC models (`Financial Model/`), plus `_quarterly_build/`. |
+| `Result Update/<quarter> Result Update/` | All result work for a quarter: `Banks/`, `NBFCs/`, `Small Finance Banks/` (one folder per company for write-ups, concall notes and working model copies), status files and result calendar. |
+| `Result Review/` | Cross-bank tracking workbooks. |
+| `Result Preview/` | Older quarterly previews. |
+| `Valuation Update/` | The valuation estimates workbook. |
+| `Banking Industry Data/` | RBI data: master workbooks, source files, monthly reports (see its README). |
+| `Morning Meeting Notes/` | Current month's briefings at the top; earlier months in `YYYY-MM/`. |
+| `One Pager Note/` | This year's notes at the top; older ones in `Earlier Years/<year>/`. |
+| `Annual Report/` | Annual reports by fiscal year. |
+| `Insurance Companies/`, `Non Lending NBFCs/`, `IPO Notes/` | Sector work outside banks and NBFC lenders. |
+| `Misc Research Work/` | Ad-hoc studies, including `ECL Modeling Project/` (untracked). |
+| `Performance Appraisal/`, `Voice Recordings/` | Appraisal files; recordings and transcripts. |
+| `_Tools/` | Index builder, move log, scratch dumps. |
+| `_claude_memory/` | Claude Code memory notes. Start with `MEMORY.md`. |
 
-Root files: `care_model_dump.txt`, `sunidhi_dump.txt`, `sunidhi_styles.json`, `log2024.txt` are scratch dumps used while building templates.
+`Suggested Cleanup - for approval.xlsx` lists files that could be deleted; nothing is deleted without approval.
 
 ## Conventions
 - Rs Cr unless a model says otherwise; fiscal year ends March (FY26 = Apr-25 to Mar-26).
 - Models: blue = hard-coded input, black = formula; key lines bold/shaded.
-- Rebuild a Quarterly tab: `python -I NBFCs/_quarterly_build/co_<company>.py` (needs Excel + pywin32 on Windows).
+- Rebuild a Quarterly tab: `python -I "NBFCs Model/_quarterly_build/co_<company>.py"` (needs Excel + pywin32 on Windows).

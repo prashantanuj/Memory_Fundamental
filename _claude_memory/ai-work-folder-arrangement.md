@@ -1,0 +1,15 @@
+---
+name: ai-work-folder-arrangement
+description: How D:\AI Work is arranged since 27-Nov-2026 - company index, merged Result Update tree, month/year subfolders, deletion needs approval
+metadata:
+  type: project
+---
+
+Arranged 27-Nov-2026 (user asked for work efficiency; rule given: suggest first before deleting anything, arranging is allowed). Nothing was deleted. Move log: `D:\AI Work\_Tools\Move log 2026-11-27.csv`.
+
+- `D:\AI Work\AI Work Index.xlsx` = per-company links for the latest quarter; rebuild with `_Tools\build_index.py` (or `Refresh Index.bat`). Add new bank models / aliases in its dictionaries.
+- NBFC result work now under `Result Update\<Q> Result Update\NBFCs\` (old `Result Update NBFC` left as empty folders pending approval).
+- `Morning Meeting Notes\<YYYY-MM>\` for earlier months; current month at top. `One Pager Note\Earlier Years\<year>\`.
+- Root scratch files in `_Tools\Scratch dumps`; downloaded ECL project in `Misc Research Work\ECL Modeling Project` (git-ignored).
+- Pending user approval: `Suggested Cleanup - for approval.xlsx`; single home for models (working copies in Result Update drift from Banks Model / NBFCs Model); wrong files found (Federal Bank Q2FY27 Result.pdf in Result Update is the Q1 result; some Q2FY27 press releases are identical to the PPT).
+- Top-level folders were not renamed: sessions, notes and habits depend on the names.

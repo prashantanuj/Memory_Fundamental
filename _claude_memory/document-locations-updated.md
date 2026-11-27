@@ -20,3 +20,5 @@ User relocated documents (as of 2026-10-31). Use these paths first:
 **How to apply:** When a workflow memory ([[nbfc-financial-model-workflow]], [[nbfc-concall-transcript-location]], [[concall-transcript-location]], [[result-update-q2fy27-setup]]) cites an old path, look in these locations first and verify with Glob before assuming.
 
 Annual reports (confirmed by user 2026-10-31): D:\AI Work\Annual Report\FY22..FY26\<Company> AR <year>.pdf (e.g. FY26\Aditya Birla Capital Ltd AR 2026.pdf).
+
+**Update 27-Nov-2026 (folder arrangement):** `D:\AI Work\Result Update NBFC` was merged into `D:\AI Work\Result Update\<Q> Result Update\NBFCs\<Company>\` (company folder names now match `Banks Investor Presentation & Results\<Q>`), and the NBFC model status docx sits in `Result Update\<Q> Result Update\`. Save all NBFC write-ups and concall notes there. See [[ai-work-folder-arrangement]].
