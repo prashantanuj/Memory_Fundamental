@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 440ec8a2-eec6-4a9a-a609-5fbc2acfaaeb
-  modified: 2026-11-27T10:13:11.791Z
+  modified: 2026-11-27T10:25:00.418Z
 ---
 
 Flow: RBI downloads -> source folders (SCB Fortnightly PDFs, Sectoral xlsx, Lending & Deposit rates xlsx) -> three master workbooks (SCB Fortnightly data / Gross Bank Credit by Major Sectors / Banks MCLR), hand-entered, Rs bn (RBI Rs crore / 100) -> charts pasted as pictures into "Monthly Banking Trend <Month>.pptx" -> "Reports released" (last released Jul 2025).
@@ -15,6 +15,8 @@ Fixed 27-Nov-2026 at user's request (Excel COM; originals in _backup_20261127\):
 - Fortnightly YoY base columns corrected to RBI's comparison dates; deposit label is "Deposits (other than from banks)"; chart dates and deposit chart range fixed.
 - NBFC shift (DP30:DP33), CC17, CRE chart was plotting Retail Trade (Report Data row 38), Statement I YoY pre-May-2020 rows 20-25.
 
-Open: May/Jul/Aug-2026 growth unverified (no RBI files saved); 18-Oct-2024 credit 1,74,195 bn (AD8/AT24) differs from statement 1,72,377; Dec-25 and Jan-26 decks carry June-2025 commentary; decks need charts re-pasted. Statement II jute CW17 is NOT an error (ties to textile total).
+Later 27-Nov-2026: May/Jul/Aug-2026 fixed the same way (RBI Base columns added; Aug-31 deposits/credit compare with 5-Sep-25). How to get RBI data: rbidocs Excel downloads are blocked to scripts by RBI's bot check (don't work around it; ask the user to download). The same figures are readable in the built-in browser: Bulletin Current Statistics tables 15/16 (BS_ViewBulletin.aspx, Money and Banking) and fortnightly "Scheduled Banks' Statement of Position" press releases. Saved copies are named "... (RBI Bulletin tables).xlsx" / "(RBI website figures)".
+
+Open: 18-Oct-2024 credit 1,74,195 bn (AD8/AT24) differs from statement 1,72,377; Dec-25 and Jan-26 decks carry June-2025 commentary; decks need charts re-pasted. Statement II jute CW17 is NOT an error (ties to textile total).
 
 See [[openpyxl-live-file-coedit-gotchas]]: edit these via Excel COM, not openpyxl save.
