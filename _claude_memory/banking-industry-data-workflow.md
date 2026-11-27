@@ -1,20 +1,20 @@
 ---
 name: banking-industry-data-workflow
-description: "D:\\AI Work\\Banking Industry Data - RBI download to monthly banking trend report workflow, plus errors found in the 27-Nov-2026 read-only review (not yet fixed)"
+description: "D:\\AI Work\\Banking Industry Data - RBI download to monthly banking trend report workflow; errors fixed 27-Nov-2026, \"RBI Base\" tabs, open items"
 metadata:
   node_type: memory
   type: project
   originSessionId: 440ec8a2-eec6-4a9a-a609-5fbc2acfaaeb
-  modified: 2026-11-27T09:59:57.838Z
+  modified: 2026-11-27T10:13:11.791Z
 ---
 
-Flow: RBI downloads -> source folders (SCB Fortnightly PDFs, Sectoral xlsx, Lending & Deposit rates xlsx) -> three master workbooks (SCB Fortnightly data / Gross Bank Credit by Major Sectors / Banks MCLR), hand-entered, Rs bn (RBI Rs crore / 100) -> charts pasted as pictures into "Monthly Banking Trend <Month>.pptx" -> "Reports released" (last released Jul 2025; Dec 2025 / Jan 2026 decks carry June 2025 commentary).
+Flow: RBI downloads -> source folders (SCB Fortnightly PDFs, Sectoral xlsx, Lending & Deposit rates xlsx) -> three master workbooks (SCB Fortnightly data / Gross Bank Credit by Major Sectors / Banks MCLR), hand-entered, Rs bn (RBI Rs crore / 100) -> charts pasted as pictures into "Monthly Banking Trend <Month>.pptx" -> "Reports released" (last released Jul 2025).
 
-Review on 2026-11-27, files untouched. Open issues:
-- Sep-2026 YoY uses 19-Sep-25 base; RBI headline uses 03-Oct-25 (credit 21.65% vs 19.38%, deposits 20.59% vs 17.83%). Same for Mar and Apr 2026. RBI footnote: old-fortnight year-ago basis until the 30-Nov-2026 release.
-- Sectoral Statement I col EA not restated (Industry 21.97% vs 19.46%, Services 24.34% vs 28.32%).
-- Statement I col DP (18-Oct-24) NBFC rows shifted -> Oct-25 NBFC growth shows 241% (RBI 10.9%). CC17 blank.
-- "Demand & Time deposits from banks" label is really aggregate "Deposits (other than from banks)".
-- Charts tab labels AU4 / BB4 say 15th, data is 31st. Report Data row 47 "Manufacturing" is Medium Enterprises. YoY rows 20-25 before May-2020 pull one row off. Fortnight YoY offsets wrong in AW, BN, BO, BP.
+Fixed 27-Nov-2026 at user's request (Excel COM; originals in _backup_20261127\):
+- New tabs "RBI Base I" / "RBI Base II" hold year-ago figures as RBI published them; YoY formulas for Aug/Sep/Nov/Dec-25, Feb/Mar/Apr/Sep-26 point there. For a new month, if the original year-ago column was restated or headline base date differs, add a column there. Rule: numerator and base from the same RBI release (Sep-25 Stmt II and Mar-26 use the Sep-26 restated base).
+- Fortnightly YoY base columns corrected to RBI's comparison dates; deposit label is "Deposits (other than from banks)"; chart dates and deposit chart range fixed.
+- NBFC shift (DP30:DP33), CC17, CRE chart was plotting Retail Trade (Report Data row 38), Statement I YoY pre-May-2020 rows 20-25.
 
-See [[openpyxl-live-file-coedit-gotchas]] before editing any of these (openpyxl save would strip cached values and risk charts).
+Open: May/Jul/Aug-2026 growth unverified (no RBI files saved); 18-Oct-2024 credit 1,74,195 bn (AD8/AT24) differs from statement 1,72,377; Dec-25 and Jan-26 decks carry June-2025 commentary; decks need charts re-pasted. Statement II jute CW17 is NOT an error (ties to textile total).
+
+See [[openpyxl-live-file-coedit-gotchas]]: edit these via Excel COM, not openpyxl save.
