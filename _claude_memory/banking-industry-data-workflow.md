@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 440ec8a2-eec6-4a9a-a609-5fbc2acfaaeb
-  modified: 2026-11-27T10:25:00.418Z
+  modified: 2026-11-27T10:33:01.453Z
 ---
 
 Flow: RBI downloads -> source folders (SCB Fortnightly PDFs, Sectoral xlsx, Lending & Deposit rates xlsx) -> three master workbooks (SCB Fortnightly data / Gross Bank Credit by Major Sectors / Banks MCLR), hand-entered, Rs bn (RBI Rs crore / 100) -> charts pasted as pictures into "Monthly Banking Trend <Month>.pptx" -> "Reports released" (last released Jul 2025).
@@ -16,6 +16,8 @@ Fixed 27-Nov-2026 at user's request (Excel COM; originals in _backup_20261127\):
 - NBFC shift (DP30:DP33), CC17, CRE chart was plotting Retail Trade (Report Data row 38), Statement I YoY pre-May-2020 rows 20-25.
 
 Later 27-Nov-2026: May/Jul/Aug-2026 fixed the same way (RBI Base columns added; Aug-31 deposits/credit compare with 5-Sep-25). How to get RBI data: rbidocs Excel downloads are blocked to scripts by RBI's bot check (don't work around it; ask the user to download). The same figures are readable in the built-in browser: Bulletin Current Statistics tables 15/16 (BS_ViewBulletin.aspx, Money and Banking) and fortnightly "Scheduled Banks' Statement of Position" press releases. Saved copies are named "... (RBI Bulletin tables).xlsx" / "(RBI website figures)".
+
+Deck: "Monthly Banking Trend November 2026.pptx" built 27-Nov-2026 from the Jan-2026 layout (Excel chart CopyPicture metafile into PowerPoint via COM, chart sized to the slide frame; commentary black as in the released Jul-2025 deck, Outlook left red pending user review; not yet exported to PDF or moved to Reports released). Red body text in drafts = not final. Rates/policy facts come from RBI "Lending and Deposit Rates" and MPC press releases.
 
 Open: 18-Oct-2024 credit 1,74,195 bn (AD8/AT24) differs from statement 1,72,377; Dec-25 and Jan-26 decks carry June-2025 commentary; decks need charts re-pasted. Statement II jute CW17 is NOT an error (ties to textile total).
 
