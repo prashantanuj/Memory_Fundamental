@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-27T17:04:43.921Z
+  modified: 2026-11-27T17:11:32.514Z
 ---
 
 User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
@@ -32,6 +32,6 @@ Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual re
 
 **Added to the valuation file 27-Nov-2026** (NBFCs row 41, see [[nbfc-valuation-screener]]).
 
-**NIM (user's choice 27-Nov-2026):** "like CreditAccess" - model (Ratios) and valuation file use NII / avg (net loans + all investments), 13.4% FY27E-28E. Subsidiary equity stays in the denominator and cash stays out (both explained to the user; excl. subsidiaries would be 14.9%). Company-basis NIM kept in the model for guidance and used in the write-ups.
+**NIM (user's choice 27-Nov-2026):** "like CreditAccess" - model (Ratios) and valuation file use NII / avg (net loans + all investments), 13.4% FY27E-28E. Subsidiary equity stays in the denominator and cash stays out (both explained to the user; excl. subsidiaries would be 14.9%). Company-basis NIM kept in the model for guidance. RU note's estimate sentence changed the same day ("change the result update note", read as the NIM basis) to show 13.4% (new basis) beside 14.8%/14.5% company basis; reported quarterly NIM (15.8%) stays company basis. The concall note is unchanged.
 
 **AI Work Index rebuilt 27-Nov-2026** (`_Tools\build_index.py`, no code change; Satin picked up from the folder names). No "Call summary" file exists for Satin. Rating / target price left to the user.
