@@ -1,20 +1,29 @@
 ---
 name: satin-creditcare-model-notes
-description: "Satin Creditcare Network (NBFC-MFI) work started 27-Nov-2026: source files saved, official URLs, scan/OCR caveat; model and write-up not yet built"
+description: "Satin Creditcare Network (NBFC-MFI) model built 27-Nov-2026: location, basis, source gotchas, FY27E-30E outputs and judgements; write-up still pending"
 metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-27T16:18:26.113Z
+  modified: 2026-11-27T16:37:07.336Z
 ---
 
-User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Step 1 (downloads) is done; model and write-up not started.
+User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
 
-Saved (company folder name `Satin Creditcare Network Ltd`):
-- `Annual Report\FY22..FY26\... AR 2022..2026.pdf`
-- `Banks Investor Presentation & Results\Q1FY26..Q2FY27\Satin Creditcare Network Ltd\... <Q> Result.pdf` and `... <Q> PPT.pdf`
-- `Con Call Transcript\Q2FY27 Con Call Transcripts\... Q2FY27 Con Call Transcript.pdf` (exchange filing, call dated 29-Oct-2026)
+Model: `D:\AI Work\NBFCs Model\Satin Creditcare Network Ltd\Financial Model\` - `build_satin_model.py` (Home First key-based framework, see [[home-first-model-notes]]) + `SATIN_Financial_Data_Extract.md` + `Satin Creditcare - Financial Model.xlsx`. 9 house tabs + `Q2FY27 Guidance Map` ([[feedback-nbfc-guidance-map-tab]]). Recalculate after a rebuild by opening/saving through Excel COM. Do not rebuild over hand edits.
 
-Source: satincreditcare.com pages `/annual-report/`, `/investor-presentation/`, `/investor-relations-satin-creditcare/` (plain curl works). Earlier-quarter transcripts and an Analyst Meet 2026 deck (`wp-content/uploads/2026/11/SCNL_Analyst-Meet_2026.pdf`) are also there, not downloaded.
+Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual report folders), Q2FY27 transcript in `Con Call Transcript\Q2FY27 Con Call Transcripts`. Website satincreditcare.com also has earlier transcripts and an Analyst Meet 2026 deck (not downloaded).
 
-**How to apply:** Result PDFs are scans with a poor OCR text layer (e.g. "Consolirlatetl", digits/letters swapped), so check extracted numbers against rendered pages. Both standalone and consolidated statements are included. Build under `NBFCs Model\Satin Creditcare Network Ltd\Financial Model\` following [[nbfc-financial-model-workflow]]; [[creditaccess-grameen-model-notes]] is the closest NBFC-MFI peer. Add the Guidance Map tab per [[feedback-nbfc-guidance-map-tab]].
+**Gotchas**
+- Result PDFs are scans: read P&L pages as rendered images. Annual reports are two-up landscape (split pages in half before text extraction); Rs lakh.
+- Standalone primary; consolidated memo (AUM guided consolidated, credit cost and RoA guided standalone).
+- Company "NII" = total income - finance cost incl. forex; model reproduces FY26A NIM 13.62 / opex 6.54 / LLR 3.82 / RoA 2.51 on average AUM.
+- FY23A standalone PAT 264 Cr includes a 352 Cr fair-value gain on subsidiaries (consolidated PAT 5 Cr). FY25A re-presented in AR2026.
+- Large offsetting derivative MTM and forex lines; forecast carries neither.
+- Rs 100 Cr promoter warrants (38.5 lakh at Rs 260, Aug-26; 25% received; balance and shares modelled FY28E). No dividend.
+
+**Outputs (Rs Cr):** standalone PAT FY27E 585 / FY28E 666 / FY29E 768 / FY30E 855; consolidated 609 / 728 / 874 / 1,006; consolidated AUM 18,961 FY27E, 32,779 FY30E; RoA 4.1% / 4.1%, RoE 17.0% / 16.2%; CRAR ~28%. CMP Rs 255.7 (27-Nov-2026): consolidated P/ABV 0.8x / 0.7x. No rating or target price (user's call, as on peer notes).
+
+**Judgements to revisit:** FY27E credit cost 2.8% is below the 3.0-3.5% guide and RoA 4.1% above 3.5-4.0%; H2 implied PAT roughly equals H1 (Rs 292 Cr), so possibly conservative.
+
+**Next:** write-up per [[feedback-writeup-style-rules]], [[feedback-ru-note-naming]], saved under `Result Update\Q2FY27 Result Update\NBFCs\Satin Creditcare Network Ltd\`. Not yet added to [[nbfc-valuation-screener]] or AI Work Index.
