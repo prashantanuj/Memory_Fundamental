@@ -15,13 +15,6 @@
     Released                  reports that went out
     Drafts and Unreleased     everything else, including November 2026
 
-9 Archive                  nothing was deleted
-    Duplicates                second copies of files
-    Backups 2026-11-27        workbooks as they were before the 27-Nov corrections
-    Old or Unrelated
-    Temp Files
-    Move log 2026-11-27.csv   old location and new location of every file
-
 Files marked "RBI Bulletin copy" or "RBI website copy" hold figures copied from RBI web pages; they are not RBI downloads.
 
 Source files not found when arranged:

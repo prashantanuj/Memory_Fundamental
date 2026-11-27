@@ -8,11 +8,11 @@ metadata:
   modified: 2026-11-27T10:53:49.318Z
 ---
 
-Folder arranged 27-Nov-2026 (user asked; user said more suggestions will follow): `1 Master Workbooks`; `2 RBI Source Data` (Fortnightly Statements `YYYY-MM-DD SCB Statement.pdf`, Sectoral Credit `YYYY-MM-DD Sectoral Credit.xlsx`, Lending and Deposit Rates `YYYY-MM ...xlsx` = latest MCLR month); `3 Monthly Reports` (Released / Drafts and Unreleased); `9 Archive` (nothing deleted; `Move log 2026-11-27.csv` maps old to new); README.txt at top. Name new source files this way; older folder names below no longer exist.
+Folder arranged 27-Nov-2026 (user asked; user said more suggestions will follow): `1 Master Workbooks`; `2 RBI Source Data` (Fortnightly Statements `YYYY-MM-DD SCB Statement.pdf`, Sectoral Credit `YYYY-MM-DD Sectoral Credit.xlsx`, Lending and Deposit Rates `YYYY-MM ...xlsx` = latest MCLR month); `3 Monthly Reports` (Released / Drafts and Unreleased); README.txt at top. User then had `9 Archive` sent to the Recycle Bin (27-Nov-2026, all 65 files: duplicates, pre-fix backups, 2 old pptx, move log); don't recreate it unasked. Tracked copies remain in git history at commit ed8ee1d. Name new source files this way; older folder names below no longer exist.
 
 Flow: RBI downloads -> source folders (SCB Fortnightly PDFs, Sectoral xlsx, Lending & Deposit rates xlsx) -> three master workbooks (SCB Fortnightly data / Gross Bank Credit by Major Sectors / Banks MCLR), hand-entered, Rs bn (RBI Rs crore / 100) -> charts pasted as pictures into "Monthly Banking Trend <Month>.pptx" -> "Reports released" (last released Jul 2025).
 
-Fixed 27-Nov-2026 at user's request (Excel COM; originals in `9 Archive\Backups 2026-11-27`):
+Fixed 27-Nov-2026 at user's request (Excel COM; pre-fix originals are in git history at 0f2896f):
 - New tabs "RBI Base I" / "RBI Base II" hold year-ago figures as RBI published them; YoY formulas for Aug/Sep/Nov/Dec-25, Feb/Mar/Apr/Sep-26 point there. For a new month, if the original year-ago column was restated or headline base date differs, add a column there. Rule: numerator and base from the same RBI release (Sep-25 Stmt II and Mar-26 use the Sep-26 restated base).
 - Fortnightly YoY base columns corrected to RBI's comparison dates; deposit label is "Deposits (other than from banks)"; chart dates and deposit chart range fixed.
 - NBFC shift (DP30:DP33), CC17, CRE chart was plotting Retail Trade (Report Data row 38), Statement I YoY pre-May-2020 rows 20-25.
