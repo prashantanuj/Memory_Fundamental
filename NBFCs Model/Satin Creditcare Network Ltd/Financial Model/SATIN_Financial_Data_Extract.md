@@ -61,6 +61,12 @@ computed PAT, company NII and consolidated PBT to reported figures; FY26 quarter
 6. **Derived figures:** SFL AUM FY23A (consolidated less SCNL and SHFL); standalone MSME inside AUM FY25A (Rs 321 Cr).
 7. **Not extracted:** loan-officer count before Q4FY26 by quarter; quarterly balance sheets for June and December;
    Q3FY26 management overlay; FY22A employees and risk-weighted assets.
+   **Capital (changed 28-Nov-2026).** Promoter warrants: 38.5 lakh at Rs 260; Rs 25.03 Cr in FY27E, Rs 75.07 Cr and the
+   shares in FY28E. Book value and adjusted book value per share are fully diluted while the warrants are unconverted.
+   Subsidiary infusion: Rs 182 Cr in H1FY27 (cash-flow statement, Q2FY27 result p5; Q1FY27 result notes 5-6 and Q2FY27
+   result notes 5-6); FY27E-29E Rs 250 Cr and FY30E Rs 200 Cr are house assumptions. Tier I = net worth excluding
+   unconverted warrant money, less subsidiary investment above 10% of it, less other deductions held at the FY26A
+   residual (Rs 164.6 Cr). This is a house approximation of the NBFC Tier I definition; not verified against RBI text.
 8. **Forecast** (FY27E-30E) is a house view: see driver blocks on PL, BS, Disbursement-AUM, Segment Profile, Asset Quality,
    Capital Adequacy, and the `Q2FY27 Guidance Map` tab. FY27E credit cost (2.8%) sits below and RoA (4.1%) above the
    guided ranges, following H1 delivery.

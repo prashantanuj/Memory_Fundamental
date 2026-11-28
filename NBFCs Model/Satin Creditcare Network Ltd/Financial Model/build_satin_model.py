@@ -408,14 +408,17 @@ bs.section('Per-Share Inputs')
 bs.row('shares', 'Period-end shares outstanding (Cr, excl. welfare-trust shares)', hf='=([esc]-0.0551)/10',
        kf='=([esc]-0.0551)/10', e='=[shares@p]+[a_shr]', fmt='0.0000')
 bs.row('warr', 'Promoter warrants outstanding (Cr shares)', e=[0.385, 0, 0, 0], fmt='0.0000')
-bs.row('bvps', 'Book value per share (Rs)', f='=[nw]/[shares]', kf='=[nw]/[shares]', bold=True)
+bs.row('warr_due', 'Warrant money still to be received (Rs Cr)', e=[75.07, 0, 0, 0])
+bs.row('warr_paid', 'Warrant money received but shares not yet issued (Rs Cr)', e=[25.03, 0, 0, 0])
+bs.row('bvps', 'Book value per share (Rs) - fully diluted for unconverted warrants',
+       f='=([nw]+[warr_due])/([shares]+[warr])', kf='=([nw]+[warr_due])/([shares]+[warr])', bold=True)
 
 bs.section('Assumptions - Balance Sheet Drivers (FY27E-30E)', years=True)
 bs.row('a_lev', 'Total borrowings / net loans (x)', hf='=[borr_tot]/[loans]', e=[0.950, 0.930, 0.920, 0.910], fmt=XR)
 bs.row('a_ncd', 'Debt securities, % of total borrowings', hf='=[debt]/[borr_tot]', e=P(13.5, 13.0, 13.0, 13.0), fmt=PCT)
 bs.row('a_sub', 'Subordinated liabilities (Rs Cr)', h=['=[sub]'] * 4, e=[480.0, 500.0, 500.0, 480.0])
 bs.row('a_othl', 'Other liabilities & provisions, % of net loans', hf='=[oth_l]/[loans]', e=P(5.5, 5.0, 4.8, 4.6), fmt=PCT)
-bs.row('a_subinf', 'Equity infused into subsidiaries (Rs Cr)', e=[220.0, 250.0, 250.0, 200.0])
+bs.row('a_subinf', 'Equity infused into subsidiaries (Rs Cr)', e=[250.0, 250.0, 250.0, 200.0])
 bs.row('a_der', 'Derivative assets (Rs Cr)', h=['=[deriv]'] * 4, e=[225.0, 225.0, 225.0, 225.0])
 bs.row('a_fag', 'Fixed assets growth (%)', hf=G('fa'), e=P(8, 10, 10, 10), fmt=PCT)
 bs.row('a_otha', 'Other assets, % of net loans', hf='=[oth_a]/[loans]', e=P(1.10, 1.10, 1.10, 1.10), fmt=PCT)
@@ -424,7 +427,8 @@ bs.row('a_cap', 'Cash received from warrants (Rs Cr)', e=[25.03, 75.07, 0, 0])
 bs.note('Borrowings / net loans: FY25A 0.91x, FY26A 1.00x, Sep-26 0.98x; eased to 0.91x by FY30E as retained earnings fund '
         'growth. 38.5 lakh fully convertible warrants at Rs 260 were allotted to the promoter company on 3-Aug-2026 (25%, '
         'Rs 25 Cr, received); the balance Rs 75 Cr and the shares are assumed in FY28E (statutory window 18 months). '
-        'Subsidiary infusion: Rs 122 Cr done in Q2FY27. Subsidiary fair-value changes are not forecast. No other equity raise. '
+        'Subsidiary infusion: Rs 182 Cr done in H1FY27 (Q1 Rs 60 Cr, Q2 Rs 122 Cr; cash-flow statement); Rs 250 Cr assumed for '
+        'FY27 as a house estimate. Subsidiary fair-value changes are not forecast. No other equity raise. '
         'The company holds a large liquidity buffer (cash and bank 15% of assets at Mar-26 and Sep-26).')
 
 ###############################################################################
@@ -587,7 +591,8 @@ sp.row('c_ta', 'Consolidated total assets (actuals)', h=L(784956.81, 1048470.51,
 sp.row('c_loans', 'Consolidated loans (actuals)', h=L(632885.67, 890812.44, 986988.88, 1139764.05))
 sp.row('c_borr', 'Consolidated borrowings (actuals)', h=L(591124.74, 790963.62, 879143.76, 1099145.87))
 sp.row('c_eps', 'Consolidated EPS (Rs)', h=[0.62, 44.34, 16.92, 30.20], e='=[c_pat]/[BS!shares]', bold=True)
-sp.row('c_bvps', 'Consolidated book value per share (Rs)', f='=[c_nw]/[BS!shares]', bold=True)
+sp.row('c_bvps', 'Consolidated book value per share (Rs), fully diluted for unconverted warrants',
+       f='=([c_nw]+[BS!warr_due])/([BS!shares]+[BS!warr])', bold=True)
 sp.cells('c_roe', 'Consolidated return on average equity (%)',
          dict({'B': 'n.c.'}, **{c: '=[c_pat]/AVERAGE([c_nw@p],[c_nw])' for c in 'CDEFGHI'}), fmt=PCT)
 sp.note('FY23A standalone PAT (Rs 264 Cr) contains a Rs 352 Cr fair-value gain on the subsidiaries that is eliminated on '
@@ -663,12 +668,23 @@ aq.note('The cycle: COVID stress written off in FY22A-23A (gross Stage 3 8.5% to
 ###############################################################################
 ca = Sheet('CA', 'CAPITAL ADEQUACY - STANDALONE (Rs Cr)')
 ca.note('Tier I, Tier II and risk-weighted assets in rupees from the analytical-ratios notes (AR2026, AR2025, AR2024, AR2023). '
-        'FY22A: ratios only. FY27E-30E: Tier I = net worth x Tier I / net worth ratio (the deduction for investment in '
-        'subsidiaries keeps it well below 1.0x); RWA = total assets x risk density.')
+        'FY22A: ratios only. FY27E-30E: Tier I = net worth (excluding warrant money until conversion) less investment in '
+        'subsidiaries above 10% of that net worth, less other deductions held at the FY26A residual; RWA = total assets x '
+        'risk density. The deduction follows the NBFC owned-fund / Tier I definition as a house approximation (loans to '
+        'group companies and the treatment of warrant money are not separately verified).')
 ca.header(k='FY22A memo')
 ca.section('1. Capital Base')
-ca.row('t1', 'Tier I capital', h=L(122559.70, 203553.64, 222210.75, 223588.15), e='=[t1_nw]*[BS!nw]', bold=True)
-ca.row('t1_nw', 'Tier I / accounting net worth (x)', hf='=[t1]/[BS!nw]', e=[0.730, 0.740, 0.750, 0.760], fmt=XR)
+ca.row('nw_el', 'Net worth eligible (excludes warrant money until the shares are issued)',
+       h=[None, None, '=[BS!nw]', '=[BS!nw]'], e='=[BS!nw]-[BS!warr_paid]')
+ca.row('sub_inv', 'Investment in subsidiaries', h=[None, None, '=[BS!inv_sub]', '=[BS!inv_sub]'],
+       e='=[sub_inv@p]+[BS!a_subinf]')
+ca.row('ded_sub', 'Less: subsidiary investment above 10% of eligible net worth', h=[None, None, '=MAX(0,[sub_inv]-10%*[nw_el])',
+       '=MAX(0,[sub_inv]-10%*[nw_el])'], e='=MAX(0,[sub_inv]-10%*[nw_el])')
+ca.row('ded_oth', 'Less: other deductions and adjustments (A: residual; E: held at FY26A)',
+       h=[None, None, '=[nw_el]-[ded_sub]-[t1]', '=[nw_el]-[ded_sub]-[t1]'], e='=[ded_oth@p]')
+ca.row('t1', 'Tier I capital', h=L(122559.70, 203553.64, 222210.75, 223588.15), e='=[nw_el]-[ded_sub]-[ded_oth]',
+       bold=True)
+ca.row('t1_nw', 'Memo: Tier I / accounting net worth (x)', f='=[t1]/[BS!nw]', fmt=XR)
 ca.row('t2', 'Tier II capital', h=L(6233.76, 10923.73, 5664.46, 14198.18), e='=[a_t2]')
 ca.row('a_t2', 'Tier II assumption (sub-debt eligible portion and standard provisions)', e=[360.0, 380.0, 370.0, 340.0])
 ca.row('tc', 'Total capital', f='=[t1]+[t2]', bold=True)
@@ -992,10 +1008,12 @@ rt.row('v_sh', 'Period-end shares (Mn, FV Rs 10)', f='=[BS!shares]*10', kf='=[BS
 rt.row('v_eps', 'EPS (Rs)', f='=[PL!eps]', bold=True)
 rt.row('v_epsg', 'EPS growth (%)', f='=IFERROR([PL!eps]/[PL!eps@p]-1,"n/m")', fmt=PCT)
 rt.row('v_pe', 'P/E (x)', f='=IF(ISNUMBER($B$3),$B$3/[v_eps],"n.m.")', fmt=XR)
-rt.row('v_bv', 'Book value per share (Rs)', f='=[nw]/[v_sh]', kf='=[nw]/[v_sh]')
+rt.row('v_bv', 'Book value per share (Rs), fully diluted for unconverted warrants',
+       f='=([nw]+[BS!warr_due]*10)/([v_sh]+[BS!warr]*10)', kf='=([nw]+[BS!warr_due]*10)/([v_sh]+[BS!warr]*10)')
 rt.row('v_pbv', 'P/BV (x)', f='=IF(ISNUMBER($B$3),$B$3/[v_bv],"n.m.")', fmt=XR)
-rt.row('v_abv', 'Adjusted BV per share (Rs) = (net worth - net Stage 3) / shares', f='=([nw]-[AQ!nnpa]*10)/[v_sh]',
-       kf='=([nw]-[AQ!nnpa]*10)/[v_sh]')
+rt.row('v_abv', 'Adjusted BV per share (Rs) = (net worth - net Stage 3) / shares',
+       f='=([nw]+[BS!warr_due]*10-[AQ!nnpa]*10)/([v_sh]+[BS!warr]*10)',
+       kf='=([nw]+[BS!warr_due]*10-[AQ!nnpa]*10)/([v_sh]+[BS!warr]*10)')
 rt.row('v_pabv', 'P/ABV (x)', f='=IF(ISNUMBER($B$3),$B$3/[v_abv],"n.m.")', fmt=XR)
 rt.row('v_roaa', 'RoAA (%)', f='=[pat]/AVERAGE([ta@p],[ta])', fmt=PCT, bold=True, shade=True)
 rt.row('v_roae', 'RoAE (%)', f='=[pat]/AVERAGE([nw@p],[nw])', fmt=PCT, bold=True, shade=True)
@@ -1007,7 +1025,8 @@ rt.row('cv_eps', 'Consolidated EPS (Rs)', f='=[SP!c_eps]', bold=True)
 rt.row('cv_pe', 'P/E (x)', f='=IF(ISNUMBER($B$3),$B$3/[cv_eps],"n.m.")', fmt=XR)
 rt.row('cv_bv', 'Consolidated book value per share (Rs)', f='=[SP!c_bvps]')
 rt.row('cv_pbv', 'P/BV (x)', f='=IF(ISNUMBER($B$3),$B$3/[cv_bv],"n.m.")', fmt=XR)
-rt.row('cv_abv', 'Adjusted BV per share (Rs), less standalone net Stage 3', f='=[cv_bv]-[AQ!nnpa]/[BS!shares]')
+rt.row('cv_abv', 'Adjusted BV per share (Rs), less standalone net Stage 3',
+       f='=[cv_bv]-[AQ!nnpa]/([BS!shares]+[BS!warr])')
 rt.row('cv_pabv', 'P/ABV (x)', f='=IF(ISNUMBER($B$3),$B$3/[cv_abv],"n.m.")', fmt=XR)
 rt.row('cv_roe', 'Consolidated RoAE (%)', hf='=[SP!c_roe]', e='=[SP!c_roe]', fmt=PCT)
 rt.note('EPS: reported basic for actuals; PAT / period-end shares for forecasts. FY23A standalone figures are inflated by a '

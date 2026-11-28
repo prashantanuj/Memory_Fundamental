@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-28T16:43:06.413Z
+  modified: 2026-11-28T16:51:36.398Z
 ---
 
 User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
@@ -36,6 +36,6 @@ Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual re
 
 **One pager done 28-Nov-2026:** `One Pager Note\Satin Creditcare One Pager 28-11-2026.docx` - narrative sub-format ([[one-pager-note-format]]), Sammaan 15-11-2026 docx as template, 2 pages, ~965 words, Rs mn/bn, no rating / target price; compares P/ABV with CreditAccess.
 
-**Capital check 28-Nov-2026 (user asked; nothing changed yet):** promoter warrants correctly factored (25.03 Cr FY27E, 75.07 Cr + 0.385 Cr shares FY28E; flows to equity, cash, treasury income, consolidated, EPS, CRAR). Open points: (1) H1FY27 subsidiary infusion was Rs 182 Cr per cash flow (Q1 60 + Q2 122), so FY27E 220 leaves only 38 for H2 and the BS note quotes only the Q2 122; (2) FY27E ABVPS 335 includes warrant money without the shares (fully diluted 330); (3) Tier I / net worth is a fixed ratio, so sub infusion does not flow to CRAR and warrant money is counted before conversion (RBI treatment not verified).
+**Capital fixes applied 28-Nov-2026 (user: "yes, fix them"; supersede the outputs above):** FY27E sub infusion 220 to 250 (H1 actual Rs 182 Cr); BVPS/ABVPS fully diluted while warrants unconverted; Tier I now formula = NW ex unconverted warrant money - sub investment above 10% of it - other deductions held at FY26A 164.6 (house approximation, RBI text not verified). New outputs: standalone PAT FY27E 585 / FY28E 665 / FY29E 767 / FY30E 854; consolidated 609 / 727 / 873 / 1,005; ABVPS 330.3 / 385.3; CRAR 27.0 / 27.6 / 27.3 / 28.0%. Valuation file row 41, RU, concall note and one pager updated to match. The user edits these documents (one pager was edited): use targeted run edits on the current file, never rebuild.
 
 **AI Work Index rebuilt 27-Nov-2026** (`_Tools\build_index.py`, no code change; Satin picked up from the folder names). No "Call summary" file exists for Satin. Rating / target price left to the user.
