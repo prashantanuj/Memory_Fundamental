@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 55782676-bf99-47a2-84e6-c4424492a47d
-  modified: 2026-11-28T16:17:27.053Z
+  modified: 2026-11-28T16:43:06.413Z
 ---
 
 User asked 27-Nov-2026 to cover Satin Creditcare Network Ltd "from financial modeling to write up". Downloads and model done; **write-up not started**.
@@ -35,5 +35,7 @@ Sources: ARs FY22-26, results + decks Q1FY26-Q2FY27 (standard result / annual re
 **NIM (user's choice 27-Nov-2026):** "like CreditAccess" - model (Ratios) and valuation file use NII / avg (net loans + all investments), 13.4% FY27E-28E. Subsidiary equity stays in the denominator and cash stays out (both explained to the user; excl. subsidiaries would be 14.9%). Company-basis NIM kept in the model for guidance. RU note's estimate sentence changed the same day ("change the result update note", read as the NIM basis) to show 13.4% (new basis) beside 14.8%/14.5% company basis; reported quarterly NIM (15.8%) stays company basis. The concall note is unchanged.
 
 **One pager done 28-Nov-2026:** `One Pager Note\Satin Creditcare One Pager 28-11-2026.docx` - narrative sub-format ([[one-pager-note-format]]), Sammaan 15-11-2026 docx as template, 2 pages, ~965 words, Rs mn/bn, no rating / target price; compares P/ABV with CreditAccess.
+
+**Capital check 28-Nov-2026 (user asked; nothing changed yet):** promoter warrants correctly factored (25.03 Cr FY27E, 75.07 Cr + 0.385 Cr shares FY28E; flows to equity, cash, treasury income, consolidated, EPS, CRAR). Open points: (1) H1FY27 subsidiary infusion was Rs 182 Cr per cash flow (Q1 60 + Q2 122), so FY27E 220 leaves only 38 for H2 and the BS note quotes only the Q2 122; (2) FY27E ABVPS 335 includes warrant money without the shares (fully diluted 330); (3) Tier I / net worth is a fixed ratio, so sub infusion does not flow to CRAR and warrant money is counted before conversion (RBI treatment not verified).
 
 **AI Work Index rebuilt 27-Nov-2026** (`_Tools\build_index.py`, no code change; Satin picked up from the folder names). No "Call summary" file exists for Satin. Rating / target price left to the user.
