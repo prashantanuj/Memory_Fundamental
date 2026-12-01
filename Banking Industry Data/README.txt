@@ -1,5 +1,14 @@
 ﻿BANKING INDUSTRY DATA - how this folder is arranged (27-Nov-2026)
 
+NBFC MONTHLY UPDATE - NO TYPING NEEDED
+    1. Download the new month's Excel 'Statement' from
+       https://www.rbi.org.in/scripts/Data_Sectoral_Deployment_NBFC.aspx
+       (and, for the bank comparison, RBI's 'Sectoral Deployment of Bank Credit' Excel file).
+       Leave them in Downloads.
+    2. Close the Excel workbooks and the report.
+    3. Double-click 'Update NBFC.bat' in this folder.
+    4. Ask Claude to write the new title and text before the report is sent.
+
 1 Master Workbooks
     SCB Fortnightly data.xlsx               old fortnightly workbook, typed by hand; the deck no longer reads it
     SCB Fortnightly data (new).xlsx         bank credit, deposits, CD ratio, filled from RBI statements
