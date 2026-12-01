@@ -318,10 +318,11 @@ def main():
                 inbox.append(path)
             elif f.lower().endswith('.xlsx') and not f.startswith('~'):
                 wb = openpyxl.load_workbook(path, read_only=True)
-                # the rates and sectoral downloads have their own scripts
+                # the rates, sectoral and NBFC downloads have their own scripts
                 other = any('mclr' in n.lower() or re.match(r'^\s*statement\s*(1|2|i|ii)\s*$', n, re.I) for n in wb.sheetnames)
                 wb.close()
-                if not other:
+                from refresh_nbfc import is_nbfc
+                if not other and not is_nbfc(path):
                     inbox.append(path)
         new = inbox
     for p in new:

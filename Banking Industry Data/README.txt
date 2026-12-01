@@ -8,12 +8,14 @@
                                             sector and industry credit: same history, new months from RBI files
     Banks MCLR.xlsx                         old rates workbook, typed by hand; the deck no longer reads it
     Banks MCLR (new).xlsx                   lending, deposit and MCLR rates, filled from the RBI file
+    NBFC Credit by Sector.xlsx              NBFC and HFC credit by sector, and the comparison with banks
 
 2 RBI Source Data          (save every new RBI download here)
     Inbox                     drop RBI downloads here (rates file, fortnightly statement PDF or
-                              sectoral credit file), then run the matching refresh script
+                              sectoral credit file, NBFC credit file), then run the matching refresh script
     Fortnightly Statements    name: YYYY-MM-DD SCB Statement.pdf      date = "position as on"
     Sectoral Credit           name: YYYY-MM-DD Sectoral Credit.xlsx   date = month-end of the data
+    NBFC Credit               name: YYYY-MM-DD NBFC Credit.xlsx       date = month-end of the data
     Lending and Deposit Rates name: YYYY-MM Lending and Deposit Rates.xlsx
                               month = latest MCLR month in the file (the RBI release month)
 
@@ -35,10 +37,22 @@
                               the text is not changed. Close the deck first. To start a new month:
                               python "D:\AI Work\Banking Industry Data\4 Tools\update_deck_charts.py" "Monthly Banking Trend January 2027.pptx" --from "Monthly Banking Trend December 2026.pptx"
                               Leave out --from to update a deck that already exists.
+    refresh_nbfc.py           refreshes "NBFC Credit by Sector.xlsx" from RBI's NBFC files in the Inbox
+                              (Excel 'Statement' link on each release at
+                              https://www.rbi.org.in/scripts/Data_Sectoral_Deployment_NBFC.aspx).
+                              Run it AFTER refresh_sectoral.py, so the bank comparison is current:
+                              python "D:\AI Work\Banking Industry Data\4 Tools\refresh_nbfc.py"
+    update_nbfc_deck.py       puts the latest charts and the summary table into the NBFC deck;
+                              the text is not changed. Close the deck first. To start a new month:
+                              python "D:\AI Work\Banking Industry Data\4 Tools\update_nbfc_deck.py" "Monthly NBFC Trend January 2027.pptx" --from "Monthly NBFC Trend December 2026.pptx"
+
+NBFC data: RBI's monthly releases start with May 2026. Each file also shows the same month one and two
+years earlier and the last two Marches, so Nov-25 to Feb-26 and Apr-26 have no figures.
 
 Files marked "RBI Bulletin copy" or "RBI website copy" hold figures copied from RBI web pages; they are not RBI downloads.
 
 Source files not found when arranged:
+    NBFC files: 2026-05 to 2026-09 (not yet downloaded on 1-Dec-2026)
     Rates files: 2020-10, 2024-08, 2025-10, 2025-11, 2026-02, and 2026-08 to 2026-10
     Sectoral files: 2020-03, 2020-04, 2025-02
     "November 2025" held the same data as December 2025, and "October 2020" the same file as November 2020.
