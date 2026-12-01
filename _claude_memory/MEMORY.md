@@ -72,7 +72,7 @@
 - [Canara Bank model notes](canara-bank-model-notes.md) — per-share basis fixed to Rs 2 FV 26-Nov-2026; open: dividend tax, stale target cell, RU note no longer ties; Banks-tab column map
 - [Banks Model Q2FY27 queue](banks-model-q2fy27-queue.md) — status Word file in Banks Model; 8 pending banks updated one by one on request, refresh the file after each
 - [Manappuram ECL build](manappuram-ecl-build-notes.md) — memo-only ECL Build tab (PD x LGD x EAD), AR page map, results, never rerun stale build script
-- [Banking Industry Data workflow](banking-industry-data-workflow.md) — RBI data to monthly trend deck; YoY base/label/chart errors fixed 27-Nov-2026 via "RBI Base" tabs incl. May/Jul/Aug-26; how to read RBI web data
+- [Banking Industry Data workflow](banking-industry-data-workflow.md) — RBI data to monthly trend deck; "RBI Base" tabs; 1-Dec-2026 monthly recipe (Dec deck drafted, Outlook awaits approval); RBI downloads need the user
 - [AI Work folder arrangement](ai-work-folder-arrangement.md) — 27-Nov-2026 layout, company index tool, suggest-before-delete rule, pending cleanup
 - [Satin Creditcare notes](satin-creditcare-model-notes.md) — model, RU, concall, one pager, valuation row (27/28-Nov-2026); capital fixes 28-Nov: PAT 585/665 Cr FY27E/28E
 - [Kotak Bank model notes](kotak-bank-model-notes.md) — Q2FY27 update 27-Nov: driver block Assumptions r31-74, PAT 17.6k/21.4k cr, SOTP 514, estimates & gotchas
