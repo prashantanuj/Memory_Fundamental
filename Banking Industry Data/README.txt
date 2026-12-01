@@ -3,9 +3,12 @@
 1 Master Workbooks
     SCB Fortnightly data.xlsx               bank credit, deposits, CD ratio
     Gross Bank Credit by Major Sectors.xlsx sector and industry credit
-    Banks MCLR.xlsx                         lending, deposit and MCLR rates
+    Banks MCLR.xlsx                         lending, deposit and MCLR rates (old, typed by hand)
+    Banks MCLR (new).xlsx                   same, filled from the RBI file; on trial beside the old one
+                                            (the monthly deck still reads the old one)
 
 2 RBI Source Data          (save every new RBI download here)
+    Inbox                     drop the RBI rates download here, then run the refresh script
     Fortnightly Statements    name: YYYY-MM-DD SCB Statement.pdf      date = "position as on"
     Sectoral Credit           name: YYYY-MM-DD Sectoral Credit.xlsx   date = month-end of the data
     Lending and Deposit Rates name: YYYY-MM Lending and Deposit Rates.xlsx
@@ -14,6 +17,11 @@
 3 Monthly Reports
     Released                  reports that went out
     Drafts and Unreleased     everything else, including November and December 2026
+
+4 Tools
+    refresh_rates.py          refreshes "Banks MCLR (new).xlsx" from the RBI file in the Inbox
+                              Close the workbook first, then run:
+                              python "D:\AI Work\Banking Industry Data\4 Tools\refresh_rates.py"
 
 Files marked "RBI Bulletin copy" or "RBI website copy" hold figures copied from RBI web pages; they are not RBI downloads.
 
