@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 440ec8a2-eec6-4a9a-a609-5fbc2acfaaeb
-  modified: 2026-11-27T10:53:49.318Z
+  modified: 2026-12-01T03:32:49.798Z
 ---
 
 Folder arranged 27-Nov-2026 (user asked; user said more suggestions will follow): `1 Master Workbooks`; `2 RBI Source Data` (Fortnightly Statements `YYYY-MM-DD SCB Statement.pdf`, Sectoral Credit `YYYY-MM-DD Sectoral Credit.xlsx`, Lending and Deposit Rates `YYYY-MM ...xlsx` = latest MCLR month); `3 Monthly Reports` (Released / Drafts and Unreleased); README.txt at top. User then had `9 Archive` sent to the Recycle Bin (27-Nov-2026, all 65 files: duplicates, pre-fix backups, 2 old pptx, move log); don't recreate it unasked. Tracked copies remain in git history at commit ed8ee1d. Name new source files this way; older folder names below no longer exist.
@@ -22,5 +22,7 @@ Later 27-Nov-2026: May/Jul/Aug-2026 fixed the same way (RBI Base columns added; 
 Deck: "Monthly Banking Trend November 2026.pptx" built 27-Nov-2026 from the Jan-2026 layout (Excel chart CopyPicture metafile into PowerPoint via COM, chart sized to the slide frame; commentary black as in the released Jul-2025 deck). User approved the drafted Outlook 27-Nov-2026; PDF exported next to the pptx, not copied to Reports released. Red body text in drafts = not final. Rates/policy facts come from RBI "Lending and Deposit Rates" and MPC press releases.
 
 Open: 18-Oct-2024 credit 1,74,195 bn (AD8/AT24) differs from statement 1,72,377; Dec-25 and Jan-26 decks carry June-2025 commentary; decks need charts re-pasted. Statement II jute CW17 is NOT an error (ties to textile total).
+
+1-Dec-2026 (releases of 30-Nov): added 15-Nov-26 fortnightly column CT (credit 2,31,115 bn +19.3%, deposits 2,80,469 bn +16.4%, CD 82.4%) from the web page (prid=64070), saved as "2026-11-15 SCB Statement (RBI website copy).xlsx". Convention: when a new statement revises the previous fortnight or the year-ago base, overwrite them (31-Oct credit CS24 + monthly BB8 -> 231826.8; base BV26 -> 240929.9). Month-end block/Charts get a new column only with the month-end statement. STILL PENDING: Oct-26 sectoral (SIBC30112026EN.xlsx, prid=64074) and Nov-26 rates (MLDRSCB30112026ENG.xlsx, prid=64080), then a December 2026 deck. Clicking rbidocs Excel links in the built-in browser silently saves nothing, so ask the user to download into 2 RBI Source Data ("2026-10-31 Sectoral Credit.xlsx", "2026-11 Lending and Deposit Rates.xlsx"). Find releases at rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx (choose English on the popup first, then reload).
 
 See [[openpyxl-live-file-coedit-gotchas]]: edit these via Excel COM, not openpyxl save.
