@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 440ec8a2-eec6-4a9a-a609-5fbc2acfaaeb
-  modified: 2026-12-01T07:14:25.115Z
+  modified: 2026-12-01T09:39:58.360Z
 ---
 
 Folder arranged 27-Nov-2026 (user asked; user said more suggestions will follow): `1 Master Workbooks`; `2 RBI Source Data` (Fortnightly Statements `YYYY-MM-DD SCB Statement.pdf`, Sectoral Credit `YYYY-MM-DD Sectoral Credit.xlsx`, Lending and Deposit Rates `YYYY-MM ...xlsx` = latest MCLR month); `3 Monthly Reports` (Released / Drafts and Unreleased); README.txt at top. User then had `9 Archive` sent to the Recycle Bin (27-Nov-2026, all 65 files: duplicates, pre-fix backups, 2 old pptx, move log); don't recreate it unasked. Tracked copies remain in git history at commit ed8ee1d. Name new source files this way; older folder names below no longer exist.
@@ -37,7 +37,7 @@ NBFC workflow (1-Dec-2026, user asked for the same flow for https://www.rbi.org.
 
 NBFC completed 1-Dec 14:20: user downloaded May-Sep files to Downloads ('copy and save in the respective folder'); all six filed, workbook rebuilt with a 'Restated' tab, 13 chart months, draft deck updated (summary bullets and source notes revised; Outlook still red). RBI's Oct-26 file moved about Rs 256 bn at Mar-26 (165 at Mar-25) from Other Loans to Commercial Real Estate/Services; May-Sep months stay as first published (footnoted on deck slides 5, 7, 8). Growth rule: month's own file, else latest file having both ends. Sep-25 jump in total/housing growth coincides with a lower Sep-24 base than Aug-24. To get RBI files: give the user direct rbidocs links to open in Chrome/Edge (release 'Statement' href); the app browser saves nothing.
 
-User said 1-Dec 'do the needful, as I don't know python': prefers no commands. Added `Update NBFC.bat` (folder root) -> `4 Tools\update_nbfc_all.py` (picks new NBFC and bank sectoral files from Downloads/Inbox, refreshes, creates `Monthly NBFC Trend <data month + 2>.pptx` from the last one or updates charts; never touches a Released deck; --check = dry run). Text still written by Claude. No such one-click yet for the banking report (rates/fortnightly/sectoral).
+User said 1-Dec 'do the needful, as I don't know python': prefers no commands. Added `Update NBFC.bat` (folder root) -> `4 Tools\update_nbfc_all.py` (picks new NBFC and bank sectoral files from Downloads/Inbox, refreshes, creates `Monthly NBFC Trend <data month + 2>.pptx` from the last one or updates charts; never touches a Released deck; --check = dry run). Text still written by Claude. Banking one-click added the same day (user said yes): `Update Banking.bat` -> `4 Tools\update_banking_all.py` (rates xlsx, sectoral xlsx, fortnightly PDF from Downloads/Inbox; report `Monthly Banking Trend <data month + 2>.pptx` made when sectoral month == latest MCLR month - 1; asks y/n before putting a lone new fortnight into an existing draft; never touches Released). Neither one-click has had a real new month yet.
 
 Excel COM gotchas: pywin32 calls can raise AttributeError/-2147418111 while Excel is busy (retry); never kill an EXCEL.EXE unless its command line is "/automation -Embedding" - the user's own Excel may have a workbook open.
 

@@ -1,5 +1,15 @@
 ﻿BANKING INDUSTRY DATA - how this folder is arranged (27-Nov-2026)
 
+BANKING UPDATE - NO TYPING NEEDED
+    1. Download from https://www.rbi.org.in and leave in Downloads:
+         'Lending and Deposit Rates of Scheduled Commercial Banks'   (Excel)
+         'Sectoral Deployment of Bank Credit'                       (Excel)
+         "Scheduled Banks' Statement of Position in India"          (PDF, every fortnight)
+    2. Close the Excel workbooks and the report.
+    3. Double-click 'Update Banking.bat' in this folder. Files can be added over several days;
+       the new report is made once the rates and sectoral files for the same month are both in.
+    4. Ask Claude to write the new title and text before the report is sent.
+
 NBFC MONTHLY UPDATE - NO TYPING NEEDED
     1. Download the new month's Excel 'Statement' from
        https://www.rbi.org.in/scripts/Data_Sectoral_Deployment_NBFC.aspx

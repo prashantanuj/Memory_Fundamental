@@ -88,7 +88,8 @@ def kind_and_date(path):
         if S.is_sectoral(path):
             return 'sector', S.read_file(path)['month']
     except (Exception, SystemExit) as e:  # e.g. one of your own workbooks with a similar tab name
-        print(f'  note: skipped {name}: it looks like an RBI file but cannot be read ({e})')
+        why = str(e).replace('STOPPED: ', '')
+        print(f'  note: skipped {name}: it looks like an RBI file but cannot be read ({why})')
     return None
 
 
@@ -236,7 +237,8 @@ def main():
         return 0
     if not todo and not create:
         print('\nNothing new to do.')
-        print("Download the new RBI files from https://www.rbi.org.in and run this again.")
+        print('Download the new files from https://www.rbi.org.in (rates and bank credit by sector as Excel,')
+        print('the fortnightly statement as PDF), leave them in Downloads and run this again.')
         return 0
 
     for book in BOOKS:
