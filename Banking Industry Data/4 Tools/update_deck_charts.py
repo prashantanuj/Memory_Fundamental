@@ -7,8 +7,9 @@
 
 A deck name without a folder is looked for in '3 Monthly Reports\\Drafts and Unreleased'.
 The commentary and title are NOT changed. Credit and deposit charts come from 'SCB Fortnightly data (new).xlsx',
-rate charts and MCLR tables from 'Banks MCLR (new).xlsx', sector charts from the sectoral workbook.
-Refresh or update those first. Close the deck and the workbooks before running.
+rate charts and MCLR tables from 'Banks MCLR (new).xlsx', sector charts from
+'Gross Bank Credit by Major Sectors (new).xlsx'.
+Refresh those first. Close the deck and the workbooks before running.
 Needs Windows, Microsoft Excel and PowerPoint, and pywin32.
 """
 import argparse
@@ -19,20 +20,21 @@ import sys
 import tempfile
 import time
 
+import pywintypes
 import win32com.client as w32
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOKS = os.path.join(ROOT, '1 Master Workbooks')
 DRAFTS = os.path.join(ROOT, '3 Monthly Reports', 'Drafts and Unreleased')
 SCB = 'SCB Fortnightly data (new).xlsx'
-SECTOR = 'Gross Bank Credit by Major Sectors.xlsx'
+SECTOR = 'Gross Bank Credit by Major Sectors (new).xlsx'
 RATES = 'Banks MCLR (new).xlsx'
 
-# (slide, picture name in the deck, workbook, sheet, chart: top-left cell or chart name)
+# (slide, picture name in the deck, workbook, sheet, chart name)
 CHARTS = [
     (3, 'Picture 1', 'scb', 'Charts', 'cht_cd_ratio'),
-    (5, 'Picture 1', 'sec', 'Charts', 'AC10'), (5, 'Picture 2', 'sec', 'Charts', 'AC32'),
-    (5, 'Picture 3', 'sec', 'Charts', 'AC54'), (5, 'Picture 4', 'sec', 'Charts', 'AD147'),
+    (5, 'Picture 1', 'sec', 'Charts', 'cht_gbc'), (5, 'Picture 2', 'sec', 'Charts', 'cht_ind'),
+    (5, 'Picture 3', 'sec', 'Charts', 'cht_serv'), (5, 'Picture 4', 'sec', 'Charts', 'cht_pl'),
     (6, 'Picture 3', 'scb', 'Charts', 'cht_deposit_growth'),
     (6, 'Picture 8', 'rate', 'Charts', 'cht_td_os'), (6, 'Picture 12', 'rate', 'Charts', 'cht_td_fresh'),
     (7, 'Picture 4', 'rate', 'Charts', 'cht_walr_os'), (7, 'Picture 5', 'rate', 'Charts', 'cht_walr_fresh'),
@@ -50,13 +52,26 @@ def day(serial):
     return dt.date(1899, 12, 30) + dt.timedelta(days=int(serial))
 
 
+def when_free(xl, call):
+    """Run an Excel call, waiting while Excel is busy opening or calculating (it rejects calls then)."""
+    for attempt in range(120):
+        try:
+            result = call()
+            if xl.CalculationState == 0:
+                return result
+            while xl.CalculationState != 0:
+                time.sleep(1)
+            return result
+        except (pywintypes.com_error, AttributeError) as e:
+            busy = isinstance(e, AttributeError) or e.hresult == -2147418111
+            if not busy or attempt == 119:
+                raise
+            time.sleep(1)
+
+
 def find_chart(ws, key):
     objs = [ws.ChartObjects(i) for i in range(1, ws.ChartObjects().Count + 1)]
-    if key.startswith('cht_'):
-        found = [o for o in objs if o.Name == key]
-    else:
-        cell = ws.Range(key)
-        found = [o for o in objs if o.TopLeftCell.Row == cell.Row and o.TopLeftCell.Column == cell.Column]
+    found = [o for o in objs if o.Name == key]
     if len(found) != 1:
         fail(f'expected one chart "{key}" on sheet {ws.Name} of {ws.Parent.Name}, found {len(found)}')
     return found[0]
@@ -104,6 +119,15 @@ def check_fortnightly(wb):
     return (day(control.Range('B5').Value2), day(control.Range('B6').Value2)), bad, review
 
 
+def check_sector(wb):
+    """Report month shown and any problems that stop the run."""
+    bad = [r[0] for r in wb.Worksheets('Checks').Range('CheckTable').Value2 if r[0] and r[3] not in ('OK', 'INFO')]
+    control = wb.Worksheets('Control')
+    if control.Range('B5').Value2 not in (None, ''):
+        bad.append("the Control tab is set to an earlier month (clear the yellow 'Show reports up to' cell)")
+    return day(control.Range('B6').Value2), bad
+
+
 def resolve(name):
     return os.path.abspath(name) if os.path.dirname(name) else os.path.join(DRAFTS, name)
 
@@ -133,7 +157,8 @@ def main():
         xl.Visible = False
         xl.DisplayAlerts = False
         for key, name in (('scb', SCB), ('sec', SECTOR), ('rate', RATES)):
-            books[key] = xl.Workbooks.Open(os.path.join(BOOKS, name), UpdateLinks=0, ReadOnly=True)
+            path = os.path.join(BOOKS, name)
+            books[key] = when_free(xl, lambda: xl.Workbooks.Open(path, UpdateLinks=0, ReadOnly=True))
         (rate_month, mclr_month), bad = check_rates(books['rate'])
         if bad:
             fail('the rates workbook is not ready:\n  ' + '\n  '.join(bad))
@@ -147,6 +172,13 @@ def main():
             notes.append("the latest point is a month-end: remove the 'Fortnightly' callout on slide 3")
         else:
             notes.append("the last bar on slide 3 is a mid-month fortnight: keep the 'Fortnightly' callout on it")
+
+        sector_month, bad = check_sector(books['sec'])
+        if bad:
+            fail('the sectoral workbook is not ready:\n  ' + '\n  '.join(bad))
+        notes.append(f'sectoral workbook: sector credit to {sector_month:%b-%y}')
+        if (sector_month.year, sector_month.month) != (rate_month.year, rate_month.month):
+            notes.append(f'please review: sector credit is for {sector_month:%b-%y} but lending rates are for {rate_month:%b-%y}')
 
         pp = w32.Dispatch('PowerPoint.Application')
         for i in range(1, pp.Presentations.Count + 1):
