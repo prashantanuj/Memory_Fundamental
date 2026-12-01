@@ -6,14 +6,14 @@
         copies last month's deck to the new name, then updates its charts
 
 A deck name without a folder is looked for in '3 Monthly Reports\\Drafts and Unreleased'.
-The commentary and title are NOT changed. Rate charts and MCLR tables come from 'Banks MCLR (new).xlsx';
-refresh that workbook first. Close the deck and the workbooks before running.
+The commentary and title are NOT changed. Credit and deposit charts come from 'SCB Fortnightly data (new).xlsx',
+rate charts and MCLR tables from 'Banks MCLR (new).xlsx', sector charts from the sectoral workbook.
+Refresh or update those first. Close the deck and the workbooks before running.
 Needs Windows, Microsoft Excel and PowerPoint, and pywin32.
 """
 import argparse
 import datetime as dt
 import os
-import re
 import shutil
 import sys
 import tempfile
@@ -24,16 +24,16 @@ import win32com.client as w32
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOKS = os.path.join(ROOT, '1 Master Workbooks')
 DRAFTS = os.path.join(ROOT, '3 Monthly Reports', 'Drafts and Unreleased')
-SCB = 'SCB Fortnightly data.xlsx'
+SCB = 'SCB Fortnightly data (new).xlsx'
 SECTOR = 'Gross Bank Credit by Major Sectors.xlsx'
 RATES = 'Banks MCLR (new).xlsx'
 
 # (slide, picture name in the deck, workbook, sheet, chart: top-left cell or chart name)
 CHARTS = [
-    (3, 'Picture 1', 'scb', 'Charts', 'AO10'),
+    (3, 'Picture 1', 'scb', 'Charts', 'cht_cd_ratio'),
     (5, 'Picture 1', 'sec', 'Charts', 'AC10'), (5, 'Picture 2', 'sec', 'Charts', 'AC32'),
     (5, 'Picture 3', 'sec', 'Charts', 'AC54'), (5, 'Picture 4', 'sec', 'Charts', 'AD147'),
-    (6, 'Picture 3', 'scb', 'Charts', 'AS36'),
+    (6, 'Picture 3', 'scb', 'Charts', 'cht_deposit_growth'),
     (6, 'Picture 8', 'rate', 'Charts', 'cht_td_os'), (6, 'Picture 12', 'rate', 'Charts', 'cht_td_fresh'),
     (7, 'Picture 4', 'rate', 'Charts', 'cht_walr_os'), (7, 'Picture 5', 'rate', 'Charts', 'cht_walr_fresh'),
     (7, 'Picture 7', 'rate', 'Charts', 'cht_mclr_psb'), (7, 'Picture 8', 'rate', 'Charts', 'cht_mclr_private'),
@@ -48,52 +48,6 @@ def fail(msg):
 
 def day(serial):
     return dt.date(1899, 12, 30) + dt.timedelta(days=int(serial))
-
-
-def extend_fortnight(wb):
-    """If a fortnight is later than the credit/deposit chart's last point, roll the chart forward to it.
-
-    Done on a throw-away copy of the workbook, so nothing is saved in the master file.
-    """
-    main = wb.Worksheets('Gross Bank Credit & Deposits')
-    sc = wb.Worksheets('Charts')
-    col = main.Cells(21, main.Columns.Count).End(-4159).Column  # last fortnight heading
-    head = main.Cells(21, col).Value
-    if isinstance(head, str):
-        hit = re.search(r'([A-Za-z]+)\.?\s*(\d{1,2})\s*,?\s*(\d{4})', head)
-        if not hit:
-            fail(f'cannot read the fortnight date "{head}" in {SCB}')
-        month = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].index(hit.group(1)[:3].lower()) + 1
-        latest = dt.date(int(hit.group(3)), month, int(hit.group(2)))
-    else:
-        latest = dt.date(head.year, head.month, head.day)
-    chart = find_chart(sc, 'AO10').Chart
-    pattern = r'Charts!\$([A-Z]+)\$(\d+):\$([A-Z]+)\$\d+,\d+\)$'
-    parts = [re.search(pattern, chart.SeriesCollection(k).Formula) for k in range(1, chart.SeriesCollection().Count + 1)]
-    if not all(parts):
-        fail('the credit/deposit chart ranges are not in the expected form')
-    first = sc.Range(parts[0].group(1) + '4').Column
-    last = sc.Range(parts[0].group(3) + '4').Column
-    shown = day(sc.Cells(4, last).Value2)
-    if latest <= shown:
-        return f'credit/deposit chart ends {shown:%d-%b-%y} (no later fortnight)'
-    new = last + 1
-    if sc.Cells(4, new).Formula != '':
-        fail('the column after the credit/deposit chart data is not empty')
-    sc.Range(sc.Cells(4, last), sc.Cells(7, last)).Copy(sc.Range(sc.Cells(4, new), sc.Cells(7, new)))
-    letter = main.Cells(1, col).Address.split('$')[1]
-    this = sc.Cells(1, new).Address.split('$')[1]
-    sc.Cells(4, new).Formula = str((latest - dt.date(1899, 12, 30)).days)
-    sc.Cells(5, new).Formula = f"='Gross Bank Credit & Deposits'!{letter}24/1000"
-    sc.Cells(6, new).Formula = f"='Gross Bank Credit & Deposits'!{letter}26/1000"
-    sc.Cells(7, new).Formula = f'=+{this}5/{this}6'
-    for k, part in enumerate(parts, 1):
-        row = int(part.group(2))
-        series = chart.SeriesCollection(k)
-        series.Values = sc.Range(sc.Cells(row, first + 1), sc.Cells(row, new))
-        series.XValues = sc.Range(sc.Cells(4, first + 1), sc.Cells(4, new))
-    wb.Application.Calculate()
-    return f'credit/deposit chart rolled forward to the {latest:%d-%b-%y} fortnight (master file unchanged)'
 
 
 def find_chart(ws, key):
@@ -139,6 +93,17 @@ def check_rates(wb):
     return (day(control.Range('B6').Value2), day(control.Range('B7').Value2)), bad
 
 
+def check_fortnightly(wb):
+    """Latest fortnight and month-end shown, problems that stop the run, and points to review."""
+    rows = [r for r in wb.Worksheets('Checks').Range('CheckTable').Value2 if r[0]]
+    bad = [r[0] for r in rows if r[3] not in ('OK', 'INFO', 'REVIEW')]
+    review = [r[0] for r in rows if r[3] == 'REVIEW']
+    control = wb.Worksheets('Control')
+    if control.Range('B4').Value2 not in (None, ''):
+        bad.append("the Control tab is set to an earlier date (clear the yellow 'Show reports up to' cell)")
+    return (day(control.Range('B5').Value2), day(control.Range('B6').Value2)), bad, review
+
+
 def resolve(name):
     return os.path.abspath(name) if os.path.dirname(name) else os.path.join(DRAFTS, name)
 
@@ -167,16 +132,21 @@ def main():
         xl = w32.DispatchEx('Excel.Application')
         xl.Visible = False
         xl.DisplayAlerts = False
-        scb_copy = os.path.join(work, SCB)
-        shutil.copyfile(os.path.join(BOOKS, SCB), scb_copy)
-        books['scb'] = xl.Workbooks.Open(scb_copy, UpdateLinks=0)
-        for key, name in (('sec', SECTOR), ('rate', RATES)):
+        for key, name in (('scb', SCB), ('sec', SECTOR), ('rate', RATES)):
             books[key] = xl.Workbooks.Open(os.path.join(BOOKS, name), UpdateLinks=0, ReadOnly=True)
         (rate_month, mclr_month), bad = check_rates(books['rate'])
         if bad:
             fail('the rates workbook is not ready:\n  ' + '\n  '.join(bad))
         notes.append(f'rates workbook: lending and deposit rates to {rate_month:%b-%y}, MCLR to {mclr_month:%b-%y}')
-        notes.append(extend_fortnight(books['scb']))
+        (fortnight, month_end), bad, review = check_fortnightly(books['scb'])
+        if bad:
+            fail('the fortnightly workbook is not ready:\n  ' + '\n  '.join(bad))
+        notes.append(f'fortnightly workbook: latest fortnight {fortnight:%d-%b-%y}, latest month-end {month_end:%d-%b-%y}')
+        notes += [f'please review (fortnightly workbook): {r}' for r in review]
+        if fortnight == month_end:
+            notes.append("the latest point is a month-end: remove the 'Fortnightly' callout on slide 3")
+        else:
+            notes.append("the last bar on slide 3 is a mid-month fortnight: keep the 'Fortnightly' callout on it")
 
         pp = w32.Dispatch('PowerPoint.Application')
         for i in range(1, pp.Presentations.Count + 1):

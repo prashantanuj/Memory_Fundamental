@@ -1,9 +1,8 @@
 ﻿BANKING INDUSTRY DATA - how this folder is arranged (27-Nov-2026)
 
 1 Master Workbooks
-    SCB Fortnightly data.xlsx               old fortnightly workbook, typed by hand; the deck still reads it
-    SCB Fortnightly data (new).xlsx         bank credit, deposits, CD ratio, filled from RBI statements;
-                                            on trial beside the old one
+    SCB Fortnightly data.xlsx               old fortnightly workbook, typed by hand; the deck no longer reads it
+    SCB Fortnightly data (new).xlsx         bank credit, deposits, CD ratio, filled from RBI statements
     Gross Bank Credit by Major Sectors.xlsx sector and industry credit
     Banks MCLR.xlsx                         old rates workbook, typed by hand; the deck no longer reads it
     Banks MCLR (new).xlsx                   lending, deposit and MCLR rates, filled from the RBI file
