@@ -10,8 +10,11 @@ How to use
 
 Each RBI file shows five dates (two years ago, the March before last, a year ago, last March, the month itself).
 Outstanding credit for a date comes from the latest file that shows it. Year-on-year growth comes from one
-file for both ends: the earliest file that has the date and the same date a year before. 'A year ago' figures
-beside the report month (Summary and Banks vs NBFC tabs) are the comparison printed in that month's own file.
+file for both ends: the month's own file, or for a date with no file of its own (the Marches and the earlier
+years) the latest file that has it and the date a year before. 'A year ago' figures beside the report month
+(Summary and Banks vs NBFC tabs) are the comparison printed in that month's own file. Where a later file shows
+an earlier date differently by more than 0.5% (RBI moving lending between sectors), it is listed on the
+Restated tab; months published before the change stay as first published.
 Figures are Rs billion (RBI's Rs crore / 100). Needs Windows, Microsoft Excel, openpyxl and pywin32.
 """
 import argparse
@@ -261,6 +264,23 @@ def bank_figures():
     return out
 
 
+def restatements(files):
+    """Dates that the latest file showing them gives differently (over 0.5%) from the first file that showed them."""
+    seen = {}
+    for month in sorted(files):
+        for r in files[month]['rows']:
+            seen.setdefault((r['date'], r['id']), []).append((month, r['level']))
+    names = {k: n for k, _, n, _, _ in ROWS}
+    order = [k for k, *_ in ROWS]
+    out = []
+    for (d, key), values in sorted(seen.items(), key=lambda x: (x[0][0], order.index(x[0][1]))):
+        (first_month, first), (last_month, last) = values[0], values[-1]
+        if abs(last - first) > max(1.0, abs(first) * 0.005):
+            changed = next(m for m, v in values if abs(v - first) > max(1.0, abs(first) * 0.005))
+            out.append((d, names[key], first, last, last - first, first_month, changed))
+    return out
+
+
 def table_values(wb, name):
     return {(r[2], d): r[4 + i]
             for table in [wb.Worksheets(name).Range('A4:BL20').Value2]
@@ -337,6 +357,11 @@ def fill(wb, files, bank, note):
     header = tuple(dates) + ('',) * (60 - len(dates))
     for name in ('Levels', 'Growth'):
         wb.Worksheets(name).Range('E4:BL4').Value2 = (header,)
+    restated = [(serial(d), n, a, b, c, serial(f), serial(m)) for d, n, a, b, c, f, m in restatements(files)][:490]
+    ws = wb.Worksheets('Restated')
+    ws.Range('A4:G500').ClearContents()
+    if restated:
+        ws.Range(ws.Cells(4, 1), ws.Cells(3 + len(restated), 7)).Value2 = tuple(restated)
     wb.Worksheets('Control').Range('SourceNote').Value = note
     wb.Worksheets('Control').Range('RefreshedOn').Value2 = serial(dt.date.today())
     calculate(xl)
@@ -453,6 +478,10 @@ def main():
     if gaps:
         print(' released months with no file saved:', ', '.join(f'{d:%b-%y}' for d in gaps))
     print(f'Earlier figures changed: {len(changes)} (see the Change Log tab).')
+    restated = restatements(files)
+    if restated:
+        print(f' RBI restated {len(restated)} earlier figures (see the Restated tab): '
+              + ', '.join(sorted({r[1] for r in restated})))
     for item, found, expected, status in checks:
         print(f'  {status:6} {item}: {label(found)}' + (f' (expected {label(expected)})' if expected not in (None, '') else ''))
 

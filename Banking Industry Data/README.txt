@@ -48,11 +48,12 @@
 
 NBFC data: RBI's monthly releases start with May 2026. Each file also shows the same month one and two
 years earlier and the last two Marches, so Nov-25 to Feb-26 and Apr-26 have no figures.
+Where a later file shows an earlier date differently, it is listed on the workbook's 'Restated' tab (the
+October 2026 file moved some lending from other loans to commercial real estate).
 
 Files marked "RBI Bulletin copy" or "RBI website copy" hold figures copied from RBI web pages; they are not RBI downloads.
 
 Source files not found when arranged:
-    NBFC files: 2026-05 to 2026-09 (not yet downloaded on 1-Dec-2026)
     Rates files: 2020-10, 2024-08, 2025-10, 2025-11, 2026-02, and 2026-08 to 2026-10
     Sectoral files: 2020-03, 2020-04, 2025-02
     "November 2025" held the same data as December 2025, and "October 2020" the same file as November 2020.
