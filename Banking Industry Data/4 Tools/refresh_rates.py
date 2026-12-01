@@ -384,11 +384,11 @@ def main():
         try:
             name, changes, notes, checks = update_workbook(path, data, latest, args)
             break
-        except pywintypes.com_error as e:
+        except (pywintypes.com_error, AttributeError):
             # Excel sometimes rejects a call while it is busy; nothing has been saved, so start again
-            if e.hresult != -2147418111 or attempt == 3:
+            if attempt == 3:
                 raise
-            time.sleep(5)
+            time.sleep(10)
 
     if not args.no_file and os.path.dirname(path) == os.path.abspath(INBOX):
         os.remove(path)  # the filed copy now holds it

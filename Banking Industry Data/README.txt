@@ -1,13 +1,16 @@
 ﻿BANKING INDUSTRY DATA - how this folder is arranged (27-Nov-2026)
 
 1 Master Workbooks
-    SCB Fortnightly data.xlsx               bank credit, deposits, CD ratio
+    SCB Fortnightly data.xlsx               old fortnightly workbook, typed by hand; the deck still reads it
+    SCB Fortnightly data (new).xlsx         bank credit, deposits, CD ratio, filled from RBI statements;
+                                            on trial beside the old one
     Gross Bank Credit by Major Sectors.xlsx sector and industry credit
     Banks MCLR.xlsx                         old rates workbook, typed by hand; the deck no longer reads it
     Banks MCLR (new).xlsx                   lending, deposit and MCLR rates, filled from the RBI file
 
 2 RBI Source Data          (save every new RBI download here)
-    Inbox                     drop the RBI rates download here, then run the refresh script
+    Inbox                     drop RBI downloads here (rates file or fortnightly statement PDF),
+                              then run the matching refresh script
     Fortnightly Statements    name: YYYY-MM-DD SCB Statement.pdf      date = "position as on"
     Sectoral Credit           name: YYYY-MM-DD Sectoral Credit.xlsx   date = month-end of the data
     Lending and Deposit Rates name: YYYY-MM Lending and Deposit Rates.xlsx
@@ -21,6 +24,9 @@
     refresh_rates.py          refreshes "Banks MCLR (new).xlsx" from the RBI file in the Inbox
                               Close the workbook first, then run:
                               python "D:\AI Work\Banking Industry Data\4 Tools\refresh_rates.py"
+    refresh_fortnightly.py    refreshes "SCB Fortnightly data (new).xlsx" from the statement in the Inbox
+                              Close the workbook first, then run:
+                              python "D:\AI Work\Banking Industry Data\4 Tools\refresh_fortnightly.py"
     update_deck_charts.py     puts the latest charts and MCLR tables into a monthly deck;
                               the text is not changed. Close the deck first. To start a new month:
                               python "D:\AI Work\Banking Industry Data\4 Tools\update_deck_charts.py" "Monthly Banking Trend January 2027.pptx" --from "Monthly Banking Trend December 2026.pptx"
