@@ -5,10 +5,12 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-11-30T09:03:35.657Z
+  modified: 2026-12-02T10:01:42.958Z
 ---
 
 **Only valuation file (since 26-Nov-2026):** `D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx` - tabs `Banks`, `NBFCs`, hidden `Sheet1` (master ticker list). At the user's request the two source files (`NBFC Valuation Estimates.xlsx`, `Banks Valuation Estimates - New.xlsx`) were moved to the Recycle Bin (also in git history); any mention of them below is history. The user calls it the "valuation file" / "word file" / "excel file".
+
+**2-Dec-2026: TAIL BLOCKS REORDERED again (user's list; everything before CAR untouched).** NBFCs now (6 cols each): CG CRAR, CM Adj BV Rs mn, CS Adj BVPS, CY ROA, DE ROE, DK P/ABV (formula $C/CS); ends DP. Banks now (5 cols each): CT CAR, CY Tier 1, DD Adj BV, DI Adj BVPS, DN ROA, DS ROE, DX P/ABV (formula $C/DI), EC Leverage (NOT on the user's list, kept at the end like P/ABV earlier; ends EG). Done with Excel COM cut/insert of whole columns on a copy; verified 0 diffs after remap, rich data and freeze (A:C) intact. The letters in the 30-Nov entry below for these blocks are history.
 
 **30-Nov-2026: Banks tab data blocks REORDERED (second handwritten list), five columns FY24A-FY28E each from M, tab ends EG:** M NII, R PPOP (new), W PAT, AB PAT growth, AG EPS, AL NIM, AQ C/I, AV cost/avg assets (new), BA GNPA, BF NNPA, BK credit cost, BP advances, BU adv growth, BZ deposits, CE dep growth, CJ CASA, CO CD ratio (formula BP/BZ), CT CAR, CY Tier 1, DD ROA, DI ROE, DN leverage, DS Adj Book Value Rs mn (new), DX Adj BVPS, EC P/ABV (formula $C/DX; not on the list, kept at end). Older Banks column letters (e.g. "ends at DR") are history. New-block sources in each bank's ratio sheet: PPOP = "Pre-provisioning profit" row 15 (HDFC 12; SBI in Rs bn x1000); cost/avg assets = Du Pont "Less: Operating Exp" row; Adj Book Value = ABVPS x "Shares in issue" row. IndusInd, RBL, Yes have no FY28E. Utkarsh model shows Adj BV above net worth in FY27E-28E.
 
