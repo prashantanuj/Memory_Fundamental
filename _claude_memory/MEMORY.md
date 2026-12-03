@@ -84,4 +84,4 @@
 - [Ujjivan SFB model notes](ujjivan-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col S, FY27E-30E re-projected, forecast bugs fixed (borrowing-cost double count, ESOP drop), Rs 409 cr raise, PAT 13.54/16.87bn, RU TP 73 @1.5x ABV unconfirmed
 - [Utkarsh SFB model notes](utkarsh-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AA, deposits ex-accrued convention, Capital Analysis/Ratios column bugs fixed, PAT -1,238/+2,140 Mn, CRAR <15% FY28E unmodelled raise, stale CMP 11.16, TP 0.85x ABV unconfirmed
 - [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary rebuilt like-for-like, 4 banks blank, uncommitted
-- [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, assumptions awaiting user confirmation
+- [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, margin cuts softened at user request
