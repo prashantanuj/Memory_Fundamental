@@ -76,3 +76,12 @@
 - [AI Work folder arrangement](ai-work-folder-arrangement.md) — 27-Nov-2026 layout, company index tool, suggest-before-delete rule, pending cleanup
 - [Satin Creditcare notes](satin-creditcare-model-notes.md) — model, RU, concall, one pager, valuation row (27/28-Nov-2026); capital fixes 28-Nov: PAT 585/665 Cr FY27E/28E
 - [Kotak Bank model notes](kotak-bank-model-notes.md) — Q2FY27 update 27-Nov: driver block Assumptions r31-74, PAT 17.6k/21.4k cr, SOTP 514, estimates & gotchas
+- [IndusInd Bank model notes](indusind-bank-model-notes.md) — Q2FY27 full update 2-Dec: stale model rebuilt (FY26A, Q4FY26-Q2FY27, FY28E col), scanned-PDF trick, drivers, PAT 5,004/6,416 cr, open items
+- [Karnataka Bank model notes](karnataka-bank-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AV, driver cells, old 9.9% yield/negative plug fixed, PAT 17.3/19.8bn, ECL not modelled
+- [RBL Bank model notes](rbl-bank-model-notes.md) — Q2FY27 update 2-Dec: equity-raise rebasing, FY26 estimates/plugs, PAT 18.0/26.3bn, RU TP 415 @1.4x (unconfirmed), Guidance Map tab
+- [Yes Bank model notes](yes-bank-model-notes.md) — Q2FY27 update 2-Dec: column map, AT1 Supreme Court ruling kept pro forma only (not in model), PAT 41.4/51.4bn, RU TP 18.6 @1.1x unconfirmed, Guidance Map tab
+- [Jana SFB model notes](jana-sfb-model-notes.md) — Q2FY27 update 2-Dec: stale model rebuilt (FY26A, Q3FY26-Q2FY27), scanned-result/OCR gotchas, FY26 estimates, tax nil, warrants, PAT 7.15/9.82bn, RU TP 540 @1.0x unconfirmed
+- [Ujjivan SFB model notes](ujjivan-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col S, FY27E-30E re-projected, forecast bugs fixed (borrowing-cost double count, ESOP drop), Rs 409 cr raise, PAT 13.54/16.87bn, RU TP 73 @1.5x ABV unconfirmed
+- [Utkarsh SFB model notes](utkarsh-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AA, deposits ex-accrued convention, Capital Analysis/Ratios column bugs fixed, PAT -1,238/+2,140 Mn, CRAR <15% FY28E unmodelled raise, stale CMP 11.16, TP 0.85x ABV unconfirmed
+- [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary rebuilt like-for-like, 4 banks blank, uncommitted
+- [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, assumptions awaiting user confirmation
