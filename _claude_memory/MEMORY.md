@@ -87,3 +87,4 @@
 - [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, margin cuts softened at user request
 - [Result preview workflow](result-preview-workflow.md) — order: collect business updates → fill BU sheet → preview; resumes 1st week Jan-2027 (Q3FY27E)
 - [AU Small Finance Bank model](au-sfb-model-notes.md) — 4-Dec-2026: rebuilt in full Equitas tab layout, PAT 35.7/42.9bn, TP 1,065 @3.0x ABV unconfirmed; RU note done; concall note not yet done
+- [Morning Call single file](feedback-morning-call-single-file.md) — new morning meet notes go on page 1 of Morning Call.docx, never a new file
