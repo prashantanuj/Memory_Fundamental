@@ -85,4 +85,4 @@
 - [Utkarsh SFB model notes](utkarsh-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AA, deposits ex-accrued convention, Capital Analysis/Ratios column bugs fixed, PAT -1,238/+2,140 Mn, CRAR <15% FY28E unmodelled raise, stale CMP 11.16, TP 0.85x ABV unconfirmed
 - [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary rebuilt like-for-like, 4 banks blank, uncommitted
 - [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, margin cuts softened at user request
-- [Result preview workflow](result-preview-workflow.md) — Q3FY27E preview built 4-Dec-2026: files, method, scripts, open caveats
+- [Result preview workflow](result-preview-workflow.md) — order: collect business updates → fill BU sheet → preview; resumes 1st week Jan-2027 (Q3FY27E)
