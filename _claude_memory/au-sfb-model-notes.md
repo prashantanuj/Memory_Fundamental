@@ -5,7 +5,9 @@ metadata:
   type: project
 ---
 
-Model: `D:\AI Work\Banks Model\Small Finance Bank Model\AU Small Finance Bank - Model.xlsx` (Rs Mn, standalone; annual cols E..M = FY20A-FY28E, B..D hidden; Qtrly O..X = Q1FY25-Q2FY27). Rebuilt on 4-Dec-2026 by copying every tab of the Equitas SFB .xlsm (macros dropped) plus a Notes tab. Builder `D:\AI Work\_Tools\build_au_sfb_model_equitas_layout.py <output path>` reads history from the first openpyxl build kept in `_backup\`; never rerun over a hand-edited model.
+Model: `D:\AI Work\Banks Model\Private Banks Model\AU Small Finance Bank - Model.xlsx` (Rs Mn, standalone; annual cols E..M = FY20A-FY28E, B..D hidden; Qtrly O..X = Q1FY25-Q2FY27). Rebuilt on 4-Dec-2026 by copying every tab of the Equitas SFB .xlsm (macros dropped) plus a Notes tab. Builder `D:\AI Work\_Tools\build_au_sfb_model_equitas_layout.py <output path>` reads history from the first openpyxl build kept in `_backup\`; never rerun over a hand-edited model.
+
+**Classification (user, 4-Dec-2026):** AU has converted to a universal bank - treat it as a PRIVATE bank everywhere (folders, peer groups, previews, reviews, valuation). My web search the same day found only the in-principle approval (Aug-2025) and final application (Mar-2026), nothing dated after late Sep-2026; confirm the licence date from an RBI or exchange release before stating it in a note. Layout stays the Equitas one; model moved to Private Banks Model (backup too).
 
 **Why:** the user rejected the first compact 10-tab build as "not well explanatory" and asked to go through all Equitas tabs and replicate them.
 

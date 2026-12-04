@@ -5,7 +5,7 @@ import win32com.client as win32
 import openpyxl
 
 TPL = r"D:\AI Work\Banks Model\Small Finance Bank Model\Equitas Small Finance Bank - Model.xlsm"
-OLD = r"D:\AI Work\Banks Model\Small Finance Bank Model\_backup\AU Small Finance Bank - Model (first build 04Dec2026).xlsx"
+OLD = r"D:\AI Work\Banks Model\Private Banks Model\_backup\AU Small Finance Bank - Model (first build 04Dec2026).xlsx"
 OUT = sys.argv[1]
 
 AN = list('EFGHIJKLM')            # FY20..FY28E
@@ -962,7 +962,7 @@ try:
     FUND.Range('E8').Value = NAME
     for a in ('B8', 'C8', 'D8', 'F8', 'G8', 'H8', 'I8', 'J8', 'L8', 'M8', 'N8'):
         if not FUND.Range(a).HasFormula: FUND.Range(a).ClearContents()
-    FUND.Range('F8').Value = 'Small Finance Bank'
+    FUND.Range('F8').Value = 'Private Bank'
     FUND.Range('K8').Formula = '=Ratios!J6'; FUND.Range('O8').Formula = '=Ratios!J5'; FUND.Range('P8').Formula = '=Ratios!J5*Ratios!M118/10'
 
     # ============================================================== Guidance map
@@ -1024,6 +1024,7 @@ try:
         'Not modelled: equity raise (Rs 7,500 crore enabling approval), insurance commission rules, Universal Bank transition, off-book portfolio.',
         'The target multiple (Valuation!H5) is a judgement still to be confirmed. The RoE-CoE intrinsic methods on the same tab give a much lower multiple.',
         'The FY20 loan segment total (Rs 29,950 crore) adds only the segments that could be identified, so FY20 gross loans are likely understated and FY21 growth overstated.',
+        'Classification: treated as a private sector (universal) bank from 4-Dec-2026. History to date was reported under small finance bank rules; forecasts do not yet include any effect of the change (priority-sector, risk weights, capital).',
     ]
     nt.Range('A1').Value = f'{NAME} - sources, basis and caveats'; nt.Range('A1').Font.Bold = True; nt.Range('A1').Font.Size = 13
     for i, t in enumerate(notes):
