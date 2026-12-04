@@ -5,6 +5,19 @@ from data import extract, model_estimates
 clamp = lambda v, lo, hi: max(lo, min(hi, v))
 
 # name -> (driver overrides, reason)
+# Assumed Q3 change in annualised NII/loans from the Oct and Dec-2026 repo hikes, in bps (house assumption by group)
+NIM = {'Public Sector Banks':(5,'More MCLR-linked loans; slower repricing'),
+ 'Private Sector Banks':(8,'Higher repo-linked share reprices fastest; deposits lag'),
+ 'Small Finance Banks':(-3,'Largely fixed-rate loans; costlier deposits'),
+ 'Diversified NBFCs':(-5,'Funding cost rises ahead of lending rates'),
+ 'Gold Finance':(-5,'Fixed-rate short-tenor loans; bank borrowing reprices'),
+ 'Housing Finance':(-3,'Floating home loans pass through with a lag'),
+ 'MSME Finance':(-3,'Fixed-rate, high-yield book; limited near-term impact'),
+ 'Vehicle Finance':(-8,'Fixed-rate book against floating/market borrowing'),
+ 'Microfinance':(-5,'Fixed-rate loans; funding cost rises'),
+ 'Credit Cards':(-8,'Card rates sticky; funding is short-term')}
+NIM_OVR = {'Sammaan Capital':0}   # negative NII, low visibility
+
 OVR = {
  'State Bank of India': ({'oi':165000,'opb':322000,'opg':0.02,'tax':0.245}, 'Q2 had an exceptional gain and high opex; opex set near H1 average, tax at normal rate'),
  'RBL Bank': ({'lg':0.06}, 'Q2 loan jump not extrapolated'),
@@ -30,7 +43,7 @@ def drivers(x, e):
         mod = (e['advFY27']/e['advFY26'])**0.25 - 1
     lg = run if mod is None else (run + mod)/2
     lg = clamp(lg, -0.03, 0.10)
-    d = {'lg': lg, 'run': run, 'mod': mod, 'nimd': 0.0}
+    d = {'lg': lg, 'run': run, 'mod': mod, 'nimbps': NIM_OVR.get(x['name'], NIM[x['group']][0])}
     oi = [g('total',q) - g('nii',q) for q in ('Q3FY26','Q1FY27','Q2FY27')]
     med = st.median(oi)
     q2 = oi[2]
@@ -60,7 +73,7 @@ def compute(x, d):
     L3 = L2*(1+d['lg'])
     avg_g = (L2+L3)/(L1+L2) - 1
     vol = min(avg_g, d['lg'] + 0.01) if g('nii','Q2FY27') > 0 else 0
-    nii = g('nii','Q2FY27')*(1 + vol)*(1+d['nimd'])
+    nii = g('nii','Q2FY27')*(1 + vol) + d['nimbps']/10000*(L2+L3)/2/4
     opex = d['opb']*(1+d['opg'])
     ppop = nii + d['oi'] - opex
     prov = d['cc']*(L2+L3)/2/4

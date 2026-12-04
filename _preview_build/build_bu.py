@@ -2,7 +2,7 @@ import openpyxl, os
 from openpyxl.styles import Font, PatternFill
 from data import extract
 SRC='D:/AI Work/Result Preview/Q4FY26E/Business Updates Q4FY26/Banks Q4FY26 Business Updates.xlsx'
-OUTD='D:/AI Work/Result Preview/Q3FY27/Business Updates'; OUT=OUTD+'/Banks Q3FY27 Business Updates.xlsx'
+OUTD='D:/AI Work/Result Preview/Q3FY27E/Business Updates'; OUT=OUTD+'/Banks Q3FY27 Business Updates.xlsx'
 os.makedirs(OUTD,exist_ok=True)
 rv=openpyxl.load_workbook('D:/AI Work/Result Review/Review sheet - All Banks.xlsx',data_only=True,read_only=True)
 def sheet(s):

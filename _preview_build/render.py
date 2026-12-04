@@ -1,5 +1,5 @@
 import win32com.client, os, shutil, sys
-src='D:/AI Work/Result Preview/Q3FY27/Q3FY27 Result Preview_Sunidhi04122026.pptx'
+src='D:/AI Work/Result Preview/Q3FY27E/Q3FY27 Result Preview_Sunidhi04122026.pptx'
 out=os.path.abspath('img_new'); shutil.rmtree(out,ignore_errors=True); os.makedirs(out)
 shutil.copy(src,'new.pptx')
 app=win32com.client.Dispatch('PowerPoint.Application')

@@ -1,8 +1,8 @@
 import os, datetime, openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as L
-from drivers import run, OVR
-OUT='D:/AI Work/Result Preview/Q3FY27/Q3FY27E Result Preview.xlsx'
+from drivers import run, OVR, NIM, NIM_OVR
+OUT='D:/AI Work/Result Preview/Q3FY27E/Q3FY27E Result Preview.xlsx'
 VAL='D:/AI Work/Valuation Update/Banks and NBFC Valuation Estimates.xlsx'
 res=run()
 VDATE=datetime.datetime.fromtimestamp(os.path.getmtime(VAL)).strftime('%d-%b-%Y')
@@ -31,7 +31,7 @@ def title(ws,t,sub):
 wb=openpyxl.Workbook()
 shB=wb.active; shB.title='Banks Preview'
 shN=wb.create_sheet('NBFC Preview'); D=wb.create_sheet('Drivers'); I=wb.create_sheet('Inputs')
-V=wb.create_sheet('Valuation'); C=wb.create_sheet('Model Check'); N=wb.create_sheet('Notes')
+RA=wb.create_sheet('Rate Assumptions',2); V=wb.create_sheet('Valuation'); C=wb.create_sheet('Model Check'); N=wb.create_sheet('Notes')
 
 # ---------- Inputs ----------
 title(I,'Reported actuals used (Rs mn)','Blue = value taken from the company model (Quarterly tab). Loans basis differs by company - see column C.')
@@ -54,32 +54,53 @@ widths(I,[30,22,14]+[11]*18+[90]); I.freeze_panes='B5'
 
 # ---------- Drivers ----------
 title(D,'Q3FY27E drivers (Rs mn) - change the blue cells; all preview sheets update',
-      'Loan growth = average of 3-quarter run-rate and model FY27E growth. NII = Q2 NII x average-loan growth x (1 + NIM change). Credit cost = average of Q1/Q2, annualised on loans.')
-header(D,4,['Company','Loan growth QoQ','NIM change QoQ (relative)','Other income','Opex base','Opex growth QoQ','Credit cost (ann.)','Tax rate',
+      'Loan growth = average of 3-quarter run-rate and model FY27E growth. NII = Q2 NII grown with average loans, plus NIM change (bps) on average loans for one quarter. Credit cost = average of Q1/Q2, annualised on loans.')
+header(D,4,['Company','Loan growth QoQ','NIM change QoQ (bps)','Other income','Opex base','Opex growth QoQ','Credit cost (ann.)','Tax rate',
             'Loans Q3FY27E','Avg-loan growth used','NII Q3FY27E','Opex Q3FY27E','PPOP Q3FY27E','Provisions Q3FY27E','PAT Q3FY27E',
-            'Judgement / adjustment','Ref: 3Q run-rate','Ref: model FY27E implied'])
+            'Judgement / adjustment','Ref: 3Q run-rate','Ref: model FY27E implied','NIM effect on NII','NIM effect on PAT'])
 for x,e,d,c,imp in res:
     n=x['name']; r=row[n]
     put(D,r,1,n)
     for k,(key,fmt) in enumerate([('lg',PCT),(None,PCT),('oi',NUM),('opb',NUM),('opg',PCT),('cc','0.00%;(0.00%);0.00%'),('tax',PCT)]):
-        put(D,r,2+k,0 if key is None else round(d[key],6),BLUE,fmt)
+        if key is None:
+            gi=list(NIM).index(x['group'])
+            if n in NIM_OVR: put(D,r,3,NIM_OVR[n],BLUE,'+0;-0;0')
+            else: put(D,r,3,f"='Rate Assumptions'!B{5+gi}",BLK,'+0;-0;0')
+        else: put(D,r,2+k,round(d[key],6),BLUE,fmt)
     g=lambda m,q: f"Inputs!{col[(m,q)]}{r}"
     L1,L2,n2=g('loans','Q1FY27'),g('loans','Q2FY27'),g('nii','Q2FY27')
     f=[(f"={L2}*(1+B{r})",NUM),
        (f"=IF({n2}>0,MIN(({L2}+I{r})/({L1}+{L2})-1,B{r}+0.01),0)",PCT),
-       (f"={n2}*(1+J{r})*(1+C{r})",NUM),
+       (f"={n2}*(1+J{r})+C{r}/10000*({L2}+I{r})/2/4",NUM),
        (f"=E{r}*(1+F{r})",NUM),
        (f"=K{r}+D{r}-L{r}",NUM),
        (f"=G{r}*({L2}+I{r})/2/4",NUM),
        (f"=IF(M{r}>N{r},(M{r}-N{r})*(1-H{r}),M{r}-N{r})",NUM)]
     for k,(fx,fmt) in enumerate(f): put(D,r,9+k,fx,BLK,fmt)
+    put(D,r,19,f"=C{r}/10000*({L2}+I{r})/2/4",BLK,NUM)
+    put(D,r,20,f"=IF(M{r}>N{r},S{r}*(1-H{r}),S{r})",BLK,NUM)
     notes=[]
     if 'why' in d: notes.append(d['why'])
     if d.get('oi_flag') and 'oi' not in OVR.get(n,({},''))[0]: notes.append('Q2 other income unusual: 3-quarter median used')
     if d.get('opex_flag') and 'opb' not in OVR.get(n,({},''))[0]: notes.append('Q2 opex unusual: 3-quarter median used')
     put(D,r,16,'; '.join(notes))
     put(D,r,17,round(d['run'],6),BLUE,PCT); put(D,r,18,None if d['mod'] is None else round(d['mod'],6),BLUE,PCT)
-widths(D,[30,10,12,11,11,10,10,9,13,11,12,11,12,12,12,70,10,12]); D.freeze_panes='B5'; D.row_dimensions[4].height=42
+widths(D,[30,10,12,11,11,10,10,9,13,11,12,11,12,12,12,70,10,12,11,11]); D.freeze_panes='B5'; D.row_dimensions[4].height=42
+
+# ---------- Rate assumptions ----------
+title(RA,'Margin assumption for the repo hikes (+25 bps Oct-2026, +50 bps 04-Dec-2026)','Blue bps = house assumption for the QoQ change in annualised NII / loans in Q3FY27; change it here to flow through. Not derived from company disclosures.')
+header(RA,4,['Group','NIM change (bps)','NII effect (Rs mn)','PAT effect (Rs mn)','PAT effect (% of PAT Q3E)','Reasoning'])
+last_=4+len(res)
+for i,(g_,(bps,why)) in enumerate(NIM.items()):
+    r=5+i
+    put(RA,r,1,g_); put(RA,r,2,bps,BLUE,'+0;-0;0')
+    rng=f'Inputs!$B$5:$B${last_}'
+    put(RA,r,3,f'=SUMIF({rng},A{r},Drivers!$S$5:$S${last_})',BLK,NUM)
+    put(RA,r,4,f'=SUMIF({rng},A{r},Drivers!$T$5:$T${last_})',BLK,NUM)
+    put(RA,r,5,f'=D{r}/SUMIF({rng},A{r},Drivers!$O$5:$O${last_})',BLK,PCT)
+    put(RA,r,6,why)
+put(RA,6+len(NIM),1,'Sammaan Capital is set to nil on the Drivers sheet (negative NII, low visibility).',Font(name=F,size=9,italic=True),box=False)
+widths(RA,[28,16,18,18,22,60])
 
 # ---------- Preview sheets ----------
 est_ref={'NII':('K','nii'),'PPP':('M','ppop'),'PAT':('O','pat')}
@@ -161,7 +182,7 @@ title(N,'Method and caveats','')
 notes=[
  'These are model-based preview estimates made on 04-Dec-2026, before the quarter has closed and before any Q3FY27 business updates.',
  'Coverage: 28 banks and 32 NBFCs for which a company model exists.',
- 'Repo rate: raised 25 bps in Oct-2026 and 50 bps on 04-Dec-2026 (to 6.00%). No NIM change is built in; use Drivers column C to add one by company.',
+ 'Repo rate: raised 25 bps in Oct-2026 and 50 bps on 04-Dec-2026 (to 6.00%). A margin change is assumed by group (Rate Assumptions sheet); override a company in Drivers column C.',
  'Definitions differ: Cholamandalam NII = net income (total income less finance cost); SBI Card NII = interest income less finance cost; Jio loans = Jio Credit AUM.',
  'IIFL Finance quarterly figures are consolidated while the annual model is standalone.',
  'Tata Capital: model FY27E is not comparable with the consolidated quarterly (H1 is already 69% of FY27E), so the model check is not meaningful.',

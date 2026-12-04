@@ -4,10 +4,10 @@ from pptx.util import Inches as In, Pt
 from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.oxml.ns import qn
-from drivers import run
+from drivers import run, NIM, NIM_OVR
 
-OUT='D:/AI Work/Result Preview/Q3FY27/Q3FY27 Result Preview_Sunidhi04122026.pptx'
-XL='D:/AI Work/Result Preview/Q3FY27/Q3FY27E Result Preview.xlsx'
+OUT='D:/AI Work/Result Preview/Q3FY27E/Q3FY27 Result Preview_Sunidhi04122026.pptx'
+XL='D:/AI Work/Result Preview/Q3FY27E/Q3FY27E Result Preview.xlsx'
 res=run(); wv=openpyxl.load_workbook(XL,data_only=True)
 RED=RGBColor(0xD2,0x2B,0x20); HDRC=RGBColor(0xC0,0x39,0x2B); SEC=RGBColor(0xF2,0xDC,0xDB); TOT=RGBColor(0xEA,0xEA,0xEA)
 WHITE=RGBColor(255,255,255); BLACK=RGBColor(0,0,0)
@@ -132,6 +132,7 @@ text(s,0.15,4.85,9.7,1.9,[
 ],size=12)
 
 # ---------- sector view ----------
+def NE(sel): return sum(D[f"T{row[x['name']]}"].value for x in sel)
 def bullets(headline,sections):
     s=new(headline); paras=[]
     for h,bs in sections:
@@ -154,11 +155,12 @@ bullets('Credit growth remains ahead of deposits; rates have turned up',[
   'Repo-linked loan books reprice quickly, while deposit repricing follows with a lag; this should support bank margins in the near term.',
   'Fixed-rate lenders reliant on bank borrowing and market debt (several NBFCs and HFCs) face rising cost of funds with a slower pass-through.',
   'Treasury gains are likely to stay subdued as bond yields rise.',
-  'Our estimates do not yet build in any margin change from the hikes; management commentary on this is the key monitorable.']),
+  f"We assume a QoQ margin change of +{NIM['Private Sector Banks'][0]} bps for private banks, +{NIM['Public Sector Banks'][0]} bps for PSU banks, {NIM['Small Finance Banks'][0]} bps for SFBs and {max(v[0] for k,v in NIM.items() if 'Banks' not in k)} to {min(v[0] for v in NIM.values())} bps for non-banks (annualised, on loans); management commentary is the key monitorable." ]),
 ])
 bullets('Core income drives the quarter; watch margins and asset quality',[
  ('Net interest income and margins',[
-  'NII growth is mainly volume-led in our estimates, with NIM held at the Q2FY27 level.',
+  'NII growth is mainly volume-led, with a modest rate-hike effect: margins up for banks led by private lenders, down for SFBs and most NBFCs.',
+  f'The margin assumption adds about Rs {NE(banks):,.0f} mn ({NE(banks)/total(banks,"pat")[0]*100:.1f}%) to bank PAT and takes about Rs {-NE(nbfc):,.0f} mn ({-NE(nbfc)/total(nbfc,"pat")[0]*100:.1f}%) off NBFC PAT in Q3.',
   'Credit growth above deposit growth keeps competition for deposits high; CASA ratio and bulk-deposit reliance need to be tracked.']),
  ('Other income and operating cost',[
   'Where Q2FY27 other income was unusually high or low, we use a three-quarter median or a stated adjustment instead of extrapolating it.',
@@ -286,12 +288,17 @@ def direction(g):
     if g is None: return 'not comparable'
     if abs(g)<0.005: return 'be flat'
     return f"{'grow' if g>0 else 'decline'} {abs(g)*100:.0f}%"
+def dict_bps(x): return NIM_OVR.get(x["name"],NIM[x["group"]][0])
 def remarks(x):
     n=x['name']; q=Q[n]; bank=x['kind']=='Bank'
     lab='Loans' if bank else ('AUM' if 'AUM' in x['basis'] else ('Receivables' if x['basis']=='Receivables' else 'Loans'))
     out=[f"{lab}: {pc(gr(q['loans'],x[('loans','Q3FY26')]))} YoY, {pc(gr(q['loans'],x[('loans','Q2FY27')]),1)} QoQ."]
     ny,nq=gr(q['nii'],x[('nii','Q3FY26')]),gr(q['nii'],x[('nii','Q2FY27')])
-    if q['nii']>0 and ny is not None: out.append(f"NII to {direction(ny)} YoY ({pc(nq)} QoQ), driven by volume.")
+    if q['nii']>0 and ny is not None:
+        bps=D[f"C{row[n]}"].value
+        if not isinstance(bps,(int,float)): bps=dict_bps(x)
+        nimtxt=f"NIM {bps:+.0f} bps QoQ assumed" if bps else "no NIM change assumed"
+        out.append(f"NII to {direction(ny)} YoY ({pc(nq)} QoQ); {nimtxt}.")
     else: out.append(f"NII expected at Rs {num(q['nii'])} mn; other income carries the P&L.")
     py=gr(q['ppop'],x[('ppop','Q3FY26')])
     out.append(f"PPoP Rs {num(q['ppop'])} mn ({pc(py)} YoY); other income Rs {num(q['oi'])} mn vs Rs {num(x[('total','Q2FY27')]-x[('nii','Q2FY27')])} mn in Q2." if abs(q['oi'])>1 else f"PPoP Rs {num(q['ppop'])} mn ({pc(py)} YoY).")
