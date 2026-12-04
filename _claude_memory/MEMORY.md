@@ -86,4 +86,4 @@
 - [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary rebuilt like-for-like, 4 banks blank, uncommitted
 - [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, margin cuts softened at user request
 - [Result preview workflow](result-preview-workflow.md) — order: collect business updates → fill BU sheet → preview; resumes 1st week Jan-2027 (Q3FY27E)
-- [AU Small Finance Bank model](au-sfb-model-notes.md) — new model 4-Dec-2026: builder, PAT 35.7/42.9bn, TP 1,065 @3.0x ABV unconfirmed; RU note done; concall note not yet done
+- [AU Small Finance Bank model](au-sfb-model-notes.md) — 4-Dec-2026: rebuilt in full Equitas tab layout, PAT 35.7/42.9bn, TP 1,065 @3.0x ABV unconfirmed; RU note done; concall note not yet done

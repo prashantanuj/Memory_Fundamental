@@ -5,12 +5,14 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 703cac3b-0044-40fe-b166-cf9af1f7f904
-  modified: 2026-12-02T17:49:28.094Z
+  modified: 2026-12-04T07:43:07.932Z
 ---
 
 `D:\AI Work\Result Review\Review sheet - All Banks.xlsx` rolled to Q2FY27 on 2-Dec-2026 (backup `_backup\Review sheet - All Banks (pre-Q2FY27 roll).xlsx`). NOT committed.
 
-**Layout:** every metric tab has header row 3, Public rows 5-16 (total 17), Private rows 20-36 (total 37), all banks 38; Q1FY21=B ... Q1FY27=Z, Q2FY27=AA (Q2FY26=W). Units Rs Mn; ratios stored as whole % (NIM 2 dp). Derived tabs (PCR 2, CD Ratio, RWA, RWA to Total Asset, Total Capital, Impaired) and all totals are formulas, extended by FormulaR1C1 copy Z->AA.
+**4-Dec-2026:** IOB, UCO, Punjab & Sind and IDBI removed from all tabs (backup `_backup\Review sheet - All Banks (pre-PSB-IDBI-removal).xlsx`); freeze panes at B4 on all metric tabs. Summary totals unchanged. Only AU SFB now has no history. NOT committed.
+
+**Layout (after 4-Dec):** every metric tab has header row 3, Public rows 5-13 (total 14), Private rows 17-28 (total 29), all banks 30; Q1FY21=B ... Q1FY27=Z, Q2FY27=AA (Q2FY26=W). Units Rs Mn; ratios stored as whole % (NIM 2 dp). Derived tabs (PCR 2, CD Ratio, RWA, RWA to Total Asset, Total Capital, Impaired) and all totals are formulas, extended by FormulaR1C1 copy Z->AA.
 
 **Method (reusable):** dump each bank model's Qtrly sheet via Excel COM, then find the source row per bank/tab by reproducing the existing Q1FY27 + Q4FY26 sheet values (scale 1/10/100/1000, ratio rounding) -> read the next quarter's column (step 1; Axis/Federal/ICICI step 4). Writes done via Excel COM, not openpyxl.
 
