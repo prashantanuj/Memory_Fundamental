@@ -17,4 +17,4 @@ Results: PAT 35,669 / 42,937 Mn (FY27E/28E); NII 117.7 / 142.9bn; RoAA 1.66% / 1
 
 Gotchas: reported NNPA nets Rs 41 cr floating provision from FY22; Fincare merger 1-Apr-2024; 1:1 bonus FY23; no average-total-asset drivers in forecast (circular); balances with RBI is the BS plug; FY20 loan segment total (Rs 29,950 cr) adds only identified segments. Assumed: savings rate 5.0%, beta 1.0, template CRR/SLR. Not modelled: Rs 7,500 cr equity enabling resolution, insurance-commission draft, Universal Bank transition. Mgmt: loan growth ~25%, credit cost ~90bps FY27. ~1.8% RoA came from a questioner, not guidance.
 
-RU note done (Result Update\Q2FY27 Result Update\Small Finance Banks\AU Small Finance Bank); figures unchanged by the rebuild. Not done: Q2FY27 concall takeaways, valuation-file row.
+RU note done (Result Update\Q2FY27 Result Update\Banks\AU Small Finance Bank); figures unchanged by the rebuild. Not done: Q2FY27 concall takeaways, valuation-file row.
