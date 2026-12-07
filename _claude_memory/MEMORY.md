@@ -93,3 +93,4 @@
 - [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; data + model done (PAT 455/560/647 cr), IPO note drafted (UNRATED) awaiting review, issue opens 9-Dec
 - [IPO/new models: full house layout](feedback-ipo-model-house-layout.md) — PL, BS, Ratios must replicate the existing NBFC models, never compact
 - [No internal format labels](feedback-no-internal-format-labels.md) — reports say "FINANCIALS" and "our estimates", never "HOUSE NBFC FORMAT"
+- [IPO workflow](ipo-note-workflow.md) — follow for every new IPO: folder layout, documents, data, model, write-up, style rules, stage-by-stage approval
