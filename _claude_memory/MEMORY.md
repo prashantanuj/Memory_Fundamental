@@ -91,3 +91,4 @@
 - [IDFC First Bank model](idfc-first-bank-model-notes.md) — built 7-Dec-2026; PAT 4,679/6,259 cr FY27E/28E, Rs 7,500 cr raise modelled, TP 101 @1.5x ABV unconfirmed
 - [Active bank coverage](active-bank-coverage.md) — ICICI, Axis, HDFC, SIB, Federal, CUB, SBI carry targets (from latest result note); all other banks NR
 - [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; data + model done (PAT 455/560/647 cr), IPO note drafted (UNRATED) awaiting review, issue opens 9-Dec
+- [IPO/new models: full house layout](feedback-ipo-model-house-layout.md) — PL, BS, Ratios must replicate the existing NBFC models, never compact

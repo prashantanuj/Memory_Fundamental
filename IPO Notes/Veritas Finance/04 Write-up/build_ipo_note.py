@@ -377,11 +377,11 @@ table([
 ], first=3.1)
 note("Post-issue net worth adds the Rs 900 cr fresh issue before issue costs.")
 
-pat, bv, abv = row("PL", "Profit after tax"), row("Ratios", "Book value per share (Rs)"), \
-    row("Ratios", "Adjusted book value per share (Rs)")
-roa = row("Ratios", "Return on average assets (RoA)")
-roe = row("Ratios", "Return on average equity (RoE)")
-aum = [v / 10 for v in row("Ratios", "Gross AUM")]
+pat, bv, abv = row("PL", "Profit After Tax (PAT = PBT - Tax)"), row("Ratios", "Book Value per Share (Rs)"), \
+    row("Ratios", "Adj Book Value (Rs/sh) = (Net Worth - Net Stage 3) / Shares")
+roa = row("Ratios", "ROAA")
+roe = row("Ratios", "ROAE (%) = ROAA x Leverage")
+aum = [v / 10 for v in row("Ratios", "Memo: Gross AUM")]
 table([
     ["House estimates (Rs cr)", "FY26A", "FY27E", "FY28E", "FY29E"],
     ["Gross AUM"] + [fmt(v, "n") for v in aum[2:]],
@@ -436,75 +436,49 @@ for lead, text in (
 head("FINANCIALS - HOUSE NBFC FORMAT")
 
 
-def block(title, spec):
-    rows = [["Rs Mn" if title in ("Profit and Loss", "Balance Sheet") else "Metric"] + YEARS]
-    for label, tab, key, kind, scale in spec:
-        vals = row(tab, key)
-        rows.append([label] + [fmt(v * scale if isinstance(v, (int, float)) else v, kind) for v in vals])
+SHORT = {
+    "Adj Book Value (Rs/sh) = (Net Worth - Net Stage 3) / Shares": "Adjusted BVPS (Rs)",
+    "Yield on Advances (% , loan interest / average net advances)": "Yield on advances",
+    "Cost of Funds (%, finance cost ex lease / average borrowings)": "Cost of funds",
+    "Spread (%) = Yield on Advances - Cost of Funds": "Spread",
+    "NIM (%) = NII / average Interest Earning Assets": "NIM (on interest earning assets)",
+    "ROAA (%) = PAT / average Total Assets": "RoAA",
+    "ROAE (%) = PAT / average Net Worth": "RoAE",
+    "ROAE (%) = ROAA x Leverage": "RoAE",
+}
+
+
+def ratio_blocks():
+    """Every block of the model's Ratios tab, in order."""
+    ws = wb["Ratios"]
+    blocks = []
+    for r in range(6, ws.max_row + 1):
+        label = ws.cell(r, 1).value
+        if label is None:
+            continue
+        if ws.cell(r, 2).value == "FY24A":
+            blocks.append((label, [[label] + YEARS]))
+            continue
+        cells = [ws.cell(r, j) for j in range(2, 8)]
+        if all(c.value is None for c in cells) or label.startswith("Market cap"):
+            continue
+        if label == "P/E (x)":
+            blocks[-1][1].append(["P/E on post-issue mcap (x)"] + [fmt(5508.1 / v, "d") for v in pat])
+            continue
+        out = []
+        for c in cells:
+            f = c.number_format
+            kind = "p" if "%" in f else "x" if '"x"' in f else "d" if f == "#,##0.00" else "n"
+            out.append(c.value if isinstance(c.value, str) else fmt(c.value, kind))
+        blocks[-1][1].append([SHORT.get(label, label)] + out)
+    return blocks
+
+
+for title, rows in ratio_blocks():
+    rows[0][0] = "Rs Mn" if "(Rs Mn)" in title else "Metric"
     table(rows, first=2.5, size=8, title=title)
-
-
-block("Profit and Loss", [(a, "Ratios", a, "n", 1) for a in (
-    "Interest income", "Finance costs", "Net interest income", "Net total income", "Operating expenses", "PPOP",
-    "Impairment", "Profit before tax", "Profit after tax")])
-block("Balance Sheet", [(a, "Ratios", a, "n", 1) for a in (
-    "Net worth", "Borrowings", "Net loans", "Gross AUM", "Total assets")])
-
-
-def growth_rows():
-    rows = [["Metric"] + YEARS]
-    r = wb["Ratios"]
-    start = next(i for i, x in enumerate(r.iter_rows(values_only=True), 1) if x[0] == "Growth (YoY)")
-    for i in range(start + 1, start + 8):
-        rows.append([r.cell(i, 1).value] + [fmt(r.cell(i, j).value, "p") for j in range(2, 8)])
-    return rows
-
-
-table(growth_rows(), first=2.5, size=8, title="Growth Matrix")
-block("Asset Quality", [
-    ("Gross Stage 3", "Asset Quality", "Gross Stage 3 (GNPA) %", "p", 1),
-    ("Net Stage 3", "Asset Quality", "Net Stage 3 (NNPA) %", "p", 1),
-    ("Stage 2", "Asset Quality", "Stage 2 %", "p", 1),
-    ("Provision coverage (Stage 3)", "Asset Quality", "Stage 3 provision coverage (PCR)", "p", 1),
-    ("Credit cost / avg AUM", "Asset Quality", "Credit cost / average gross AUM", "p", 1),
-])
-block("Yields, Costs and Margins", [
-    ("Yield on avg AUM", "Ratios", "Yield on average gross AUM", "p", 1),
-    ("Cost of borrowings", "Ratios", "Cost of borrowings", "p", 1),
-    ("Spread", "Ratios", "Spread", "p", 1),
-    ("NIM (on avg AUM)", "Ratios", "NIM (NII / average gross AUM)", "p", 1),
-])
-block("Other Operating Indicators", [
-    ("Cost to net total income", "Ratios", "Cost to net total income", "p", 1),
-    ("Opex / avg AUM", "Ratios", "Opex / average gross AUM", "p", 1),
-    ("Debt / equity (x)", "Capital Adequacy", "Debt / equity (x)", "x", 1),
-])
-block("Capital Adequacy", [
-    ("CRAR (all Tier I)", "Capital Adequacy", "CRAR %", "p", 1),
-    ("Total assets / net worth", "Capital Adequacy", "Total assets / net worth (x)", "x", 1),
-])
-vt = [["Metric"] + YEARS]
-for label, vals in (("EPS (Rs)", row("Ratios", "EPS (Rs)")), ("Book value per share (Rs)", bv),
-                    ("Adjusted BVPS (Rs)", abv)):
-    vt.append([label] + [fmt(v, "d") for v in vals])
-vt.append(["P/BV at Rs 351 (x)"] + [fmt(351 / v, "d") for v in bv])
-vt.append(["P/ABV at Rs 351 (x)"] + [fmt(351 / v, "d") for v in abv])
-vt.append(["P/E at Rs 351 (x)"] + [fmt(5508.1 / v, "d") for v in pat])
-table(vt, first=2.5, size=8, title="Valuation Table")
-note("P/E uses the post-issue market cap of Rs 5,508 cr; P/BV and P/ABV use per-share book of each year.")
-dp = [["Metric"] + YEARS]
-for label, key, nth, kind in (
-    ("Net interest income", "Net interest income", 3, "p"),
-    ("Other net income", "Other net income", 1, "p"),
-    ("less: Operating expenses", "less: Operating expenses", 1, "p"),
-    ("less: Credit cost", "less: Credit cost", 1, "p"),
-    ("less: Tax", "less: Tax", 1, "p"),
-    ("RoA", "Return on average assets (RoA)", 1, "p"),
-    ("Leverage (x)", "Leverage (average assets / average net worth)", 1, "x"),
-    ("RoE", "Return on average equity (RoE)", 1, "p"),
-):
-    dp.append([label] + [fmt(v, kind) for v in row("Ratios", key, nth)])
-table(dp, first=2.5, size=8, title="DuPont (% of average total assets)")
+note("FY24A averages need the FY23 balance sheet, which is not in the model; blank cells reflect this. P/BV and P/ABV "
+     "are at Rs 351 on each year's book; FY24A-26A are pre-issue.")
 
 head("DISCLAIMER")
 para("This note is prepared for internal research use from the Red Herring Prospectus of Veritas Finance Limited dated "

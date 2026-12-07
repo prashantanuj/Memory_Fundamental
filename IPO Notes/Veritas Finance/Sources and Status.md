@@ -38,4 +38,5 @@ Next: write-up in `04 Write-up`.
 ## Write-up (7-Dec-2026)
 `04 Write-up/Veritas Finance IPO Note 07-12-2026.docx` (5 pages; rebuild with build_ipo_note.py, which reads the model).
 Marked UNRATED, no target price. The valuation view (price reasonable, not demanding) is a draft for review.
-Open: the model file still has the old industry-report wording in one note on Disbursement-AUM (file was open in Excel; fixed in the build script).
+
+7-Dec (later): PL, BS and Ratios rebuilt in the house layout of the Five-Star model (user feedback). NII = total interest income less finance costs; detailed equity, borrowings and asset lines. Estimates unchanged. Note tables updated to match.
