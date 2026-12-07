@@ -90,4 +90,4 @@
 - [Morning Call single file](feedback-morning-call-single-file.md) — new morning meet notes go on page 1 of Morning Call.docx, never a new file
 - [IDFC First Bank model](idfc-first-bank-model-notes.md) — built 7-Dec-2026; PAT 4,679/6,259 cr FY27E/28E, Rs 7,500 cr raise modelled, TP 101 @1.5x ABV unconfirmed
 - [Active bank coverage](active-bank-coverage.md) — ICICI, Axis, HDFC, SIB, Federal, CUB, SBI carry targets (from latest result note); all other banks NR
-- [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; documents + data workbook done, issue opens 9-Dec, model next
+- [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; data + model done (PAT 455/560/647 cr), write-up next, issue opens 9-Dec

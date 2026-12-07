@@ -13,3 +13,5 @@ User started IPO work on 7-Dec-2026, first name Veritas Finance Ltd. User asked 
 7-Dec: DRHP of 29-Jul-2026 downloaded from SEBI. RHP of 3-Dec-2026 (572 pages) downloaded from the company site after user OK'd the "located in India" confirmation; build the model on the RHP. No analyst presentation found publicly. Issue opens 9-Dec-2026.
 
 7-Dec: data workbook built in `02 Data Collection` (13 tabs, Rs cr, FY24-FY26 + H1FY26/H1FY27, Checks tab all zero). Band Rs 333-351; at cap post-money mcap Rs 5,508 cr, P/BV 1.30x, FY26 P/E 16.7x (ad quotes 14.05x pre-money). Ad quotes peer P/E 15.83x vs RHP 15.54x. Model not started.
+
+7-Dec: model built (`03 Model`, build_veritas_model.py regenerates; 10 tabs, FY27E-29E; hand edits in the xlsx are lost on rebuild except Ratios!B3). PAT Rs 455/560/647 cr, RoE ~12%, at Rs 351: FY28E P/E 9.8x, P/ABV 1.14x. Assumptions not yet confirmed by user; no target/recommendation set. Next: write-up.
