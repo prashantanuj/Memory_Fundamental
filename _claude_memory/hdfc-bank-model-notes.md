@@ -14,4 +14,4 @@ RU page-1: `HDFC Bank_Q2FY27RU_Write Up.docx` (cloned from SIB write-up format, 
 2026-10-21 later: RoA held (PAT 808.6/945.8), opex trimmed to C/I 38.0% FY27E (opex 748.7bn +3.0%, k=0.577 scaling on PL X55/X58 growth), NIM trimmed to 3.37/3.48% (adv yield 8.45/8.47%). RU note NOT yet updated to this.
 
 ## 7-Dec-2026: per-share history restated for the 1:1 bonus
-Ratios row 114 and PL row 101 FY07-FY25 now = BS shares x2 (x4 for FY14-15, still on Rs 2 FV); old x5 on FY07-11 removed; DPS history (PL row 104) restated. FY26A-28E and rupee amounts unchanged. Valuation sheet HDFC FY24A-25A EPS/ABVPS updated and Banks PDF rebuilt. Backup in Private Banks Model\_backup. Open: PL FY12 dividend amount (I105 = 20,182 Mn) looks about double; kept as it was.
+Ratios row 114 and PL row 101 FY07-FY25 now = BS shares x2 (x4 for FY14-15, still on Rs 2 FV); old x5 on FY07-11 removed; DPS history (PL row 104) restated. FY26A-28E and rupee amounts unchanged. Valuation sheet HDFC FY24A-25A EPS/ABVPS updated and Banks PDF rebuilt. Backup in Private Banks Model\_backup. FY12 dividend amount fixed same day (PL I105 now =I104*I101 = 10,091 Mn; payout 19.5%).
