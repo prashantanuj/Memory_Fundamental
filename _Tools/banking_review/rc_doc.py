@@ -39,6 +39,10 @@ n = {k: SUMV(r, 2) for k, r in (("pub", 34), ("pvt", 35), ("all", 36))}
 ci = L("ci"); ci_q = (ci - L("ci", "All banks", -2)) * 100; ci_y = (ci - L("ci", "All banks", -5)) * 100
 pp = L("prov_ppp"); pp_q1 = L("prov_ppp", "All banks", -2); pp_y = L("prov_ppp", "All banks", -5)
 pcr = L("pcr"); sl = L("slip_ratio"); slabs = M["slip_abs"]["All banks"]; red = M["red"]; ga = M["gnpa_abs"]["All banks"]
+# Target = latest quarterly result note (Q2FY27 RU). All other banks are Not Rated.
+ACTIVE = {"ICICI Bank": 1795, "HDFC Bank": 1012, "Axis Bank": 1570, "Federal Bank": 397, "City Union Bank": 260, "South Indian Bank": 63, "State Bank of India": 1257}
+assert set(ACTIVE) <= {x["name"] for x in VAL}
+for x in VAL: x["tp"] = ACTIVE.get(x["name"])
 vup = sorted([(d_["name"], (d_["tp"] / d_["cmp"] - 1) * 100) for d_ in VAL if isinstance(d_["tp"], (int, float)) and isinstance(d_["cmp"], (int, float))], key=lambda x: -x[1])
 RES3, PA, CNT = pickle.load(open("res3.pkl", "rb"))
 NB, NPU, NPV = len(ALL), len(PUB), len(PVT)
@@ -154,10 +158,10 @@ bullet(right, "Asset quality at its best in our ten-quarter series",
        f"GNPA fell to {g['all']:.2f}% ({abs(gq):.0f} bps qoq, {abs(gy):.0f} bps yoy) \u2013 {g['pub']:.2f}% for public and {g['pvt']:.2f}% for private banks \u2013 and NNPA to {n['all']:.2f}%. Provision coverage was {pcr:.1f}%. "
        f"The annualised gross slippage ratio eased to {sl:.2f}% from {L('slip_ratio','All banks',-2):.2f}% in Q1FY27, with absolute slippages of \u20b9{slabs[-1]:,.0f}bn (\u20b9{slabs[-2]:,.0f}bn in Q1) against recoveries, upgrades and write-offs of \u20b9{red[-1]:,.0f}bn. "
        f"The stock of gross NPAs in our universe is \u20b9{ga[-1]/1000:.2f}tn, {abs(ga[-1]/ga[-5]-1)*100:.0f}% lower than a year ago.")
-vtop = vup[:4]
+vtop = vup[:3]
 bullet(right, "Positive outlook; valuations leave room in select names",
        "Double-digit credit growth with benign credit costs should keep sector earnings growing, while CASA dilution and private bank NIM compression cap upside to return ratios. "
-       f"Across the banks in our valuation file that carry a target price, implied upside is highest for {vtop[0][0]} ({vtop[0][1]:.0f}%), {vtop[1][0]} ({vtop[1][1]:.0f}%), {vtop[2][0]} ({vtop[2][1]:.0f}%) and {vtop[3][0]} ({vtop[3][1]:.0f}%). "
+       f"Among the seven banks in our active coverage, implied upside is highest for {vtop[0][0]} ({vtop[0][1]:.0f}%), {vtop[1][0]} ({vtop[1][1]:.0f}%) and {vtop[2][0]} ({vtop[2][1]:.0f}%). "
        f"Exhibits cover all {NB} banks, except where a data gap is noted at the end of this report.")
 # ------------------------------------------------ exhibits
 EX = [
@@ -236,7 +240,7 @@ for t_, txt, keys in sections:
 para(d, "Valuation: banks with good return ratios still trade at a discount", 10, True, BLK, space_after=1, space_before=4).paragraph_format.keep_with_next = True
 hi = sorted([x for x in VAL if isinstance(x["roe27"], (int, float)) and x["roe27"] > 0.14 and isinstance(x["pabv27"], (int, float)) and x["pabv27"] < 1.6], key=lambda x: -x["roe27"])
 pv_ = para(d, "On our FY27E estimates, " + ", ".join(f"{x['name']} ({x['roe27']*100:.0f}% RoAE, {x['pabv27']:.1f}x P/ABV)" for x in hi[:5]) +
-     " combine a mid-teens return ratio with a P/ABV below 1.6x, while the large private franchises trade at 2.0\u20133.4x. The valuation summary lists estimates for all banks covered, with target prices where one is set.", 8.5, space_after=3)
+     " combine a mid-teens return ratio with a P/ABV below 1.6x, while the large private franchises trade at 2.0\u20133.4x. The valuation summary lists estimates for all banks in this review; target prices are given only for the seven banks in our active coverage, and the others are Not Rated (NR).", 8.5, space_after=3)
 pv_.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY; pv_.paragraph_format.keep_with_next = True
 exhibit_pair(["e29_val_pvt", "e30_val_pub"], first=True)
 exhibit_pair(["e31_pabv_roe_pvt", "e32_pabv_roe_pub"], first=True)
@@ -258,7 +262,7 @@ def addrow(label, x=None):
         row[0].merge(row[-1]); p = row[0].paragraphs[0]; p.paragraph_format.space_after = Pt(0); r = p.add_run(label); r.bold = True; r.font.size = Pt(7); shade(row[0], "EDE8E1"); return
     fm = lambda y, k: (f"{y:,.0f}" if y >= 100 else f"{y:,.1f}")
     na = lambda k, f: f(x[k]) if isinstance(x[k], (int, float)) else "NA"
-    vals = [label, fm(x["cmp"], 0), (fm(x["tp"], 0) if x["tp"] else "–"), (f"{(x['tp']/x['cmp']-1)*100:.0f}%" if x["tp"] else "–"), f"{x['abv27']:,.1f}", na("abv28", lambda y: f"{y:,.1f}"), f"{x['pabv27']:.1f}", na("pabv28", lambda y: f"{y:.1f}"),
+    vals = [label, fm(x["cmp"], 0), (fm(x["tp"], 0) if x["tp"] else "NR"), (f"{(x['tp']/x['cmp']-1)*100:.0f}%" if x["tp"] else "–"), f"{x['abv27']:,.1f}", na("abv28", lambda y: f"{y:,.1f}"), f"{x['pabv27']:.1f}", na("pabv28", lambda y: f"{y:.1f}"),
             f"{x['roa27']*100:.1f}%", na("roa28", lambda y: f"{y*100:.1f}%"), f"{x['roe27']*100:.1f}%", na("roe28", lambda y: f"{y*100:.1f}%")]
     for j, s_ in enumerate(vals):
         p = row[j].paragraphs[0]; p.paragraph_format.space_after = Pt(0); p.paragraph_format.space_before = Pt(0); r = p.add_run(s_); r.font.size = Pt(6.5); r.bold = (j == 0)
@@ -268,7 +272,7 @@ for seg, lab in (("Private", "Private sector"), ("Public", "Public sector")):
     for x in tv:
         if x["seg"] == seg and all(isinstance(x[k], (int, float)) for k in ("abv27", "pabv27", "roa27", "roe27")): addrow(x["name"].replace(" Ltd.", ""), x)
 fixed(t, [1.25] + [0.57] * 11)
-para(d, "Source: Company, Sunidhi Research. CMP as per our valuation file (2 December 2026); target prices from our bank models, in some cases on a prior valuation date. AU Bank CMP, target and estimates, and IDFC First Bank estimates, are from the bank models. A dash means no target price is set. ABV = adjusted book value per share; RoAA/RoAE on average balances.", 6.5, italic=True, space_after=2, space_before=2)
+para(d, "Source: Company, Sunidhi Research. CMP as per our valuation file (2 December 2026); target prices are as per our latest quarterly result update on each bank, and upside is on the CMP shown. NR = Not Rated (not in active coverage). AU Bank CMP and estimates, and IDFC First Bank estimates, are from the bank models. ABV = adjusted book value per share; RoAA/RoAE on average balances.", 6.5, italic=True, space_after=2, space_before=2)
 para(d, f"Note: Exhibits are built from the quarterly results of the banks in our review workbook. The front-page table and growth exhibits cover all {NB} banks ({NPU} public, {NPV} private). "
      f"Where a bank lacks a figure for any quarter from Q1FY25 it is left out of that series: RWA uses {M['rwa_n']['All banks']} banks (Kotak Mahindra Bank and IDFC First Bank excluded), and the slippage and reduction series use {len(M['red_banks'])} banks (IDFC First Bank excluded). "
      "IDBI Bank, Indian Overseas Bank, UCO Bank, Punjab & Sind Bank, IndusInd Bank and Yes Bank are not covered in this edition. AU Small Finance Bank is treated as a private sector bank; its interest-earning assets are implied from reported NIM, and its FY25 base is after the Fincare merger. IDFC First Bank's quarterly advances include credit substitutes.", 6.5, italic=True)
