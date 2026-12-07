@@ -1,6 +1,6 @@
 ---
 name: ipo-note-workflow
-description: "Standard IPO workflow (documents, data collection, model, write-up) with the user's preferences; follow for every new IPO in D:\\AI Work\\IPO Notes"
+description: "Standard NBFC IPO workflow (documents, data collection, model, write-up) with the user's preferences; follow for every new NBFC or HFC lender IPO in D:\\AI Work\\IPO Notes"
 metadata:
   node_type: memory
   type: project
@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-07T11:02:37.246Z
 ---
 
-Set up on the Veritas Finance IPO (7-Dec-2026, see [[veritas-finance-ipo]]). The user asked on that date to keep this as the IPO workflow. Go step by step: finish a stage, report, and wait for the user's go-ahead before the next.
+Set up on the Veritas Finance IPO (7-Dec-2026, see [[veritas-finance-ipo]]). The user asked on that date to keep this as the IPO workflow for NBFCs. For a non-lending company (broker, insurer, platform) the folder stages and style rules still help, but the model layout and ratios do not carry over; confirm the format with the user first. Go step by step: finish a stage, report, and wait for the user's go-ahead before the next.
 
 **Folder:** `D:\AI Work\IPO Notes\<Company>\` with `01 Offer Documents`, `02 Data Collection`, `03 Model`, `04 Write-up`, plus `Sources and Status.md`. Everything for the IPO stays inside it. Offer-document PDFs stay git-ignored.
 
