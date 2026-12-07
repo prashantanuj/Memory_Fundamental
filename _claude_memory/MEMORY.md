@@ -88,3 +88,4 @@
 - [Result preview workflow](result-preview-workflow.md) — order: collect business updates → fill BU sheet → preview; resumes 1st week Jan-2027 (Q3FY27E)
 - [AU Bank model (treat as PRIVATE bank)](au-sfb-model-notes.md) — converted to universal bank; model now in Private Banks Model; PAT 35.7/42.9bn, TP 1,065 @3.0x ABV unconfirmed; concall note not done
 - [Morning Call single file](feedback-morning-call-single-file.md) — new morning meet notes go on page 1 of Morning Call.docx, never a new file
+- [IDFC First Bank model](idfc-first-bank-model-notes.md) — built 7-Dec-2026; PAT 4,679/6,259 cr FY27E/28E, Rs 7,500 cr raise modelled, TP 101 @1.5x ABV unconfirmed
