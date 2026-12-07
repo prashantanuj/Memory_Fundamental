@@ -10,3 +10,5 @@ For any new NBFC / IPO model, PL, BS and Ratios must follow the full layout of t
 **Why:** on 7-Dec-2026 the user rejected the compact Veritas model ("PL is not in our format", "BS is also very short", ratios need to be replicated).
 
 **How to apply:** before writing a build script, dump the PL/BS/Ratios labels of an existing house model and replicate them. See [[nbfc-financial-model-workflow]].
+
+Freeze panes (user, 7-Dec-2026): freeze rows above row 4 and column A (cell B4) on every tab.

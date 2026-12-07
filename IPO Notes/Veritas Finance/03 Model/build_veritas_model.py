@@ -651,7 +651,7 @@ es.note('Yellow cells on the driver tabs are forecast inputs. FY24A-26A multiple
 
 resolve()
 for ws in wb.worksheets:
-    ws.freeze_panes = 'B3' if ws.title != 'Executive Summary' else None
+    ws.freeze_panes = 'B4' if ws.title != 'Executive Summary' else None
     ws.page_setup.orientation = 'landscape'
     ws.page_setup.fitToWidth = 1
     ws.page_setup.fitToHeight = 0
