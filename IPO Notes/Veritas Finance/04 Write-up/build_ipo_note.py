@@ -215,7 +215,7 @@ for text in (
     "Capital adequacy of 29.1%, all Tier I, is before the fresh issue. The company has no identifiable promoter.",
 ):
     cell_line(right, "", text, 8.5, justify=True)
-note("Source: RHP dated 3-Dec-2026, price band advertisement and house estimates. Allotment and listing dates are "
+note("Source: RHP dated 3-Dec-2026, price band advertisement and our estimates. Allotment and listing dates are "
      "indicative. Market cap and share count are shown at floor and cap price.")
 
 # ---------------- ownership and management ----------------
@@ -362,7 +362,7 @@ head("IPO STRUCTURE AND USE OF PROCEEDS")
 para("The offer of Rs 1,184 cr at the cap price has a fresh issue of Rs 900 cr and an offer for sale of Rs 284 cr by "
      "existing shareholders. Net proceeds of the fresh issue will augment the capital base for onward lending. There "
      "is no pre-IPO placement. No dividend was paid from FY24 to H1FY27, and we assume none over the forecast period. "
-     "Our model takes issue costs of Rs 36 cr to the company (house assumption).")
+     "We assume issue costs of Rs 36 cr to the company.")
 
 head("VALUATION")
 table([
@@ -383,7 +383,7 @@ roa = row("Ratios", "ROAA")
 roe = row("Ratios", "ROAE (%) = ROAA x Leverage")
 aum = [v / 10 for v in row("Ratios", "Memo: Gross AUM")]
 table([
-    ["House estimates (Rs cr)", "FY26A", "FY27E", "FY28E", "FY29E"],
+    ["Our estimates (Rs cr)", "FY26A", "FY27E", "FY28E", "FY29E"],
     ["Gross AUM"] + [fmt(v, "n") for v in aum[2:]],
     ["Profit after tax"] + [fmt(v, "n") for v in pat[2:]],
     ["RoA"] + [fmt(v, "p") for v in roa[2:]],
@@ -432,8 +432,8 @@ for lead, text in (
 ):
     bullet(lead, text)
 
-# ---------------- house format ----------------
-head("FINANCIALS - HOUSE NBFC FORMAT")
+# ---------------- financials ----------------
+head("FINANCIALS")
 
 
 SHORT = {
@@ -477,12 +477,12 @@ def ratio_blocks():
 for title, rows in ratio_blocks():
     rows[0][0] = "Rs Mn" if "(Rs Mn)" in title else "Metric"
     table(rows, first=2.5, size=8, title=title)
-note("FY24A averages need the FY23 balance sheet, which is not in the model; blank cells reflect this. P/BV and P/ABV "
+note("FY24A averages need the FY23 balance sheet, which is not available; those cells are blank. P/BV and P/ABV "
      "are at Rs 351 on each year's book; FY24A-26A are pre-issue.")
 
 head("DISCLAIMER")
 para("This note is prepared for internal research use from the Red Herring Prospectus of Veritas Finance Limited dated "
-     "December 3, 2026, the price band advertisement and house estimates. It is not investment advice and does not "
+     "December 3, 2026, the price band advertisement and our estimates. It is not investment advice and does not "
      "constitute an offer or solicitation to buy or sell any security. Peer figures are as disclosed in the RHP and "
      "have not been independently verified against those companies' filings. Investors should read the full Red "
      "Herring Prospectus, including the complete Risk Factors section, before making an investment decision.", 8)
