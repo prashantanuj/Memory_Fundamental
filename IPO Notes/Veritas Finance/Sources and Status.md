@@ -16,5 +16,8 @@
 |---|---|---|
 | DRHP dated 29-Jul-2026 (540 pages) | https://www.sebi.gov.in/filings/public-issues/aug-2026/veritas-finance-limited-drhp_103304.html | Downloaded |
 | Draft abridged prospectus | SEBI, same page | Downloaded |
-| RHP dated 3-Dec-2026, CRISIL industry report, price band ad | https://www.veritasfin.in/rhp.php | Pending - page asks the visitor to confirm they are in India |
+| RHP dated 3-Dec-2026 (572 pages) | https://www.veritasfin.in/rhp.php | Downloaded (user confirmed the India declaration) |
+| Price band ad, CRISIL industry report, RHP abridged prospectus | same page | Not yet downloaded |
+
+Checked in the RHP: fresh issue Rs 900 cr; offer for sale 8,078,966 shares (total about Rs 1,184 cr at Rs 351); face value Rs 10; anchor bidding 8-Dec-2026; no identifiable promoter. Price band is not in the RHP.
 | IPO investor / analyst presentation | - | Not found on the company pages checked or in web search |
