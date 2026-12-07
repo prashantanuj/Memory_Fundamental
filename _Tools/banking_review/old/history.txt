@@ -1,0 +1,385 @@
+===== 334
+cd /c/Users/prash/AppData/Local/Temp/claude/d4580fa3696f1534/703cac3b-0044-40fe-b166-cf9af1f7f904/scratchpad/; cp rc_val.pkl rc_M.pkl "$TEMP/rv_au/rc/"; [ -f logo.png ] && cp logo.png icon.png "$TEMP/rv_au/rc/"; mkdir -p "$TEMP/rv_au/rc/old"; cp old/p0_300.png "$TEMP/rv_au/rc/old/"; ls old; cd "$TEMP/rv_au/rc"; cat rc_charts.py rc_pdf.py; python - <<'EOF'
+import pickle,docx,zipfile,re
+V=pickle.load(open('rc_val.pkl','rb'))
+print(len(V),[x['name'] for x in V]); print(V[0]); print([x for x in V if 'AU' in x['name']])
+p=r'D:\AI Work\Result Review\Q2FY27 Banking Review_Sunidhi02122026.docx'
+d=docx.Document(p); c=d.core_properties; print(c.author,c.last_modified_by,c.revision,c.modified)
+print(zipfile.ZipFile(p).namelist()[:12])
+import openpyxl
+wb=openpyxl.load_workbook(r'D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx',data_only=True)
+ws=wb['Banks'] if 'Banks' in wb.sheetnames else wb.worksheets[0]
+for r in ws.iter_rows():
+    t=' '.join(str(c.value) for c in r[:3] if c.value)
+    if re.search(r'\bAU\b|Axis',t):
+        print(r[0].row,[(i+1,c.value) for i,c in enumerate(r) if i+1 in (1,2,3,4,10,11,12,116,117,121,122,126,127,131,132)])
+EOF
+===== 345
+cd "$TEMP/rv_au/rc"; cat > patch.py <<'EOF'
+import re,io,os
+SP=os.getcwd()
+def sub(f,old,new,n=1):
+    t=open(f,encoding='utf-8').read(); assert t.count(old)>=1,(f,old); open(f,'w',encoding='utf-8').write(t.replace(old,new) if n==0 else t.replace(old,new,n))
+sub('rc_data.py','PUB = list(range(5, 17)); PVT = list(range(20, 33))','PUB = list(range(5, 14)); PVT = list(range(17, 29))')
+OLD=r'C:\Users\prash\AppData\Local\Temp\claude\d4580fa3696f1534\703cac3b-0044-40fe-b166-cf9af1f7f904\scratchpad'
+sub('rc_charts.py',OLD+r'\rc_img',SP+r'\rc_img')
+sub('rc_doc.py',OLD,SP)
+sub('rc_pdf.py',OLD,SP)
+sub('rc_charts.py','SHORT = {','SHORT = {"AU Small Finance Bank": "AU", ')
+# keep the 2-Dec valuation data; add AU from its own model
+t=open('rc_charts.py',encoding='utf-8').read()
+a=t.index('vb = openpyxl.load_workbook'); b=t.index('pickle.dump(VAL, open("rc_val.pkl", "wb"))')
+au='''VAL = [d for d in pickle.load(open("rc_val.pkl", "rb")) if d["name"] != "AU Bank"]
+mw = openpyxl.load_workbook(r"D:\\AI Work\\Banks Model\\Private Banks Model\\AU Small Finance Bank - Model.xlsx", data_only=True)
+VAL.insert(3, dict(name="AU Bank", seg="Private", cmp=962.5, tp=1065.0, abv27=299.0, abv28=355.0, pabv27=962.5/299.0, pabv28=962.5/355.0, roa27=0.0166, roa28=0.0161, roe27=0.163, roe28=0.165))
+'''
+open('rc_charts.py','w',encoding='utf-8').write(t[:a]+au+t[b:])
+sub('rc_doc.py','SH = {','SH = {"AU Small Finance Bank": "AU Bank", ')
+sub('rc_doc.py','results of 20 banks (9 public sector and 11 private sector banks)','results of 21 banks (9 public sector and 12 private sector banks)')
+sub('rc_doc.py','(7 public and 11 private)','(7 public and 12 private)') if '(7 public and 11 private)' in open('rc_doc.py',encoding='utf-8').read() else None
+sub('rc_doc.py','(7 public, 11 private)','(7 public, 12 private)')
+sub('rc_doc.py','all 20 reporting banks','all 21 reporting banks')
+sub('rc_doc.py','AU Small Finance Bank, IndusInd','IndusInd')
+sub('rc_doc.py','are not covered in this edition.','are not covered in this edition. AU Small Finance Bank is treated as a private sector bank; its interest-earning assets are implied from reported NIM, and its FY25 base is after the Fincare merger.')
+sub('rc_doc.py','in some cases on a prior valuation date.','in some cases on a prior valuation date. AU Bank CMP, target and estimates are from its bank model.')
+EOF
+python patch.py && grep -n "AU Bank\|12 private\|21 " rc_doc.py rc_charts.py | cut -c1-160; cp rc_M.pkl rc_M_old.pkl
+python -c "
+import openpyxl
+w=openpyxl.load_workbook(r'D:\AI Work\Banks Model\Private Banks Model\AU Small Finance Bank - Model.xlsx',data_only=True)
+for n in ('Valuation','Fund Valuation Sheet'):
+    s=w[n]
+    for r in s.iter_rows(max_row=40):
+        t=[f'{c.coordinate}={round(c.value,3) if isinstance(c.value,float) else c.value}' for c in r if c.value is not None]
+        if t and any(k in ' '.join(t) for k in ('CMP','Target','ABV','Adj','RoA','ROA','RoE','ROE')): print(n,t[:9])
+"
+===== 5698
+mkdir -p "C:/Users/prash/AppData/Local/Temp/rv_au/abvb" && cd "C:/Users/prash/AppData/Local/Temp/rv_au/rc" && cat > ../abvb/abv_build.py <<'EOF'
+import sys,os; sys.path.insert(0,r"C:\Users\prash\AppData\Local\Temp\rv_au\rc")
+os.chdir(r"C:\Users\prash\AppData\Local\Temp\rv_au\rc")
+from rc_data import *
+import openpyxl, numpy as np
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 6.5, "axes.spines.top": False, "font.family": "DejaVu Sans"})
+OUT=r"C:\Users\prash\AppData\Local\Temp\rv_au\rc\rc_img"
+RED,TAN,GREY="#E7746B","#CFB19C","#BDB3A6"
+vw=openpyxl.load_workbook(r"D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx",data_only=True)['Banks']
+hdr=[c.value for c in vw[3]]; sub=[c.value for c in vw[4]]
+col={};cur=None
+for i,(h,u) in enumerate(zip(hdr,sub)):
+    if h: cur=h
+    if u: col[(cur,u)]=i
+YRS=['FY24A','FY25A','FY26A','FY27E','FY28E']
+seg=None; D={'Private':[], 'Public':[]}
+for r in vw.iter_rows(min_row=5,max_row=38,values_only=True):
+    if r[0]=='PRIVATE BANKS': seg='Private'; continue
+    if r[0]=='PUBLIC SECTOR BANKS': seg='Public'; continue
+    if r[0] in ('SMALL FINANCE BANKS',) or r[1] is None: seg=None; continue
+    if seg: D[seg].append(r)
+def agg(rows,y):
+    pa=roe=abv=mc=0
+    for r in rows:
+        a=r[col[('Adj Book Value (Rs mn)',y)]]; ro=r[col[('ROE (%)',y)]]
+        if not isinstance(a,(int,float)) or not isinstance(ro,(int,float)) or a<=0: continue
+        abv+=a; roe+=ro*a; mc+=r[2]*r[10]
+    return mc/abv, roe/abv*100
+RES={s:[agg(D[s],y) for y in YRS] for s in D}
+for s in RES: print(s,[ (round(p,2),round(r,1)) for p,r in RES[s]])
+x=np.arange(len(YRS)); XL=[y for y in YRS]
+def dual(seg,name,colr):
+    p=[a for a,b in RES[seg]]; ro=[b for a,b in RES[seg]]
+    fig,ax=plt.subplots(figsize=(3.4,2.3)); ax2=ax.twinx(); ax2.spines['top'].set_visible(False)
+    ax.plot(x,p,marker='o',ms=2.5,lw=1.4,color=colr,label='P/ABV (x, LHS)')
+    ax2.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=GREY,label='RoAE (%, RHS)')
+    for xi,vv in zip(x,p): ax.text(xi,vv,f"{vv:.1f}",ha='center',va='bottom',fontsize=5,color="#555555")
+    for xi,vv in zip(x,ro): ax2.text(xi,vv,f"{vv:.1f}%",ha='center',va='top',fontsize=5,color="#555555")
+    ax.set_xticks(x); ax.set_xticklabels(XL,fontsize=6)
+    lo,hi=min(p),max(p); ax.set_ylim(lo-(hi-lo)*.9-0.1, hi+(hi-lo)*.5+0.1)
+    lo2,hi2=min(ro),max(ro); ax2.set_ylim(lo2-(hi2-lo2)*.5-1, hi2+(hi2-lo2)*.9+1)
+    h1,l1=ax.get_legend_handles_labels(); h2,l2=ax2.get_legend_handles_labels()
+    ax.legend(h1+h2,l1+l2,frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.14))
+    fig.tight_layout(); fig.savefig(os.path.join(OUT,name+'.png'),dpi=220); plt.close(fig)
+dual('Private','e31_pabv_roe_pvt',RED); dual('Public','e32_pabv_roe_pub',RED)
+# ROE private vs public
+fig,ax=plt.subplots(figsize=(3.4,2.3))
+for s,c in (('Public',RED),('Private',TAN)):
+    ro=[b for a,b in RES[s]]; ax.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=c,label=s)
+    for xi,vv in zip(x,ro): ax.text(xi,vv,f"{vv:.1f}",ha='center',va='bottom',fontsize=5,color="#555555")
+ax.set_xticks(x); ax.set_xticklabels(XL,fontsize=6); a=[b for s in RES for _,b in RES[s]]; ax.set_ylim(min(a)-2,max(a)+2.5)
+ax.legend(frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.12)); ax.spines['right'].set_visible(False)
+fig.tight_layout(); fig.savefig(os.path.join(OUT,'e33_roe_seg.png'),dpi=220); plt.close(fig)
+# provisions to assets, annualised
+LV=qrange("Q1FY25","Q2FY27")
+P={}
+for k,rows in (("Public",PUB),("Private",PVT)):
+    rr=core(["Provisions","Asset growth"],rows,LV)
+    P[k]=[S("Provisions",rr,q)*4/S("Asset growth",rr,q)*100 for q in LV]; print(k,len(rr),[round(z,2) for z in P[k]])
+rr=core(["Provisions","Asset growth"],ALL,LV)
+P["All banks"]=[S("Provisions",rr,q)*4/S("Asset growth",rr,q)*100 for q in LV]
+fig,ax=plt.subplots(figsize=(3.4,2.3)); xx=np.arange(len(LV)); al=[]
+for k,c in (("Public",RED),("Private",TAN),("All banks",GREY)):
+    ax.plot(xx,P[k],marker='o',ms=2.5,lw=1.2,color=c,label=k); al+=P[k]
+    for xi,vv in zip(xx,P[k]): ax.text(xi,vv,f"{vv:.2f}",ha='center',va='bottom',fontsize=4.6,color="#555555")
+ax.set_xticks(xx); ax.set_xticklabels(LV,rotation=90,fontsize=6); ax.spines['right'].set_visible(False)
+ax.set_ylim(min(al)-(max(al)-min(al))*.25,max(al)+(max(al)-min(al))*.25)
+ax.legend(frameon=False,ncol=3,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.12))
+fig.tight_layout(); fig.savefig(os.path.join(OUT,'e34_prov_assets.png'),dpi=220); plt.close(fig)
+import pickle; pickle.dump((RES,P),open(r"C:\Users\prash\AppData\Local\Temp\rv_au\abvb\res.pkl","wb"))
+EOF
+PYTHONIOENCODING=utf-8 python ../abvb/abv_build.py
+===== 6177
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/abvb" && cat > redo.py <<'EOF'
+import sys,os,pickle,docx,numpy as np
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from docx.shared import Emu
+plt.rcParams.update({"font.size": 6.5, "axes.spines.top": False, "font.family": "DejaVu Sans"})
+OUT=r"C:\Users\prash\AppData\Local\Temp\rv_au\rc\rc_img"
+RED,TAN,GREY="#E7746B","#CFB19C","#BDB3A6"
+res=pickle.load(open("res2.pkl","rb"))
+YRS=['FY24A','FY25A','FY26A','FY27E','FY28E']; x=np.arange(5)
+def dual(seg,name):
+    p,ro=res[seg]
+    fig,ax=plt.subplots(figsize=(3.4,2.3)); ax2=ax.twinx(); ax2.spines['top'].set_visible(False)
+    ax.plot(x,p,marker='o',ms=2.5,lw=1.4,color=RED,label='P/ABV (x, LHS)'); ax2.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=GREY,label='RoAE (%, RHS)')
+    for xi,vv in zip(x,p): ax.text(xi,vv,f"{vv:.2f}",ha='center',va='bottom',fontsize=5,color="#555555")
+    for xi,vv in zip(x,ro): ax2.text(xi,vv,f"{vv:.1f}%",ha='center',va='bottom',fontsize=5,color="#555555")
+    ax.set_xticks(x); ax.set_xticklabels(YRS,fontsize=6)
+    lo,hi=min(p),max(p); g=max(hi-lo,0.4); ax.set_ylim(max(0,lo-g*2.4),hi+g*0.5)
+    lo2,hi2=min(ro),max(ro); g2=max(hi2-lo2,2.0); ax2.set_ylim(lo2-g2*0.5,hi2+g2*2.4)
+    h1,l1=ax.get_legend_handles_labels(); h2,l2=ax2.get_legend_handles_labels()
+    ax.legend(h1+h2,l1+l2,frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.14))
+    fig.tight_layout(); fig.savefig(os.path.join(OUT,name+'.png'),dpi=220); plt.close(fig)
+dual('Private','e31_pabv_roe_pvt'); dual('Public','e32_pabv_roe_pub')
+fig,ax=plt.subplots(figsize=(3.4,2.3))
+for s,c in (('Public',RED),('Private',TAN)):
+    ro=res[s][1]; ax.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=c,label=s)
+    for xi,vv in zip(x,ro): ax.text(xi,vv,f"{vv:.1f}",ha='center',va=('bottom' if s=='Public' else 'top'),fontsize=5,color="#555555")
+a=[b for s in res for b in res[s][1]]; ax.set_xticks(x); ax.set_xticklabels(YRS,fontsize=6); ax.set_ylim(min(a)-1.5,max(a)+1.5); ax.spines['right'].set_visible(False)
+ax.legend(frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.12)); fig.tight_layout(); fig.savefig(os.path.join(OUT,'e33_roe_seg.png'),dpi=220); plt.close(fig)
+# docx
+P=r"D:\AI Work\Result Review\Q2FY27 Banking Review_Sunidhi02122026.docx"
+d=docx.Document(P)
+UNI="; P/ABV = FY-end closing price / ABV (CMP of 2 December 2026 for FY27E-FY28E); simple average of 12 private (ex-AU Bank) and 9 public banks"
+def swap(prefix,png,title=None,src=None):
+    t=[t for t in d.tables if any(c.text.startswith(prefix) for c in t.rows[0].cells)][0]
+    cell=[c for c in t.rows[0].cells if c.text.startswith(prefix)][0]
+    ps=cell.paragraphs
+    if title: ps[0].runs[0].text=title
+    run=ps[1].runs[0]
+    for dr in run._r.findall(docx.oxml.ns.qn('w:drawing')): run._r.remove(dr)
+    run.add_picture(OUT+'/'+png,width=Emu(3154680))
+    if src: ps[2].runs[0].text=src
+swap('Exhibit 32','e31_pabv_roe_pvt.png',src="Source: Company, Sunidhi Research"+UNI)
+swap('Exhibit 33','e32_pabv_roe_pub.png',src="Source: Company, Sunidhi Research"+UNI)
+swap('Exhibit 34','e33_roe_seg.png',src="Source: Company, Sunidhi Research; simple average of 12 private (ex-AU Bank) and 9 public banks")
+pp=[p for p in d.paragraphs if p.text.startswith('Valuations have compressed')][0]
+pv,rv=res['Private']; bv,rb=res['Public']
+txt=(f"Private-bank multiples have been broadly flat while public-bank multiples have de-rated. On each year's closing price, the average P/ABV of private banks was {pv[0]:.1f}x in FY24A and {pv[2]:.1f}x in FY26A, and is {pv[3]:.1f}x on FY27E at current prices; "
+     f"public banks fell from {bv[0]:.1f}x in FY24A to {bv[1]:.1f}x in FY25A and are at {bv[3]:.2f}x on FY27E. "
+     f"Average RoAE for public banks is above private banks in every year from FY25A to FY28E ({rb[3]:.1f}% vs {rv[3]:.1f}% in FY27E), so the {pv[3]-bv[3]:.1f}x P/ABV discount of public banks is not explained by returns.")
+pp.runs[0].text=txt
+for r in pp.runs[1:]: r.text=''
+d.save(P); print(txt)
+EOF
+PYTHONIOENCODING=utf-8 python redo.py && python pdf.py && python -c "
+import pymupdf
+d=pymupdf.open('out.pdf')
+for i in range(len(d)):
+    if 'Exhibit 32' in d[i].get_text(): d[i].get_pixmap(dpi=90).save('fin.png'); print(i)"
+===== 6505
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/rc" && cat > ../abvb/newcharts.py <<'EOF'
+import sys,os; sys.path.insert(0,r"C:\Users\prash\AppData\Local\Temp\rv_au\rc"); os.chdir(r"C:\Users\prash\AppData\Local\Temp\rv_au\rc")
+from rc_data import wb
+import numpy as np, pickle
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+plt.rcParams.update({"font.size": 6.5, "axes.spines.top": False, "font.family": "DejaVu Sans"})
+OUT=r"C:\Users\prash\AppData\Local\Temp\rv_au\rc\rc_img"
+RED,TAN,GREY="#E7746B","#CFB19C","#BDB3A6"
+s=wb['P-ABV vs RoAE']; res={}
+for r in range(5,60):
+    if s.cell(r,2).value=='Simple average':
+        res[s.cell(r,1).value]=([s.cell(r,12+k).value for k in range(5)],[s.cell(r,17+k).value*100 for k in range(5)])
+pr=wb['Provisions']; QS=[pr.cell(112,c).value for c in range(18,28)]
+P={n:[pr.cell(r,c).value for c in range(18,28)] for n,r in (("Public",113),("Private",114),("All banks",115))}
+pickle.dump((res,P,QS),open(r"C:\Users\prash\AppData\Local\Temp\rv_au\abvb\res3.pkl","wb"))
+YRS=['FY24A','FY25A','FY26A','FY27E','FY28E']; x=np.arange(5)
+def dual(seg,name):
+    p,ro=res[seg]
+    fig,ax=plt.subplots(figsize=(3.4,2.3)); ax2=ax.twinx(); ax2.spines['top'].set_visible(False)
+    ax.plot(x,p,marker='o',ms=2.5,lw=1.4,color=RED,label='P/ABV (x, LHS)'); ax2.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=GREY,label='RoAE (%, RHS)')
+    for xi,vv in zip(x,p): ax.text(xi,vv,f"{vv:.2f}",ha='center',va='bottom',fontsize=5,color="#555555")
+    for xi,vv in zip(x,ro): ax2.text(xi,vv,f"{vv:.1f}%",ha='center',va='bottom',fontsize=5,color="#555555")
+    ax.set_xticks(x); ax.set_xticklabels(YRS,fontsize=6)
+    lo,hi=min(p),max(p); g=max(hi-lo,0.4); ax.set_ylim(max(0,lo-g*2.4),hi+g*0.5)
+    lo2,hi2=min(ro),max(ro); g2=max(hi2-lo2,2.0); ax2.set_ylim(lo2-g2*0.5,hi2+g2*2.4)
+    h1,l1=ax.get_legend_handles_labels(); h2,l2=ax2.get_legend_handles_labels()
+    ax.legend(h1+h2,l1+l2,frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.14))
+    fig.tight_layout(); fig.savefig(os.path.join(OUT,name+'.png'),dpi=220); plt.close(fig)
+dual('Private','e31_pabv_roe_pvt'); dual('Public','e32_pabv_roe_pub')
+fig,ax=plt.subplots(figsize=(3.4,2.3))
+for sg,c in (('Public',RED),('Private',TAN)):
+    ro=res[sg][1]; ax.plot(x,ro,marker='o',ms=2.5,lw=1.4,color=c,label=sg)
+    for xi,vv in zip(x,ro): ax.text(xi,vv,f"{vv:.1f}",ha='center',va=('bottom' if sg=='Public' else 'top'),fontsize=5,color="#555555")
+a=[b for sg in res for b in res[sg][1]]; ax.set_xticks(x); ax.set_xticklabels(YRS,fontsize=6); ax.set_ylim(min(a)-1.5,max(a)+1.5); ax.spines['right'].set_visible(False)
+ax.legend(frameon=False,ncol=2,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.12)); fig.tight_layout(); fig.savefig(os.path.join(OUT,'e33_roe_seg.png'),dpi=220); plt.close(fig)
+xx=np.arange(10); al=[]
+fig,ax=plt.subplots(figsize=(3.4,2.3))
+for k,c in (("Public",RED),("Private",TAN),("All banks",GREY)):
+    ax.plot(xx,P[k],marker='o',ms=2.5,lw=1.2,color=c,label=k); al+=P[k]
+    if k!="All banks":
+        for xi,vv in zip(xx,P[k]): ax.text(xi,vv,f"{vv:.2f}",ha='center',va=('top' if k=="Public" else 'bottom'),fontsize=4.6,color="#555555")
+ax.set_xticks(xx); ax.set_xticklabels(QS,rotation=90,fontsize=6); ax.spines['right'].set_visible(False); ax.set_ylim(0,max(al)*1.18)
+ax.legend(frameon=False,ncol=3,fontsize=6,loc='upper center',bbox_to_anchor=(.5,1.12)); fig.tight_layout(); fig.savefig(os.path.join(OUT,'e34_prov_assets.png'),dpi=220); plt.close(fig)
+print({k:[round(a,2) for a in v[0]] for k,v in res.items()},{k:[round(a,2) for a in v[1]] for k,v in res.items()},{k:[round(a,2) for a in v] for k,v in P.items()})
+EOF
+PYTHONIOENCODING=utf-8 python ../abvb/newcharts.py && PYTHONIOENCODING=utf-8 python rc_charts.py > /dev/null 2>&1; echo charts rc=$?; ls -la rc_img | head -5
+===== 6522
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/rc" && cat > ../abvb/patchdoc.py <<'PYEOF'
+s=open('rc_doc.py',encoding='utf-8').read()
+def rep(a,b,cnt=1):
+    global s
+    assert s.count(a)==cnt,(a[:60],s.count(a)); s=s.replace(a,b)
+rep('("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"),','("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"), ("Provisions as a percent of assets (annualised, %)", "e34_prov_assets"),')
+rep('("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),','("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),\n ("P/ABV vs RoAE, FY24A\\u2013FY28E \\u2013 private banks", "e31_pabv_roe_pvt"), ("P/ABV vs RoAE, FY24A\\u2013FY28E \\u2013 public banks", "e32_pabv_roe_pub"),\n ("RoAE, FY24A\\u2013FY28E \\u2013 private vs public banks (%)", "e33_roe_seg"),')
+rep('"e19_slipratio": "slippages x4 / prior-quarter gross advances"}','"e19_slipratio": "slippages x4 / prior-quarter gross advances",\n         "e34_prov_assets": "Q1FY26 private spike is HDFC Bank and Axis Bank",\n         "e31_pabv_roe_pvt": VNOTE, "e32_pabv_roe_pub": VNOTE, "e33_roe_seg": "simple average of 13 private and 9 public banks (as in Exhibit 35)"}')
+rep("NOTES = {",'VNOTE = "P/ABV = FY-end closing price / ABV (CMP of 2 December 2026 for FY27E-FY28E); simple average of 13 private and 9 public banks (as in Exhibit 35)"\nNOTES = {')
+rep('["e15_provppp", "e16_ppp", "e28_pat", "e17_pcr_pub", "e18_pcr_pvt"]','["e15_provppp", "e16_ppp", "e28_pat", "e17_pcr_pub", "e18_pcr_pvt", "e34_prov_assets"]')
+rep('''f"Provision coverage was {pcr:.1f}% for the universe ({L('pcr','Public'):.1f}% public, {L('pcr','Private'):.1f}% private).",''','''f"Provision coverage was {pcr:.1f}% for the universe ({L('pcr','Public'):.1f}% public, {L('pcr','Private'):.1f}% private). "
+  f"Provisions were {PA['Public'][-1]:.2f}% of assets (annualised) for public banks and {PA['Private'][-1]:.2f}% for private banks in Q2FY27, from {PA['Public'][0]:.2f}% and {PA['Private'][0]:.2f}% in Q1FY25; the private-bank spike to {max(PA['Private']):.2f}% in Q1FY26 came from HDFC Bank (\\u20b9144bn) and Axis Bank (\\u20b939bn).",''')
+rep("# ------------------------------------------------ docx helpers",'RES3, PA, QS3 = pickle.load(open("C:/Users/prash/AppData/Local/Temp/rv_au/abvb/res3.pkl", "rb"))\n# ------------------------------------------------ docx helpers')
+rep('"Trend exhibits use the banks with continuous history (7 public and 12 private); bank-wise exhibits cover all banks reporting.")','f"Trend exhibits use the banks with continuous history ({M[\'adv_n\'][\'Public\']} public and {M[\'adv_n\'][\'Private\']} private); bank-wise exhibits cover all banks reporting.")')
+rep('exhibit_pair(["e29_val_pvt", "e30_val_pub"], first=True)','''exhibit_pair(["e29_val_pvt", "e30_val_pub"], first=True)
+exhibit_pair(["e31_pabv_roe_pvt", "e32_pabv_roe_pub"], first=True)
+exhibit_pair(["e33_roe_seg"], first=True)
+_pv, _rv = RES3["Private"]; _bv, _rb = RES3["Public"]
+pm_ = para(d, f"Private-bank multiples have been broadly flat while public-bank multiples have de-rated. On each year's closing price, the average P/ABV of private banks was {_pv[0]:.1f}x in FY24A and {_pv[2]:.1f}x in FY26A, and is {_pv[3]:.1f}x on FY27E at current prices; "
+     f"public banks fell from {_bv[0]:.1f}x in FY24A to {_bv[1]:.1f}x in FY25A and are at {_bv[3]:.2f}x on FY27E. Average RoAE for public banks is above private banks in every year from FY25A to FY28E ({_rb[3]:.1f}% vs {_rv[3]:.1f}% in FY27E), so the {_pv[3]-_bv[3]:.1f}x P/ABV discount of public banks is not explained by returns.", 8.5, space_after=3)
+pm_.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY''')
+rep("Trend exhibits use banks with continuous history from Q1FY25 (7 public, 12 private); the front-page table uses all 21 reporting banks. IDBI Bank, Indian Overseas Bank, UCO Bank, Punjab & Sind Bank, IndusInd Bank, Kotak Mahindra Bank, RBL Bank and Yes Bank are not covered in this edition.",
+    "Trend exhibits use banks with continuous history from Q1FY25 (9 public, 12 private); the front-page table uses all 21 reporting banks. IDBI Bank, Indian Overseas Bank, UCO Bank, Punjab & Sind Bank, IndusInd Bank, RBL Bank and Yes Bank are not covered in this edition; Kotak Mahindra Bank appears in the valuation exhibits only.")
+open('rc_doc2.py','w',encoding='utf-8').write(s); print('patched')
+PYEOF
+PYTHONIOENCODING=utf-8 python ../abvb/patchdoc.py && ls -a "/d/AI Work/Result Review" | grep -c '~\$FY27'; sed -i 's#^out = r"D:.*#out = r"D:\\AI Work\\Result Review\\Q2FY27 Banking Review_Sunidhi02122026.docx"#' rc_doc2.py; PYTHONIOENCODING=utf-8 python rc_doc2.py
+===== 6533
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/abvb" && python - <<'EOF'
+s=open('patchdoc.py',encoding='utf-8').read()
+s=s.replace("""rep('("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"),','("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"), ("Provisions""","""rep('"e18_pcr_pvt"),','"e18_pcr_pvt"), ("Provisions""")
+s=s.replace("""rep('("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),','("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),\\n""","""rep('"e30_val_pub"),','"e30_val_pub"),\\n""")
+open('patchdoc.py','w',encoding='utf-8').write(s)
+EOF
+sed -n 5,7p patchdoc.py | cut -c1-140; cd ../rc && PYTHONIOENCODING=utf-8 python ../abvb/patchdoc.py
+===== 6538
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/abvb" && python - <<'EOF'
+L=open('patchdoc.py',encoding='utf-8').read().split('\n')
+import re
+# line index 4 and 5 (0-based) are the two EX anchor lines
+L[4]=L[4].replace(L[4][L[4].index("rep('")+5:L[4].index("','(")], '"e18_pcr_pvt"),',1) if False else L[4]
+def fix(i,old_anchor_end):
+    line=L[i]
+    first_end=line.index("','")  # end of first arg
+    L[i]="rep('"+old_anchor_end+"'"+line[first_end+1:]
+fix(4,'"e18_pcr_pvt"),'); fix(5,'"e30_val_pub"),')
+open('patchdoc.py','w',encoding='utf-8').write('\n'.join(L))
+EOF
+sed -n 5,6p patchdoc.py | cut -c1-120
+===== 6543
+cd "C:/Users/prash/AppData/Local/Temp/rv_au/abvb" && python - <<'EOF'
+L=open('patchdoc.py',encoding='utf-8').read().split('\n')
+L[4]=L[4].replace('\'("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"), (','\'"e18_pcr_pvt"), (')
+L[5]=L[5].replace('\'("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),','\'"e30_val_pub"),')
+open('patchdoc.py','w',encoding='utf-8').write('\n'.join(L))
+EOF
+sed -n 5,6p patchdoc.py | cut -c1-110; cd ../rc && PYTHONIOENCODING=utf-8 python ../abvb/patchdoc.py && ls -a "/d/AI Work/Result Review" | grep -c '~\$FY27'; sed -i 's#^out = r"D:.*#out = r"D:\\AI Work\\Result Review\\Q2FY27 Banking Review_Sunidhi02122026.docx"#' rc_doc2.py; grep -n '^out' rc_doc2.py; PYTHONIOENCODING=utf-8 python rc_doc2.py
+===== 4791
+cd "C:/Users/prash/AppData/Local/Temp/claude/d4580fa3696f1534/703cac3b-0044-40fe-b166-cf9af1f7f904/scratchpad" && python - <<'EOF'
+s=open("rc_charts.py").read()
+old=s[s.index('        ax.annotate(d["name"]'):s.index('    ax.set_xlabel("RoAE FY27E (%)")')]
+new='''        LAB={"State Bank of India":"SBI","Bank of Baroda":"BoB","Bank of India":"BoI","Bank of Maharashtra":"BoM","Canara Bank":"Canara","Central Bank of India":"Central","Indian Bank":"Indian","Punjab National Bank":"PNB","Union Bank of India":"Union","ICICI Bank":"ICICI","HDFC Bank":"HDFC","Axis Bank":"Axis","Kotak Mahindra Bank":"Kotak","Federal Bank":"Federal","Karur Vysya Bank":"KVB","City Union Bank":"City Union","South Indian Bank":"SIB","Tamilnad Mercantile Bank":"TMB","DCB Bank":"DCB","Karnataka Bank":"Karnataka","IndusInd Bank":"IndusInd","RBL Bank":"RBL","Yes Bank":"Yes","Bandhan Bank":"Bandhan"}
+        ax.annotate(LAB.get(d["name"],d["name"]), (d["roe27"] * 100 if abs(d["roe27"]) < 2 else d["roe27"], d["pabv27"]), fontsize=5, xytext=(2, 2), textcoords="offset points")
+'''
+s=s.replace(old,new)
+open("rc_charts.py","w").write(s)
+
+d=open("rc_doc.py").read()
+# EX order = layout order
+a=d.index("EX = ["); b=d.index("]\nEXN")
+EXnew='''EX = [
+ ("Trend in advances growth (% yoy)", "e01_adv_trend"), ("Q2FY27 advances growth (% yoy)", "e02_adv_bank"),
+ ("Trend in deposit growth (% yoy)", "e03_dep_trend"), ("Q2FY27 deposit growth (% yoy)", "e04_dep_bank"),
+ ("Trend in CASA ratio (%)", "e05_casa"), ("Change in CASA ratio (qoq bps)", "e06_casa_chg"),
+ ("Trend in CD ratio (%)", "e07_cd"), ("Change in CD ratio (qoq bps)", "e08_cd_chg"),
+ ("Trend in asset growth (% yoy)", "e09_assets"), ("Trend in RWA (% of assets)", "e10_rwa"),
+ ("Trend in NII growth (% yoy)", "e11_nii"), ("Trend in NIM (weighted, %)", "e12_nim"),
+ ("Trend in other income growth (% yoy)", "e13_oi"), ("Trend in cost-to-income ratio (%)", "e14_ci"),
+ ("Trend in provisions as a percent of PPP", "e15_provppp"), ("Trend in PPP growth (% yoy)", "e16_ppp"),
+ ("Trend in PAT growth (% yoy)", "e28_pat"), ("PCR \\u2013 public sector banks (Q2FY27, %)", "e17_pcr_pub"),
+ ("PCR \\u2013 private sector banks (Q2FY27, %)", "e18_pcr_pvt"),
+ ("Trend in gross slippage ratio (annualised, %)", "e19_slipratio"),
+ ("Quarterly trend in absolute slippages (\\u20b9 bn)", "e20_slip_abs"), ("Quarterly trend in absolute slippages, ex-SBI (\\u20b9 bn)", "e21_slip_exsbi"),
+ ("Quarterly trend in reductions: recoveries, upgrades, write-offs (\\u20b9 bn)", "e22_red"), ("Quarterly trend in reductions, ex-SBI (\\u20b9 bn)", "e23_red_exsbi"),
+ ("Trend in gross NPA ratio (%)", "e24_gnpa"), ("Trend in gross NPAs (\\u20b9 bn)", "e26_gnpa_abs"),
+ ("Trend in net NPA ratio (%)", "e25_nnpa"), ("Trend in provision coverage ratio (%)", "e27_pcr"),
+ ("P/ABV vs RoAE FY27E \\u2013 private banks", "e29_val_pvt"), ("P/ABV vs RoAE FY27E \\u2013 public banks", "e30_val_pub"),
+'''
+d=d[:a]+EXnew+d[b:]
+d=d.replace('3: ["e15_provppp", "e16_ppp", "e28_pat", None, "e17_pcr_pub", "e18_pcr_pvt"]','3: ["e15_provppp", "e16_ppp", "e28_pat", "e17_pcr_pub", "e18_pcr_pvt", None]')
+# cantSplit + keep with next
+d=d.replace('''    for cell, k in zip(t.rows[0].cells, keys):''','''    trPr = t.rows[0]._tr.get_or_add_trPr(); cs = OxmlElement("w:cantSplit"); trPr.append(cs)
+    for cell, k in zip(t.rows[0].cells, keys):''')
+d=d.replace('''        para(cell, f"Exhibit {EXN[k]}: {title}", 8, True, space_after=1, first=True)''','''        cp = para(cell, f"Exhibit {EXN[k]}: {title}", 8, True, space_after=1, first=True); cp.paragraph_format.keep_with_next = True''')
+# BoB wording
+d=d.replace('"The public bank qoq print is flattered by a weak Q1FY27 for Bank of Baroda, which had low treasury income and higher provisions."','"The public bank qoq print is flattered by a weak Q1FY27 for Bank of Baroda (PAT of \\u20b912.8bn against \\u20b965.3bn in Q2FY27)."')
+d=d.replace('"Q1FY26 comparisons are distorted by one-off gains at a large private bank."','"Q1FY26 is inflated by a one-off at HDFC Bank (other income of \\u20b9217bn against \\u20b9130\\u2013145bn in adjacent quarters), which depresses the Q1FY27 yoy print for private banks."')
+# font sizes page 1
+d=d.replace('r = p.add_run("\\u25aa " + head); r.bold = True; r.font.size = Pt(8.5)','r = p.add_run("\\u25aa " + head); r.bold = True; r.font.size = Pt(9.5)')
+d=d.replace('r2 = q.add_run(body); r2.font.size = Pt(8)','r2 = q.add_run(body); r2.font.size = Pt(9)')
+d=d.replace('"We have analysed the Q2FY27 results of 20 banks (9 public sector and 11 private sector banks) and the key highlights are as follows:", 8.5','"We have analysed the Q2FY27 results of 20 banks (9 public sector and 11 private sector banks) and the key highlights are as follows:", 9.5')
+# valuation table compact
+d=d.replace('''        p = row[j].paragraphs[0]; r = p.add_run(s_); r.font.size = Pt(6.5); r.bold = (j == 0);''','''        p = row[j].paragraphs[0]; p.paragraph_format.space_after = Pt(0); p.paragraph_format.space_before = Pt(0); r = p.add_run(s_); r.font.size = Pt(6.5); r.bold = (j == 0);''')
+d=d.replace('''c = t.rows[0].cells[j]; shade(c, "F2F2F2"); p = c.paragraphs[0]; r = p.add_run(hh); r.bold = True; r.font.size = Pt(6.5)''','''c = t.rows[0].cells[j]; shade(c, "F2F2F2"); p = c.paragraphs[0]; p.paragraph_format.space_after = Pt(0); r = p.add_run(hh); r.bold = True; r.font.size = Pt(6.5)''')
+d=d.replace('''shade(row[0], "E8E8E8"); return''','''row[0].paragraphs[0].paragraph_format.space_after = Pt(0); shade(row[0], "E8E8E8"); return''')
+open("rc_doc.py","w").write(d)
+EOF
+PYTHONIOENCODING=utf-8 python rc_charts.py > /dev/null 2>&1; PYTHONIOENCODING=utf-8 python rc_doc.py 2>&1 | tail -3 && python rc_pdf.py | tail -2
+===== 4914
+cd "C:/Users/prash/AppData/Local/Temp/claude/d4580fa3696f1534/703cac3b-0044-40fe-b166-cf9af1f7f904/scratchpad" && python - <<'EOF'
+import re
+c=open("rc_charts.py",encoding="utf-8").read()
+c=c.replace('COL = {"Public": "#B71C1C", "Private": "#37474F", "All banks": "#9E9E9E"}','COL = {"Public": "#E7746B", "Private": "#CFB19C", "All banks": "#BDB3A6"}')
+c=c.replace('"#B71C1C"','"#E7746B"').replace('"#37474F"','"#CFB19C"')
+c=c.replace('color=COL[k])\n    ax.set_xticks(x); ax.set_xticklabels(qs, rotation=90, fontsize=6)\n    lo,','color=COL[k])\n    ax.set_xticks(x); ax.set_xticklabels(qs, rotation=90, fontsize=6)\n    lo,')
+c=c.replace('fontsize=4.6, color=COL[k])','fontsize=4.6, color="#555555")')
+c=c.replace('single(M["red"], LV, "e22_red"); single(M["red_exsbi"], LV, "e23_red_exsbi")','single(M["red"], LV, "e22_red"); single(M["red_exsbi"], LV, "e23_red_exsbi")')
+open("rc_charts.py","w",encoding="utf-8").write(c)
+d=open("rc_doc.py",encoding="utf-8").read()
+d=d.replace("RED = RGBColor(0xC6, 0x28, 0x28)","RED = RGBColor(0xD1, 0x2C, 0x20); BLK = RGBColor(0, 0, 0); BEIGE = 'D9D2C8'")
+d=d.replace('shade(c, "F2F2F2")','shade(c, BEIGE)').replace('shade(row[0], "E8E8E8")','shade(row[0], "EDE8E1")')
+# section headings black
+d=d.replace('hp_ = para(d, t_, 10, True, RED,','hp_ = para(d, t_, 10, True, BLK,')
+d=d.replace('para(d, "Valuation: banks with good return ratios still trade at a discount", 10, True, RED,','para(d, "Valuation: banks with good return ratios still trade at a discount", 10, True, BLK,')
+# header band / footer
+d=d.replace('''h = d.add_table(rows=1, cols=2); noborders(h)''','''sec.different_first_page_header_footer = True
+Image.open(SP + r"\\old\\p0_300.png").crop((430, 30, 560, 130)).save(SP + r"\\icon.png")
+def numfield(p):
+    for typ, txt in (("begin", None), (None, " PAGE "), ("end", None)):
+        r = p.add_run(); r.font.size = Pt(9)
+        if typ: f = OxmlElement("w:fldChar"); f.set(qn("w:fldCharType"), typ); r._r.append(f)
+        else: it = OxmlElement("w:instrText"); it.set(qn("xml:space"), "preserve"); it.text = txt; r._r.append(it)
+hd = sec.header.add_table(1, 2, Inches(7.4)); noborders(hd); fixed(hd, [0.5, 6.9])
+hd.rows[0].cells[0].paragraphs[0].add_run().add_picture(SP + r"\\icon.png", width=Inches(0.3))
+shade(hd.rows[0].cells[1], BEIGE); hp = hd.rows[0].cells[1].paragraphs[0]; hp.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+hr_ = hp.add_run("Q2FY27 Banking Review"); hr_.bold = True; hr_.font.size = Pt(9)
+sec.header.paragraphs[0].paragraph_format.space_after = Pt(0)
+for ft in (sec.footer, sec.first_page_footer):
+    fp = ft.paragraphs[0]; fp.text = ""
+    t_f = ft.add_table(1, 2, Inches(7.4)); noborders(t_f); fixed(t_f, [6.7, 0.7])
+    r0 = t_f.rows[0].cells[0].paragraphs[0].add_run("Sunidhi Research |"); r0.font.size = Pt(9); r0.font.name = "Cambria"
+    shade(t_f.rows[0].cells[1], BEIGE); pn = t_f.rows[0].cells[1].paragraphs[0]; pn.alignment = WD_ALIGN_PARAGRAPH.RIGHT; numfield(pn)
+h = d.add_table(rows=1, cols=2); noborders(h)''',1)
+d=d.replace('sec.footer.paragraphs[0].text = "Sunidhi Research | Q2FY27 Banking Review"\n','')
+open("rc_doc.py","w",encoding="utf-8").write(d)
+EOF
+grep -c "different_first_page" rc_doc.py; PYTHONIOENCODING=utf-8 python rc_charts.py >/dev/null 2>&1; echo $?; PYTHONIOENCODING=utf-8 python rc_doc.py 2>&1 | tail -3; python rc_pdf.py | tail -1
