@@ -34,3 +34,8 @@ Next: financial model in `03 Model`.
 FY27E / FY28E / FY29E: AUM Rs 11,908 / 14,760 / 17,950 cr; PAT Rs 455 / 560 / 647 cr; RoE 12.0 / 11.8 / 12.1%.
 Own assumptions to confirm: yields, credit cost 1.8-1.9%, opex 7.7 to 7.2% of AUM, issue costs Rs 36 cr, no dividend or further raise.
 Next: write-up in `04 Write-up`.
+
+## Write-up (7-Dec-2026)
+`04 Write-up/Veritas Finance IPO Note 07-12-2026.docx` (5 pages; rebuild with build_ipo_note.py, which reads the model).
+Marked UNRATED, no target price. The valuation view (price reasonable, not demanding) is a draft for review.
+Open: the model file still has the old industry-report wording in one note on Disbursement-AUM (file was open in Excel; fixed in the build script).

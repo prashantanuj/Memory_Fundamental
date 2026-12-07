@@ -181,7 +181,7 @@ da.row('emp_n', 'Employees', [6299, 7796, 8329], '[emp_n~]*(1+[empg])', INT)
 da.row('empg', 'Employee growth', [None, '[emp_n]/[emp_n~]-1', '[emp_n]/[emp_n~]-1'], [0.15, 0.13, 0.12], PCT)
 da.row(None, 'AUM per branch', '[aum]/[br]', '[aum]/[br]')
 da.note('Drivers: H1FY27 disbursements were Rs 2,933 cr (+60% YoY); FY27E +30% assumes H2 only modestly above H1. Run-off rates follow FY25A-H1FY27 experience. '
-        'FY27E AUM growth of about 30% compares with 33.5% YoY at Sep-26; growth then moderates as the base rises. CRISIL projects secured MSME credit at 18-19% CAGR FY26-29.', 40)
+        'FY27E AUM growth of about 30% compares with 33.5% YoY at Sep-26; growth then moderates as the base rises. The industry report in the RHP projects secured MSME credit at 18-19% CAGR FY26-29.', 40)
 
 # ------------------------------------------------------------------ Segment Profile (drivers)
 sp.head('Drivers')

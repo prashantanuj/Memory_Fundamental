@@ -489,10 +489,10 @@ for title, idx in [('Operating KPIs - FY26', 0), ('Operating KPIs - H1FY27 (retu
 pr.note('Aavas FY26 and FY25 provision coverage equals its CRAR (44.56% / 44.50%) in the RHP - looks like a drafting error.')
 
 # ---------------------------------------------------------------- Industry & flags
-nt = Sheet('Industry_Flags', 'Industry outlook (CRISIL, Nov-2026) and points to examine', 'For use in the model and write-up.', (34, 120))
+nt = Sheet('Industry_Flags', 'Industry outlook (industry report in the RHP, Nov-2026) and points to examine', 'For use in the model and write-up.', (34, 120))
 nt.head('Industry', ['Detail'])
 for a, b in [('Systemic credit', 'Expected 13-15% CAGR FY26-FY29P, to Rs 325-340 trillion from Rs 223.8 trillion'),
-             ('Secured MSME credit', 'CRISIL projects 18-19% CAGR FY26-FY29P, Rs 15.4 trillion to Rs 25-26 trillion; FY24-26 CAGR 22.7%'),
+             ('Secured MSME credit', 'Industry report projects 18-19% CAGR FY26-FY29P, Rs 15.4 trillion to Rs 25-26 trillion; FY24-26 CAGR 22.7%'),
              ('Commercial vehicle finance', 'Expected 11-13% CAGR FY26-FY29P, Rs 6.4 trillion to Rs 8.7-9.2 trillion')]:
     nt.row(a, [b], '@')
 nt.gap()
