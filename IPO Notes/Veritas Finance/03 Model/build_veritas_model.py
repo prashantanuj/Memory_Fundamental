@@ -10,7 +10,7 @@ OUT = os.path.join(HERE, 'Veritas Finance - Financial Model.xlsx')
 
 CMP = 351.0
 if os.path.exists(OUT):  # carry a manually changed price forward
-    v = load_workbook(OUT, read_only=True)['Ratios']['B3'].value
+    v = load_workbook(OUT, read_only=True)['Ratios']['B2'].value
     if isinstance(v, (int, float)):
         CMP = float(v)
 
@@ -423,14 +423,15 @@ ca.row('de', 'Debt / equity (x)', '[BS.bor]/[BS.nw]', '[BS.bor]/[BS.nw]', X)
 ca.note('Regulatory minimum CRAR 15% (Tier I 10%). Sep-26 actual 29.1%, all Tier I. No further capital raise modelled; no dividend assumed (none paid in FY24-H1FY27).')
 
 # ------------------------------------------------------------------ Ratios (house layout, Rs million)
-rt.ws['A3'] = 'CMP / issue price (Rs) - change here'
-rt.ws['A3'].font = font(bold=True)
-rt.ws['B3'] = CMP
-rt.ws['B3'].font = font(bold=True, color='0000FF')
-rt.ws['B3'].fill = INFILL
-rt.ws['A4'] = 'Absolute figures on THIS TAB ONLY are in Rs million (Rs crore x 10).'
-rt.ws['A4'].font = font(italic=True, color='595959')
-rt.r = 6
+rt.ws['A2'] = 'CMP / issue price (Rs) - change here'
+rt.ws['A2'].font = font(bold=True)
+rt.ws['B2'] = CMP
+rt.ws['B2'].font = font(bold=True, color='0000FF')
+rt.ws['B2'].fill = INFILL
+rt.ws['C2'] = 'Absolute figures on THIS TAB ONLY are in Rs million (Rs crore x 10).'
+rt.ws['C2'].font = font(italic=True, color='595959')
+rt.r = 3
+rt.head('Particulars')
 
 
 def prior(key, label, tmpl, fmt=PCT, first=None, bold=False):
@@ -449,23 +450,23 @@ BAL = [('r_sc', 'Equity Capital', '[BS.sc]'), ('r_oe', 'Reserves & Other Equity'
        ('r_fa', 'Fixed Assets', '[BS.fa]'), ('r_oa', 'Other Assets', '[BS.oa]'), ('r_cash', 'Cash & Bank Balances', '[BS.cash]'),
        ('r_ta', 'Total Assets', '[BS.ta]'), ('r_aum', 'Memo: Gross AUM', '[Disbursement-AUM.aum]'),
        ('r_dis', 'Memo: Disbursements', '[Disbursement-AUM.dis]')]
-rt.head('Profit & Loss Account (Rs Mn)')
+rt.sec('Profit & Loss Account (Rs Mn)')
 for k, n, f in PNL:
     rt.row(k, n, f + '*10', f + '*10', NUM, k in ('r_nii', 'r_nti', 'r_ppop', 'r_pat'))
 rt.gap()
-rt.head('Balance Sheet (Rs Mn)')
+rt.sec('Balance Sheet (Rs Mn)')
 for k, n, f in BAL:
     rt.row(k, n, f + '*10', f + '*10', NUM, k in ('r_nw', 'r_tle', 'r_ta'))
 rt.gap()
-rt.head('Growth Matrix - P&L (%, YoY)')
+rt.sec('Growth Matrix - P&L (%, YoY)')
 for k, n, f in PNL:
     prior(None, n, f'[{k}]/[{k}~]-1')
 rt.gap()
-rt.head('Growth Matrix - Balance Sheet (%, YoY)')
+rt.sec('Growth Matrix - Balance Sheet (%, YoY)')
 for k, n, f in BAL:
     prior(None, n, f'IFERROR([{k}]/[{k}~]-1,"n/m")')
 rt.gap()
-rt.head('Asset Quality')
+rt.sec('Asset Quality')
 rt.row(None, 'Gross Stage 3 / GNPA (%)', '[Asset Quality.g3r]', '[Asset Quality.g3r]', PCT)
 rt.row(None, 'Net Stage 3 / NNPA (%)', '[Asset Quality.nnpa]', '[Asset Quality.nnpa]', PCT)
 rt.row(None, 'Stage 2 (%)', '[Asset Quality.g2r]', '[Asset Quality.g2r]', PCT)
@@ -473,7 +474,7 @@ rt.row(None, 'Provision Coverage Ratio, PCR (%)', '[Asset Quality.c3]', '[Asset 
 rt.row(None, 'Stage-3 ECL Provision (Rs Mn)', '[Asset Quality.p3]*10', '[Asset Quality.p3]*10', NUM)
 rt.row(None, 'Credit Cost (% of average Gross AUM)', '[Asset Quality.cc]', '[Asset Quality.cc]', PCT)
 rt.gap()
-rt.head('Yields / Costs / Margins')
+rt.sec('Yields / Costs / Margins')
 prior('r_ya', 'Yield on Advances (% , loan interest / average net advances)', f"[PL.il]/{avg('BS.loans')}")
 rt.row('r_cof', 'Cost of Funds (%, finance cost ex lease / average borrowings)', '[Segment Profile.cof]', '[Segment Profile.cof]', PCT)
 prior(None, 'Spread (%) = Yield on Advances - Cost of Funds', '[r_ya]-[r_cof]')
@@ -483,7 +484,7 @@ rt.row('r_yld', 'Company basis: Yield on average Gross AUM (%)', '[Segment Profi
 rt.row(None, 'Company basis: Spread on AUM (%)', '[r_yld]-[r_cof]', '[r_yld]-[r_cof]', PCT)
 rt.row(None, 'Company basis: NII / average Gross AUM (%)', [0.1583, '[PL.nii]/[Disbursement-AUM.avgaum]', '[PL.nii]/[Disbursement-AUM.avgaum]'], '[PL.nii]/[Disbursement-AUM.avgaum]', PCT)
 rt.gap()
-rt.head('Other Operating Indicators')
+rt.sec('Other Operating Indicators')
 rt.row(None, 'Cost to Net Total Income (%)', '[PL.ci]', '[PL.ci]', PCT)
 rt.row(None, 'Opex / average Gross AUM (%)', '[PL.opx]/[Disbursement-AUM.avgaum]', '[PL.opx]/[Disbursement-AUM.avgaum]', PCT)
 rt.row(None, 'Interest Income / Total Income (%)', '[PL.int]/[PL.ti]', '[PL.int]/[PL.ti]', PCT)
@@ -491,29 +492,29 @@ rt.row(None, 'Non-Interest Income / Net Total Income (%)', '[PL.nonint]/[PL.nti]
 rt.row(None, 'Debt-Equity Ratio (x)', '[r_bor]/[r_nw]', '[r_bor]/[r_nw]', X)
 rt.row(None, 'Leverage (x) = Total Assets / Net Worth', '[r_ta]/[r_nw]', '[r_ta]/[r_nw]', X)
 rt.gap()
-rt.head('Capital Adequacy')
+rt.sec('Capital Adequacy')
 rt.row(None, 'CRAR (%)', '[Capital Adequacy.crar]', '[Capital Adequacy.crar]', PCT)
 rt.row(None, 'Tier I (%)', '[Capital Adequacy.t1]/[Capital Adequacy.rwa]', '[Capital Adequacy.t1]/[Capital Adequacy.rwa]', PCT)
 rt.row(None, 'RWA / Total Assets (x)', '[Capital Adequacy.rwr]', '[Capital Adequacy.rwr]', X)
 rt.gap()
-rt.head('Valuation Table')
+rt.sec('Valuation Table')
 rt.row(None, 'Net Profit (Rs Mn)', '[r_pat]', '[r_pat]', NUM)
 rt.row(None, 'Shares in Issue (Mn, FV Rs 10)', '[PL.shc]*10', '[PL.shc]*10', NUM)
 rt.row('r_eps', 'EPS (Rs)', '[PL.eps]', '[PL.eps]', RS)
 prior(None, 'EPS Growth (%)', '[r_eps]/[r_eps~]-1')
-rt.row('r_pe', 'P/E (x)', '$B$3/[r_eps]', '$B$3/[r_eps]', X)
+rt.row('r_pe', 'P/E (x)', '$B$2/[r_eps]', '$B$2/[r_eps]', X)
 rt.row('r_bv', 'Book Value per Share (Rs)', '[BS.bvps]', '[BS.bvps]', RS)
-rt.row('r_pb', 'P/BV (x)', '$B$3/[r_bv]', '$B$3/[r_bv]', X)
+rt.row('r_pb', 'P/BV (x)', '$B$2/[r_bv]', '$B$2/[r_bv]', X)
 rt.row('r_abv', 'Adj Book Value (Rs/sh) = (Net Worth - Net Stage 3) / Shares', '[BS.abvps]', '[BS.abvps]', RS)
-rt.row('r_pabv', 'P/ABV (x)', '$B$3/[r_abv]', '$B$3/[r_abv]', X)
+rt.row('r_pabv', 'P/ABV (x)', '$B$2/[r_abv]', '$B$2/[r_abv]', X)
 prior('r_roaa', 'ROAA (%) = PAT / average Total Assets', f"[PL.pat]/{avg('BS.ta')}", first=0.0468)
 prior('r_roae', 'ROAE (%) = PAT / average Net Worth', f"[PL.pat]/{avg('BS.nw')}", first=0.1227)
 rt.row('r_dps', 'Dividend Per Share (Rs)', '[PL.dps]', '[PL.dps]', RS)
-rt.row(None, 'Dividend Yield (%)', '[r_dps]/$B$3', '[r_dps]/$B$3', PCT)
-rt.row(None, 'Market cap at price in B3 (Rs crore, post-issue shares)', '$B$3*[PL.shc@G]', '$B$3*[PL.shc@G]', NUM)
-rt.note('Multiples use the price in B3. FY24A-26A use pre-issue book and shares; FY27E onwards include the IPO proceeds.')
+rt.row(None, 'Dividend Yield (%)', '[r_dps]/$B$2', '[r_dps]/$B$2', PCT)
+rt.row(None, 'Market cap at price in B2 (Rs crore, post-issue shares)', '$B$2*[PL.shc@G]', '$B$2*[PL.shc@G]', NUM)
+rt.note('Multiples use the price in B2. FY24A-26A use pre-issue book and shares; FY27E onwards include the IPO proceeds.')
 rt.gap()
-rt.head('Du Pont Decomposition (% of average Total Assets)')
+rt.sec('Du Pont Decomposition (% of average Total Assets)')
 for k, n, f in [('d_int', 'Yield on Assets (Interest Income)', '[PL.int]'), ('d_fc', 'Less: Cost of Funds (Finance Costs)', '[PL.fc]')]:
     prior(k, n, f"{f}/{avg('BS.ta')}")
 prior('d_nim', 'Net Interest Margin', '[d_int]-[d_fc]', bold=True)

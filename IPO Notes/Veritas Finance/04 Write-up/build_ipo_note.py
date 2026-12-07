@@ -452,11 +452,11 @@ def ratio_blocks():
     """Every block of the model's Ratios tab, in order."""
     ws = wb["Ratios"]
     blocks = []
-    for r in range(6, ws.max_row + 1):
+    for r in range(4, ws.max_row + 1):
         label = ws.cell(r, 1).value
         if label is None:
             continue
-        if ws.cell(r, 2).value == "FY24A":
+        if ws.cell(r, 1).fill.fgColor.rgb.endswith("DDEBF7"):  # section bar
             blocks.append((label, [[label] + YEARS]))
             continue
         cells = [ws.cell(r, j) for j in range(2, 8)]

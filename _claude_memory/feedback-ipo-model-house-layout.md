@@ -12,3 +12,4 @@ For any new NBFC / IPO model, PL, BS and Ratios must follow the full layout of t
 **How to apply:** before writing a build script, dump the PL/BS/Ratios labels of an existing house model and replicate them. See [[nbfc-financial-model-workflow]].
 
 Freeze panes (user, 7-Dec-2026): freeze rows above row 4 and column A (cell B4) on every tab.
+Ratios tab: price input in row 2, year headings in row 3 (inside the freeze), section bars below without repeated years.

@@ -29,7 +29,7 @@ Still to collect: quarterly P&L, ESOP schedule, contingent liabilities, litigati
 Next: financial model in `03 Model`.
 
 ## Model (7-Dec-2026)
-`03 Model/Veritas Finance - Financial Model.xlsx` (rebuild with build_veritas_model.py; price input Ratios!B3).
+`03 Model/Veritas Finance - Financial Model.xlsx` (rebuild with build_veritas_model.py; price input Ratios!B2).
 10 tabs: house 9-tab pattern plus IPO Valuation. FY24A-FY26A actuals, FY27E-FY29E estimates. Balance sheet check is zero.
 FY27E / FY28E / FY29E: AUM Rs 11,908 / 14,760 / 17,950 cr; PAT Rs 455 / 560 / 647 cr; RoE 12.0 / 11.8 / 12.1%.
 Own assumptions to confirm: yields, credit cost 1.8-1.9%, opex 7.7 to 7.2% of AUM, issue costs Rs 36 cr, no dividend or further raise.
