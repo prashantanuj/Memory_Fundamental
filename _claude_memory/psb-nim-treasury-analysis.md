@@ -14,3 +14,5 @@ Built 8-Dec-2026 at the user's request (testing a pasted article on PSB margins 
 - Base case: 9-PSB NII +Rs 8,400 cr FY27E, +14,100 cr FY28E; stress FY28E -22,700 cr. Core treasury gains Rs 8,360 cr (Q1FY27) to ~600 cr (Q2). Union ranks first on the screen.
 - Assumed, not disclosed: T-bill/MCLR split for 6 banks, domestic shares, several durations.
 - `Banks Model\PSB Model\PSB Comparison FY20-FY28.xlsx` is dated 25-Aug and predates Q2 updates; read the individual models instead.
+
+- Client note (same folder, 8-Dec-2026): `PSU Banks NIM and Treasury Note 08-12-2026.docx`, one page, awaiting user review.
