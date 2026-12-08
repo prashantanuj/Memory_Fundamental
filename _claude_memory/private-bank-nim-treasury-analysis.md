@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-Built 8-Dec-2026, same method as [[psb-nim-treasury-analysis]]: `D:\AI Work\Misc Research Work\Private Bank NIM and Treasury Analysis\Private Bank NIM and Treasury Analysis Q2FY27.xlsx` (17 banks incl AU, IDFC First). Client note not yet drafted. Bank models not changed.
+Built 8-Dec-2026, same method as [[psb-nim-treasury-analysis]]: `D:\AI Work\Misc Research Work\Private Bank NIM and Treasury Analysis\Private Bank NIM and Treasury Analysis Q2FY27.xlsx` (17 banks incl AU, IDFC First). Client note drafted 8-Dec (same folder, one page, awaiting review). Bank models not changed.
 
 - Base: NII +Rs 6,800 cr FY27E, +7,900 cr FY28E (PAT +2.2% vs PSU +4.4%); stress FY28E -16,500 cr. Core treasury steady (~1,600 / 1,500 cr Q1/Q2). TMB ranks first on screen.
 - Assumed: HTM/AFS/FVTPL split and durations for most banks (only Axis, KVB, CUB, Karnataka, AU, IDFC disclose); benchmark mix partly for 8 banks; FCNR for 7.
