@@ -17,4 +17,4 @@ Built 8-Dec-2026 at the user's request (testing a pasted article on PSB margins 
 
 - Client note (same folder, 8-Dec-2026): `PSU Banks NIM and Treasury Note 08-12-2026.docx`, one page, awaiting user review.
 
-- 8-Dec fix (user spotted blank BoM row): BoM yields/CoD and Central Q1 filled; loan-yield-less-CoD column formula was wrong (now I-N). BoM NIM shown is DOMESTIC (global Q2 3.86%); the client note still shows 3.97% unlabelled. How to apply: BoM deck charts extract out of order, read the page image.
+- 8-Dec fix (user spotted blank BoM row): BoM yields/CoD and Central Q1 filled; loan-yield-less-CoD column formula was wrong (now I-N). BoM NIM shown is DOMESTIC (global Q2 3.86%); client note labelled domestic (done 8-Dec). How to apply: BoM deck charts extract out of order, read the page image.
