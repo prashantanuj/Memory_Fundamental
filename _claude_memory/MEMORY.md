@@ -94,3 +94,4 @@
 - [IPO/new models: full house layout](feedback-ipo-model-house-layout.md) — PL, BS, Ratios must replicate the existing NBFC models, never compact
 - [No internal format labels](feedback-no-internal-format-labels.md) — reports say "FINANCIALS" and "our estimates", never "HOUSE NBFC FORMAT"
 - [NBFC IPO workflow](ipo-note-workflow.md) — follow for every new NBFC IPO: folder layout, documents, data, model, write-up, style rules, stage-by-stage approval
+- [PSB NIM and treasury analysis](psb-nim-treasury-analysis.md) — 8-Dec-2026 9-bank rate-cycle workbook in Misc Research Work; results, assumptions
