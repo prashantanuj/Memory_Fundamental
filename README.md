@@ -21,8 +21,10 @@ Open `AI Work Index.xlsx`: one row per company with links to this quarter's mode
 | `Banking Industry Data/` | RBI data: master workbooks, source files, monthly reports (see its README). |
 | `Morning Meeting Notes/` | Current month's briefings at the top; earlier months in `YYYY-MM/`. |
 | `One Pager Note/` | This year's notes at the top; older ones in `Earlier Years/<year>/`. |
-| `Annual Report/` | Annual reports by fiscal year. |
-| `Insurance Companies/`, `Non Lending NBFCs/`, `IPO Notes/` | Sector work outside banks and NBFC lenders. |
+| `Annual Report Banks & NBFCs/`, `Annual Report Financial Services/` | Annual reports by fiscal year (financial services = insurers, brokers, wealth managers, CARE Ratings). |
+| `Financial Services Investor Presentation & Results/<quarter>/<company>/` | Source filings (PPT, result) for insurers and non-lending financials, same layout as the Banks folder. |
+| `Financial Services Model/<company>/Financial Model/` | Models and working files for insurers and non-lending financials (plus `Insurance earlier work`). |
+| `IPO Notes/` | IPO work. |
 | `Misc Research Work/` | Ad-hoc studies, including `ECL Modeling Project/` (untracked). |
 | `Performance Appraisal/`, `Voice Recordings/` | Appraisal files; recordings and transcripts. |
 | `_Tools/` | Index builder, move log, scratch dumps. |

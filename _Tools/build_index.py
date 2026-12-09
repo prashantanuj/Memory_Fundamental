@@ -216,7 +216,7 @@ def main():
         ("Folder: concall transcripts, " + quarter, calls_dir and p("Con Call Transcript", calls_dir)),
         ("Folder: result update work, " + quarter, p("Result Update", quarter + " Result Update")),
         ("Folder: bank models", p("Banks Model")), ("Folder: NBFC models", p("NBFCs Model")),
-        ("Folder: non-lending NBFCs", p("Non Lending NBFCs")), ("Folder: insurance", p("Insurance Companies")),
+        ("Folder: non-lending NBFCs", p("Financial Services Model")), ("Folder: insurance", p("Financial Services Investor Presentation & Results")),
         ("Folder: morning notes", p("Morning Meeting Notes")), ("Folder: one pagers", p("One Pager Note")),
         ("Folder: research work", p("Misc Research Work")), ("How the folders are arranged (README)", p("README.md")),
     ]
