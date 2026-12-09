@@ -115,7 +115,8 @@ def main():
     calls_dir = next((d for d in listing("Con Call Transcript") if d.startswith(quarter)), None)
     calls = listing("Con Call Transcript", calls_dir) if calls_dir else []
     fy = "FY" + str(quarter_key(quarter)[0] - 1)
-    reports = listing("Annual Report", fy)
+    AR_DIRS = ["Annual Report Banks & NBFCs", "Annual Report Financial Services"]
+    reports = [(d, f) for d in AR_DIRS for f in listing(d, fy)]
 
     rows = []
     for company in companies:
@@ -158,12 +159,12 @@ def main():
         transcript = next((f for f in mine if "summary" not in f.lower()), None)
         summary = next((f for f in mine if "summary" in f.lower()), None)
         ar_alias = AR_ALIAS.get(alias, alias)
-        report = next((f for f in reports if f.lower().startswith(ar_alias.lower())), None)
+        report = next((r for r in reports if r[1].lower().startswith(ar_alias.lower())), None)
         rows.append(dict(group=group, company=company, model=model if model_ok else None, copy=copy, state=state, ru=ru,
                          concall=concall, work=work, results=p(RESULTS, quarter, company),
                          transcript=transcript and p("Con Call Transcript", calls_dir, transcript),
                          summary=summary and p("Con Call Transcript", calls_dir, summary),
-                         report=report and p("Annual Report", fy, report)))
+                         report=report and p(report[0], fy, report[1])))
 
     order = {"PSB": 0, "Private bank": 1, "Small finance bank": 2, "NBFC": 3}
     rows.sort(key=lambda r: (order[r["group"]], r["company"].lower()))
@@ -216,7 +217,8 @@ def main():
         ("Folder: concall transcripts, " + quarter, calls_dir and p("Con Call Transcript", calls_dir)),
         ("Folder: result update work, " + quarter, p("Result Update", quarter + " Result Update")),
         ("Folder: bank models", p("Banks Model")), ("Folder: NBFC models", p("NBFCs Model")),
-        ("Folder: non-lending NBFCs", p("Financial Services Model")), ("Folder: insurance", p("Financial Services Investor Presentation & Results")),
+        ("Folder: financial services models (insurers, brokers)", p("Financial Services Model")),
+        ("Folder: financial services results and presentations", p("Financial Services Investor Presentation & Results")),
         ("Folder: morning notes", p("Morning Meeting Notes")), ("Folder: one pagers", p("One Pager Note")),
         ("Folder: research work", p("Misc Research Work")), ("How the folders are arranged (README)", p("README.md")),
     ]

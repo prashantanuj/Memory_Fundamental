@@ -11,7 +11,7 @@ import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side, Color
 from openpyxl.utils import get_column_letter
 
-OUT_PATH = r"D:\AI Work\Non Lending NBFCs\Angel One Ltd\Angel One Ltd Financial Model.xlsx"
+OUT_PATH = r"D:\AI Work\Financial Services Model\Angel One Ltd\Financial Model\Angel One Ltd Financial Model.xlsx"
 
 wb = openpyxl.Workbook()
 wb.remove(wb.active)

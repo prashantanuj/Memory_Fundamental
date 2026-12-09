@@ -158,6 +158,6 @@ for j in range(len(YEAR_LABELS)):
 
 ws.freeze_panes = 'B5'
 
-out_path = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\build\ICICI_Pru_Life_Model_new.xlsx'
+out_path = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\build\ICICI_Pru_Life_Model_new.xlsx'
 wb.save(out_path)
 print('Saved', out_path, 'rows used:', row)

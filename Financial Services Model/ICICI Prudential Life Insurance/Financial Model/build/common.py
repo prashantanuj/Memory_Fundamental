@@ -1,6 +1,6 @@
 import json, os
 
-BASE = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance'
+BASE = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model'
 PD = os.path.join(BASE, 'Public Disclosures')
 
 with open(os.path.join(PD, 'parsed', 'consolidated.json'), encoding='utf-8') as f:

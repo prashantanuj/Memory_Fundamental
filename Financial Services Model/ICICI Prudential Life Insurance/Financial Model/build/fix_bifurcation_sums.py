@@ -12,7 +12,7 @@ company actually reported for that period.
 """
 import openpyxl
 
-PATH = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\build\ICICI_Pru_Life_Model_new.xlsx'
+PATH = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\build\ICICI_Pru_Life_Model_new.xlsx'
 wb = openpyxl.load_workbook(PATH)
 
 TOL = 0.5

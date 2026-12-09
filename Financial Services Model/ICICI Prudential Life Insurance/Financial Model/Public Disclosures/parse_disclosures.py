@@ -126,8 +126,8 @@ def parse_file(path, target_year=None):
     return out
 
 if __name__ == '__main__':
-    indir = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\Public Disclosures\raw'
-    outdir = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\Public Disclosures\parsed'
+    indir = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\Public Disclosures\raw'
+    outdir = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\Public Disclosures\parsed'
     os.makedirs(outdir, exist_ok=True)
     for fname in sorted(os.listdir(indir)):
         if not fname.endswith('.txt'):

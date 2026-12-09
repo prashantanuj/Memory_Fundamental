@@ -2,7 +2,7 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill
 from openpyxl.utils import get_column_letter
 
-PATH = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\build\ICICI_Pru_Life_Model_new.xlsx'
+PATH = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\build\ICICI_Pru_Life_Model_new.xlsx'
 wb = openpyxl.load_workbook(PATH)
 
 HEADER_FILL = PatternFill('solid', fgColor='1F4E78')

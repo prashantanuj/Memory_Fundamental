@@ -1,6 +1,6 @@
 import json, os
 
-indir = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\Public Disclosures\parsed'
+indir = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\Public Disclosures\parsed'
 outdir = indir
 
 SIGNATURES = {

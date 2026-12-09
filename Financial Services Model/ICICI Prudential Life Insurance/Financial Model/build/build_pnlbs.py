@@ -11,7 +11,7 @@ for fy in YEARS:
     with open(os.path.join(PD_PARSED, fy + '_BS.json'), encoding='utf-8') as f:
         BS_DATA[fy] = json.load(f)
 
-wb = openpyxl.load_workbook(r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\build\ICICI_Pru_Life_Model_new.xlsx')
+wb = openpyxl.load_workbook(r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\build\ICICI_Pru_Life_Model_new.xlsx')
 while 'P&L BS' in wb.sheetnames:
     del wb['P&L BS']
 ws = wb.create_sheet('P&L BS', 0)  # make it first sheet
@@ -255,6 +255,6 @@ for j in range(len(YEAR_LABELS)):
     ws.column_dimensions[get_column_letter(2 + j)].width = 14
 ws.freeze_panes = 'B5'
 
-out_path = r'D:\AI Work\Life Insurance\ICICI Prudential Life Insurance\build\ICICI_Pru_Life_Model_new.xlsx'
+out_path = r'D:\AI Work\Financial Services Model\ICICI Prudential Life Insurance\Financial Model\build\ICICI_Pru_Life_Model_new.xlsx'
 wb.save(out_path)
 print('Saved. P&L BS rows used:', row)
