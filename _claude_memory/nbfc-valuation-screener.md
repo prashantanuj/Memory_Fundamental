@@ -5,10 +5,15 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 7a2ff2a7-43c1-4f16-8739-7c6ff13838c6
-  modified: 2026-12-02T10:20:15.641Z
+  modified: 2026-12-09T03:49:04.898Z
 ---
 
 **Only valuation file (since 26-Nov-2026):** `D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx` - tabs `Banks`, `NBFCs`, hidden `Sheet1` (master ticker list). At the user's request the two source files (`NBFC Valuation Estimates.xlsx`, `Banks Valuation Estimates - New.xlsx`) were moved to the Recycle Bin (also in git history); any mention of them below is history. The user calls it the "valuation file" / "word file" / "excel file".
+
+## 9-Dec-2026: PDF rebuild gotchas
+"update the PDF" = rebuild both. Files are now `Banks|NBFC Valuation Estimates 09-Dec-2026.pdf` (user approved renaming to the rebuild date, 9-Dec; overrides the older 'same filenames' notes; still only one version of each). If the workbook is open, SaveCopyAs from the live instance to scratch and build from that copy. On the print copy: non-last pages stop at the last company row (Banks 37, NBFCs 43); margins 0.3in L/R, not centred; NBFCs clear B2 and M2, and on the last page put the M2 source text in B44 (read it BEFORE clearing) and merge B45 across.
+
+**NBFC coverage (user, 9-Dec-2026):** LIC Housing Finance is in formal coverage; NBFCs!L29 = 735 (BUY, from LICHF Q2FY27 result update dated 30-Oct-2026). Take NBFC targets from the latest result note, only for names the user says are covered; all other NBFCs show 'NR', centred (user, 9-Dec). COM gotcha: with late binding `wb.Save` runs on attribute access (don't add parentheses).
 
 ## 7-Dec-2026: 30 banks, coverage rule (overrides older row numbers and target notes below)
 AU (row 21) and IDFC First (row 22) added at the end of Private Banks; headings now 5/23/33, banks rows 6-37, footnotes B39/B40. Target Price (L) shows a figure ONLY for the 7 banks in [[active-bank-coverage]]; every other bank is 'NR' - never refill from models, and keep non-covered targets out of footnotes. CUB set to 260 (result note). New-bank rows (AU-layout models, Ratios cols I..M): NII 11, PPOP 15, PAT 19, growth 50, EPS 119, NIM 97, C/I 98, cost/assets 137, GNPA 71, NNPA 72, credit cost 82, adv 34/65, dep 26/57, CASA 104, CAR 110, Tier1 111, ABVPS 125 x shares 118, RoA 127, RoE 128, leverage 113. Banks PDF rebuilt 7-Dec (9 pages, same 02-Dec filename); on the print copy clear M2, merge B39/B40 across the last page (heights 190/45). NR cells in L are centred.

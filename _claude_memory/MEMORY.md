@@ -96,3 +96,5 @@
 - [NBFC IPO workflow](ipo-note-workflow.md) — follow for every new NBFC IPO: folder layout, documents, data, model, write-up, style rules, stage-by-stage approval
 - [PSB NIM and treasury analysis](psb-nim-treasury-analysis.md) — 8-Dec-2026 9-bank rate-cycle workbook in Misc Research Work; results, assumptions
 - [Private bank NIM and treasury analysis](private-bank-nim-treasury-analysis.md) — 8-Dec-2026 17-bank workbook; results, assumed inputs
+- [360 ONE WAM model notes](360-one-wam-model-notes.md) — built 9-Dec-2026 non-lending 7-tab model; PAT 1,312/1,560 Cr FY27E/28E; gotchas, CMP blank
+- [InCred Holdings IPO](incred-holdings-ipo.md) — started 10-Dec-2026; data, model, UNRATED note done 10-Dec, awaiting review; issue closes 11-Dec
