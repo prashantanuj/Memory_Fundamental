@@ -599,7 +599,7 @@ NOTES = [
  "Dividend: no H1FY27 interim declared; policy under review (payout may fall to conserve capital for the loan book). Model: FY27E cash dividend = the May-2026 final only, then 25-30%.",
  "",
  "RISKS AND WATCH ITEMS (not modelled)",
- "1) Anugrah (Rs 460 Cr) and V-Rise (Rs 22 Cr) collateral-liquidation orders: SAT upheld them, appeals admitted by the Supreme Court (13-Jan-2026), no provision made.",
+ "1) Anugrah (Rs 460 Cr) and V-Rise (Rs 22 Cr) collateral-liquidation matters: Supreme Court allowed the appeals of Nuvama Clearing Services on 2-Sep-2026 and set aside the SAT and committee orders; closed in the company's favour (Q2FY27 results note).",
  "2) Promoter (PAG) stake sale is the subject of market reports; the company had nothing to disclose on the Q2FY27 call.",
  "3) Asset Services yield depends on cash vs G-sec collateral mix and interest rates; new custodian licences raise competition.",
  "4) Capital Markets revenue is market-linked (FY26 -19%).",
