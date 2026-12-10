@@ -100,3 +100,4 @@
 - [InCred Holdings IPO](incred-holdings-ipo.md) — started 10-Dec-2026; data, model, UNRATED note done 10-Dec, awaiting review; issue closes 11-Dec
 - [Nuvama Wealth model notes](nuvama-wealth-model-notes.md) — built 10-Dec-2026 non-lending 7-tab model; PAT 1,251/1,506 Cr FY27E/28E; gotchas, no TP, Q2FY27 RU note done
 - [PSU thematic report](psu-thematic-report.md) — 10-Dec-2026 40-page report; location, format source, open items
+- [Private bank thematic report](private-bank-thematic-report.md) — 10-Dec-2026 59-page report, same format as PSU one; build scripts, open items
