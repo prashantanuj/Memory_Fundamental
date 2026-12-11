@@ -159,8 +159,8 @@ bullets([
     "The weights have not been changed to improve the result. Doing so on three score dates would only fit noise."])
 H("10. Data checks and points to confirm")
 bullets([
-    "Shriram Finance: FY24 EPS and book value per share in the valuation file predate the 5-for-1 split. The "
-    "back-test divides them by 5. The valuation file has not been changed.",
+    "Shriram Finance: FY24 EPS and book value per share were restated for the 5-for-1 split in the valuation file. "
+    "The Shriram company model has not been changed.",
     "Sammaan Capital: FY27E net interest income and margin are negative in the valuation file. Used as they stand; please confirm.",
     "Capri Global: the price series has an unadjusted step on 1 January 2024, before the back-test window.",
     "Recent listings enter the back-test only from the first score date after listing.",

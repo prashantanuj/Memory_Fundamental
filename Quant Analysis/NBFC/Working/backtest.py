@@ -42,8 +42,8 @@ def at(bank, d):
     assert (d - rec[0]).days <= 10, (bank, d, rec)
     return rec
 
-# Per-share figures not yet restated for a later split in the source model.
-PER_SHARE_FIX = {("Shriram Finance", 0): 5.0}
+# Add (name, year index): factor here if a source per-share figure is not restated for a later split.
+PER_SHARE_FIX = {}
 
 PILLARS = ["Profitability", "Asset quality", "Growth", "Balance sheet", "Valuation"]
 WEIGHTS = {"Default": (25, 25, 15, 15, 20), "Balanced": (20, 20, 20, 20, 20),
