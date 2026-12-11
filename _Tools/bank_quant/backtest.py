@@ -39,9 +39,6 @@ def at(bank, d):
     assert (d - rec[0]).days <= 10, (bank, d, rec)
     return rec
 
-# Per-share figures not yet restated for a later bonus in the source model.
-PER_SHARE_FIX = {("Karur Vysya Bank", 0): 1.2, ("Karur Vysya Bank", 1): 1.2}
-
 PILLARS = ["Profitability", "Asset quality", "Growth", "Balance sheet", "Valuation"]
 WEIGHTS = {"Default": (25, 25, 15, 15, 20), "Balanced": (20, 20, 20, 20, 20),
            "Quality": (30, 35, 10, 20, 5), "Value": (15, 15, 10, 10, 50), "Growth tilt": (20, 15, 40, 10, 15)}
@@ -50,10 +47,9 @@ CAP = 2.5
 
 def metrics(r, bank, i, price):
     g = lambda b: val(r, b, i)
-    fix = PER_SHARE_FIX.get((bank, i), 1.0)
     bv, eps = g("Adj BVPS"), g("EPS")
-    pabv = price / (bv / fix) if bv and bv > 0 else None
-    pe = price / (eps / fix) if eps and eps > 0 else None
+    pabv = price / bv if bv and bv > 0 else None
+    pe = price / eps if eps and eps > 0 else None
     gnpa_fall = None
     if i > 0 and val(r, "Gross NPA(%)", i - 1) is not None and g("Gross NPA(%)") is not None:
         gnpa_fall = val(r, "Gross NPA(%)", i - 1) - g("Gross NPA(%)")
