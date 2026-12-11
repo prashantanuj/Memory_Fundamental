@@ -188,7 +188,7 @@ def ex_head(t, text):
 hsg = next(r for r in SEG if r[0] == 'Housing finance'); vsg = next(r for r in SEG if r[0] == 'Vehicle finance')
 n_gain = sum(1 for i in range(N) if SEN[('Base', 'FY28E')][i][6] > 0.005)
 n_lose = sum(1 for i in range(N) if SEN[('Base', 'FY28E')][i][6] < -0.005)
-ex_head('A rate-hike cycle with an uneven payoff', f'The repo rate has moved from 5.25% to 6.00% in two months. For 31 NBFCs the 4 December hike and one more 25bp that we assume in February add about ₹{bn(b28[4]):.0f}bn to FY28E net interest income (NII) over our estimates, {b28[6] * 100:.1f}% of profit before tax (PBT), and nothing in FY27E ({bn(b27[4]):+.0f}bn). The average hides the spread: {n_gain} NBFCs gain more than 0.5% of FY28E PBT and {n_lose} lose more than that.')
+ex_head('A rate-hike cycle with an uneven payoff', f'The repo rate has moved from 5.25% to 6.00% in two months. For 31 NBFCs the 4 December 50bp hike and a further 25bp that we assume in February add about ₹{bn(b28[4]):.0f}bn to FY28E net interest income (NII) over our estimates, {b28[6] * 100:.1f}% of profit before tax (PBT), and nothing in FY27E ({bn(b27[4]):+.0f}bn). The average hides the spread: {n_gain} NBFCs gain more than 0.5% of FY28E PBT and {n_lose} lose more than that.')
 ex_head('Housing finance gains, fixed-rate lenders lose', f'Housing lenders have {hsg[3] * 100:.0f}% floating-rate loans against {hsg[4] * 100:.0f}% floating or short-term borrowings and gain {hsg[7] * 100:.1f}% of PBT. Vehicle lenders ({vsg[3] * 100:.0f}% floating loans) lose {abs(vsg[7]) * 100:.1f}%, SBI Cards {abs(SEN[("Base", "FY28E")][ix["SBI Cards"]][6]) * 100:.1f}%, and gold lenders about {abs(next(r for r in SEG if r[0] == "Gold finance")[7]) * 100:.0f}%.')
 ex_head('The sector is close to break-even', f'About {ast_rep / sum_assets * 100:.0f}% of loans and {liab_rep / sum_borr * 100:.0f}% of borrowings reprice within 12 months. A 100bp rise would add ₹{bn(-gap_tot * 100 / 10000):.0f}bn a year. If loans pass on less than about {pt_be * 100:.0f}% of the rise, the sector loses.')
 ex_head('Stress and upside', f'With 85% pass-through on floating loans, 70% on new fixed-rate loans and a 25bp rise in credit spreads, FY28E NII is ₹{abs(bn(x28[4])):.0f}bn lower ({x28[6] * 100:.1f}% of PBT). With full pass-through and 50bp more in February the gain is ₹{bn(u28[4]):.0f}bn.')
@@ -235,7 +235,7 @@ table_ex('NBFC snapshot', 'Company, Sunidhi Research. Prices of 11 December 2026
 
 # =============================================================== 1 theme
 chapter('The investment theme')
-para('NBFCs borrow from banks and markets and lend on to households and small businesses. Because most of that funding reprices with the policy rate within a year, NBFCs are more exposed to a rate cycle than banks, which hold cheap, sticky deposits. The 2025 cuts brought funding costs down quickly, while loan yields fell more slowly for fixed-rate lenders. The cycle has now turned. This report asks four questions.')
+para('NBFCs borrow from banks and markets and lend on to households and small businesses. Because most of that funding reprices with the policy rate within a year, NBFCs are more exposed to a rate cycle than banks, which hold cheap, sticky deposits. In the 2025 easing cycle yields and funding costs of the group fell by about the same amount, but rates have now turned and the order of repricing matters. This report asks four questions.')
 bullets(['**Which NBFCs gain and which lose** from the hikes of October and December 2026 and from a further hike?',
          '**How much of the gain survives** if loan pass-through is weak and credit spreads on borrowing widen?',
          '**What does it do to margins and returns** in FY27E and FY28E?',
@@ -247,8 +247,8 @@ table_ex('NBFCs against banks on the theme', 'Sunidhi Research. Bank figures are
           ['NII, base case FY27E', f'{bn(b27[4]):+.0f}bn', '+₹68bn', '+₹84bn', 'NBFCs flat in year one'],
           ['NII, base case FY28E', f'+₹{bn(b28[4]):.0f}bn', '+₹79bn', '+₹141bn', 'Smaller gain for NBFCs'],
           ['PAT, base case FY28E', f'+{b28[8] * 100:.1f}%', '+2.2%', '+4.4%', 'Lowest of the three groups'],
-          ['NIM, base case FY28E', f'{b28[5]:+.1f}bp', '+5.5bp', '+9.7bp', 'Small'],
-          ['Stress case FY28E, PAT', f'{x28[8] * 100:.1f}%', '-4.5%', '-9.2%', 'Both fall'],
+          ['NIM, base case FY28E', f'{b28[5]:+.1f}bp', '+5.5bp', '+6.9bp', 'Small'],
+          ['Stress case FY28E, PAT', f'{x28[8] * 100:.1f}%', '-4.5%', '-7.0%', 'Both fall'],
           ['Deposit franchise', 'None for most', 'Large', 'Largest', 'Funding reprices faster']],
          [4.2, 3.2, 3.2, 3.2, 4.4], size=8.5, wrap_left=True)
 sub('What is different about NBFCs in this cycle', [
@@ -382,7 +382,7 @@ table_ex('31 NBFCs: all scenarios', 'Sunidhi Research', rows, [5, 2.6, 2.6, 2.6,
 pos_ = [SH[i] for i in RANK if SB28[i][4] > 0]; neg_ = [SH[i] for i in RANK if SB28[i][4] < 0]
 sub('Reading the results', [
     f'In the base case FY28E NII rises at {len(pos_)} of the 31 NBFCs and falls at {len(neg_)}. FY27E is flat for the group because only part of the year carries the hikes and fixed-rate books have not yet repriced, while borrowing costs have.',
-    f'The sign flips with pass-through. The stress case turns the sector result to ₹{bn(x28[4]):+.0f}bn in FY28E ({x28[6] * 100:+.1f}% of PBT). Only {sum(1 for i in range(N) if SS28[i][6] > 0)} NBFCs still gain. **The size of the hikes matters less than how fully lenders can pass them on.**'])
+    f'The sign flips with pass-through. The stress case turns the sector result to a loss of ₹{abs(bn(x28[4])):.0f}bn in FY28E ({x28[6] * 100:+.1f}% of PBT). Only {sum(1 for i in range(N) if SS28[i][6] > 0)} NBFCs still gain. **The size of the hikes matters less than how fully lenders can pass them on.**'])
 sub('Size of the hike and pass-through')
 rows = [['Total further hike / loan pass-through'] + [f'{x * 100:.0f}%' for x in GR['A'][0][1:5]]] + [[f'{r[0]:.0f}bp'] + [f0(v) for v in r[1:5]] for r in GR['A'][1:]]
 table_ex('Change in FY28E NII (₹ cr): size of hikes against pass-through to loans', 'Sunidhi Research. New fixed-rate loans at 90% of the pass-through shown; borrowings fully repriced', rows, [7, 2.8, 2.8, 2.8, 2.8], size=8.5)
@@ -390,7 +390,7 @@ rows = [['Total further hike / loan pass-through'] + [f'{x * 100:.0f}%' for x in
 table_ex('The same, as % of FY28E PBT', 'Sunidhi Research', rows, [7, 2.8, 2.8, 2.8, 2.8], size=8.5)
 rows = [['Total further hike / extra credit spread (bp)'] + [f'{x}bp' for x in GR['B'][0][1:5]]] + [[f'{r[0]:.0f}bp'] + [f0(v) for v in r[1:5]] for r in GR['B'][1:]]
 table_ex('Change in FY28E NII (₹ cr): size of hikes against wider credit spreads', 'Sunidhi Research. Full pass-through to loans, new fixed-rate loans at 90%', rows, [7, 2.8, 2.8, 2.8, 2.8], size=8.5)
-para(f'Reading across the first table, the 31 NBFCs break even on a 75bp rise if floating loans pass on about {pt_be * 100:.0f}% of it. **A 25bp rise in credit spreads on borrowing costs the group about as much as a 75bp rise gains.** Rising rates and weaker credit sentiment usually arrive together, which is why the stress case is negative.')
+para(f'Reading across the first table, the 31 NBFCs break even on a 75bp rise if floating loans pass on about {pt_be * 100:.0f}% of it. **A 25bp rise in credit spreads on borrowing costs the group about ₹{abs(bn(GR["B"][3][3] - GR["B"][3][1])):.0f}bn, four times what the 75bp rise adds; a rise of only about {GR["B"][3][1] / abs(GR["B"][3][3] - GR["B"][3][1]) * 25:.0f}bp erases the base-case gain.** Rising rates and weaker credit sentiment usually arrive together, which is why the stress case is negative.')
 sub('By business group')
 rows = [['Group', 'NBFCs', 'FY28E loans (₹bn)', 'Floating loans (%)', 'Floating borrowings (%)', 'Base FY27E NII (₹bn)', 'Base FY28E NII (₹bn)', 'Base PBT FY28E (%)', 'Stress PBT FY28E (%)', 'Upside PBT FY28E (%)']]
 for r in SEG:
@@ -408,7 +408,7 @@ table_ex('Twelve-month repricing gap and a parallel rise in rates', 'Sunidhi Res
 # =============================================================== 6 earnings, AQ, capital
 chapter('Earnings, asset quality and capital')
 sub('Profit growth', [
-    f'PAT of the 31 NBFCs (aggregate of our models, with merger and restatement effects in some names) was ₹{PAT_H[2] / 1000:.2f}tn in FY26. We estimate ₹{PAT_H[3] / 1000:.2f}tn in FY27E (+{(PAT_H[3] / PAT_H[2] - 1) * 100:.0f}%) and ₹{PAT_H[4] / 1000:.2f}tn in FY28E (+{(PAT_H[4] / PAT_H[3] - 1) * 100:.0f}%), before the December hike. Much of the rise comes from lower credit cost and recovery at Manappuram, Poonawalla, CreditAccess, IIFL and Sammaan, and from loan growth at Tata Capital and Capri.'])
+    f'PAT of the 31 NBFCs (aggregate of our models, with merger and restatement effects in some names) was ₹{PAT_H[2] / 1000:.2f}tn in FY26. We estimate ₹{PAT_H[3] / 1000:.2f}tn in FY27E (+{(PAT_H[3] / PAT_H[2] - 1) * 100:.0f}%) and ₹{PAT_H[4] / 1000:.2f}tn in FY28E (+{(PAT_H[4] / PAT_H[3] - 1) * 100:.0f}%), before the December hike. The largest increases between FY26 and FY28E are at ' + ', '.join(f'{SH[i]} (₹{bn(MDt[i][12] - MDt[i][10]):.0f}bn)' for i in sorted(range(N), key=lambda i: -(MDt[i][12] - MDt[i][10]))[:5]) + '.'])
 yrs = ['FY24', 'FY25', 'FY26', 'FY27E', 'FY28E']
 def agchart(title, series):
     return chart_ex(title, 'Company, Sunidhi Research', ['Year', 'Value'], [[y, series[i]] for i, y in enumerate(yrs)], bars(yrs, [series], [''], fmt='{:.0f}'), full=False, xchart=('bar', [1]), fmt='0')
@@ -421,7 +421,7 @@ for t_, k_, f_ in [('Credit cost (%)', 'cc', '{:.1f}'), ('Net NPA ratio (%)', 'n
     place(vch(t_, k_, f_))
 sub('Asset quality and capital', [
     'Higher rates raise the instalment burden on floating-rate borrowers, mostly in housing and loan-against-property books, and squeeze small borrowers in microfinance and small-ticket loans if costs rise faster than income. Credit cost is not changed in our rate scenarios; the stress case is therefore a lower bound on the damage if credit quality also weakens.',
-    f'Capital is comfortable at most NBFCs: capital adequacy of the 31 ranges from {min(vf(i, "crar", 2) for i in range(N) if vf(i, "crar", 2)) * 100:.0f}% to {max(vf(i, "crar", 2) for i in range(N) if vf(i, "crar", 2)) * 100:.0f}% in FY26. Housing lenders hold the most capital relative to risk; leverage is highest at Chola, Bajaj Housing, Piramal and Tata Capital. Sammaan Capital is a recovery case and its FY26 figures include large one-offs.'])
+    f'Capital is comfortable at most NBFCs: capital adequacy of the 31 ranges from {min(vf(i, "crar", 2) for i in range(N) if vf(i, "crar", 2)) * 100:.0f}% to {max(vf(i, "crar", 2) for i in range(N) if vf(i, "crar", 2)) * 100:.0f}% in FY26. Housing lenders hold the most capital relative to risk; debt to net worth is highest at Chola, LIC Housing and Canfin (6.4x to 6.9x in FY26). Sammaan Capital is a recovery case and its FY26 figures include large one-offs.'])
 rows = [['NBFC', 'Credit cost FY26 (%)', 'Credit cost FY28E (%)', 'Net NPA FY26 (%)', 'Net NPA FY28E (%)', 'CRAR FY26 (%)', 'CRAR FY28E (%)', 'RoA FY28E (%)', 'RoE FY28E (%)']]
 for i in order:
     rows.append([star(i), pct(vf(i, 'cc', 2), 2), pct(vf(i, 'cc', 4), 2), pct(vf(i, 'nnpa', 2), 2), pct(vf(i, 'nnpa', 4), 2), pct(vf(i, 'crar', 2)), pct(vf(i, 'crar', 4)), pct(vf(i, 'roa', 4), 2), pct(vf(i, 'roe', 4))])
@@ -448,24 +448,24 @@ sub('Our view', [
     f'On the screen the highest-ranked names are {", ".join(NB[i] for i in SRK[:5])}. The lowest are {", ".join(NB[i] for i in SRK[-3:])}. The screen mixes a short-term rate view with valuation and returns and is a comparison tool, not a rating.'])
 views = {
     'LIC Housing Finance': 'Almost all loans floating and about half of borrowings fixed for over a year. The largest base-case gain and the only large NBFC that gains in the stress case. Margin is thin.',
-    'PNB Housing Finance': 'Floating loans and a high floating share of borrowings, but the gain is smaller than at LIC. Net margin lifts as the loan mix improves.',
+    'PNB Housing Finance': 'All loans floating and 70% of borrowings floating; the gain is smaller than at LIC because more of its funding reprices.',
     'Canfin Homes': 'Floating loans and floating borrowings; low spread leaves the gain sensitive to pass-through.',
-    'Home First Finance': 'Both loans and borrowings floating, so the effect is close to nil and depends on how fast resets pass through.',
+    'Home First Finance': 'Both loans and borrowings are almost all floating, so the gain is small (about 2% of PBT) and depends on how fast resets pass through.',
     'Aavas Financiers': 'Roughly balanced; a small positive effect in FY28E.',
     'Aptus Value Housing': 'Fixed-rate loans in an HFC wrapper; low floating share makes the effect slightly negative.',
     'Bajaj Housing Finance': 'Almost all loans floating; the second-largest gain, but the funding mix is our assumption.',
-    'Aadhar Housing Finance': 'Mostly floating loans; a positive effect on both years. Mix assumed by us.',
+    'Aadhar Housing Finance': 'Mostly floating loans; a gain in the base case, a small loss in the stress case. Mix assumed by us.',
     'India Shelter Finance': 'Floating loans and reset yields help; mix assumed by us.',
     'Repco Home Finance': 'Mostly floating loans and still gains in the stress case; mix assumed by us.',
     'Bajaj Finance': 'Mixed book, deposits and AAA funding; the effect is a modest positive.',
-    'Aditya Birla Capital': 'Floating-rate corporate and housing books give a good base-case gain; diversified lender.',
+    'Aditya Birla Capital': '70% floating loans and 56% floating borrowings give a good base-case gain; diversified lender; large loss in the stress case.',
     'L&T Finance': 'Mostly fixed-rate retail loans against floating funding; the effect is negative.',
-    'Tata Capital': 'Half the book floating; a good gain from growth and floating assets. Mix assumed by us.',
-    'Piramal Finance': 'Mixed book with a recovering margin; mix assumed by us.',
-    'Poonawalla Fincorp': 'Large growth; effect is small because a floating book is offset by short-term funding. Mix assumed by us.',
+    'Tata Capital': 'Half the book floating; a good base-case gain. Mix assumed by us.',
+    'Piramal Finance': 'Mixed book with 45% floating loans; a small gain in the base case and a large loss in the stress case. Mix assumed by us.',
+    'Poonawalla Fincorp': 'Floating loans and floating borrowings are both about 45-50%, so the gain is small. Mix assumed by us.',
     'IIFL Finance': 'Gold and housing mix; the effect is small. Mix assumed by us.',
     'Sammaan Capital': 'Recovery case; model figures for FY27E are distorted by one-offs. Mix assumed by us.',
-    'Capri Global Capital': 'Fast-growing mortgage and MSME lender with mostly fixed-rate loans; negative effect. Mix assumed by us.',
+    'Capri Global Capital': 'Less than half the book floating against 65% floating funding; a negative effect. Mix assumed by us.',
     'Cholamandalam Investment': 'Vehicle and MSME lender with fixed-rate loans and a floating-heavy funding mix; negative effect.',
     'Shriram Finance': 'All loans fixed-rate but funding is mostly fixed too; the effect is small and negative.',
     'Mahindra & Mahindra Financial': 'Fixed-rate vehicle book funded in part by floating borrowing; the largest negative effect in the group.',
@@ -476,7 +476,7 @@ views = {
     'SBI Cards': 'Fixed card yields and mostly floating funding: the largest negative effect, about 5% of PBT.',
     'Five-Star Business Finance': 'High-yield small-ticket loans, all fixed; the effect is small thanks to wide spreads. Mix assumed by us.',
     'CreditAccess Grameen': 'Microfinance with a margin cap; the effect is small and negative. Mix assumed by us.',
-    'Satin Creditcare': 'Microfinance with a high cost of funds; negative effect. Mix assumed by us.',
+    'Satin Creditcare': 'Microfinance with fixed-rate loans and half of borrowings floating; negative effect. Mix assumed by us.',
     'Northern Arc Capital': 'Lending platform with a mixed book; close to nil. Mix assumed by us.'}
 assert set(views) == set(NB)
 table_ex('NBFC-wise positioning on the theme', 'Company, Sunidhi Research', [['NBFC', 'How it is placed']] + [[NB[i], views[NB[i]]] for i in order], [4.4, 13.8], size=7.5, wrap_left=True)
@@ -484,7 +484,7 @@ sub('Common views, tested against our work')
 claims = [['Market view', 'Our verdict', 'Evidence'],
           ['NBFCs gain from rate hikes because they lend at floating rates', 'Only housing lenders', f'Floating loans are {w_fa * 100:.0f}% of the 31; housing gains {hsg[7] * 100:.1f}% of FY28E PBT, vehicle lenders lose {abs(vsg[7]) * 100:.1f}%.'],
           ['Fixed-rate lenders can reprice new loans fast', 'Partly', f'We assume 90% pass-through to new fixed-rate loans in the base case and less for gold, card and microfinance; at 70% across the board the group loses.'],
-          ['Wider credit spreads are a second-order issue', 'Not supported', f'A 25bp rise in the credit spread on borrowing costs ₹{abs(bn(GR["B"][3][1] - GR["B"][3][3])):.0f}bn in FY28E, as much as a 75bp rise adds.'],
+          ['Wider credit spreads are a second-order issue', 'Not supported', f'A 25bp rise in the credit spread on borrowing costs ₹{abs(bn(GR["B"][3][1] - GR["B"][3][3])):.0f}bn in FY28E, about four times what a 75bp rise adds.'],
           ['NBFCs gain more than banks', 'Not supported', f'FY28E base-case PAT effect {b28[8] * 100:+.1f}% against +2.2% for private banks and +4.4% for PSU banks.']]
 table_ex('Market views and what our numbers show', 'Sunidhi Research', claims, [5.6, 2.8, 9.8], size=8, wrap_left=True)
 sub('What would change our view')
