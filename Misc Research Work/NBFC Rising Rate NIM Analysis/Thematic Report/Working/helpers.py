@@ -48,7 +48,7 @@ def record(title, source, head, rows, chart=None, fmt='0.00', stacked=False):
 
 
 def png(n, full, draw):
-    fig, ax = plt.subplots(figsize=(7.1, 2.7) if full else (3.5, 2.35), dpi=220)
+    fig, ax = plt.subplots(figsize=(7.1, globals().get('FULLH', 2.7)) if full else (3.5, 2.35), dpi=220)
     draw(ax)
     fig.tight_layout(pad=0.4)
     path = CH + f'Exhibit_{n:02d}.png'

@@ -339,6 +339,11 @@ rows = [['Group', 'Yield FY25', 'Yield FY26', 'Yield FY28E', 'Cost FY25', 'Cost 
 for g in GROUPS:
     rows.append([g, f2(GY[g][1]), f2(GY[g][2]), f2(GY[g][4]), f2(GC[g][1]), f2(GC[g][2]), f2(GC[g][4]), f2(GY[g][2] - GC[g][2]), f2(GY[g][4] - GC[g][4])])
 table_ex('Yield, cost of borrowings and spread by group (%)', 'Company, Sunidhi Research. Balance-weighted; FY28E is before the rate hikes in this report', rows, [4.4] + [1.72] * 8, size=8)
+FULLH = 2.7
+sub('Reading the margin picture', [
+    'Housing lenders earn the lowest spreads (about 2% to 6%), so a small change in funding cost matters most to them; microfinance, small-ticket and card lenders earn 10% to 16% and are better cushioned. Our estimates already allow for gradual compression in housing spreads as competition rises.',
+    'The December hike is not in these numbers. The next section adds it.'])
+
 place(chart_ex('Weighted spread by group: FY26 and FY28E (%)', 'Company, Sunidhi Research', ['Group', 'FY26', 'FY28E'], [[g, GY[g][2] - GC[g][2], GY[g][4] - GC[g][4]] for g in GROUPS],
                bars(GROUPS, [[GY[g][2] - GC[g][2] for g in GROUPS], [GY[g][4] - GC[g][4] for g in GROUPS]], ['FY26', 'FY28E'], fmt='{:.1f}', rot=20), xchart=('bar', [1, 2]), fmt='0.00'))
 rows = [['NBFC', 'Yield FY26', 'Yield FY28E', 'Cost FY26', 'Cost FY28E', 'Spread FY26', 'Spread FY28E', 'NIM FY26', 'NIM FY28E']]
@@ -346,15 +351,13 @@ for i in order:
     h = lambda k, y: pct(hist_val(i, k, y), 2) if isinstance(hist_val(i, k, y), (int, float)) else 'n.a.'
     rows.append([star(i), h(0, 3), h(0, 5), h(1, 3), h(1, 5), h(2, 3), h(2, 5), pct(vf(i, 'nim', 2), 2), pct(vf(i, 'nim', 4), 2)])
 table_ex('Margin by NBFC (%)', 'Company, Sunidhi Research. Yield, cost and spread are our computation on a common basis; NIM is the house model measure (net interest income over average interest-earning assets)', rows, [4.8] + [1.675] * 8, size=7.5)
+FULLH = 2.0
 place(chart_ex('Yield on advances: FY26 and FY28E (%)', 'Company, Sunidhi Research', ['NBFC', 'FY26', 'FY28E'], [[SH[i], (hist_val(i, 0, 3) or 0) * 100, (hist_val(i, 0, 5) or 0) * 100] for i in order],
                bars([SH[i] for i in order], [[(hist_val(i, 0, 3) or 0) * 100 for i in order], [(hist_val(i, 0, 5) or 0) * 100 for i in order]], ['FY26', 'FY28E'], fmt='{:.0f}', rot=60), xchart=('bar', [1, 2]), fmt='0.0'))
 place(chart_ex('Cost of borrowings: FY26 and FY28E (%)', 'Company, Sunidhi Research', ['NBFC', 'FY26', 'FY28E'], [[SH[i], (hist_val(i, 1, 3) or 0) * 100, (hist_val(i, 1, 5) or 0) * 100] for i in order],
                bars([SH[i] for i in order], [[(hist_val(i, 1, 3) or 0) * 100 for i in order], [(hist_val(i, 1, 5) or 0) * 100 for i in order]], ['FY26', 'FY28E'], fmt='{:.0f}', rot=60), xchart=('bar', [1, 2]), fmt='0.0'))
 place(chart_ex('Net interest margin: FY26 and FY28E (%)', 'Company, Sunidhi Research. House model definition', ['NBFC', 'FY26', 'FY28E'], [[SH[i], (vf(i, 'nim', 2) or 0) * 100, (vf(i, 'nim', 4) or 0) * 100] for i in order],
                bars([SH[i] for i in order], [[(vf(i, 'nim', 2) or 0) * 100 for i in order], [(vf(i, 'nim', 4) or 0) * 100 for i in order]], ['FY26', 'FY28E'], fmt='{:.0f}', rot=60), xchart=('bar', [1, 2]), fmt='0.0'))
-sub('Reading the margin picture', [
-    'Housing lenders earn the lowest spreads (about 2% to 6%), so a small change in funding cost matters most to them; microfinance, small-ticket and card lenders earn 10% to 16% and are better cushioned. Our estimates already allow for gradual compression in housing spreads as competition rises.',
-    'The December hike is not in these numbers. The next section adds it.'])
 
 # =============================================================== 5 sensitivity
 chapter('What the rate hikes do to margins')
