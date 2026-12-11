@@ -344,3 +344,7 @@ import os
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 wb.save(OUT)
 print("saved", n, "banks", nm, "metrics")
+
+# keep CMP linked to live stock cells
+import subprocess, sys
+subprocess.run([sys.executable, r"D:\AI Work\Quant Analysis\live_prices.py", OUT], check=True)

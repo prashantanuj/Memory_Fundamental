@@ -310,6 +310,8 @@ for ws in xb.worksheets:
 idx.column_dimensions["B"].width = 70
 idx.column_dimensions["C"].width = 60
 xb.save(OUT + "Bank Quant Screen_Data and Charts.xlsx")
+import subprocess, sys  # keep CMP linked to live stock cells
+subprocess.run([sys.executable, r"D:\AI Work\Quant Analysis\live_prices.py", OUT + "Bank Quant Screen_Data and Charts.xlsx"], check=True)
 
 # ---------------------------------------------------------------- PDF + page numbers
 import win32com.client as w32, pymupdf

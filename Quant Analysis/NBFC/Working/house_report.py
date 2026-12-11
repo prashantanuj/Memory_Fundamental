@@ -267,6 +267,8 @@ for ws in xb.worksheets:
     ws.sheet_view.showGridLines = False
 idx.column_dimensions["B"].width, idx.column_dimensions["C"].width = 70, 60
 xb.save(OUT + "NBFC Quant Screen_Data and Charts.xlsx")
+import subprocess, sys  # keep CMP linked to live stock cells
+subprocess.run([sys.executable, r"D:\AI Work\Quant Analysis\live_prices.py", OUT + "NBFC Quant Screen_Data and Charts.xlsx"], check=True)
 
 import win32com.client as w32, pymupdf
 TMP = os.path.join(tempfile.gettempdir(), NAME + ".pdf")
