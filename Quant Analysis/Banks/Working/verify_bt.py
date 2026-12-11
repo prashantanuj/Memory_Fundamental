@@ -1,7 +1,7 @@
 """Recalculate the back-test in Excel, check errors and print the Summary."""
 import win32com.client as w
 
-PATH = r"D:\AI Work\Misc Research Work\Bank Quant Model\Bank Quant Backtest.xlsx"
+PATH = r"D:\AI Work\Quant Analysis\Banks\Bank Quant Backtest.xlsx"
 xl = w.DispatchEx("Excel.Application")
 xl.Visible = False
 xl.DisplayAlerts = False

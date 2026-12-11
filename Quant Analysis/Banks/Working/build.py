@@ -11,7 +11,7 @@ from openpyxl.chart.label import DataLabelList
 
 ROOT = r"D:\AI Work"
 SRC = ROOT + r"\Valuation Update\Banks and NBFC Valuation Estimates.xlsx"
-OUT = ROOT + r"\Misc Research Work\Bank Quant Model\Bank Quant Model.xlsx"
+OUT = ROOT + r"\Quant Analysis\Banks\Bank Quant Model.xlsx"
 
 # ---------- source ----------
 src = openpyxl.load_workbook(SRC, data_only=True)["Banks"]
@@ -317,7 +317,7 @@ notes = ["Each metric is turned into a z-score against all banks or the bank's o
          "Missing metrics are left out of the pillar average, not treated as zero.",
          "SFB group has only five names, so own-group scores there are noisy.",
          "CMP is a snapshot taken when the model was built; edit Data column C to reprice.",
-         "To refresh estimates, rerun _Tools\\bank_quant\\build.py (this resets edited weights and CMPs)."]
+         "To refresh estimates, rerun Quant Analysis\\Banks\\Working\\build.py (this resets edited weights and CMPs)."]
 for i, t in enumerate(notes):
     meth.cell(7 + nm + i, 1, t).font = BF
 

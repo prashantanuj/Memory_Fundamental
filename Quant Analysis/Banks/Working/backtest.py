@@ -8,7 +8,7 @@ from openpyxl.utils import get_column_letter as gl
 from openpyxl.chart import LineChart, Reference
 
 ROOT = r"D:\AI Work"
-FOLDER = ROOT + r"\Misc Research Work\Bank Quant Model"
+FOLDER = ROOT + r"\Quant Analysis\Banks"
 OUT = FOLDER + r"\Bank Quant Backtest.xlsx"
 
 ws = openpyxl.load_workbook(ROOT + r"\Valuation Update\Banks and NBFC Valuation Estimates.xlsx",

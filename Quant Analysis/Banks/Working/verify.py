@@ -1,7 +1,7 @@
 """Recalculate in Excel, report errors and print the ranking."""
 import win32com.client as w
 
-PATH = r"D:\AI Work\Misc Research Work\Bank Quant Model\Bank Quant Model.xlsx"
+PATH = r"D:\AI Work\Quant Analysis\Banks\Bank Quant Model.xlsx"
 xl = w.DispatchEx("Excel.Application")
 xl.Visible = False
 xl.DisplayAlerts = False
