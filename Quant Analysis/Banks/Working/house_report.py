@@ -42,7 +42,7 @@ RATED = {"ICICI Bank": ("Outperform", 1795), "HDFC Bank": ("Outperform", 1012), 
          "Federal Bank": ("BUY", 397), "City Union Bank": ("BUY", 260), "South Indian Bank": ("BUY", 63),
          "State Bank of India": ("Outperform", 1257)}
 data_ws = m["Data"]
-CMP = {data_ws.cell(r, 1).value: data_ws.cell(r, 3).value for r in range(5, 35)}
+CMP = {data_ws.cell(r, 1).value: data_ws.cell(r, 2).value for r in range(5, 35)}
 DB = {d["Bank"]: d for d in dash}
 S_ = {s[0]: s for s in summary}
 YR = {y[0]: y for y in by_year}

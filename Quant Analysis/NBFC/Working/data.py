@@ -4,6 +4,8 @@ import openpyxl
 
 FOLDER = r"D:\AI Work\Quant Analysis\NBFC"
 m = openpyxl.load_workbook(FOLDER + r"\NBFC Quant Model.xlsx", data_only=True)
+if str(m["Dashboard"]["C4"].value).startswith("CMP"):  # live price column, not part of the report tables
+    m["Dashboard"].delete_cols(3)
 b = openpyxl.load_workbook(FOLDER + r"\NBFC Quant Backtest.xlsx", data_only=True)
 N = 31
 
@@ -22,7 +24,7 @@ W_ = {w[0]: w[1] for w in weights}
 peer_mode, cap = m["Weights"]["B12"].value, m["Weights"]["B13"].value
 slope, icpt, r2 = (m["Valuation Fit"][f"J{i}"].value for i in (4, 5, 6))
 data_ws = m["Data"]
-CMP = {data_ws.cell(r, 1).value: data_ws.cell(r, 3).value for r in range(5, 5 + N)}
+CMP = {data_ws.cell(r, 1).value: data_ws.cell(r, 2).value for r in range(5, 5 + N)}
 DB = {d["Company"]: d for d in dash}
 
 sm = b["Summary"]

@@ -17,6 +17,8 @@ IMG = sys.argv[1]
 os.makedirs(IMG, exist_ok=True)
 
 m = openpyxl.load_workbook(FOLDER + r"\Bank Quant Model.xlsx", data_only=True)
+if str(m["Dashboard"]["C4"].value).startswith("CMP"):  # live price column, not part of the report tables
+    m["Dashboard"].delete_cols(3)
 b = openpyxl.load_workbook(FOLDER + r"\Bank Quant Backtest.xlsx", data_only=True)
 
 def table_rows(ws, head_row, n, cols):
@@ -372,7 +374,7 @@ table(["File", "What it holds"], [
 ], [6.8, 9.7], left=2)
 bullets([
     "To try other views, change the yellow cells on the Weights tab.",
-    "To reprice, overwrite the CMP column on the Data tab.",
+    "Prices update from the live stock cells on the Data tab.",
     "Rebuilding the scorecard replaces edited weights and prices, so note them first.",
     "Run the price download before the back-test when new months are needed."])
 
