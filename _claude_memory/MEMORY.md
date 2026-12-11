@@ -101,3 +101,6 @@
 - [Nuvama Wealth model notes](nuvama-wealth-model-notes.md) — built 10-Dec-2026 non-lending 7-tab model; PAT 1,251/1,506 Cr FY27E/28E; gotchas, no TP, Q2FY27 RU note done
 - [PSU thematic report](psu-thematic-report.md) — 10-Dec-2026 40-page report; location, format source, open items
 - [Private bank thematic report](private-bank-thematic-report.md) — 10-Dec-2026 59-page report, same format as PSU one; build scripts, open items
+- [Bank quant model](bank-quant-model.md) — 11-Dec-2026 30-bank scorecard + back-test; results, scripts, KVB per-share gap
+- [NBFC quant model](nbfc-quant-model.md) — 11-Dec-2026 31-NBFC scorecard, back-test (no predictive power), reports; open data points
+- [Live CMP layout](feedback-live-cmp-layout.md) — CMP = live stock cell next to the name, stock column hidden, freeze after CMP

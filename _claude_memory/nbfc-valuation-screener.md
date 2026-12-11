@@ -10,6 +10,9 @@ metadata:
 
 **Only valuation file (since 26-Nov-2026):** `D:\AI Work\Valuation Update\Banks and NBFC Valuation Estimates.xlsx` - tabs `Banks`, `NBFCs`, hidden `Sheet1` (master ticker list). At the user's request the two source files (`NBFC Valuation Estimates.xlsx`, `Banks Valuation Estimates - New.xlsx`) were moved to the Recycle Bin (also in git history); any mention of them below is history. The user calls it the "valuation file" / "word file" / "excel file".
 
+## 11-Dec-2026: Banks PDF builder
+`D:\\AI Work\\_Tools\\banks_pdf.py <scratch dir>` rebuilds the Banks PDF (9 pages, dated today; merges footnotes on the last page); then delete the old-dated PDF. NBFC equivalent: `_Tools\\nbfc_pdf.py <scratch dir>` (6 pages, 11-Dec). Both PDFs are git-ignored: use git add -f.
+
 ## 9-Dec-2026: PDF rebuild gotchas
 "update the PDF" = rebuild both. Files are now `Banks|NBFC Valuation Estimates 09-Dec-2026.pdf` (user approved renaming to the rebuild date, 9-Dec; overrides the older 'same filenames' notes; still only one version of each). If the workbook is open, SaveCopyAs from the live instance to scratch and build from that copy. On the print copy: non-last pages stop at the last company row (Banks 37, NBFCs 43); margins 0.3in L/R, not centred; NBFCs clear B2 and M2, and on the last page put the M2 source text in B44 (read it BEFORE clearing) and merge B45 across.
 
@@ -50,4 +53,4 @@ Banks tab: same A-L layout, J target price (dated Aug-26). Since 26-Nov-2026 all
 
 **Extraction gotchas:** Sammaan Ratios in Rs Cr (x10, shares too), NIM row 77 (headline, matches NII incl. derecognition gain); HDB C/I = lending basis row 74; NAC DPS nil, Sammaan DPS from PL row 53, CanFin/Repco/LIC DPS from PL rows 71/68/62 and no FY29E; Jio has no Adj BVPS/NIM/NNPA/CRAR (left blank).
 
-**Caveats shown as the models have them:** Piramal FY24A Adj BVPS 1.2 (P/ABV 1,626x, broken); Shriram FY24A per-share pre-split; CanFin NNPA negative FY26A-28E. Bloomberg codes for the ten added companies (except LIC, Repco) are not verified.
+**Caveats shown as the models have them:** (Piramal FY24A EPS and Adj BVPS deliberately blanked 11-Dec-2026: pre-merger share base; do not re-read them from the model) Shriram FY24A per-share pre-split; CanFin NNPA negative FY26A-28E. Bloomberg codes for the ten added companies (except LIC, Repco) are not verified.
