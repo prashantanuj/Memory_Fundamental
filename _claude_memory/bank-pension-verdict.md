@@ -10,4 +10,6 @@ metadata:
 
 Built 14-Dec-2026 in `D:\AI Work\Misc Research Work\Bank Pension Verdict Impact` (user asked for a new folder, no changes to earlier files): sensitivity xlsx (9 PSU banks, SBI covered / not covered), 2-page Word note, build scripts in `Working\`.
 
-**Open:** the total liability is split by FY26 staff cost (proxy). Only Bank of Maharashtra's FY26 annual report is local (pension obligation Rs 8,290 cr). Other eight banks' FY26 annual reports are needed; fill 'Bank Data' column H in Excel and the split switches automatically. Downloading them needs the user's OK. Re-running build_workbook.py would overwrite hand-filled cells.
+**State (14-Dec-2026, later):** split is now by standalone pension obligation from FY26 annual reports (7 downloaded to Annual Report Banks & NBFCs\FY26, BoM already there). Current note is the `... v2.docx` (the first note was open in Word).
+
+**Open:** Indian Bank AR FY26 not obtained (bank site rejected the download) - its obligation is an estimate; when the user adds the PDF, put the figure in PENSION in build_workbook.py and rebuild both files. BSE API refuses scripted requests; NSE archive and bank sites worked.

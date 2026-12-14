@@ -97,7 +97,7 @@ doc.add_paragraph(
     "pension updation on the lines of the RBI scheme, with arrears from March 2019, to be implemented "
     "within three months. On our allocation, the charge is a heavy one-year hit to earnings and a "
     "manageable hit to capital. No bank has disclosed a figure, and the bank-wise split below is an "
-    "estimate built on a proxy.")
+    "estimate based on the size of each bank's pension obligation.")
 
 head("Main points")
 bullet("Size. ", "We use a published illustrative range of Rs 55,000-70,000 crore before tax, mid-point "
@@ -112,38 +112,47 @@ bullet("Spreading helps. ", "If RBI allowed five-year amortisation, as it did fo
 
 head("A. SBI covered: mid case")
 table(block(6, 9), W)
-p = doc.add_paragraph("Split in proportion to FY26 staff cost. PAT and adjusted book value are our "
-                      "estimates and reported figures. Banks outside this list are assumed to bear nothing.")
+p = doc.add_paragraph("Split in proportion to standalone pension obligation at 31 March 2026 (FY26 annual reports; "
+                      "Indian Bank estimated). PAT and adjusted book value include our estimates. Banks outside this "
+                      "list are assumed to bear nothing.")
 p.runs[0].font.size = Pt(8)
 p.runs[0].italic = True
 
 head("B. SBI not covered: mid case")
 table(block(6 + 9 + 6, 8), W)
 
-head("How to read the ranking")
+pdata = wb["Pension Data"]
+ob = sum(pdata[f"B{r}"].value for r in range(5, 14))
+ob_ex = ob - pdata["B5"].value
+head("Who is more exposed")
 doc.add_paragraph(
-    "Central Bank of India shows the largest hit relative to profit and capital in both cases, and Bank of "
-    "Maharashtra the smallest. Punjab National Bank, Canara Bank and Bank of India are also on the higher "
-    "side of profit at risk. This ordering mostly reflects staff cost relative to profit. It does not yet "
-    "reflect each bank's retiree base or pension funding, so it should not drive stock selection on its own.")
+    "Central Bank of India shows the largest hit relative to profit and capital in both cases, followed by "
+    "Punjab National Bank on profit. With SBI covered, Bank of Maharashtra, Canara Bank, Union Bank and Bank of "
+    "Baroda are the least exposed on profit, at 13% to 20% of FY26 PAT. Without SBI, Punjab National Bank "
+    "carries about a quarter of the total and Central Bank's hit reaches 89% of a year's profit.")
+head("What the annual reports show")
 doc.add_paragraph(
-    "Bank of Maharashtra is the one bank for which we have the disclosed plan: an obligation of Rs 8,290 "
-    "crore against assets of Rs 8,206 crore at March 2026. Its estimated mid-case charge of Rs 1,265 crore "
-    "equals 15% of that obligation. A well funded plan today does not cover a change in the pension formula.")
+    f"The nine banks' pension obligations total about Rs {ob/100000:.2f} lakh crore, of which SBI is "
+    f"{pdata['I5'].value:.0%}. The mid-case charge equals {62500/ob:.0%} of that total, or "
+    f"{62500/ob_ex:.0%} of the other eight banks' obligations if SBI is left out. Most plans are close to fully "
+    f"funded at March 2026. SBI is the exception, with a shortfall of Rs {pdata['G5'].value:,.0f} crore before "
+    "any change to the pension formula.")
+doc.add_paragraph(
+    "An obligation-based split is better than one based on current staff cost, but it is still not the cost of "
+    "the new formula. That depends on each bank's retiree numbers, grades and retirement dates.")
 
 head("Open questions")
 bullet("Coverage: ", "SBI, private banks that were in the Indian Banks' Association in 1993, and whether "
        "officers and workmen are treated alike.")
 bullet("Recurrence: ", "whether pensions track later RBI revisions as well.")
 bullet("Accounting and law: ", "any RBI amortisation, and any review petition.")
-bullet("Our next step: ", "replace the staff-cost split with each bank's pension obligation from its FY26 "
-       "annual report.")
+bullet("Still to do: ", "replace our estimate for Indian Bank with the figure from its FY26 annual report.")
 
 p = doc.add_paragraph("Ruling details are from press reports; we have not checked the judgment text. "
                       "Estimates are for discussion and are not a recommendation.")
 p.runs[0].font.size = Pt(8)
 p.runs[0].italic = True
 
-out = os.path.join(BASE, "PSU Banks Pension Ruling Note 14-12-2026.docx")
+out = os.path.join(BASE, "PSU Banks Pension Ruling Note 14-12-2026 v2.docx")
 doc.save(out)
 print(out)

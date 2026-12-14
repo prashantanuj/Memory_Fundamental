@@ -35,6 +35,7 @@ NAVY = "1F3864"
 HFILL = PatternFill("solid", fgColor=NAVY)
 ZEBRA = PatternFill("solid", fgColor="EEF2F8")
 INFILL = PatternFill("solid", fgColor="FFF2CC")
+ESTFILL = PatternFill("solid", fgColor="FCE4D6")
 HFONT = Font(name="Arial", size=9, bold=True, color="FFFFFF")
 F = Font(name="Arial", size=9)
 B = Font(name="Arial", size=9, bold=True)
@@ -81,6 +82,20 @@ def title(ws, t, sub):
     ws.sheet_view.showGridLines = False
 
 
+# Standalone pension plan at 31-Mar-26 and 31-Mar-25, Rs cr, from FY26 annual reports.
+# name: (obligation FY26, assets FY26, obligation FY25, assets FY25, PDF page)
+PENSION = {
+    "State Bank of India": (209727.45, 167654.27, 204470.79, 167431.25, "272"),
+    "Bank of Baroda": (33610.43, 31811.86, 32451.64, 29944.42, "306"),
+    "Bank of India": (22624.96, 22055.73, 21915.55, 21388.63, "251"),
+    "Bank of Maharashtra": (8290.25, 8205.91, 7992.57, 7988.21, "169, 211"),
+    "Canara Bank": (31280.24, 30405.55, 30921.69, 28208.00, "504-505"),
+    "Central Bank of India": (19314.30, 19165.26, 18318.01, 18171.85, "689"),
+    "Punjab National Bank": (56815.00, 57870.86, 56210.33, 55515.39, "194-195"),
+    "Union Bank of India": (34675.04, 34844.97, 33363.67, 33346.51, "634"),
+}
+PSHEET = "Pension Data"
+
 wb = openpyxl.Workbook()
 
 # ---------------- Inputs ----------------
@@ -110,7 +125,7 @@ widths(inp, [52, 22, 14, 14])
 # ---------------- Bank Data ----------------
 bd = wb.create_sheet("Bank Data")
 title(bd, "Bank data, FY26 (Rs cr unless stated)",
-      "Blue = typed from source. Fill column H (yellow) from each annual report; the allocation switches when all cells are filled.")
+      "Blue = typed from source. Orange = our estimate (Indian Bank's annual report is not yet in the folder).")
 header(bd, 4, ["Bank", "PAT FY26A", "PAT FY27E (our est.)", "Adj. book value FY26A", "Tier 1 FY26A",
                "Risk-weighted assets FY26A", "Staff cost FY26A", "Pension obligation 31-Mar-26",
                "Pension plan assets 31-Mar-26", "CMP (Rs)", "Market cap"])
@@ -121,12 +136,18 @@ for i, (b, m) in enumerate(zip(BANKS, MARKET)):
                       ("F", RWA[i] / 10, NUM), ("G", STAFF[i] / 10, NUM), ("J", m[4], '#,##0.0'),
                       ("K", m[5], NUM)]:
         put(bd, f"{c}{r}", v, BLUE, fmt)
-    bom = b[0] == "Bank of Maharashtra"
-    put(bd, f"H{r}", "='Maharashtra Pension'!B11" if bom else None, F, NUM, INFILL)
-    put(bd, f"I{r}", "='Maharashtra Pension'!B18" if bom else None, F, NUM, INFILL)
+    if b[0] in PENSION:
+        put(bd, f"H{r}", f"='{PSHEET}'!B{r}", F, NUM)
+        put(bd, f"I{r}", f"='{PSHEET}'!C{r}", F, NUM)
+    else:  # Indian Bank: obligation estimated from the staff-cost ratio of the other nationalised banks
+        others = [k for k in range(1, N) if BANKS[k][0] in PENSION]
+        hs = ",".join(f"H{5+k}" for k in others)
+        gs = ",".join(f"G{5+k}" for k in others)
+        put(bd, f"H{r}", f"=G{r}*SUM({hs})/SUM({gs})", F, NUM, ESTFILL)
+        put(bd, f"I{r}", "not available", F, None, ESTFILL)
 t = 5 + N
 put(bd, f"A{t}", "Total (nine banks)", B)
-for c in "BCDFGK":
+for c in "BCDFGHK":
     put(bd, f"{c}{t}", f"=SUM({c}5:{c}{t-1})", B, NUM)
 bd.freeze_panes = "B5"
 widths(bd, [24, 11, 12, 13, 10, 14, 11, 14, 14, 10, 12])
@@ -219,6 +240,39 @@ put(m, "A24", "Estimate as % of closing obligation")
 put(m, "B24", "=B23/B11", F, PCT)
 widths(m, [46, 13, 13])
 
+# ---------------- Pension data and allocation comparison ----------------
+pd_ = wb.create_sheet(PSHEET)
+title(pd_, "Pension plan, standalone (Rs cr)", "FY26 annual reports. Indian Bank: report not yet obtained.")
+header(pd_, 4, ["Bank", "Obligation 31-Mar-26", "Plan assets 31-Mar-26", "Obligation 31-Mar-25",
+                "Plan assets 31-Mar-25", "Funded ratio FY26", "Shortfall / (surplus) FY26",
+                "Annual report page (PDF)", "Share by obligation", "Share by staff cost",
+                "Mid-case charge as % of obligation"])
+for i, b in enumerate(BANKS):
+    r = 5 + i
+    z = ZEBRA if i % 2 else None
+    put(pd_, f"A{r}", b[0], F, None, z)
+    d = PENSION.get(b[0])
+    if d:
+        for c, v in zip("BCDE", d[:4]):
+            put(pd_, f"{c}{r}", v, BLUE, NUM, z)
+        put(pd_, f"F{r}", f"=C{r}/B{r}", F, PCT, z)
+        put(pd_, f"G{r}", f"=B{r}-C{r}", F, NUM, z)
+        put(pd_, f"H{r}", d[4], F, None, z)
+    else:
+        put(pd_, f"B{r}", f"='Bank Data'!H{r}", F, NUM, ESTFILL)
+        for c in "CDEFGH":
+            put(pd_, f"{c}{r}", "n.a.", F, None, ESTFILL)
+    put(pd_, f"I{r}", f"=B{r}/SUM($B$5:$B${4+N})", F, PCT, z)
+    put(pd_, f"J{r}", f"='Bank Data'!G{r}/SUM('Bank Data'!$G$5:$G${4+N})", F, PCT, z)
+    put(pd_, f"K{r}", f"='Mid Case'!C{6+i}/B{r}", F, PCT, z)
+t = 5 + N
+put(pd_, f"A{t}", "Total (nine banks)", B)
+for c, fmt in [("B", NUM), ("I", PCT), ("J", PCT)]:
+    put(pd_, f"{c}{t}", f"=SUM({c}5:{c}{t-1})", B, fmt)
+put(pd_, f"K{t}", f"=Inputs!C5/B{t}", B, PCT)
+pd_.freeze_panes = "B5"
+widths(pd_, [24, 13, 13, 13, 13, 11, 13, 13, 11, 11, 15])
+
 # ---------------- Notes ----------------
 n = wb.create_sheet("Notes")
 title(n, "Method, limits and open items", "")
@@ -226,12 +280,13 @@ lines = [
     ("Background", "Supreme Court judgment of 11-Dec-2026 (M.C. Singla): pension updation on the lines of the RBI scheme, arrears from 1-Mar-2019, three months to implement. Taken from press reports; the judgment text has not been checked."),
     ("Total liability", "Rs 55,000-70,000 cr is a published illustrative figure, not an actuarial valuation and not from the Court or the banks."),
     ("Pensioners' figure", "Rs 3,524 cr a year is the pensioners' own submission, which the Court did not adopt."),
-    ("Allocation", "Until every pension obligation is filled in, the total is split in proportion to FY26 staff cost. Current staff cost reflects serving employees as well, so it can differ widely from a bank's share of retirees."),
+    ("Allocation", "The total is split in proportion to each bank's standalone pension obligation at 31-Mar-26. This is closer than staff cost but still not the cost of the new formula, which depends on each bank's retiree numbers, grades and retirement dates."),
     ("SBI", "The judgment does not name SBI, and SBI's pension rules are separate. Both cases are shown."),
     ("Coverage", "Indian Overseas Bank, UCO Bank, Punjab & Sind Bank and any covered private banks are not in this file."),
     ("Tier 1", "Hit = after-tax charge / risk-weighted assets. Ignores any deferred tax asset deduction and mitigation."),
     ("Timing", "No RBI permission to spread the cost has been announced for this ruling. The amortised column is illustrative."),
-    ("Needed next", "Pension obligation and plan assets from FY26 annual reports of SBI, Bank of Baroda, Bank of India, Canara, Central Bank, Indian Bank, PNB and Union Bank."),
+    ("Indian Bank", "Annual report not obtained (the bank's website rejected the download). Its obligation is estimated from staff cost using the ratio for the other nationalised banks."),
+    ("Needed next", "Indian Bank's FY26 annual report; any bank's own estimate of the impact."),
 ]
 for i, (k, v) in enumerate(lines):
     r = 3 + i
