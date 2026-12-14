@@ -5,7 +5,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as L
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                   "PSU Bank Pension Sensitivity.xlsx")
+                   "PSU Bank Pension Sensitivity v2.xlsx")
 
 # Rs mn unless stated. PAT, adj. book, Tier 1, CMP, shares: valuation file.
 # RWA and staff cost: individual bank models.
@@ -294,6 +294,85 @@ for i, (k, v) in enumerate(lines):
     put(n, f"B{r}", v, align=Alignment(wrap_text=True, vertical="top"))
     n.row_dimensions[r].height = 30
 widths(n, [18, 110])
+
+# ---------------- Key ratios: before and after ----------------
+# FY27E RoA, RoE, adj. BVPS and adj. book (Rs cr): valuation file.
+# CRAR, CET1 and risk-weighted assets at 30-Sep-26: Q2FY27 presentations and results.
+# name order as BANKS: (RoA, RoE, BVPS, adj book, CRAR, CET1, RWA)
+RATIOS = [
+    (0.010843, 0.149056, 599.55, 553418, 0.1609, 0.1334, 4108751),
+    (0.00858, 0.114631, 305.47, 158165, 0.1661, 0.142, 1025479),
+    (0.010097, 0.133851, 196.94, 89673, 0.1778, 0.1549, 523230),
+    (0.019801, 0.254434, 51.98, 39984, 0.18510000000000001, 0.1561, 226415),
+    (0.007496, 0.127776, 124.46, 112892, 0.17190000000000003, 0.128, 882732),
+    (0.009634, 0.138883, 47.42, 42918, 0.17679999999999998, 0.1597, 235233),
+    (0.013261, 0.166558, 606.42, 81683, 0.16210000000000002, 0.1518, 485556),
+    (0.010517, 0.145936, 126.97, 145930, 0.1795, 0.1444, 948163),
+    (0.012839, 0.155979, 177.13, 135215, 0.1794, 0.1605, 798059),
+]
+kr = wb.create_sheet("Key Ratios", 1)
+title(kr, "Impact on key ratios, mid case (full charge taken in FY27)",
+      "RoA, RoE, book value: FY27 estimates. CRAR and CET1: reported at 30-Sep-26. All 'after' figures are our estimates.")
+header(kr, 4, ["Bank", "RoA FY27E", "RoE FY27E", "Adj. book value per share (Rs)", "Adj. book value (Rs cr)",
+               "CRAR Sep-26", "CET1 Sep-26", "Risk-weighted assets Sep-26 (Rs cr)"])
+for i, b in enumerate(BANKS):
+    r = 5 + i
+    put(kr, f"A{r}", b[0])
+    for c, v, fmt in zip("BCDEFGH", RATIOS[i], ['0.00%', '0.0%', '#,##0.0', NUM, '0.00%', '0.00%', NUM]):
+        orange = c == "H" and b[0] in ("State Bank of India", "Bank of Baroda", "Central Bank of India")
+        put(kr, f"{c}{r}", v, BLUE, fmt, ESTFILL if orange else None)
+kr["A14"] = ("Orange risk-weighted assets are derived: SBI from the disclosed ratio to total assets, Bank of Baroda from "
+             "capital and CRAR, Central Bank from September credit risk assets plus March market and operational risk assets.")
+kr["A14"].font = NOTE
+
+cols = ["Bank", "RoA before", "RoA after", "RoE before", "RoE after", "Book value per share before",
+        "Book value per share after", "Book value fall", "CRAR before", "CRAR after", "CET1 before", "CET1 after"]
+for top, cap, skip in [(16, "A. SBI covered", 0), (16 + N + 5, "B. SBI not covered", 1)]:
+    kr[f"A{top}"] = cap
+    kr[f"A{top}"].font = B
+    header(kr, top + 1, cols)
+    for k in range(N - skip):
+        r = top + 2 + k
+        d = 5 + skip + k                      # data row on this tab and Bank Data
+        m = (6 if not skip else 6 + N + 6) + k  # matching row on Mid Case
+        hit = f"'Mid Case'!D{m}"
+        pat = f"'Bank Data'!C{d}"
+        z = ZEBRA if k % 2 else None
+        for c, v, fmt in [("A", f"=A{d}", None),
+                          ("B", f"=B{d}", '0.00%'),
+                          ("C", f"=B{d}*({pat}-{hit})/{pat}", '0.00%'),
+                          ("D", f"=C{d}", '0.0%'),
+                          ("E", f"=({pat}-{hit})/({pat}/C{d}-{hit}/2)", '0.0%'),
+                          ("F", f"=D{d}", '#,##0.0'),
+                          ("G", f"=D{d}-'Mid Case'!I{m}", '#,##0.0'),
+                          ("H", f"=G{r}/F{r}-1", PCT),
+                          ("I", f"=F{d}", '0.00%'),
+                          ("J", f"=F{d}-{hit}/H{d}", '0.00%'),
+                          ("K", f"=G{d}", '0.00%'),
+                          ("L", f"=G{d}-{hit}/H{d}", '0.00%')]:
+            put(kr, f"{c}{r}", v, F, fmt, z)
+    # combined row
+    r = top + 2 + N - skip
+    a, z_ = 5 + skip, 4 + N
+    pat = f"SUM('Bank Data'!C{a}:C{z_})"
+    hit = f"SUM('Mid Case'!D{(6 if not skip else 6+N+6)}:D{(6 if not skip else 6+N+6)+N-skip-1})"
+    assets = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/B{a}:B{z_})"
+    equity = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/C{a}:C{z_})"
+    rwa = f"SUM(H{a}:H{z_})"
+    for c, v, fmt in [("A", "Combined", None),
+                      ("B", f"={pat}/{assets}", '0.00%'), ("C", f"=({pat}-{hit})/{assets}", '0.00%'),
+                      ("D", f"={pat}/{equity}", '0.0%'), ("E", f"=({pat}-{hit})/({equity}-{hit}/2)", '0.0%'),
+                      ("F", None, None), ("G", None, None), ("H", f"=-{hit}/SUM(E{a}:E{z_})", PCT),
+                      ("I", f"=SUMPRODUCT(F{a}:F{z_},H{a}:H{z_})/{rwa}", '0.00%'),
+                      ("J", f"=I{r}-{hit}/{rwa}", '0.00%'),
+                      ("K", f"=SUMPRODUCT(G{a}:G{z_},H{a}:H{z_})/{rwa}", '0.00%'),
+                      ("L", f"=K{r}-{hit}/{rwa}", '0.00%')]:
+        put(kr, f"{c}{r}", v, B, fmt)
+kr.freeze_panes = "B5"
+widths(kr, [24, 10, 10, 11, 12, 11, 11, 13, 10, 10, 10, 10])
+kr.page_setup.orientation = "landscape"
+kr.sheet_properties.pageSetUpPr.fitToPage = True
+kr.page_setup.fitToHeight = 0
 
 wb.save(OUT)
 print(OUT)
