@@ -114,10 +114,8 @@ rows = [(6, "Tax rate (relief on the charge)", 0.2517, '0.00%'),
 for r, lab, v, fmt in rows:
     put(inp, f"A{r}", lab)
     put(inp, f"B{r}", v, BLUE, fmt, INFILL)
-put(inp, "A11", "Allocation key in use: all nine banks", B)
+put(inp, "A11", "Allocation key in use", B)
 put(inp, "B11", f"=IF(COUNT('Bank Data'!H5:H{4+N})={N},\"Pension obligation\",\"FY26 staff cost (proxy)\")", B)
-put(inp, "A12", "Allocation key in use: excluding SBI", B)
-put(inp, "B12", f"=IF(COUNT('Bank Data'!H6:H{4+N})={N-1},\"Pension obligation\",\"FY26 staff cost (proxy)\")", B)
 inp["A14"] = ("Share borne by other banks is set to zero, so the nine banks carry the whole amount. "
               "That overstates each bank's share to the extent other covered banks pay part of it.")
 inp["A14"].font = NOTE
@@ -162,17 +160,13 @@ def sens(name, scen_col, label):
     cols = ["Bank", "Share of total", "Pre-tax charge", "After-tax charge", "% of FY26A PAT",
             "% of FY27E PAT", "% of adj. book", "Tier 1 hit (bps)", "Per share (Rs)",
             "% of market cap", "Yearly charge if amortised, % of FY27E PAT"]
-    blocks = [(4, "A. SBI covered (all nine banks share the total)", 0),
-              (4 + N + 6, "B. SBI not covered (the other eight share the same total)", 1)]
-    for top, cap, skip in blocks:
-        ws[f"A{top}"] = cap
-        ws[f"A{top}"].font = B
+    for top in (4,):
         header(ws, top + 1, cols)
         first = top + 2
-        last = first + N - skip - 1
-        key_cell = "Inputs!$B$12" if skip else "Inputs!$B$11"
-        src_first, src_last = 5 + skip, 4 + N
-        for k in range(N - skip):
+        last = first + N - 1
+        key_cell = "Inputs!$B$11"
+        src_first, src_last = 5, 4 + N
+        for k in range(N):
             r = first + k
             s = src_first + k
             kc = (f"IF({key_cell}=\"Pension obligation\",'Bank Data'!H{s}/SUM('Bank Data'!$H${src_first}:$H${src_last}),"
@@ -195,7 +189,6 @@ def sens(name, scen_col, label):
         put(ws, f"A{tr}", "Total", B)
         for c, fmt in [("B", PCT), ("C", NUM), ("D", NUM)]:
             put(ws, f"{c}{tr}", f"=SUM({c}{first}:{c}{last})", B, fmt)
-        rng = f"{src_first}:", src_last
         def tot(col):
             return f"SUM('Bank Data'!{col}{src_first}:{col}{src_last})"
         for c, v, fmt in [("E", f"=D{tr}/{tot('B')}", PCT), ("F", f"=D{tr}/{tot('C')}", PCT),
@@ -235,7 +228,7 @@ for r, lab, a, c_ in data:
     put(m, f"A{r}", lab, B if r in (11, 18, 20) else F)
     for c, v in (("B", a), ("C", c_)):
         put(m, f"{c}{r}", v, F if isinstance(v, str) else BLUE, '#,##0.00;(#,##0.00);-')
-put(m, "A23", "Estimated pre-tax charge, mid case (SBI covered)")
+put(m, "A23", "Estimated pre-tax charge, mid case")
 put(m, "B23", "='Mid Case'!C9", F, NUM)
 put(m, "A24", "Estimate as % of closing obligation")
 put(m, "B24", "=B23/B11", F, PCT)
@@ -282,7 +275,7 @@ lines = [
     ("Total liability", "Rs 55,000-70,000 cr is a published illustrative figure, not an actuarial valuation and not from the Court or the banks."),
     ("Pensioners' figure", "Rs 3,524 cr a year is the pensioners' own submission, which the Court did not adopt."),
     ("Allocation", "The total is split in proportion to each bank's standalone pension obligation at 31-Mar-26. This is closer than staff cost but still not the cost of the new formula, which depends on each bank's retiree numbers, grades and retirement dates."),
-    ("SBI", "The judgment does not name SBI, and SBI's pension rules are separate. Both cases are shown."),
+    ("SBI", "All figures assume SBI is covered along with the other eight banks."),
     ("Coverage", "Indian Overseas Bank, UCO Bank, Punjab & Sind Bank and any covered private banks are not in this file."),
     ("Tier 1", "Hit = after-tax charge / risk-weighted assets. Ignores any deferred tax asset deduction and mitigation."),
     ("Timing", "No RBI permission to spread the cost has been announced for this ruling. The amortised column is illustrative."),
@@ -327,47 +320,47 @@ kr["A14"].font = NOTE
 
 cols = ["Bank", "RoA before", "RoA after", "RoE before", "RoE after", "Book value per share before",
         "Book value per share after", "Book value fall", "CRAR before", "CRAR after", "CET1 before", "CET1 after"]
-for top, cap, skip in [(16, "A. SBI covered", 0), (16 + N + 5, "B. SBI not covered", 1)]:
-    kr[f"A{top}"] = cap
-    kr[f"A{top}"].font = B
-    header(kr, top + 1, cols)
-    for k in range(N - skip):
-        r = top + 2 + k
-        d = 5 + skip + k                      # data row on this tab and Bank Data
-        m = (6 if not skip else 6 + N + 6) + k  # matching row on Mid Case
-        hit = f"'Mid Case'!D{m}"
-        pat = f"'Bank Data'!C{d}"
-        z = ZEBRA if k % 2 else None
-        for c, v, fmt in [("A", f"=A{d}", None),
-                          ("B", f"=B{d}", '0.00%'),
-                          ("C", f"=B{d}*({pat}-{hit})/{pat}", '0.00%'),
-                          ("D", f"=C{d}", '0.0%'),
-                          ("E", f"=({pat}-{hit})/({pat}/C{d}-{hit}/2)", '0.0%'),
-                          ("F", f"=D{d}", '#,##0.0'),
-                          ("G", f"=D{d}-'Mid Case'!I{m}", '#,##0.0'),
-                          ("H", f"=G{r}/F{r}-1", PCT),
-                          ("I", f"=F{d}", '0.00%'),
-                          ("J", f"=F{d}-{hit}/H{d}", '0.00%'),
-                          ("K", f"=G{d}", '0.00%'),
-                          ("L", f"=G{d}-{hit}/H{d}", '0.00%')]:
-            put(kr, f"{c}{r}", v, F, fmt, z)
-    # combined row
-    r = top + 2 + N - skip
-    a, z_ = 5 + skip, 4 + N
-    pat = f"SUM('Bank Data'!C{a}:C{z_})"
-    hit = f"SUM('Mid Case'!D{(6 if not skip else 6+N+6)}:D{(6 if not skip else 6+N+6)+N-skip-1})"
-    assets = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/B{a}:B{z_})"
-    equity = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/C{a}:C{z_})"
-    rwa = f"SUM(H{a}:H{z_})"
-    for c, v, fmt in [("A", "Combined", None),
-                      ("B", f"={pat}/{assets}", '0.00%'), ("C", f"=({pat}-{hit})/{assets}", '0.00%'),
-                      ("D", f"={pat}/{equity}", '0.0%'), ("E", f"=({pat}-{hit})/({equity}-{hit}/2)", '0.0%'),
-                      ("F", None, None), ("G", None, None), ("H", f"=-{hit}/SUM(E{a}:E{z_})", PCT),
-                      ("I", f"=SUMPRODUCT(F{a}:F{z_},H{a}:H{z_})/{rwa}", '0.00%'),
-                      ("J", f"=I{r}-{hit}/{rwa}", '0.00%'),
-                      ("K", f"=SUMPRODUCT(G{a}:G{z_},H{a}:H{z_})/{rwa}", '0.00%'),
-                      ("L", f"=K{r}-{hit}/{rwa}", '0.00%')]:
-        put(kr, f"{c}{r}", v, B, fmt)
+top = 16
+kr[f"A{top}"] = "Before and after, bank-wise"
+kr[f"A{top}"].font = B
+header(kr, top + 1, cols)
+for k in range(N):
+    r = top + 2 + k
+    d = 5 + k          # data row on this tab and Bank Data
+    m = 6 + k          # matching row on Mid Case
+    hit = f"'Mid Case'!D{m}"
+    pat = f"'Bank Data'!C{d}"
+    z = ZEBRA if k % 2 else None
+    for c, v, fmt in [("A", f"=A{d}", None),
+                      ("B", f"=B{d}", '0.00%'),
+                      ("C", f"=B{d}*({pat}-{hit})/{pat}", '0.00%'),
+                      ("D", f"=C{d}", '0.0%'),
+                      ("E", f"=({pat}-{hit})/({pat}/C{d}-{hit}/2)", '0.0%'),
+                      ("F", f"=D{d}", '#,##0.0'),
+                      ("G", f"=D{d}-'Mid Case'!I{m}", '#,##0.0'),
+                      ("H", f"=G{r}/F{r}-1", PCT),
+                      ("I", f"=F{d}", '0.00%'),
+                      ("J", f"=F{d}-{hit}/H{d}", '0.00%'),
+                      ("K", f"=G{d}", '0.00%'),
+                      ("L", f"=G{d}-{hit}/H{d}", '0.00%')]:
+        put(kr, f"{c}{r}", v, F, fmt, z)
+# combined row
+r = top + 2 + N
+a, z_ = 5, 4 + N
+pat = f"SUM('Bank Data'!C{a}:C{z_})"
+hit = f"SUM('Mid Case'!D6:D{5+N})"
+assets = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/B{a}:B{z_})"
+equity = f"SUMPRODUCT('Bank Data'!C{a}:C{z_}/C{a}:C{z_})"
+rwa = f"SUM(H{a}:H{z_})"
+for c, v, fmt in [("A", "Combined", None),
+                  ("B", f"={pat}/{assets}", '0.00%'), ("C", f"=({pat}-{hit})/{assets}", '0.00%'),
+                  ("D", f"={pat}/{equity}", '0.0%'), ("E", f"=({pat}-{hit})/({equity}-{hit}/2)", '0.0%'),
+                  ("F", None, None), ("G", None, None), ("H", f"=-{hit}/SUM(E{a}:E{z_})", PCT),
+                  ("I", f"=SUMPRODUCT(F{a}:F{z_},H{a}:H{z_})/{rwa}", '0.00%'),
+                  ("J", f"=I{r}-{hit}/{rwa}", '0.00%'),
+                  ("K", f"=SUMPRODUCT(G{a}:G{z_},H{a}:H{z_})/{rwa}", '0.00%'),
+                  ("L", f"=K{r}-{hit}/{rwa}", '0.00%')]:
+    put(kr, f"{c}{r}", v, B, fmt)
 kr.freeze_panes = "B5"
 widths(kr, [24, 10, 10, 11, 12, 11, 11, 13, 10, 10, 10, 10])
 kr.page_setup.orientation = "landscape"

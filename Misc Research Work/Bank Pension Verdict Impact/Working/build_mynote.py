@@ -93,11 +93,10 @@ def table(first, count):
                 shade(c, "D9E1F2")
 
 
-# layout on the Key Ratios tab: section A banks from row 18, section B from row 32
-A_FIRST, B_FIRST = 18, 16 + 9 + 5 + 2
-a_tot = {c: k[f"{c}{A_FIRST + 9}"].value for c in "BCDEHIJKL"}
-b_tot = {c: k[f"{c}{B_FIRST + 8}"].value for c in "BCDEHIJKL"}
-assert k[f"A{A_FIRST + 9}"].value == k[f"A{B_FIRST + 8}"].value == "Combined"
+# layout on the Key Ratios tab: banks from row 18, then the Combined row
+FIRST = 18
+a_tot = {c: k[f"{c}{FIRST + 9}"].value for c in "BCDEHIJKL"}
+assert k[f"A{FIRST + 9}"].value == "Combined"
 
 p = doc.add_paragraph()
 r = p.add_run(TITLE)
@@ -121,24 +120,15 @@ bullet("CRAR (total capital against risk-weighted assets): ",
        f"from {a_tot['I']:.1%} to {a_tot['J']:.1%}. The minimum is about 11.5%, higher for SBI.")
 bullet("CET1 (the strongest layer of capital, mainly equity and reserves): ",
        f"from {a_tot['K']:.1%} to {a_tot['L']:.1%}. The minimum is about 8%, higher for SBI.")
-doc.add_paragraph(
-    f"If SBI is not covered and the other eight banks bear the same total, the fall is sharper: RoA "
-    f"{b_tot['B']*100:.2f}% to {b_tot['C']*100:.2f}%, RoE {b_tot['D']*100:.1f}% to {b_tot['E']*100:.1f}%, "
-    f"book value down {-b_tot['H']:.1%}, CRAR {b_tot['I']:.1%} to {b_tot['J']:.1%} and CET1 "
-    f"{b_tot['K']:.1%} to {b_tot['L']:.1%}.")
-
-head("A. Bank-wise, if SBI is covered (before → after)")
-table(A_FIRST, 9)
-small("Book value fall in brackets.")
-
-head("B. Bank-wise, if SBI is not covered (before → after)")
-table(B_FIRST, 8)
+head("Bank-wise (before → after)")
+table(FIRST, 9)
 small("Book value fall in brackets.")
 
 head("What this is based on")
 bullet("Charge: ", "Rs 62,500 crore before tax for these banks, the mid-point of a published illustrative range "
        "of Rs 55,000-70,000 crore. It is not an official or actuarial figure.")
-bullet("Split: ", "in proportion to each bank's pension obligation at 31 March 2026, from its annual report.")
+bullet("Split: ", "in proportion to each bank's pension obligation at 31 March 2026, from its annual report. All nine "
+       "banks, including SBI, are assumed covered.")
 bullet("Timing: ", "taken in full in FY27, after 25.17% tax relief. If banks are allowed to spread it over five "
        "years, the fall in RoA and RoE each year would be far smaller. No such permission has been announced.")
 bullet("Starting figures: ", "RoA, RoE and book value are our FY27 estimates (book value is after net NPA). CRAR "

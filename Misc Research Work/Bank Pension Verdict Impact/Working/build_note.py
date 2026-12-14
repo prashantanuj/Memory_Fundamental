@@ -104,37 +104,29 @@ bullet("Size. ", "We use a published illustrative range of Rs 55,000-70,000 cror
        "Rs 62,500 crore. It is not an actuarial valuation.")
 bullet("Nine banks, mid case. ", "After tax the charge is about Rs 46,800 crore: 25% of FY26 profit, "
        "4.0% of adjusted book value and about 53 bps of Tier 1.")
-bullet("SBI is the swing factor. ", "The judgment does not name it. If the same total falls on the other "
-       "eight, the hit rises to 43% of FY26 profit, 6.6% of book and 96 bps.")
 bullet("Spreading helps. ", "If RBI allowed five-year amortisation, as it did for family pension in 2021, "
-       "the yearly charge would be 4.5% of FY27 estimated profit (7.9% without SBI). No such permission "
+       "the yearly charge would be 4.5% of FY27 estimated profit. No such permission "
        "has been announced.")
 
-head("A. SBI covered: mid case")
+head("Bank-wise impact: mid case")
 table(block(6, 9), W)
 p = doc.add_paragraph("Split in proportion to standalone pension obligation at 31 March 2026 (FY26 annual reports). "
-                      "PAT and adjusted book value include our estimates. Banks outside this "
-                      "list are assumed to bear nothing.")
+                      "PAT and adjusted book value include our estimates. All nine banks, including SBI, "
+                      "are assumed covered, and banks outside this list are assumed to bear nothing.")
 p.runs[0].font.size = Pt(8)
 p.runs[0].italic = True
 
-head("B. SBI not covered: mid case")
-table(block(6 + 9 + 6, 8), W)
-
 pdata = wb["Pension Data"]
 ob = sum(pdata[f"B{r}"].value for r in range(5, 14))
-ob_ex = ob - pdata["B5"].value
 head("Who is more exposed")
 doc.add_paragraph(
-    "Central Bank of India shows the largest hit relative to profit and capital in both cases, followed by "
-    "Punjab National Bank on profit. With SBI covered, Bank of Maharashtra, Canara Bank, Union Bank and Bank of "
-    "Baroda are the least exposed on profit, at 13% to 20% of FY26 PAT. Without SBI, Punjab National Bank "
-    "carries about a quarter of the total and Central Bank's hit reaches 90% of a year's profit.")
+    "Central Bank of India shows the largest hit relative to profit and capital, followed by "
+    "Punjab National Bank on profit. Bank of Maharashtra, Canara Bank, Union Bank and Bank of "
+    "Baroda are the least exposed on profit, at 13% to 20% of FY26 PAT.")
 head("What the annual reports show")
 doc.add_paragraph(
     f"The nine banks' pension obligations total about Rs {ob/100000:.2f} lakh crore, of which SBI is "
-    f"{pdata['I5'].value:.0%}. The mid-case charge equals {62500/ob:.0%} of that total, or "
-    f"{62500/ob_ex:.0%} of the other eight banks' obligations if SBI is left out. Most plans are close to fully "
+    f"{pdata['I5'].value:.0%}. The mid-case charge equals {62500/ob:.0%} of that total. Most plans are close to fully "
     f"funded at March 2026. SBI is the exception, with a shortfall of Rs {pdata['G5'].value:,.0f} crore before "
     "any change to the pension formula.")
 doc.add_paragraph(
@@ -142,7 +134,7 @@ doc.add_paragraph(
     "the new formula. That depends on each bank's retiree numbers, grades and retirement dates.")
 
 head("Open questions")
-bullet("Coverage: ", "SBI, private banks that were in the Indian Banks' Association in 1993, and whether "
+bullet("Coverage: ", "private banks that were in the Indian Banks' Association in 1993, and whether "
        "officers and workmen are treated alike.")
 bullet("Recurrence: ", "whether pensions track later RBI revisions as well.")
 bullet("Accounting and law: ", "any RBI amortisation, and any review petition.")
