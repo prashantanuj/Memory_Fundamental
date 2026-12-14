@@ -1,0 +1,244 @@
+"""Builds the PSU bank pension sensitivity workbook (new file; reads no other file)."""
+import os
+import openpyxl
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+from openpyxl.utils import get_column_letter as L
+
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                   "PSU Bank Pension Sensitivity.xlsx")
+
+# Rs mn unless stated. PAT, adj. book, Tier 1, CMP, shares: valuation file.
+# RWA and staff cost: individual bank models.
+BANKS = [
+    # name, PAT FY26, PAT FY27E, AdjBV FY26, Tier1 FY26, RWA FY26, staff FY26, CMP, shares mn
+    ["State Bank of India"], ["Bank of Baroda"], ["Bank of India"], ["Bank of Maharashtra"],
+    ["Canara Bank"], ["Central Bank of India"], ["Indian Bank"], ["Punjab National Bank"],
+    ["Union Bank of India"],
+]
+RWA = [39621846, 10354337, 4968490, round(0.4907882766 * 4273627.346), 8286780,
+       round(0.3958537555 * 5494795.666), round(0.4428810315 * 9879528.335), 9015471, 7611604]
+STAFF = [657241, 157415, 103118, 33758, 192660, 75809, 107603, 187470, 152904]
+MARKET = [  # PAT26, PAT27E, AdjBV26, Tier1, CMP, mcap (Rs cr)
+    (80032, 87642, 467938, 0.1332578768, 1141, 1053214),
+    (20021, 18347, 143532, 0.1364, 300.75, 155718),
+    (10527, 12622, 75780, 0.1535561710, 179.1, 81552),
+    (7019, 9338, 32724, 0.1541, 107.16, 82423),
+    (19187, 15104, 101750, 0.1459, 136, 123361),
+    (4369, 5721, 36805, 0.1561, 35.6, 32223),
+    (12156, 13992, 70259, 0.1640, 928.35, 125045),
+    (16904, 22094, 128677, 0.1515, 150.95, 173486),
+    (18697, 21364, 118701, 0.1662679, 213.34, 162855),
+]
+N = len(BANKS)
+
+NAVY = "1F3864"
+HFILL = PatternFill("solid", fgColor=NAVY)
+ZEBRA = PatternFill("solid", fgColor="EEF2F8")
+INFILL = PatternFill("solid", fgColor="FFF2CC")
+HFONT = Font(name="Arial", size=9, bold=True, color="FFFFFF")
+F = Font(name="Arial", size=9)
+B = Font(name="Arial", size=9, bold=True)
+BLUE = Font(name="Arial", size=9, color="0000FF")
+TITLE = Font(name="Arial", size=12, bold=True, color=NAVY)
+NOTE = Font(name="Arial", size=8, italic=True, color="595959")
+thin = Side(style="thin", color="BFBFBF")
+BOX = Border(left=thin, right=thin, top=thin, bottom=thin)
+NUM = '#,##0;(#,##0);-'
+PCT = '0.0%'
+
+
+def put(ws, ref, v, font=F, fmt=None, fill=None, align=None):
+    c = ws[ref]
+    c.value = v
+    c.font = font
+    c.border = BOX
+    if fmt:
+        c.number_format = fmt
+    if fill:
+        c.fill = fill
+    if align:
+        c.alignment = align
+    return c
+
+
+def header(ws, row, labels, col=1, height=42):
+    for i, h in enumerate(labels):
+        put(ws, f"{L(col+i)}{row}", h, HFONT, fill=HFILL,
+            align=Alignment(horizontal="center", vertical="center", wrap_text=True))
+    ws.row_dimensions[row].height = height
+
+
+def widths(ws, w):
+    for i, x in enumerate(w, 1):
+        ws.column_dimensions[L(i)].width = x
+
+
+def title(ws, t, sub):
+    ws["A1"] = t
+    ws["A1"].font = TITLE
+    ws["A2"] = sub
+    ws["A2"].font = NOTE
+    ws.sheet_view.showGridLines = False
+
+
+wb = openpyxl.Workbook()
+
+# ---------------- Inputs ----------------
+inp = wb.active
+inp.title = "Inputs"
+title(inp, "Scenario inputs", "Yellow cells can be changed. All other tabs recalculate.")
+header(inp, 4, ["Input", "Low", "Mid", "High"], height=20)
+put(inp, "A5", "Total pre-tax liability for covered banks (Rs cr)")
+for c, v in zip("BCD", [55000, None, 70000]):
+    put(inp, f"{c}5", v if v else "=AVERAGE(B5,D5)", BLUE if v else F, NUM, INFILL if v else None)
+rows = [(6, "Tax rate (relief on the charge)", 0.2517, '0.00%'),
+        (7, "Amortisation period if permitted (years)", 5, '0'),
+        (8, "Share borne by banks not in this file", 0.0, PCT),
+        (9, "Annual pension outgo cited by pensioners (Rs cr)", 3524, NUM)]
+for r, lab, v, fmt in rows:
+    put(inp, f"A{r}", lab)
+    put(inp, f"B{r}", v, BLUE, fmt, INFILL)
+put(inp, "A11", "Allocation key in use: all nine banks", B)
+put(inp, "B11", f"=IF(COUNT('Bank Data'!H5:H{4+N})={N},\"Pension obligation\",\"FY26 staff cost (proxy)\")", B)
+put(inp, "A12", "Allocation key in use: excluding SBI", B)
+put(inp, "B12", f"=IF(COUNT('Bank Data'!H6:H{4+N})={N-1},\"Pension obligation\",\"FY26 staff cost (proxy)\")", B)
+inp["A14"] = ("Share borne by other banks is set to zero, so the nine banks carry the whole amount. "
+              "That overstates each bank's share to the extent other covered banks pay part of it.")
+inp["A14"].font = NOTE
+widths(inp, [52, 22, 14, 14])
+
+# ---------------- Bank Data ----------------
+bd = wb.create_sheet("Bank Data")
+title(bd, "Bank data, FY26 (Rs cr unless stated)",
+      "Blue = typed from source. Fill column H (yellow) from each annual report; the allocation switches when all cells are filled.")
+header(bd, 4, ["Bank", "PAT FY26A", "PAT FY27E (our est.)", "Adj. book value FY26A", "Tier 1 FY26A",
+               "Risk-weighted assets FY26A", "Staff cost FY26A", "Pension obligation 31-Mar-26",
+               "Pension plan assets 31-Mar-26", "CMP (Rs)", "Market cap"])
+for i, (b, m) in enumerate(zip(BANKS, MARKET)):
+    r = 5 + i
+    put(bd, f"A{r}", b[0])
+    for c, v, fmt in [("B", m[0], NUM), ("C", m[1], NUM), ("D", m[2], NUM), ("E", m[3], '0.00%'),
+                      ("F", RWA[i] / 10, NUM), ("G", STAFF[i] / 10, NUM), ("J", m[4], '#,##0.0'),
+                      ("K", m[5], NUM)]:
+        put(bd, f"{c}{r}", v, BLUE, fmt)
+    bom = b[0] == "Bank of Maharashtra"
+    put(bd, f"H{r}", "='Maharashtra Pension'!B11" if bom else None, F, NUM, INFILL)
+    put(bd, f"I{r}", "='Maharashtra Pension'!B18" if bom else None, F, NUM, INFILL)
+t = 5 + N
+put(bd, f"A{t}", "Total (nine banks)", B)
+for c in "BCDFGK":
+    put(bd, f"{c}{t}", f"=SUM({c}5:{c}{t-1})", B, NUM)
+bd.freeze_panes = "B5"
+widths(bd, [24, 11, 12, 13, 10, 14, 11, 14, 14, 10, 12])
+
+
+# ---------------- Sensitivity tabs ----------------
+def sens(name, scen_col, label):
+    ws = wb.create_sheet(name)
+    title(ws, f"Bank-wise impact: {label} case (Rs cr)",
+          "Estimates, not disclosures. Share of the total follows the allocation key shown on the Inputs tab.")
+    cols = ["Bank", "Share of total", "Pre-tax charge", "After-tax charge", "% of FY26A PAT",
+            "% of FY27E PAT", "% of adj. book", "Tier 1 hit (bps)", "Per share (Rs)",
+            "% of market cap", "Yearly charge if amortised, % of FY27E PAT"]
+    blocks = [(4, "A. SBI covered (all nine banks share the total)", 0),
+              (4 + N + 6, "B. SBI not covered (the other eight share the same total)", 1)]
+    for top, cap, skip in blocks:
+        ws[f"A{top}"] = cap
+        ws[f"A{top}"].font = B
+        header(ws, top + 1, cols)
+        first = top + 2
+        last = first + N - skip - 1
+        key_cell = "Inputs!$B$12" if skip else "Inputs!$B$11"
+        src_first, src_last = 5 + skip, 4 + N
+        for k in range(N - skip):
+            r = first + k
+            s = src_first + k
+            kc = (f"IF({key_cell}=\"Pension obligation\",'Bank Data'!H{s}/SUM('Bank Data'!$H${src_first}:$H${src_last}),"
+                  f"'Bank Data'!G{s}/SUM('Bank Data'!$G${src_first}:$G${src_last}))")
+            z = ZEBRA if k % 2 else None
+            vals = [("A", f"='Bank Data'!A{s}", None),
+                    ("B", "=" + kc, PCT),
+                    ("C", f"=B{r}*Inputs!${scen_col}$5*(1-Inputs!$B$8)", NUM),
+                    ("D", f"=C{r}*(1-Inputs!$B$6)", NUM),
+                    ("E", f"=D{r}/'Bank Data'!B{s}", PCT),
+                    ("F", f"=D{r}/'Bank Data'!C{s}", PCT),
+                    ("G", f"=D{r}/'Bank Data'!D{s}", PCT),
+                    ("H", f"=D{r}/'Bank Data'!F{s}*10000", '0'),
+                    ("I", f"=D{r}/('Bank Data'!K{s}/'Bank Data'!J{s})", '#,##0.0'),
+                    ("J", f"=D{r}/'Bank Data'!K{s}", PCT),
+                    ("K", f"=D{r}/Inputs!$B$7/'Bank Data'!C{s}", PCT)]
+            for c, v, fmt in vals:
+                put(ws, f"{c}{r}", v, F, fmt, z)
+        tr = last + 1
+        put(ws, f"A{tr}", "Total", B)
+        for c, fmt in [("B", PCT), ("C", NUM), ("D", NUM)]:
+            put(ws, f"{c}{tr}", f"=SUM({c}{first}:{c}{last})", B, fmt)
+        rng = f"{src_first}:", src_last
+        def tot(col):
+            return f"SUM('Bank Data'!{col}{src_first}:{col}{src_last})"
+        for c, v, fmt in [("E", f"=D{tr}/{tot('B')}", PCT), ("F", f"=D{tr}/{tot('C')}", PCT),
+                          ("G", f"=D{tr}/{tot('D')}", PCT), ("H", f"=D{tr}/{tot('F')}*10000", '0'),
+                          ("J", f"=D{tr}/{tot('K')}", PCT),
+                          ("K", f"=D{tr}/Inputs!$B$7/{tot('C')}", PCT)]:
+            put(ws, f"{c}{tr}", v, B, fmt)
+        put(ws, f"I{tr}", None)
+    ws.freeze_panes = "B4"
+    widths(ws, [24, 10, 10, 10, 10, 10, 10, 10, 10, 10, 18])
+    ws.page_setup.orientation = "landscape"
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+
+
+sens("Mid Case", "C", "mid")
+sens("Low Case", "B", "low")
+sens("High Case", "D", "high")
+
+# ---------------- Bank of Maharashtra disclosed data ----------------
+m = wb.create_sheet("Maharashtra Pension")
+title(m, "Bank of Maharashtra: pension plan as disclosed (Rs cr)",
+      "Source: Annual Report FY26, AS-15 note, pages 169 and 211-212 of the PDF. Standalone.")
+header(m, 4, ["Item", "FY26", "FY25"], height=20)
+data = [(5, "Opening obligation", 7992.57, 7489.74), (6, "Interest cost", 553.45, 480.78),
+        (7, "Current service cost", 252.12, 262.96), (8, "Past service cost", 0, 0),
+        (9, "Benefits paid", -759.46, -797.27), (10, "Actuarial (gain) / loss", 251.57, 556.36),
+        (11, "Closing obligation", "=SUM(B5:B10)", "=SUM(C5:C10)"),
+        (13, "Opening plan assets", 7988.21, 7282.80), (14, "Expected return", 580.74, 493.77),
+        (15, "Contributions", 349.72, 906.61), (16, "Benefits paid", -759.46, -797.27),
+        (17, "Actuarial gain / (loss)", 46.70, 102.30),
+        (18, "Closing plan assets", "=SUM(B13:B17)", "=SUM(C13:C17)"),
+        (20, "Net liability on balance sheet", "=B11-B18", "=C11-C18"),
+        (21, "Pension expense in staff cost", 429.70, 704.03)]
+for r, lab, a, c_ in data:
+    put(m, f"A{r}", lab, B if r in (11, 18, 20) else F)
+    for c, v in (("B", a), ("C", c_)):
+        put(m, f"{c}{r}", v, F if isinstance(v, str) else BLUE, '#,##0.00;(#,##0.00);-')
+put(m, "A23", "Estimated pre-tax charge, mid case (SBI covered)")
+put(m, "B23", "='Mid Case'!C9", F, NUM)
+put(m, "A24", "Estimate as % of closing obligation")
+put(m, "B24", "=B23/B11", F, PCT)
+widths(m, [46, 13, 13])
+
+# ---------------- Notes ----------------
+n = wb.create_sheet("Notes")
+title(n, "Method, limits and open items", "")
+lines = [
+    ("Background", "Supreme Court judgment of 11-Dec-2026 (M.C. Singla): pension updation on the lines of the RBI scheme, arrears from 1-Mar-2019, three months to implement. Taken from press reports; the judgment text has not been checked."),
+    ("Total liability", "Rs 55,000-70,000 cr is a published illustrative figure, not an actuarial valuation and not from the Court or the banks."),
+    ("Pensioners' figure", "Rs 3,524 cr a year is the pensioners' own submission, which the Court did not adopt."),
+    ("Allocation", "Until every pension obligation is filled in, the total is split in proportion to FY26 staff cost. Current staff cost reflects serving employees as well, so it can differ widely from a bank's share of retirees."),
+    ("SBI", "The judgment does not name SBI, and SBI's pension rules are separate. Both cases are shown."),
+    ("Coverage", "Indian Overseas Bank, UCO Bank, Punjab & Sind Bank and any covered private banks are not in this file."),
+    ("Tier 1", "Hit = after-tax charge / risk-weighted assets. Ignores any deferred tax asset deduction and mitigation."),
+    ("Timing", "No RBI permission to spread the cost has been announced for this ruling. The amortised column is illustrative."),
+    ("Needed next", "Pension obligation and plan assets from FY26 annual reports of SBI, Bank of Baroda, Bank of India, Canara, Central Bank, Indian Bank, PNB and Union Bank."),
+]
+for i, (k, v) in enumerate(lines):
+    r = 3 + i
+    put(n, f"A{r}", k, B, align=Alignment(vertical="top"))
+    put(n, f"B{r}", v, align=Alignment(wrap_text=True, vertical="top"))
+    n.row_dimensions[r].height = 30
+widths(n, [18, 110])
+
+wb.save(OUT)
+print(OUT)

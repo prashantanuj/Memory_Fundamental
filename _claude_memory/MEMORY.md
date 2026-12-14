@@ -104,3 +104,5 @@
 - [Bank quant model](bank-quant-model.md) — 11-Dec-2026 30-bank scorecard + back-test; results, scripts, KVB per-share gap
 - [NBFC quant model](nbfc-quant-model.md) — 11-Dec-2026 31-NBFC scorecard, back-test (no predictive power), reports; open data points
 - [Live CMP layout](feedback-live-cmp-layout.md) — CMP = live stock cell next to the name, stock column hidden, freeze after CMP
+- [NBFC rising-rate NIM analysis](nbfc-rising-rate-nim-analysis.md) — 12-Dec-2026 31-NBFC rate-hike NII/PBT workbook in Misc Research Work; 38-pg thematic report + one-page note done, Jio excluded; housing gains, cards/vehicle/gold lose; 15 mixes assumed
+- [Bank pension verdict](bank-pension-verdict.md) — 14-Dec-2026 PSU pension-ruling sensitivity; proxy split, annual reports pending
