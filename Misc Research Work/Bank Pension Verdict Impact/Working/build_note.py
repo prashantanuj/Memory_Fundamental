@@ -112,8 +112,8 @@ bullet("Spreading helps. ", "If RBI allowed five-year amortisation, as it did fo
 
 head("A. SBI covered: mid case")
 table(block(6, 9), W)
-p = doc.add_paragraph("Split in proportion to standalone pension obligation at 31 March 2026 (FY26 annual reports; "
-                      "Indian Bank estimated). PAT and adjusted book value include our estimates. Banks outside this "
+p = doc.add_paragraph("Split in proportion to standalone pension obligation at 31 March 2026 (FY26 annual reports). "
+                      "PAT and adjusted book value include our estimates. Banks outside this "
                       "list are assumed to bear nothing.")
 p.runs[0].font.size = Pt(8)
 p.runs[0].italic = True
@@ -129,7 +129,7 @@ doc.add_paragraph(
     "Central Bank of India shows the largest hit relative to profit and capital in both cases, followed by "
     "Punjab National Bank on profit. With SBI covered, Bank of Maharashtra, Canara Bank, Union Bank and Bank of "
     "Baroda are the least exposed on profit, at 13% to 20% of FY26 PAT. Without SBI, Punjab National Bank "
-    "carries about a quarter of the total and Central Bank's hit reaches 89% of a year's profit.")
+    "carries about a quarter of the total and Central Bank's hit reaches 90% of a year's profit.")
 head("What the annual reports show")
 doc.add_paragraph(
     f"The nine banks' pension obligations total about Rs {ob/100000:.2f} lakh crore, of which SBI is "
@@ -146,7 +146,7 @@ bullet("Coverage: ", "SBI, private banks that were in the Indian Banks' Associat
        "officers and workmen are treated alike.")
 bullet("Recurrence: ", "whether pensions track later RBI revisions as well.")
 bullet("Accounting and law: ", "any RBI amortisation, and any review petition.")
-bullet("Still to do: ", "replace our estimate for Indian Bank with the figure from its FY26 annual report.")
+bullet("Still to do: ", "each bank's own estimate of the cost, when disclosed.")
 
 p = doc.add_paragraph("Ruling details are from press reports; we have not checked the judgment text. "
                       "Estimates are for discussion and are not a recommendation.")

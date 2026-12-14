@@ -93,6 +93,7 @@ PENSION = {
     "Central Bank of India": (19314.30, 19165.26, 18318.01, 18171.85, "689"),
     "Punjab National Bank": (56815.00, 57870.86, 56210.33, 55515.39, "194-195"),
     "Union Bank of India": (34675.04, 34844.97, 33363.67, 33346.51, "634"),
+    "Indian Bank": (23687.58, 23006.31, 21299.61, 20720.29, "447-449"),
 }
 PSHEET = "Pension Data"
 
@@ -125,7 +126,7 @@ widths(inp, [52, 22, 14, 14])
 # ---------------- Bank Data ----------------
 bd = wb.create_sheet("Bank Data")
 title(bd, "Bank data, FY26 (Rs cr unless stated)",
-      "Blue = typed from source. Orange = our estimate (Indian Bank's annual report is not yet in the folder).")
+      "Blue = typed from source. Black = formula.")
 header(bd, 4, ["Bank", "PAT FY26A", "PAT FY27E (our est.)", "Adj. book value FY26A", "Tier 1 FY26A",
                "Risk-weighted assets FY26A", "Staff cost FY26A", "Pension obligation 31-Mar-26",
                "Pension plan assets 31-Mar-26", "CMP (Rs)", "Market cap"])
@@ -242,7 +243,7 @@ widths(m, [46, 13, 13])
 
 # ---------------- Pension data and allocation comparison ----------------
 pd_ = wb.create_sheet(PSHEET)
-title(pd_, "Pension plan, standalone (Rs cr)", "FY26 annual reports. Indian Bank: report not yet obtained.")
+title(pd_, "Pension plan, standalone (Rs cr)", "FY26 annual reports, standalone.")
 header(pd_, 4, ["Bank", "Obligation 31-Mar-26", "Plan assets 31-Mar-26", "Obligation 31-Mar-25",
                 "Plan assets 31-Mar-25", "Funded ratio FY26", "Shortfall / (surplus) FY26",
                 "Annual report page (PDF)", "Share by obligation", "Share by staff cost",
@@ -285,8 +286,7 @@ lines = [
     ("Coverage", "Indian Overseas Bank, UCO Bank, Punjab & Sind Bank and any covered private banks are not in this file."),
     ("Tier 1", "Hit = after-tax charge / risk-weighted assets. Ignores any deferred tax asset deduction and mitigation."),
     ("Timing", "No RBI permission to spread the cost has been announced for this ruling. The amortised column is illustrative."),
-    ("Indian Bank", "Annual report not obtained (the bank's website rejected the download). Its obligation is estimated from staff cost using the ratio for the other nationalised banks."),
-    ("Needed next", "Indian Bank's FY26 annual report; any bank's own estimate of the impact."),
+    ("Needed next", "Each bank's own estimate of the impact."),
 ]
 for i, (k, v) in enumerate(lines):
     r = 3 + i
