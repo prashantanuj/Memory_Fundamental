@@ -5,7 +5,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as L
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                   "PSU Bank Pension Sensitivity v2.xlsx")
+                   "PSU Bank Pension Sensitivity.xlsx")
 
 # Rs mn unless stated. PAT, adj. book, Tier 1, CMP, shares: valuation file.
 # RWA and staff cost: individual bank models.

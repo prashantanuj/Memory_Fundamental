@@ -153,6 +153,6 @@ p = doc.add_paragraph("Ruling details are from press reports; we have not checke
 p.runs[0].font.size = Pt(8)
 p.runs[0].italic = True
 
-out = os.path.join(BASE, "PSU Banks Pension Ruling Note 14-12-2026 v2.docx")
+out = os.path.join(BASE, "PSU Banks Pension Ruling Note 14-12-2026.docx")
 doc.save(out)
 print(out)

@@ -1,4 +1,4 @@
-"""Copies the user's note into a new file and adds the key-ratio impact in plain language."""
+"""Rebuilds My Note.docx: the user's paragraph plus the key-ratio impact in plain language."""
 import os
 import openpyxl
 from docx import Document
@@ -9,12 +9,14 @@ from docx.oxml import OxmlElement
 from docx.shared import Pt, Cm, RGBColor
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(BASE, "My Note.docx")          # read only
-OUT = os.path.join(BASE, "My Note - with impact.docx")
-k = openpyxl.load_workbook(os.path.join(BASE, "PSU Bank Pension Sensitivity v2.xlsx"), data_only=True)["Key Ratios"]
+SRC = OUT = os.path.join(BASE, "My Note.docx")    # rebuilt in place
+k = openpyxl.load_workbook(os.path.join(BASE, "PSU Bank Pension Sensitivity.xlsx"), data_only=True)["Key Ratios"]
 
 NAVY = RGBColor(0x1F, 0x38, 0x64)
-own = " ".join(p.text.strip() for p in Document(SRC).paragraphs if p.text.strip()).replace("Thisshould", "This should")
+TITLE = "Bank pension ruling: impact on PSU banks"
+paras = [p.text.strip() for p in Document(SRC).paragraphs if p.text.strip()]
+# once built, the user's paragraph sits right under the title
+own = (paras[1] if paras[0] == TITLE else " ".join(paras)).replace("Thisshould", "This should")
 
 doc = Document()
 s = doc.sections[0]
@@ -98,7 +100,7 @@ b_tot = {c: k[f"{c}{B_FIRST + 8}"].value for c in "BCDEHIJKL"}
 assert k[f"A{A_FIRST + 9}"].value == k[f"A{B_FIRST + 8}"].value == "Combined"
 
 p = doc.add_paragraph()
-r = p.add_run("Bank pension ruling: impact on PSU banks")
+r = p.add_run(TITLE)
 r.bold = True
 r.font.size = Pt(16)
 r.font.color.rgb = NAVY

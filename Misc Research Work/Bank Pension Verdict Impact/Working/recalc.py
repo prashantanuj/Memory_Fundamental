@@ -1,6 +1,6 @@
 """Recalculate the workbook in a separate Excel instance and print the results."""
 import os, win32com.client as w
-p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "PSU Bank Pension Sensitivity v2.xlsx")
+p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "PSU Bank Pension Sensitivity.xlsx")
 x = w.DispatchEx("Excel.Application"); x.Visible = False; x.DisplayAlerts = False
 try:
     wb = x.Workbooks.Open(p); x.CalculateFull()
