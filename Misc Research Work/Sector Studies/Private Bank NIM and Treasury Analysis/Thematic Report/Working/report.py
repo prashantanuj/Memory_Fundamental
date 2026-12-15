@@ -15,7 +15,7 @@ from docx.oxml import OxmlElement
 S = os.path.dirname(os.path.abspath(__file__))
 G = json.load(open(S + '/gather.json'))
 P = json.load(open(S + '/ratios.json'))
-OUT = 'D:/AI Work/Misc Research Work/Private Bank NIM and Treasury Analysis/Thematic Report/'
+OUT = 'D:/AI Work/Misc Research Work/Sector Studies/Private Bank NIM and Treasury Analysis/Thematic Report/'
 CH = OUT + 'Charts/'
 os.makedirs(CH, exist_ok=True)
 NAME = 'Private Banks NIM and Treasury_Thematic Report_Sunidhi10122026'

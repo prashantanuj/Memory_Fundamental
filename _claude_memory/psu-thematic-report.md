@@ -5,7 +5,7 @@ metadata:
   type: project
 ---
 
-Built 10-Dec-2026 in `D:\AI Work\Misc Research Work\PSB NIM and Treasury Analysis\Thematic Report\` (docx, PDF, data+charts xlsx, Charts, Working scripts). 40 pages, 61 exhibits; follows [[psb-nim-treasury-analysis]].
+Built 10-Dec-2026 in `D:\AI Work\Misc Research Work\Sector Studies\PSB NIM and Treasury Analysis\Thematic Report\` (docx, PDF, data+charts xlsx, Charts, Working scripts). 40 pages, 61 exhibits; follows [[psb-nim-treasury-analysis]].
 
 - User asked for the layout of their old report `D:\work from office\A Banking Sector Update\Interest rate Scenario Analysis 2022\Banking Sector Update_sunidhi220722` as a style reference only (wording/charts), not its theme; they also asked for workings and assumptions to be explained inside the report, and to use `Banking Industry Data`.
 - Disclaimer text taken from the latest SBI result note; SBI Outperform TP 1,257, other PSUs NR.

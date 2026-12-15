@@ -25,7 +25,7 @@ Open `AI Work Index.xlsx`: one row per company with links to this quarter's mode
 | `Financial Services Investor Presentation & Results/<quarter>/<company>/` | Source filings (PPT, result) for insurers and non-lending financials, same layout as the Banks folder. |
 | `Financial Services Model/<company>/Financial Model/` | Models and working files for insurers and non-lending financials (plus `Insurance earlier work`). |
 | `IPO Notes/` | IPO work. |
-| `Misc Research Work/` | Ad-hoc studies, including `ECL Modeling Project/` (untracked). |
+| `Misc Research Work/` | Ad-hoc studies: `Sector Studies/`, `Company Work/`, `Notes/`, `Reference/` (incl. untracked `ECL Modeling Project/`). |
 | `Performance Appraisal/`, `Voice Recordings/` | Appraisal files; recordings and transcripts. |
 | `_Tools/` | Index builder, move log, scratch dumps. |
 | `_claude_memory/` | Claude Code memory notes. Start with `MEMORY.md`. |

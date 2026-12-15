@@ -13,11 +13,11 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 S = os.path.dirname(os.path.abspath(__file__))
-OUT = 'D:/AI Work/Misc Research Work/NBFC Rising Rate NIM Analysis/Thematic Report/'
+OUT = 'D:/AI Work/Misc Research Work/Sector Studies/NBFC Rising Rate NIM Analysis/Thematic Report/'
 CH = OUT + 'Charts/'
 os.makedirs(CH, exist_ok=True)
 NAME = 'NBFCs Rising Rate NIM_Thematic Report_Sunidhi12122026'
-WBK = 'D:/AI Work/Misc Research Work/NBFC Rising Rate NIM Analysis/NBFC Rising Rate NIM Analysis Q2FY27.xlsx'
+WBK = 'D:/AI Work/Misc Research Work/Sector Studies/NBFC Rising Rate NIM Analysis/NBFC Rising Rate NIM Analysis Q2FY27.xlsx'
 PAGES = json.load(open(S + '/pages.json')) if os.path.exists(S + '/pages.json') else {}
 
 RED, TAN, ORG, DARK, GREY, BROWN = '#E8736B', '#CDB09C', '#F2A65A', '#8B1E1E', '#8C8C8C', '#7A5C4A'

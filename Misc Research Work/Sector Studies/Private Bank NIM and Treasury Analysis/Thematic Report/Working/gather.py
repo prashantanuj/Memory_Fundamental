@@ -2,7 +2,7 @@ import openpyxl, json, os, re
 from openpyxl.utils import column_index_from_string as ci
 S = os.path.dirname(os.path.abspath(__file__))
 A = 'D:/AI Work/'
-PS = A + 'Misc Research Work/PSB NIM and Treasury Analysis/'
+PS = A + 'Misc Research Work/Sector Studies/PSB NIM and Treasury Analysis/'
 out = {k: v for k, v in json.load(open(PS + 'Thematic Report/Working/gather.json')).items() if k in ('rates', 'blk', 'bench', 'mclr_rows', 'sys', 'sys_hdr')}
 def rows(f, tab, **kw):
     return [list(r) for r in openpyxl.load_workbook(f, data_only=True, read_only=True)[tab].iter_rows(values_only=True, **kw)]
@@ -40,7 +40,7 @@ for t in ('Deposits', 'Advances', 'CASA'):
 rev['CAR']['IndusInd'], rev['CET 1']['IndusInd'] = [None] * 7 + [16.59], [None] * 7 + [15.55]
 rev['CAR']['Yes'], rev['CET 1']['Yes'] = [None] * 7 + [14.5], [None] * 7 + [13.7]
 out['rev'], out['Q'] = rev, Q
-wf = A + 'Misc Research Work/Private Bank NIM and Treasury Analysis/Private Bank NIM and Treasury Analysis Q2FY27.xlsx'
+wf = A + 'Misc Research Work/Sector Studies/Private Bank NIM and Treasury Analysis/Private Bank NIM and Treasury Analysis Q2FY27.xlsx'
 out['w'] = {ws: rows(wf, ws) for ws in ['Model_Data', 'Inputs', 'NIM_Trend', 'NIM_Sensitivity', 'Treasury_Income', 'Bond_MTM', 'Scorecard', 'Summary', 'Notes']}
 pw = PS + 'PSB NIM and Treasury Analysis Q2FY27.xlsx'
 out['psu'] = {ws: rows(pw, ws) for ws in ['Model_Data', 'Inputs', 'NIM_Sensitivity', 'Treasury_Income', 'Bond_MTM']}

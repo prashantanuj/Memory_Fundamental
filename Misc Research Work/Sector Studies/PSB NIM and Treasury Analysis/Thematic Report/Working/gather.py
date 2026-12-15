@@ -62,7 +62,7 @@ for tab in ['SBI', 'Canara', 'BOB', 'PNB', 'UBI', 'IndianBank', 'BankOfMaharasht
     hist[tab] = {str(r[0]).strip(): [num(x) for x in r[1:9]] for r in R[3:21] if r and r[0]}
 out['hist'] = hist
 # ---- PSU working
-wf = A + 'Misc Research Work/PSB NIM and Treasury Analysis/PSB NIM and Treasury Analysis Q2FY27.xlsx'
+wf = A + 'Misc Research Work/Sector Studies/PSB NIM and Treasury Analysis/PSB NIM and Treasury Analysis Q2FY27.xlsx'
 out['w'] = {ws: rows(wf, ws) for ws in ['Model_Data', 'Inputs', 'NIM_Trend', 'NIM_Sensitivity', 'Treasury_Income', 'Bond_MTM', 'Scorecard', 'Summary', 'Notes']}
 json.dump(out, open(S + '/gather.json', 'w'), default=str)
 # ---- print what the narrative needs

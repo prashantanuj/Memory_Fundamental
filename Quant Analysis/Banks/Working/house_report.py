@@ -15,7 +15,7 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-HOUSE = r"D:\AI Work\Misc Research Work\Private Bank NIM and Treasury Analysis\Thematic Report\Working"
+HOUSE = r"D:\AI Work\Misc Research Work\Sector Studies\Private Bank NIM and Treasury Analysis\Thematic Report\Working"
 OUT = r"D:\AI Work\Quant Analysis\Banks" + "\\"
 NAME = "Bank Quant Screen_Thematic Report_Sunidhi11122026"
 

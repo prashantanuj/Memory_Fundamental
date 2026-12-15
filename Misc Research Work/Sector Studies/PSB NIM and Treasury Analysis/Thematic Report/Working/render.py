@@ -1,7 +1,7 @@
 import win32com.client as w, os, json, pymupdf
 from PIL import Image
 S = os.path.dirname(os.path.abspath(__file__))
-OUT = 'D:/AI Work/Misc Research Work/PSB NIM and Treasury Analysis/Thematic Report/'
+OUT = 'D:/AI Work/Misc Research Work/Sector Studies/PSB NIM and Treasury Analysis/Thematic Report/'
 NAME = 'PSU Banks NIM and Treasury_Thematic Report_Sunidhi10122026'
 x = w.DispatchEx('Word.Application'); x.Visible = False; x.DisplayAlerts = 0
 try:

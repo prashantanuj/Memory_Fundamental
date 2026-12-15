@@ -15,7 +15,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-HOUSE = r"D:\AI Work\Misc Research Work\Private Bank NIM and Treasury Analysis\Thematic Report\Working"
+HOUSE = r"D:\AI Work\Misc Research Work\Sector Studies\Private Bank NIM and Treasury Analysis\Thematic Report\Working"
 OUT = FOLDER + "\\"
 NAME = "NBFC Quant Screen_Thematic Report_Sunidhi11122026"
 PAGES = json.load(open(HERE + r"\pages.json")) if os.path.exists(HERE + r"\pages.json") else {}

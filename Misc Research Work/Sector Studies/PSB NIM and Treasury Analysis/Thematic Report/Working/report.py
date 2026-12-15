@@ -15,7 +15,7 @@ from docx.oxml import OxmlElement
 S = os.path.dirname(os.path.abspath(__file__))
 G = json.load(open(S + '/gather.json'))
 P = json.load(open(S + '/psb.json'))
-OUT = 'D:/AI Work/Misc Research Work/PSB NIM and Treasury Analysis/Thematic Report/'
+OUT = 'D:/AI Work/Misc Research Work/Sector Studies/PSB NIM and Treasury Analysis/Thematic Report/'
 CH = OUT + 'Charts/'
 os.makedirs(CH, exist_ok=True)
 NAME = 'PSU Banks NIM and Treasury_Thematic Report_Sunidhi10122026'
@@ -588,6 +588,7 @@ for lab, i in [('PSB lending rate, outstanding', 1), ('Private lending rate, out
     rows.append([lab] + [f2(rate[p][i]) for p in pts] + [f'{chg(i, pts[0], pts[1]):+.0f}', f'{chg(i, pts[1], pts[2]):+.0f}'])
 table_ex('Transmission in the 2022-24 cycle', 'RBI, Sunidhi Research', rows, [7, 1.8, 1.8, 1.8, 2.9, 2.9], size=8)
 para(f'In the first year of that cycle PSU lending rates rose {chg(1, pts[0], pts[1]):.0f}bp and outstanding term-deposit rates {chg(12, pts[0], pts[1]):.0f}bp. In the second year lending rates added only {chg(1, pts[1], pts[2]):.0f}bp while deposit rates added {chg(12, pts[1], pts[2]):.0f}bp. **The margin gain came early and was then given back in part.** We expect the same order this time.')
+para('**Why margins still widened in the first year.** The table shows term deposits only. Current and savings account (CASA) deposits, about 35% of PSU bank deposits today, barely reprice when rates rise. Taking term deposits as 60% of the total and CASA cost as unchanged, the cost of total deposits rose about 62bp in the first year against 94bp for lending rates, so margins widened. In the second year it rose about 49bp against 10bp, so part of the gain was given back. This is a simple illustration that leaves out borrowings and the loan-to-deposit ratio.')
 sub('Where rates stand today', [
     f'In October 2026 the weighted average lending rate on outstanding rupee loans was {rate[LATEST][1]:.2f}% at PSU banks and {rate[LATEST][2]:.2f}% at private banks. A year of easing had reduced PSU rates by only a small amount, and the October hike has started to lift them.',
     f'On fresh loans PSU banks charged {rate[LATEST][7]:.2f}% against {rate[LATEST][8]:.2f}% at private banks. The gap has narrowed from 113bp to 98bp in a year.',
