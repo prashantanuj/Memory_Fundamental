@@ -27,6 +27,6 @@ From moneyview.in/investor-relations/offer-related unless noted.
 | Stage | Status |
 |---|---|
 | Documents | done 16-Dec |
-| Data collection (02) | pending user's go-ahead |
+| Data collection (02) | done 16-Dec; 13 tabs, FY24-FY26 + Q1FY26/Q1FY27, all Checks rows zero (`02 Data Collection\build_data_workbook.py`, then recalculate in Excel). Litigation, related parties and auditor remarks not collected |
 | Model (03) | pending |
 | IPO note (04) | pending |
