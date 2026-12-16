@@ -297,7 +297,7 @@ fc.sec('Capital adequacy of EarlySalary Services (ESPL); minimum 15%, Tier I 10%
 fc.m('t1', 'Tier I capital', '16922.65 10606.42 14112.35 9339.83 6964.75')
 fc.m('t2', 'Tier II capital', '662.49 797.16 1276.79 695.73 720.12')
 fc.m('rwa', 'Risk weighted assets', '73274.13 46373.08 62493.81 37661.56 26818.49')
-fc.fx('crar', 'CRAR', '=({c}{t1}+{c}{t2})/{c}{rwa}', PCT, True)
+fc.fx('crar', 'CRAR (Tier II capped at 1.25% of RWA, as in the RHP ratio)', '=({c}{t1}+MIN({c}{t2},0.0125*{c}{rwa}))/{c}{rwa}', PCT, True)
 fc.fx('tier1', 'Tier I', '={c}{t1}/{c}{rwa}', PCT)
 fc.row('lcr', 'Liquidity coverage ratio (minimum 100%)', [N, N, 4.5371, N, 2.9579], PCT)
 fc.gap()
@@ -512,6 +512,7 @@ for t in ['97.8% of on-book loans are unsecured.',
           'Cost of borrowing 5.55% shown for H1FY27 is a half-year figure (about 11% annualised).',
           'RBI penalty of Rs 3.2 lakh on ESPL (inspection for FY22, show cause in FY24).',
           'RHP inconsistencies: borrowings/net worth of ESPL shown as 2.51x for FY26 against consolidated 1.63x; lender count given as 47, 43 and 38 in different places; '
+          'ESPL total-capital row counts Tier II in full while the CRAR % caps it at 1.25% of RWA (FY26: 24.6% on the row, 23.8% disclosed). '
           'PL cross-sold to checkout customers given as both Rs 140.7 cr and Rs 392.0 cr at Sep-26.',
           'Litigation: 1,247 criminal cases filed by ESPL (Rs 25.9 cr involved); 3 tax matters against the company (Rs 14.8 cr); 6 against ESPL (Rs 7.7 cr).',
           'Corporate guarantee of Rs 3,745 cr given by the company for ESPL borrowings.',
@@ -551,6 +552,8 @@ chk('Gross loans by stage equal on-book loans', "'Asset Quality'!{c}%d" % A['gl'
 ck.row(None, 'Gross loans less allowance equals balance sheet loans', [f"=ROUND('Asset Quality'!{c}{A['gl']}-'Asset Quality'!{c}{A['ecl']}-BS!{c}{B['lnc']}-BS!{c}{B['lc']},1)" for c in COL])
 ck.row(None, 'Borrowings by instrument equal balance sheet', [f"=ROUND('Funding & Capital'!{c}{C['tot']}-BS!{c}{B['bor']},1)" for c in COL])
 ck.row(None, 'Fees break-up: other fees not negative', [f"=IF(PL!{c}{P['f5']}<-0.05,PL!{c}{P['f5']},0)" for c in COL])
+
+ck.row(None, 'CRAR against RHP disclosed % (basis points)', [f"=ROUND(('Funding & Capital'!{c}{C['crar']}-{v})*10000,0)" for c, v in zip(COL, R('0.2400 0.2412 0.2383 0.2605 0.2722'))], NUM)
 
 for s in wb.worksheets:
     s.freeze_panes = 'B4'
