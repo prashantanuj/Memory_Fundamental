@@ -28,5 +28,5 @@ From moneyview.in/investor-relations/offer-related unless noted.
 |---|---|
 | Documents | done 16-Dec |
 | Data collection (02) | done 16-Dec; 13 tabs, FY24-FY26 + Q1FY26/Q1FY27, all Checks rows zero (`02 Data Collection\build_data_workbook.py`, then recalculate in Excel). Litigation, related parties and auditor remarks not collected |
-| Model (03) | pending |
-| IPO note (04) | pending |
+| Model (03) | done 16-Dec; FY24A-FY29E, house NBFC layout + IPO Valuation; FY27E-29E PAT 692/855/1,002 cr, RoE 23.5/20.7/19.6% (`03 Model\build_moneyview_model.py`, then recalculate in Excel). |
+| IPO note (04) | drafted 16-Dec, UNRATED, 6 pages, awaiting review (`04 Write-up\build_ipo_note.py`). |
