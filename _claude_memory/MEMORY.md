@@ -108,3 +108,5 @@
 - [LIC HF rate scenario note](lic-hf-rate-scenario-note.md) — 15-Dec-2026 one pager + side workbook, FY28E PAT -5.5% to +6%, TP 735 kept
 - [Tamilnad Mercantile Bank model notes](tmb-model-notes.md) — Q2FY27 full update 15-Dec: was only quarter-filled; FY27E/28E re-based (PAT 17.5/20.7bn), Guidance Map
 - [Svatantra Microfin IPO](svatantra-microfin-ipo.md) — 16-Dec-2026 all stages done, UNRATED note awaiting review; closes 18-Dec
+- [Social Worth (Fibe) IPO](social-worth-fibe-ipo.md) — 16-Dec-2026 all stages drafted (PAT 477/609/767 cr), UNRATED note awaiting review; NBFC via subsidiary ESPL
+- [Moneyview IPO](moneyview-ipo.md) — 16-Dec-2026 redo as of the offer (already listed); documents done, data workbook next
