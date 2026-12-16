@@ -1,96 +1,95 @@
 # Memory Index
 
-- [NBFC financial model workflow](nbfc-financial-model-workflow.md) — how the user builds the 9-tab openpyxl NBFC models under D:\AI Work\NBFCs (Northern Arc / Manappuram are the reference pattern)
-- [Poonawalla Fincorp model](poonawalla-fincorp-model-notes.md) - new model 25-Nov-2026: restatements, derived Tier I, 2 raises, PAT 1,595/2,671 Cr FY27E/28E
+- [NBFC financial model workflow](nbfc-financial-model-workflow.md) — how the user builds the 9-tab openpyxl NBFC models under D:\AI Work\NBFCs
+- [Poonawalla Fincorp model](poonawalla-fincorp-model-notes.md) — new model 25-Nov-2026: restatements, derived Tier I, 2 raises, PAT 1,595/2,671 Cr FY27E/28E
 - [SBI Card model](sbi-card-model-notes.md) — built 25-Nov-2026; card-specific tabs/builds, source gotchas, PAT 3,026/3,513 Cr FY27E/28E
-- [Valuation file (Banks + NBFC)](nbfc-valuation-screener.md) — Valuation Update\Banks and NBFC Valuation Estimates.xlsx, 28 banks + 32 NBFCs: CURRENT column maps (2-Dec-2026), shading rule, the two print PDFs and how to rebuild them, reorder method, user preferences, model-to-sheet mapping, caveats
-- [NBFC screener — preserve user columns](nbfc-screener-preserve-user-columns.md) — feedback: H/I are Excel Stocks data-type + =H.Price; openpyxl destroys them — never round-trip that workbook through openpyxl, edit via raw XML or a user paste
-- [Sundaram Finance model notes](sundaram-finance-model-notes.md) — company-specific gotchas (mis-filed AR2025, single segment, no guidance, RUM vs AUM, CRAR watch, ROE-vs-CoreRoE)
-- [Muthoot Finance model notes](muthoot-finance-model-notes.md) — company-specific gotchas (reports in Rs Mn, FY26 yield "windfall", RBI FY25 divergence, structurally-low PCR on gold collateral, CRAR 31.8%→20.75%, consol memo-only)
-- [Bajaj Finance model notes](bajaj-finance-model-notes.md) — company-specific gotchas (BHFL stake-sale exceptionals, FY26 split+4:1 bonus, NTI incl. fee expense, deposit-taking + AAA, PCR = Stage-3 ECL/GNPA not total, 125% consumer risk-weight, corridor guidance)
-- [Bajaj Housing Finance model notes](bajaj-housing-finance-model-notes.md) — company-specific gotchas (BFL's 86.7% listed HFC sub, standalone IS the whole entity / no consol; FV Rs 10 no split; NIL dividend ever so RoE stuck ~12-13% vs ~2.3% RoA; non-deposit-taking, no sub-debt/ECB, 2-instrument CoF with borrowings-other rate back-solved; NTI incl. fee expense; FY26 Rs 13.14 Cr Labour-Codes exceptional only, no share-sale gain here; capital adequacy FULLY disclosed, FY25 CRAR spike on rights+IPO, FY26 RWA +42% on FVOCI→amortised-cost reclass; lowest-GNPA large HFC ~0.27%, PCR ~60% by design; gross-spread compression the core risk, cash plug goes negative if borrowings/advances multiple too low; explicit FY27 mgmt assessment table; 9-yr snapshot p11 is gold; disbursement history not deck-disclosed)
-- [Cholamandalam model notes](cholamandalam-finance-model-notes.md) — company-specific gotchas (real Q1FY27 transcript filename starts with a curly-quote & is easy to miss; separate Chola-MS-insurance "earnings call" is a different entity; FY27 guidance 22-23% AUM growth / ~1.5% credit cost / flat CoF / 3.5% PBT-ROTA floor; 4-segment P&L; Ind-AS Stage 3 vs RBI GNPA ~140bp apart; NTI = Total Income − Finance Costs; not deposit-taking; FY24 Rs 4,000 Cr QIP+CCD, CCDs still converting; flat Rs 2 dividend ~3% payout; BVPS on period-end shares; thin CRAR ~19%)
-- [PNB Housing Finance model notes](pnb-housing-finance-model-notes.md) — company-specific gotchas (no Ind AS 108 segments at all; Prime/Emerging-Markets split not comparable pre-FY25; decks and transcripts DO exist, Q2FY27 added 26-Nov; P&L FY23-26 restated to standalone 26-Nov; PCR-metric confusion; FY25/26 capital-adequacy absolutes derived; CRAR downtrend; negative credit cost normalizing; leadership change Kousgi→Shukla)
-- [L&T Finance model notes](ltf-finance-model-notes.md) — company-specific gotchas (2024 merger of LTFH+LTF+LT Infra Credit+LT MF Trustee, appointed 1-Apr-2023, FY23 restated in primary statements but NOT in RBI disclosures so FY23 CRAR is a flagged estimate; built standalone-merged though the deck is consolidated; single Ind AS 108 segment; "net loss on derecognition" grouped into credit cost; FVTPL wholesale book run-off; RWA not disclosed so derived; forecast CRAR drifts to ~16%; Paul Merchants gold-loan acquisition = the FY26 goodwill; explicit "Lakshya 2031" guidance)
-- [Mahindra & Mahindra Financial Services model notes](mmfsl-model-notes.md) — company-specific gotchas (reports in Rs Cr; deposit-taking; single Ind AS 108 segment; FY23 MIFL-impairment & FY26 Labour-Codes exceptionals; FY26 rights issue 1:8 at Rs 194 so EPS restated & period-end shares jump; "Other Expenses" = other exp + fee/commission exp to tie the deck PPOP; PCR dropped FY25 rebuilt FY26 with Rs 852 Cr overlays; credit charge ~80% write-offs; Tier II fell 29% FY26; CRAR troughed FY25 15.25% Tier I, rights issue rebuilt; forecast CRAR drifts to ~15.5% with no raise modelled; MRHFL merger into standalone proposed Q2FY27 not modelled; 16-18% AUM CAGR / >7-7.1% NIM / 2.0->2.5% RoA / 1.3-1.7% credit-cost guidance)
-- [IIFL Finance model notes](iifl-finance-model-notes.md) — company-specific gotchas (built STANDALONE per the 9-tab house pattern though it misses ~half the group; RBI gold-loan embargo Mar–Sep 2024 = the whole FY24–FY25 story and FY25A is a reported loss incl. a Rs 586.5 Cr Security-Receipts exceptional; assignment interest-strip income is the volatile P&L swing line; big IIFL Home Finance + Samasta subs are a 3-entity memo; parent CRAR "at the edge" with Tier I ~12%, proposed equity raise not modelled; company databook reconciles to AR statutory)
-- [India Shelter Finance model notes](india-shelter-model-notes.md) — company-specific gotchas (affordable HFC, reports in Rs Lacs; single segment; NO deposits / NO sub-debt; Dec-2023 IPO drove CRAR 53%→71%, model deliberately re-levers balance sheet in forecast; FV Rs 10→5 split in FY24, EPS restated; PPOP/PBT/PAT computed not hardcoded, deck P&L is consol & regroups fee expense; Direct-Assignment upfront gain = volatile P&L swing; low PCR ~25% by design on mortgage collateral; full FY24-26 Stage 1/2/3 table; Capital Adequacy ALL derived — only %s disclosed; FY26 dividend Rs 10/sh = 200% FV / 22% payout; explicit Q1FY27 FY27 guidance 25-30% AUM growth / >6% spread / 40-50bps credit cost / 40-45 branches)
+- [Valuation file (Banks + NBFC)](nbfc-valuation-screener.md) — Valuation Update\Banks and NBFC Valuation Estimates.xlsx, 28 banks + 32 NBFCs: CURRENT column maps
+- [NBFC screener — preserve user columns](nbfc-screener-preserve-user-columns.md) — feedback: H/I are Excel Stocks data-type + =H.Price; openpyxl destroys them — never round-trip that workbook through openpyxl
+- [Sundaram Finance model notes](sundaram-finance-model-notes.md) — gotchas (mis-filed AR2025, single segment, no guidance, RUM vs AUM, CRAR watch, ROE-vs-CoreRoE)
+- [Muthoot Finance model notes](muthoot-finance-model-notes.md) — gotchas
+- [Bajaj Finance model notes](bajaj-finance-model-notes.md) — gotchas
+- [Bajaj Housing Finance model notes](bajaj-housing-finance-model-notes.md) — gotchas
+- [Cholamandalam model notes](cholamandalam-finance-model-notes.md) — gotchas
+- [PNB Housing Finance model notes](pnb-housing-finance-model-notes.md) — gotchas
+- [L&T Finance model notes](ltf-finance-model-notes.md) — gotchas
+- [Mahindra & Mahindra Financial Services model notes](mmfsl-model-notes.md) — gotchas
+- [IIFL Finance model notes](iifl-finance-model-notes.md) — gotchas
+- [India Shelter Finance model notes](india-shelter-model-notes.md) — gotchas
 - [Aadhar Housing Finance model notes](aadhar-housing-finance-model-notes.md) — Rs Lakhs, nil dividend, capital adequacy disclosed, FY27 guidance
 - [Aptus Value Housing Finance model notes](aptus-value-housing-model-notes.md) — consolidated-primary HFC, DA-gain swing, CRAR ~71%, Q1FY27 guidance
 - [Aavas Financiers model notes](aavas-financiers-model-notes.md) — CVC control, derived capital adequacy, DA-gain basis, spread-compression thesis
 - [Piramal Finance model notes](piramal-finance-model-notes.md) — reverse-merger, consolidated-primary, one-offs in FY26, two Rs 4,000 Cr raises
-- [Five-Star Business Finance model notes](five-star-business-finance-model-notes.md) — Rs Lakhs, FV Re 1, FY26 credit-cost spike; Q2FY27 added and FY27E-30E re-projected (25-Nov), slower D/E glide
-- [Capri Global Capital model notes](capri-global-capital-model-notes.md) — consolidated CGCL model: conventions (modelled yields, standalone-CRAR proxy, C/I basis), Q2FY27 recalibration to the Rs 1,600 Cr PAT guide (cost envelope = balancing driver; guide looks conservative), D/E 'comfort band' mis-attribution fixed, Bloomberg-summary traps, Quarterly tab rolled to Q2FY27 (MSME/gold row swap fixed)
+- [Five-Star Business Finance model notes](five-star-business-finance-model-notes.md) — Rs Lakhs, FV Re 1, FY26 credit-cost spike; Q2FY27 added and FY27E-30E
+- [Capri Global Capital model notes](capri-global-capital-model-notes.md) — consolidated CGCL model: conventions (modelled yields, standalone-CRAR proxy, C/I basis)
 - [Tata Capital model notes](tata-capital-model-notes.md) — two mergers (basis changes), standalone-primary, IPO/rights, Rs 7,000 Cr raise FY29E
 - [CreditAccess Grameen model notes](creditaccess-grameen-model-notes.md) — NBFC-MFI; FY25 MFI crisis drives the model, no basis change, zero payout, FY27 guidance
-- [Aditya Birla Capital model notes](aditya-birla-capital-model-notes.md) — company-specific gotchas (diversified holdco not monoline; erstwhile ABFL merged in appointed-date 1-Apr-2024 / effective 1-Apr-2025 so FY23A is a reconstruction from AR2025 Note 66 + AR2024 holdco; NO dividend ever, 100% retention; PCR structurally sub-50% on 72%-secured book + Govt guarantees; FY27E Rs 4,000 Cr preferential raise = promoter Rs 3,080 + IFC Rs 920; directional guidance only ("double AUM in 3 yrs"); consol = memo, runs 15-20% above standalone; "Delinquency Support" credit inside impairment; Q1FY27 result PDF is scanned images)
-- [Angel One model notes](angel-one-model-notes.md) — NON-lending broking/fintech platform, built on the CARE-Ratings 6-tab template (P&L/BS/CF/Revenue Model/Quarterly/Assumptions) instead of the 9-tab NBFC pattern; consolidated primary; 1:10 split handled via ShareCapital/Re1; blended "Interest income" yield uses opening-balance IEA to avoid circularity; Bank-balance-other-than-cash is the BS plug
-- [CARE Ratings model notes](care-ratings-model-notes.md) — the original CARE-Ratings 6-tab template's own source company; built STANDALONE-primary (not consol, reversed initial plan — consol BS/CF only disclosed FY25-26) with a Consolidated P&L memo; subsidiaries add ~20% to consol revenue but DRAG consol PAT below standalone every year; no promoter, debt-free; ROE deliberately declines in forecast (idle-cash/no-buyback tension raised on Q4FY26 call); verification via win32com Excel-COM catches real errors openpyxl can't (row collisions, unit-scaling bugs, `.Text` vs `.Value` for error detection)
-- [ICICI Pru Life model notes](icici-pru-life-model-notes.md) — first life-insurer build (7-tab format); IRDAI Public Disclosure L-form sourcing via browser pdf.js (Akamai blocks direct curl); segment taxonomy; ASM/RSM never disclosed anywhere
-- [One Pager note format](one-pager-note-format.md) — TWO sub-formats: (A) concall/result-update takeaway w/ asterisk-emphasis; (B) Northern Arc-style deep narrative w/ real bold, history paragraph; save to D:\AI Work\One Pager Note\<Company> <date>.docx
-- [Jio Financial Services / Jio Credit model notes](jio-financial-services-jcl-model-notes.md) — JFSL consolidated SOTP model with JCL's 9 tabs merged in; live file co-edited directly by user in Excel; SOTP bugs fixed + BS/JCL-BS tabs restructured to ICICI-style detailed equity block at top
-- [SOTP double-counting methodology](sotp-double-counting-methodology.md) — feedback: a holdco's "Standalone" SOTP bucket must net out each investee's disclosed COST (from the standalone investments note, once — not cost AND net assets); JFSL's first fix over-netted (742 vs correct ~7,954 Cr) — reconcile to consolidated equity
-- [openpyxl live-file co-edit gotchas](openpyxl-live-file-coedit-gotchas.md) — feedback: PermissionError = Excel has it open; user can edit live file between turns without saying so, always re-read fresh; openpyxl save strips ALL cached formula values workbook-wide, verify with `formulas` package not data_only re-read; python path gotcha on this machine
-- [ICICI Bank model equity-detail pattern](icici-bank-model-equity-detail-pattern.md) — reference: ICICI Bank - Model.xls TAB BS rows 5-28 = the exact line-item template for a bank-style detailed equity/reserves breakdown; Ind-AS mapping guidance for non-bank NBFCs
-- [Excel live-model row-insertion technique](excel-live-model-row-insertion-technique.md) — feedback: openpyxl insert_rows() doesn't adjust formulas; uniform-shift regex remapping technique for restructuring a live, heavily cross-referenced tab without breaking other tabs' formulas
-- [No named-source attribution](feedback-no-named-source-attribution.md) — feedback: never name/cite a broker or research-report firm in any deliverable incl. live .xlsx files; use generic language like "external analyst estimate" or "HOUSE-SELECTED"
-- [Bank Wise Quarterly Performance workflow](bank-wise-quarterly-performance-workflow.md) — 24-bank workbook; check each source layout; external-link corruption, move_sheet, .xls via COM
-- [Result Update Q2FY27 setup](result-update-q2fy27-setup.md) — folder layout, per-model Q2 column layouts (sequential / dual-column / fiscal-notation), CanFin Q2 specifics, edit via Excel COM
-- [NBFC Quarterly deep rebuild](nbfc-quarterly-deep-rebuild.md) — Canfin-style formula Quarterly tabs (Q1FY26-Q1FY27) on 22 NBFC models via _quarterly_build/ COM builder; freeze-pane B4 gotcha, n.d. gaps, per-company caveats
+- [Aditya Birla Capital model notes](aditya-birla-capital-model-notes.md) — gotchas
+- [Angel One model notes](angel-one-model-notes.md) — NON-lending broking/fintech platform, built on the CARE-Ratings 6-tab template
+- [CARE Ratings model notes](care-ratings-model-notes.md) — the original CARE-Ratings 6-tab template's own source company; built STANDALONE-primary
+- [ICICI Pru Life model notes](icici-pru-life-model-notes.md) — first life-insurer build (7-tab format); IRDAI Public Disclosure L-form sourcing via browser pdf.js
+- [One Pager note format](one-pager-note-format.md) — TWO sub-formats: (A) concall/result-update takeaway w/ asterisk-emphasis; (B) Northern Arc-style deep narrative w/
+- [Jio Financial Services / Jio Credit model notes](jio-financial-services-jcl-model-notes.md) — JFSL consolidated SOTP model with JCL's 9 tabs merged in; live file
+- [SOTP double-counting methodology](sotp-double-counting-methodology.md) — feedback: a holdco's "Standalone" SOTP bucket must net out each investee's disclosed COST
+- [openpyxl live-file co-edit gotchas](openpyxl-live-file-coedit-gotchas.md) — feedback: PermissionError = Excel has it open; user can edit live file between turns without saying so, always re-read fresh; openpyxl save
+- [ICICI Bank model equity-detail pattern](icici-bank-model-equity-detail-pattern.md) — reference: ICICI Bank - Model.xls TAB BS rows 5-28 = the exact line-item
+- [Excel live-model row-insertion technique](excel-live-model-row-insertion-technique.md) — feedback: openpyxl insert_rows() doesn't adjust formulas; uniform-shift regex remapping technique for restructuring a live
+- [No named-source attribution](feedback-no-named-source-attribution.md) — feedback: never name/cite a broker or research-report firm in any deliverable incl. live .xlsx files; use generic language like "external
+- [Bank Wise Quarterly Performance workflow](bank-wise-quarterly-performance-workflow.md) — 24-bank workbook; check each source layout; external-link corruption
+- [Result Update Q2FY27 setup](result-update-q2fy27-setup.md) — folder layout, per-model Q2 column layouts (sequential / dual-column / fiscal-notation), CanFin Q2
+- [NBFC Quarterly deep rebuild](nbfc-quarterly-deep-rebuild.md) — Canfin-style formula Quarterly tabs (Q1FY26-Q1FY27) on 22 NBFC models via _quarterly_build/ COM
 - [Git sync to Memory_Fundamental](feedback-git-memory-fundamental-sync.md) — standing rule: commit+push all work/notes/preferences to private repo at frequent intervals; NEVER add Co-Authored-By trailers
-- [HDB Financial Services model notes](hdb-financial-services-model-notes.md) — HDFC Bank 74% NBFC-UL sub (IPO Jul-2025); BPO "sale of services" pass-through vs deck lending P&L; AR2026 re-presented FY25 BS; CapAdq absolutes derived via PDI%; true-gross-advances AQ (ECL ~3.3%); no guidance in sources
-- [Karur Vysya Bank model notes](kvb-model-notes.md) — bank model Q2FY27 guidance update: driver cells, closing-balance yield convention, borrowings plug fix, guidance map sheet, FY27E/28E results
-- [Concall transcript location](concall-transcript-location.md) — ALL transcripts (banks+NBFCs) in D:\AI Work\Con Call Transcript\<QxFYyy> Con Call Transcripts (Q2FY27: ...\Q2FY27 Con Call Transcripts); old Result Update paths obsolete
+- [HDB Financial Services model notes](hdb-financial-services-model-notes.md) — HDFC Bank 74% NBFC-UL sub (IPO Jul-2025); BPO "sale of services" pass-through vs deck
+- [Karur Vysya Bank model notes](kvb-model-notes.md) — bank model Q2FY27 guidance update: driver cells, closing-balance yield convention, borrowings plug fix, guidance
+- [Concall transcript location](concall-transcript-location.md) — ALL transcripts (banks+NBFCs) in D:\AI Work\Con Call Transcript\<QxFYyy> Con Call Transcripts
 - [Concall write-up save location](feedback-concall-writeup-save-location.md) — save in Result Update\<Quarter>\<Company>\<Company> <Q> Concall Key Takeaways.docx, NOT One Pager Note
 - [ICICI Bank model notes](icici-bank-model-notes.md) — Q2FY27 projection update: driver cells, column offsets, PAT 60.1k/70.6k cr
 - [Federal Bank model notes](federal-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 5,571/6,908 cr, NNPA/PCR quirk
-- [South Indian Bank model notes](sib-model-notes.md) — Q2FY27 projection update: driver cells, FY26 deposit-interest typo fix, PAT 17.35/21.75bn (RoA 1.14/1.25), TP 62.6 @1.1x ABV, CMP 51.4
+- [South Indian Bank model notes](sib-model-notes.md) — Q2FY27 projection update: driver cells, FY26 deposit-interest typo fix, PAT 17.35/21.75bn (RoA 1.14/1.25), TP
 - [RU note file naming](feedback-ru-note-naming.md) — name write-ups <Full Company Name>_<Q>RU_Sunidhi<DDMMYYYY>.docx, no ticker abbreviations
 - [Write-up style rules](feedback-writeup-style-rules.md) — RU must FILL one page (~1,100 words, 6 sections); never 'an analyst on the call…', no P/E in text (table column OK, use P/ABV in text)
 - [HDFC Bank model notes](hdfc-bank-model-notes.md) — Q2FY27 projection update: driver cells, PAT 796/934bn, TP 1,142, CMP caveat, RU file
-- [Central Bank of India model notes](central-bank-model-notes.md) — Q2FY27 update: Quarterly col T, FY27E/28E driver cells, PL!K7 formula change, opening-prov & Tier-1 typo fixes, PAT 57.4/69.2bn
-- [Union Bank of India model notes](ubi-model-notes.md) — RESUME-HERE status section at bottom: Q2FY27 actuals verified, FY27E/28E re-projected (PAT 225.2/262.1bn), div-yield + FY23 employee #VALUE fixes, leftovers list, RU/concall files done, uncommitted edits
-- [NBFC concall transcript location](nbfc-concall-transcript-location.md) — Result Update NBFC\Concall Transcript deleted 2026-11-15; NBFC transcripts now in D:\AI Work\Con Call Transcript\Q2FY27 Con Call Transcripts; takeaways save in Result Update NBFC\<Q> Result Update\<Company>
+- [Central Bank of India model notes](central-bank-model-notes.md) — Q2FY27 update: Quarterly col T, FY27E/28E driver cells, PL!K7 formula change, opening-prov & Tier-1
+- [Union Bank of India model notes](ubi-model-notes.md) — RESUME-HERE status section at bottom: Q2FY27 actuals verified, FY27E/28E re-projected (PAT 225.2/262.1bn)
+- [NBFC concall transcript location](nbfc-concall-transcript-location.md) — Result Update NBFC\Concall Transcript deleted 2026-11-15; NBFC transcripts now in D:\AI
 - [NBFC/bank Guidance Map tab rule](feedback-nbfc-guidance-map-tab.md) — always add a '<Q> Guidance Map' sheet (KVB layout, live formulas) when updating a model for guidance; Bajaj Q2FY27 recipe + git-identity blocker
-- [Shriram Finance Q2FY27 update](shriram-finance-model-q2fy27-update.md) — Quarterly to 6 cols, drivers recalibrated to H1FY27, Guidance Map tab; sheet-move + git identity gotchas
-- [DCB Bank model notes](dcb-bank-model-notes.md) — Q2FY27 projection update: driver cells, solved yield/TD-rate convention, PAT 9.7/12.3bn, RoE 13.9/15.3%, capital raise not modelled
-- [DCB conversation record](dcb-bank-model-notes.md) — see appended section: concall takeaways file, live-Excel-edit rule, Axis/DCB mix-up
+- [Shriram Finance Q2FY27 update](shriram-finance-model-q2fy27-update.md) — Quarterly to 6 cols, drivers recalibrated to H1FY27, Guidance Map tab; sheet-move + git
+- [DCB Bank model notes](dcb-bank-model-notes.md) — Q2FY27 projection update: driver cells, solved yield/TD-rate convention, PAT 9.7/12.3bn, RoE 13.9/15.3%, capital
 - [City Union Bank model notes](cub-model-notes.md) — Q2FY27 projection update: driver cells, borrowings hardcode, PAT 16.6/20.0bn, Guidance Map tab, PL Q2/H2 columns
-- [Equitas SFB model notes](equitas-sfb-model-notes.md) — Q2FY27 projection update: driver cells, PAT 9.07/11.70bn (RoA 1.34% = raised 1.35% guide), provisions re-base fix, stale CMP/TP, Guidance Map tab
-- [Document locations (updated)](document-locations-updated.md) — NEW folder paths for Q2FY27 bank PPTs/results, NBFCs Model, Result Update, Annual Report; supersedes older paths
-- [LIC Housing Finance model notes](lic-housing-finance-model-notes.md) — Q2FY27 disbursement-led AUM build, BS borrowings-plug gotcha, RU .doc structure + Word-COM rewrite method
-- [Life insurer 3-way comparison](life-insurer-comparison-icici-hdfc-sbi.md) — ICICI Pru / HDFC Life / SBI Life FY26 + Q1FY27 comparison xlsx in Insurance Companies folder; basis-difference gotchas (cost ratio, APE, RoEV)
+- [Equitas SFB model notes](equitas-sfb-model-notes.md) — Q2FY27 projection update: driver cells, PAT 9.07/11.70bn (RoA 1.34% = raised 1.35% guide), provisions re-base
+- [Document locations (updated)](document-locations-updated.md) — NEW folder paths for Q2FY27 bank PPTs/results, NBFCs Model, Result Update, Annual Report; supersedes
+- [LIC Housing Finance model notes](lic-housing-finance-model-notes.md) — Q2FY27 disbursement-led AUM build, BS borrowings-plug gotcha, RU .doc structure + Word-COM
+- [Life insurer 3-way comparison](life-insurer-comparison-icici-hdfc-sbi.md) — ICICI Pru / HDFC Life / SBI Life FY26 + Q1FY27 comparison xlsx in Insurance Companies
 - [Capri QIP scenario model](capri-qip-scenario-model.md) — Rs 4,000 Cr QIP dilution/CRAR copy in Misc Research WorkCapri Global QIP; QIP Scenario tab, wiring, results
-- [Sammaan Capital model notes](sammaan-capital-model-notes.md) — Q2FY27 session: deep Quarterly tab, derecog gain moved into interest income (NIM rows core vs incl), FY27E-FY31E re-based to H1 actuals + Rs 1,400 Cr PAT guide (not self-funding: D/E ~5x, CRAR ~12%), CMP 135, FY27E Rebase tab, Excel COM lock/try-finally gotcha, Q2 concall takeaways
+- [Sammaan Capital model notes](sammaan-capital-model-notes.md) — Q2FY27 session: deep Quarterly tab, derecog gain moved into interest income (NIM rows core vs incl)
 - [Bank of Baroda model notes](bob-model-notes.md) — Q2FY27 update: Quarterly col DC, FY27E/28E drivers cols AF/AG, PAT 183.5/233.9bn, caveats
 - [Bank of India model notes](boi-model-notes.md) — Q2FY27 update: Quarterly col CM, Model AE/AF drivers, PAT 123.2/140.8bn, ECL placeholder, Guidance Map tab
-- [Indian Bank model notes](indian-bank-model-notes.md) — Q2FY27 update: Qtrly col T, FY27E/28E driver cells (annual cols H/I), PAT 139.9/167.7bn, Guidance Map tab, deck-chart ordering trap
-- [Bank of Maharashtra model notes](bom-model-notes.md) — Q2FY27 projection update: driver cells (cols K/L), PAT 93.4/105.5bn, borrowings plug, CoD 4.63% vs CEO's 4.38%, Guidance Map tab
+- [Indian Bank model notes](indian-bank-model-notes.md) — Q2FY27 update: Qtrly col T, FY27E/28E driver cells (annual cols H/I), PAT 139.9/167.7bn, Guidance Map tab
+- [Bank of Maharashtra model notes](bom-model-notes.md) — Q2FY27 projection update: driver cells (cols K/L), PAT 93.4/105.5bn, borrowings plug, CoD 4.63% vs CEO's
 - [Transcript fallback via BSE](feedback-transcript-fallback-bse.md) — if transcript missing from Con Call Transcript folder, get it from bseindia.com/corporates/ann and save in folder
-- [Model Update Status files](model-update-status-files.md) — "update per earlier instruction": rescan model save dates vs result dates; NBFC 25-Nov: 20 worked / 11 pending
-- [Home First Finance model notes](home-first-model-notes.md) — new model 25-Nov-2026: key-based builder, scan-PDF gotchas, insurance-circular swing, PAT 694/817 Cr FY27E/28E
-- [Canara Bank model notes](canara-bank-model-notes.md) — per-share basis fixed to Rs 2 FV 26-Nov-2026; open: dividend tax, stale target cell, RU note no longer ties; Banks-tab column map
+- [Model Update Status files](model-update-status-files.md) — "update per earlier instruction": rescan model save dates vs result dates; NBFC 25-Nov: 20 worked / 11
+- [Home First Finance model notes](home-first-model-notes.md) — new model 25-Nov-2026: key-based builder, scan-PDF gotchas, insurance-circular swing, PAT 694/817 Cr
+- [Canara Bank model notes](canara-bank-model-notes.md) — per-share basis fixed to Rs 2 FV 26-Nov-2026; open: dividend tax, stale target cell, RU note no longer ties
 - [Banks Model Q2FY27 queue](banks-model-q2fy27-queue.md) — status Word file in Banks Model; 8 pending banks updated one by one on request, refresh the file after each
 - [Manappuram ECL build](manappuram-ecl-build-notes.md) — memo-only ECL Build tab (PD x LGD x EAD), AR page map, results, never rerun stale build script
-- [Banking Industry Data workflow](banking-industry-data-workflow.md) — RBI data to monthly trend deck; "RBI Base" tabs; 1-Dec-2026 monthly recipe (Dec deck drafted, Outlook awaits approval); NBFC workbook + deck added, 13 months filled; RBI downloads need the user
+- [Banking Industry Data workflow](banking-industry-data-workflow.md) — RBI data to monthly trend deck; "RBI Base" tabs; 1-Dec-2026 monthly recipe
 - [AI Work folder arrangement](ai-work-folder-arrangement.md) — 27-Nov-2026 layout, company index tool, suggest-before-delete rule, pending cleanup
-- [Satin Creditcare notes](satin-creditcare-model-notes.md) — model, RU, concall, one pager, valuation row (27/28-Nov-2026); capital fixes 28-Nov: PAT 585/665 Cr FY27E/28E
+- [Satin Creditcare notes](satin-creditcare-model-notes.md) — model, RU, concall, one pager, valuation row (27/28-Nov-2026); capital fixes 28-Nov: PAT 585/665 Cr
 - [Kotak Bank model notes](kotak-bank-model-notes.md) — Q2FY27 update 27-Nov: driver block Assumptions r31-74, PAT 17.6k/21.4k cr, SOTP 514, estimates & gotchas
-- [IndusInd Bank model notes](indusind-bank-model-notes.md) — Q2FY27 full update 2-Dec: stale model rebuilt (FY26A, Q4FY26-Q2FY27, FY28E col), scanned-PDF trick, drivers, PAT 5,004/6,416 cr, open items
-- [Karnataka Bank model notes](karnataka-bank-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AV, driver cells, old 9.9% yield/negative plug fixed, PAT 17.3/19.8bn, ECL not modelled
-- [RBL Bank model notes](rbl-bank-model-notes.md) — Q2FY27 update 2-Dec: equity-raise rebasing, FY26 estimates/plugs, PAT 18.0/26.3bn, RU TP 415 @1.4x (unconfirmed), Guidance Map tab
-- [Yes Bank model notes](yes-bank-model-notes.md) — Q2FY27 update 2-Dec: column map, AT1 Supreme Court ruling kept pro forma only (not in model), PAT 41.4/51.4bn, RU TP 18.6 @1.1x unconfirmed, Guidance Map tab
-- [Jana SFB model notes](jana-sfb-model-notes.md) — Q2FY27 update 2-Dec: stale model rebuilt (FY26A, Q3FY26-Q2FY27), scanned-result/OCR gotchas, FY26 estimates, tax nil, warrants, PAT 7.15/9.82bn, RU TP 540 @1.0x unconfirmed
-- [Ujjivan SFB model notes](ujjivan-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col S, FY27E-30E re-projected, forecast bugs fixed (borrowing-cost double count, ESOP drop), Rs 409 cr raise, PAT 13.54/16.87bn, RU TP 73 @1.5x ABV unconfirmed
-- [Utkarsh SFB model notes](utkarsh-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AA, deposits ex-accrued convention, Capital Analysis/Ratios column bugs fixed, PAT -1,238/+2,140 Mn, CRAR <15% FY28E unmodelled raise, stale CMP 11.16, TP 0.85x ABV unconfirmed
-- [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary rebuilt like-for-like, 4 banks blank, uncommitted
+- [IndusInd Bank model notes](indusind-bank-model-notes.md) — Q2FY27 full update 2-Dec: stale model rebuilt (FY26A, Q4FY26-Q2FY27, FY28E col), scanned-PDF trick
+- [Karnataka Bank model notes](karnataka-bank-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AV, driver cells, old 9.9% yield/negative plug fixed, PAT 17.3/19.8bn
+- [RBL Bank model notes](rbl-bank-model-notes.md) — Q2FY27 update 2-Dec: equity-raise rebasing, FY26 estimates/plugs, PAT 18.0/26.3bn, RU TP 415 @1.4x (unconfirmed)
+- [Yes Bank model notes](yes-bank-model-notes.md) — Q2FY27 update 2-Dec: column map, AT1 Supreme Court ruling kept pro forma only (not in model), PAT 41.4/51.4bn, RU TP
+- [Jana SFB model notes](jana-sfb-model-notes.md) — Q2FY27 update 2-Dec: stale model rebuilt (FY26A, Q3FY26-Q2FY27), scanned-result/OCR gotchas, FY26 estimates, tax
+- [Ujjivan SFB model notes](ujjivan-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col S, FY27E-30E re-projected, forecast bugs fixed
+- [Utkarsh SFB model notes](utkarsh-sfb-model-notes.md) — Q2FY27 update 2-Dec: Qtrly col AA, deposits ex-accrued convention, Capital Analysis/Ratios column bugs fixed
+- [Review sheet - All Banks Q2FY27 roll](review-sheet-all-banks-roll.md) — Result Review workbook rolled to col AA 2-Dec-2026; row-matching method, exceptions, Summary
 - [Gold loan stress test](gold-loan-stress-test.md) — 3-Dec-2026: Muthoot/Manappuram/IIFL 3 scenarios, margin cuts softened at user request
 - [Result preview workflow](result-preview-workflow.md) — order: collect business updates → fill BU sheet → preview; resumes 1st week Jan-2027 (Q3FY27E)
-- [AU Bank model (treat as PRIVATE bank)](au-sfb-model-notes.md) — converted to universal bank; model now in Private Banks Model; PAT 35.7/42.9bn, TP 1,065 @3.0x ABV unconfirmed; concall note not done
+- [AU Bank model (treat as PRIVATE bank)](au-sfb-model-notes.md) — converted to universal bank; model now in Private Banks Model; PAT 35.7/42.9bn, TP 1,065 @3.0x ABV
 - [Morning Call single file](feedback-morning-call-single-file.md) — new morning meet notes go on page 1 of Morning Call.docx, never a new file
 - [IDFC First Bank model](idfc-first-bank-model-notes.md) — built 7-Dec-2026; PAT 4,679/6,259 cr FY27E/28E, Rs 7,500 cr raise modelled, TP 101 @1.5x ABV unconfirmed
 - [Active bank coverage](active-bank-coverage.md) — ICICI, Axis, HDFC, SIB, Federal, CUB, SBI carry targets (from latest result note); all other banks NR
-- [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; data + model done (PAT 455/560/647 cr), IPO note drafted (UNRATED) awaiting review, issue opens 9-Dec
+- [Veritas Finance IPO](veritas-finance-ipo.md) — started 7-Dec-2026 in IPO Notes\Veritas Finance; data + model done (PAT 455/560/647 cr), IPO note drafted (UNRATED)
 - [IPO/new models: full house layout](feedback-ipo-model-house-layout.md) — PL, BS, Ratios must replicate the existing NBFC models, never compact
 - [No internal format labels](feedback-no-internal-format-labels.md) — reports say "FINANCIALS" and "our estimates", never "HOUSE NBFC FORMAT"
 - [NBFC IPO workflow](ipo-note-workflow.md) — follow for every new NBFC IPO: folder layout, documents, data, model, write-up, style rules, stage-by-stage approval
@@ -98,11 +97,14 @@
 - [Private bank NIM and treasury analysis](private-bank-nim-treasury-analysis.md) — 8-Dec-2026 17-bank workbook; results, assumed inputs
 - [360 ONE WAM model notes](360-one-wam-model-notes.md) — built 9-Dec-2026 non-lending 7-tab model; PAT 1,312/1,560 Cr FY27E/28E; gotchas, CMP blank
 - [InCred Holdings IPO](incred-holdings-ipo.md) — started 10-Dec-2026; data, model, UNRATED note done 10-Dec, awaiting review; issue closes 11-Dec
-- [Nuvama Wealth model notes](nuvama-wealth-model-notes.md) — built 10-Dec-2026 non-lending 7-tab model; PAT 1,251/1,506 Cr FY27E/28E; gotchas, no TP, Q2FY27 RU note done
+- [Nuvama Wealth model notes](nuvama-wealth-model-notes.md) — built 10-Dec-2026 non-lending 7-tab model; PAT 1,251/1,506 Cr FY27E/28E; gotchas, no TP, Q2FY27 RU note
 - [PSU thematic report](psu-thematic-report.md) — 10-Dec-2026 40-page report; location, format source, open items
 - [Private bank thematic report](private-bank-thematic-report.md) — 10-Dec-2026 59-page report, same format as PSU one; build scripts, open items
 - [Bank quant model](bank-quant-model.md) — 11-Dec-2026 30-bank scorecard + back-test; results, scripts, KVB per-share gap
 - [NBFC quant model](nbfc-quant-model.md) — 11-Dec-2026 31-NBFC scorecard, back-test (no predictive power), reports; open data points
 - [Live CMP layout](feedback-live-cmp-layout.md) — CMP = live stock cell next to the name, stock column hidden, freeze after CMP
-- [NBFC rising-rate NIM analysis](nbfc-rising-rate-nim-analysis.md) — 12-Dec-2026 31-NBFC rate-hike NII/PBT workbook in Misc Research Work; 38-pg thematic report + one-page note done, Jio excluded; housing gains, cards/vehicle/gold lose; 15 mixes assumed
+- [NBFC rising-rate NIM analysis](nbfc-rising-rate-nim-analysis.md) — 12-Dec-2026 31-NBFC rate-hike NII/PBT workbook in Misc Research Work; 38-pg thematic report
 - [Bank pension verdict](bank-pension-verdict.md) — 14-Dec-2026 PSU pension-ruling sensitivity; one copy of each file, no v2 duplicates
+- [LIC HF rate scenario note](lic-hf-rate-scenario-note.md) — 15-Dec-2026 one pager + side workbook, FY28E PAT -5.5% to +6%, TP 735 kept
+- [Tamilnad Mercantile Bank model notes](tmb-model-notes.md) — Q2FY27 full update 15-Dec: was only quarter-filled; FY27E/28E re-based (PAT 17.5/20.7bn), Guidance Map
+- [Svatantra Microfin IPO](svatantra-microfin-ipo.md) — 16-Dec-2026 all stages done, UNRATED note awaiting review; closes 18-Dec
