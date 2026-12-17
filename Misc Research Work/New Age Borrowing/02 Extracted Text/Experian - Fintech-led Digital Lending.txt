@@ -1,0 +1,1346 @@
+
+=== PAGE 1 ===
+Fintech-led 
+Digital Lending: 
+Coming of Age
+(Impact Created, Pertinent 
+Issues and Outlook 2030)
+
+=== PAGE 2 ===
+Foreword by 
+Saikrishnan Srinivasan, 
+MD, Experian Credit Information 
+Company of India
+Fintechs have been instrumental in driving digital lending in India. The impact of enhancing process 
+eﬃciency and the customer experience has scaled up digital lending in India. However, there is another 
+important aspect to digital lending that makes the role of ﬁntech extremely critical. It is on the agenda 
+for increasing credit coverage and thereby enhancing ﬁnancial inclusion. We believe this white paper 
+can set the foundation towards addressing this gap.
+I’m pleased to release the report titled "Fintech-Led Digital Lending: Coming of Age,” which focuses on 
+the role of ﬁntech-led digital lending in reducing the credit gap. Insights from the bureau provide an 
+empirical foundation that will have numerous takeaways to aid digital lending. This white paper also 
+delves into the transformative changes ushered in by the ﬁntech industry in the way credit is delivered 
+through digital innovations. The white paper discusses how digital lending has been instrumental in 
+providing a superior experience by reducing turnaround time for credit applications. Fintech has not just 
+addressed the credit gap but also helped reduce geographical disparities in credit supply. The white 
+paper is also forward-looking, as it provides key predictions on the digital lending landscape for 2030. 
+Financial inclusion is one of Experian’s mission as a key player in the ecosystem, and this white paper 
+is a reﬂection of our commitment.
+Digital lending is an evolving space and provides tremendous opportunity for ﬁntech to make further 
+inroads. I believe that you will ﬁnd the report insightful, and I look forward to hearing your views and 
+feedback.
+
+=== PAGE 3 ===
+Foreword by 
+Siddharth Mahanot, 
+Chairperson - Knowledge 
+committee, DLAI
+It gives us great pleasure to introduce the most recent whitepaper produced by the Knowledge 
+Committee of the Digital Lenders Association of India (DLAI) in collaboration with Experian. The 
+whitepaper, "Fintech-led Digital Lending: Coming of Age (Impact Created, Pertinent Issues, and 
+Outlook 2030)," explores how ﬁntech-driven digital lending has helped close the credit gap and how it 
+has fundamentally altered how credit is provided through technological advancements.
+The DLAI Knowledge Committee has been working with various partners and members to bring out 
+whitepapers, podcasts, and webinars to further their mission of fostering the growth and development 
+of digital lending in India. This paper oﬀers an empirical basis and bureau insights that will have several 
+takeaways to support digital ﬁnancing. It's amazing to note how ﬁntechs have lessened geographical 
+diﬀerences in credit as well as the credit gap.
+The research also makes important projections regarding the future of digital ﬁnancing through 2030. 
+Experian and DLAI's vision is centred on ﬁnancial inclusion, and this report represents our dedication to 
+achieving it. We are certain that this whitepaper will be a useful tool for all participants in the ecosystem 
+of digital lending.
+
+=== PAGE 4 ===
+Executive summary 
+A decade ago, not many of us would have envisaged how ﬁntechs would change the credit landscape 
+through digital innovations. Although the share of ﬁntech in the overall lending pie is still small and 
+concentrated towards bite sized unsecured lending, the promise it holds for the future is immense. 
+Fintech-led digital lending is the fastest-growing segment today. The disruptions created by ﬁntech by 
+providing a superior customer experience with a reduced cost of acquisition, a frictionless customer 
+journey, and instant decisioning have revolutionised digital lending in India. The larger impact is in 
+terms of addressing the credit gap and making India more credit-inclusive. This report, while taking a 
+deep dive into these aspects, has the following key takeaways:
+1. Fintechs, through their unique operating model and innovative underwriting processes, have helped 
+to bring a large population under the credit umbrella. A large segment has overcome their credit 
+hesitancy and taken credit, especially for their consumption needs. Not only are the ﬁntechs 
+sourcing more from the New To Credit (NTC) segment, but they are also addressing geographical 
+disparities in credit supply (based on personal loan disbursals). In business loan, MSME borrowers 
+(especially Bureau score < 700) are catered to more by ﬁntechs compared to other lenders. Fintechs 
+have even motivated traditional players to accelerate their digital transformation journey. 
+Co-lending arrangements are a testimony to how the innovations from ﬁntechs are valued by large, 
+traditional players. In the recent years digital lending has seen a rapid growth but some of the post 
+lending procedures which require physical eﬀorts, such as collection have not matured that rapidly. 
+Due to this Fintech see an increased Delinquency rate and Lower rollback.
+2.  We ﬁnd new age ﬁntech players to be largely focused on personal loans (< Rs. 50,000 ticket size 
+including Buy Now Pay Later (BNPL) sub-segment), business loans (< Rs. 5 lacs sanction amount) 
+and supply chain ﬁnancing. In order to further deepen their share in the overall digital lending 
+market, they will need to expand into asset-backed product segments, which are currently 
+dominated by traditional players. To enable this, digitisation of land records and properties, ﬁeld 
+veriﬁcation of borrower authenticity, and collection digitisation are areas that need investment. 
+Organisations willing to make these investments today can enjoy the beneﬁts of being an early 
+mover in the future.
+3. Gen Z and Millennials are digital natives and hence have a natural proclivity for digital purchases. It 
+is no surprise that ﬁntechs have greater traction among Gen Z and Millennials. The share of these 
+digital natives in the addressable market will increase over the next decade. This can put ﬁntechs in 
+an advantageous position. Fintechs need to invest in enablers and accelerators such as new data 
+partnerships, leverage analytics to underwrite on New To Credit (NTC) and Thin File Customers, 
+focus on cybersecurity, and invest in regulatory compliance measures. With all these foundations in 
+place, the next decade would be transformational not just for ﬁntechs but also for the larger credit 
+ecosystem in India.
+
+=== PAGE 5 ===
+Digital Lending:
+At Inﬂection Point
+01
+02
+03
+Democratising Access 
+to Credit: Fintechs 
+Show The Way
+Fintech Lending 
+Outlook 2030
+
+=== PAGE 6 ===
+Digital Lending: 
+At Inﬂection Point
+
+=== PAGE 7 ===
+Breakthroughs over the last decade have helped 
+build a robust digital foundation for a sustained 
+ﬁntech-led credit evolution
+New-generation 
+Cell phone
+AADHAAR
+Biometric Identity 
+Direct Beneﬁt 
+Transfer Scheme
+Proﬁling and formalization 
+of customer
+1st digital 
+mortgage
+1st NBFC AA
+Jio Eﬀect
+Entry of 
+Point-of-Sale 
+Financing  
+Master directions 
+on NBFC AA
+Experian fraud 
+detection ML Model
+Open data
+Mobile banking 
+launched
+4G network 
+released
+Launch 
+of MSME 
+ﬁntech 
+Veriﬁcation 
+Automation - 
+eKYC launched 
+Digital Shift due to 
+Demonitisation
+Disruptive Innovation 
+in contact less credit 
+appraisal due to COVID 
+Digital Personal Data 
+Protection Bill
+Digital India Bill
+Digital lending works on a process of end-to-end automation of the customer credit lifecycle. The evolution of online 
+ﬁnancing was a logical development from traditional banking methodologies. The initial phase of digital lending 
+concentrated on loan origination. Today, origination is becoming more automated because there is so much useful 
+information available digitally. This has greatly increased access to credit. With technology like a remote online 
+notary (RON), eSignature, and self-service workﬂows to speed up processes, the second phase of digital lending was 
+centered on execution and the customer experience. Recent developments have surpassed the barriers of digital 
+lending by providing a platform that provides speed and simplicity in the loan process with strict security.
+2007
+2008
+2009
+2012
+2013
+2014
+2015
+2016
+2017
+2020
+2022
+2023
+
+=== PAGE 8 ===
+Fintechs nurtured niche customer segment 
+witnessing rapid growth over last decade
+ Fintech is heavily focused  on building an agile and ﬂexible framework to match 
+ ever-evolving customer expectations.
+ 52% of the adult Indian population comprises digitally active consumers who use ﬁntech.
+ Nearly 30% of consumers are willing to wait up to 30 seconds before abandoning an online 
+ transaction.
+ Rapid evolution of the regulatory framework with the following trends:
+ - ~40% drop in manual KYC as compared to digital KYC
+ - ~85% reduction in costs with adoption of e-KYC vs. manual KYC
+Emergence of Fintechs*
+New Customer Segment**
+Source**: New accounts opened in FY22 as per submissions to Experian Credit Bureau
+Source*: A Review of India’s Credit Ecosystem a– joint report by Experian and Invest India.
+
+=== PAGE 9 ===
+The DELTA Perspective: What makes digital 
+lending to be at an inﬂection point?
+Demographics and 
+rising aspirational class 
+to drive digital lending
+Enabling ecosystem 
+fuels digital adoption
+Lenders shift to digital 
+process  to change the 
+way credit is delivered
+Technology overcomes 
+barriers rendering 
+tradition lending obsolete
+Analytics democratisation 
+to make underwriting 
+smart and universal 
+D
+E
+L
+T
+A
+
+=== PAGE 10 ===
+Demographic shift and rising aspirational class 
+to drive growth over next decade 
+With about 34% (440 million) of the country’s total 
+population, India has one of the largest millennial 
+populations. This cohort has grown up with exposure 
+to the online world and expects services across 
+sectors to be uniform, quick, personalised, and 
+convenient. Fueled by cheaper internet penetration 
+across regions, structural changes due to the 
+pandemic, and a digital savvy working class, the 
+adoption of digital technologies has experienced 
+extensive development in the ﬁnancial sector.
+By FY26, aﬄuent and mass aﬄuent consumers will 
+contribute to 60%+ consumption, due to the 
+transformation from a bottom-of-the-pyramid to a 
+middle-class-led economy. This shift in income 
+levels would lead to the creation of a large mass 
+aﬄuent segment, leading to a surge in demand for 
+CDs and PL loans.
+This shift in income levels would lead to creation of large 
+mass aﬄuent segment leading to a surge in demand for 
+CD, PL which have higher traction among ﬁntechs
+Source: https://www.bain.com/insights/india-Fintech-report-2022-sailing-through-turbulent-tides/Bain Study 
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+Key characteristics of millennials in India
+Every third Indian is a millennial as of 2022, signiﬁcantly higher than 23% for the world
+Together with Gen Z, they are estimated to comprise 50% of India’s Population 
+by 2030
+54% out of the total base of 574 million active Internet users in the age group of  
+20 – 39 years as of 2019 report by Acumen
+On an average, Indian millennials spend about 17 hours online weekly with 11% 
+of  time spent on banking including transactions
+Impact of Covid-19-increase
+in no. of low-income HHs
+Low
+(~34%)
+Mass
+(~35%)
+Mass aﬄuent
+(~27%)
+Aﬄuent (4%)
+(~24%)
+(~36%)
+(~35%)
+(5%)
+Low
+(~17%)
+Mass
+(~30%)
+Mass aﬄuent
+(~39%)
+Aﬄuent (~13%)
+(~10%)
+(~24%)
+(~44%)
+(~22%)
+
+=== PAGE 11 ===
+Digital adoption is thriving due to multitude of 
+factors and oﬀers tremendous growth opportunity 
+to lenders
+Source: https://datareportal.com/reports/digital-2021-india & Union ministry of housing and urban Aﬀairs, India, Redseer report
+Increasing growth pockets due to urbanisation
+ 35.2% of India’s population lives in urban centers which is projected to reach 40% in 2030
+ 70% of the jobs will be created in urban centers and will contribute to 70% of GDP in 2030
+ 88% of online shoppers that will be added between 2020-2030 will be from tier-2, 3,4 cities 
+ by 2030
+Digital spending – A  huge opportunity for India
+ 40% lending through digital channels by 2027, a growth from 15% in 2020
+ $800 Bn digital consumer economy by 2030 ; 10x growth from $ 90 Bn in 2020 
+ 60% of travel, 40% non-grocery retail, 30% of education, 25% of 
+ food and beverages services and 6 per cent of pharma/grocery going through digital channels
+1.39 Bn 
+Total population
+1.17 Bn  
+Wireless phone 
+subscribers
+624 Mn 
+Internet 
+subscribers
+500 Mn  
+Smartphone 
+devices
+12.3 Bn  
+app downloads 
+in (5% are 
+ﬁnancial apps)
+448 Mn  
+Users engaged 
+in social media
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+
+=== PAGE 12 ===
+Consumer expectations in this digitally 
+evolved ecosystem
+Source: Experian Insights report 2019
+38% of consumers 
+expect to increase their 
+online activity in the next 
+12 months
+Top 
+activity 
+among 
+consumers online: personal 
+banking, including opening 
+new loans and credit cards 
+(58%)
+60% of consumers are 
+using a universal mobile 
+wallet, a 13% increase 
+since Covid-19 began. 66% 
+of consumers under age 40 
+and 56% older than 40 have 
+used mobile wallets
+55% of consumers have 
+high expectations for digital 
+experience. This sentiment 
+is highest in India (83%)
+55% of consumers say 
+security is the most 
+important factor in their 
+digital experience
+42% of consumers are 
+concerned about fraud and 
+have lingering doubts about 
+security of their information
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+
+=== PAGE 13 ===
+Regulatory Guidance and Clarity
+Digital lending guidelines became eﬀective 
+in December 2022. These guidelines will 
+help bring about greater transparency and 
+ownership of regulated entities, helping lift 
+customer conﬁdence.
+Credit Bureaus
+CIC’s are helping with automated 
+underwriting by providing 
+information on borrower’s 
+historical repayment performance. 
+Most of the ﬁntechs are integrated 
+with one of the four CIC’s.
+IndiaStack 
+Set of APIs that allow developers to utilise 
+a unique digital infrastructure. Open 
+architecture platform to be an enabler for 
+digital lending through online data sharing 
+and authentication for underwriting.
+Industry Collaboration
+Organisations like DLAI are 
+helping increase collaboration 
+between participants as well as 
+adoption of best practices.
+Government 
+Initiatives
+The Indian government 
+has increased its 
+scrutiny to identify and 
+weed out unethical 
+digital lending apps. In 
+addition, initiatives like 
+Jan Dhan and Pradhan 
+Mantri Gramin Digital 
+Saksharta Abhiyaan are 
+also helping to increase 
+digital uptake.
+Investment
+Fintech investment 
+touched nearly $4.2 
+billion in H1 2022, 
+despite adverse external 
+situations. Roughly 25% 
+of this went towards 
+digital lending.
+Enabling ecosystem provides tailwinds for 
+ﬁntech-led lending to gain pace
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+Enabling
+Ecosystem
+
+=== PAGE 14 ===
+Digital Lending Landscape: Overview
+*Based on focus group discussions with various Lenders
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+Pvt
+NBF
+Fintech
+PUB
+32%
+16%
+6%
+17%
+9%
+6%
+8%
+3%
+3%
+
+=== PAGE 15 ===
+Technological innovations helped overcome 
+barriers to digitisation. However, there are grey 
+areas limiting proliferation of digital lending to 
+product classes other than unsecured personal 
+loan and business loan.
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+**Based on Experian Research
+ Te c h n o l o g i c a l 
+breakthroughs have 
+helped 
+ﬁntechs 
+create a frictionless 
+lending 
+journey. 
+However, there are 
+sub-processes which 
+are yet to reach a 
+high degree of digital 
+maturity
+ C o n s e q u e n t l y, 
+certain 
+products 
+especially high ticket 
+asset 
+backed 
+segment is yet to 
+pick up on digital 
+adoption
+Degree of
+Digitisation
+Degree of
+Digitisation
+Branches
+Direct Sales
+Loan Origination
+Assisted Digital
+Sales
+Physical
+Inspection
+Collateral Inspection
+Loan Applications
+Digitally Filled/Auto
+Filled
+OTP/Biometric
+Authentication
+Application form
+Digilocker
+Digital Upload
+API connection/
+OCR
+Online
+Veriﬁcation
+Operational Checks
+Manually
+Generated
+Physical
+signature
+Credit Approval
+Memo
+Exit/ Escalation
+if required
+Digital Signature/
+Biometric
+Authentication
+Approval
+Approved
+Not Approved
+Agreement and 
+Legal Formalities
+Signature
+Mandates
+E - Mandates
+Auto Generated
+Auto Decisioning
+Loan 
+Disbursement
+Physical
+Mandates
+Digital Limit
+Assignment
+Bureau History &
+Digital Scorecard
+Identity
+Documents
+Income
+Documents
+Other Banking
+Related
+Documents
+Loan Operating
+System
+Document
+Veriﬁcation
+Manual submission
+required
+Policy
+Norms
+Credit Underwriting
+Document Collection
+Traditional Journey
+Steps
+Digital Journey
+Manual Intervention
+Manually entered
+Limit
+Assignment
+Manually ﬁlled
+Manual
+Authentication
+
+=== PAGE 16 ===
+*Based on Experian Research
+Alternate data key contributor in moving towards 
+universal underwriting
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+E-Commerce Data
+Capability to extract ecommerce data from apps 
+using partner SDKs and develop risk models
+Use Case(s) – Risk | Income | Veriﬁcation
+Payment Gateway Data
+Risk scores based on transaction data from PG 
+partner
+Use Case(s) – Risk
+Bank Transaction Data
+via Open Data and OCR Vendor pipelines 
+Use Case(s) – Risk | Income
+Telco Data
+Being used in Southeast Asia and India
+Use Case(s) – Risk | Fraud | Veriﬁcation
+University & Employment 
+Education, employment history along 
+with income information using open 
+source, Experian, partner data
+Use Case(s) – Income
+SMS 
+Promotional/transactional SMS - text and 
+pattern mining
+Use Case(s) – Risk | Income
+SDK attributes
+Frictionless onboarding for 
+small ticket loans
+Use Case(s) – Risk
+Click-Stream Data
+Price comparison 
+websites
+Use Case(s) – Risk | Fraud 
+Ride hailing
+Risk scores using 
+activity and 
+transactions on ride 
+hailing app
+Use Case(s) – Risk 
+The current adoption stage of various alternative data sources which ﬁntechs are specialising over. 
+Using such various alternative data sources they are able to curtail to a large New to Credit (NTC) 
+segment
+Data repository
+Analytics/ 
+Tech capability
+Adoption Stage
+Exploration
+Development 
+Validation 
+Early Maturity 
+Mature 
+
+=== PAGE 17 ===
+Analytics democratisation has created a level 
+playing ﬁeld which the ﬁntechs have capitalised 
+to their advantage
+Source: Experian Insights report 2020
+Ability to pay
+Liquidity crunch/ 
+sentiment index and 
+emerging contagion risk…
+New-age information 
+signals (e.g., web 
+crawling, news, social 
+media, borrower level 
+info, etc.)
+Low Code No Code: 
+Builds developer 
+centric platform  
+By 2024, low-code no-code tools likely account 
+for > 65% of all app development within 
+enterprises ~ Gartner
+Quickly tweak the 
+model based on 
+emerging signals
+Factors in 
+contagion risk 
+(i.e., emerging 
+uncorrelated risks)
+Builds on the 
+best traditional 
+risk metrics
+Bureau Footprint
+Transaction and 
+Banking Data
+Application Data
+Location & 
+Employment Data
+Digital Footprint
+Access to pay
+Diﬃcult collection 
+areas
+Willingness to pay
+Behavioral indicators 
+‘standing-out’ from the 
+cohort…
+Machine learning model based 
+on Big Data inputs as…
+Leverage data across multiple 
+dimensions…….
+Uniqueness of the model
+FUTURE 
+OUTLOOK
+...pure statistical models may 
+not be appropriate to capture  
+unstructured risk 
+Demographic
+Ecosystem
+Lenders
+Technology
+Analytics
+
+=== PAGE 18 ===
+Democratising Access to Credit: 
+Fintechs Show the Way
+
+=== PAGE 19 ===
+Credit gap in India is still very high with high 
+gender disparities...
+ 
+Traditional lending succeeded in bringing a large population within the coverage of credit. However, 
+ 
+it could not democratise access to credit for all as the demand from the rising aspirational class 
+ 
+outpaced the growth in credit supply.
+ 
+As per the latest Standing Committee on Finance report, MSMEs faced a credit gap of around Rs 
+ 
+20–25 lakh crores. This is a whopping 30% of India’s GDP. In a similar study done by IFC in 2017, the 
+ 
+gap was estimated at 11% of GDP. This gap needs to be bridged considering the importance of 
+ 
+MSME in both growth and employment generation.
+ 
+The Global Findex 2021 data shows that the share of adults in India that borrowed formally over 
+ 
+the last year prior to the survey was 13%, a signiﬁcant 10% points lower than that of 
+ 
+other developing countries considered in the study.
+ 
+The gender gap is high, with only 10% of adult women borrowing over the last year compared to 
+ 
+15% for men. According to a 2020 study (Global Findex 2021), women in India receive credit 
+ 
+equivalent to only 27% of the deposits they contribute, while men receive credit equal to 52% of  
+ 
+ 
+deposits.
+
+=== PAGE 20 ===
+...Owing to diﬃculty in underwriting a large 
+segment with limited repayment history
+ 
+Traditional lending alone cannot address the credit gap in India. The real challenge lies in the 
+ 
+diﬃculty of underwriting owing to a lack of data or the ability to fully leverage available data. 
+ 
+Traditional lending methods rely on conventional underwriting methods for risk assessment. It is 
+ 
+diﬃcult to underwrite segments where traditional data sources are limited.
+
+=== PAGE 21 ===
+Fintech NBFC‘s have better addressed credit gap 
+compared to private lenders
+ 
+ A higher share of sourcing done by ﬁntechs serves the NTC segment as compared to private 
+ 
+lenders. 
+ More than half of this cohort moves to a higher score band (>700). This indicates that NTC is 
+ 
+not inherently a high-risk group if assessed beyond mainstream credit data sources.
+ Fintechs have penetrated deeper in smaller towns, helping to overcome geographical 
+ 
+disparities in credit supply. Further, Gen Z and millennials have higher traction among ﬁntech 
+ 
+NBFCs compared to private lenders.
+*Based on Experian Research
+As on Score
+Peer_Group
+Fintech
+Private
+Open Score
+1.<=650
+2.651=700
+3.701-750
+4.751-800
+5.>801
+All
+1.NTC
+2.<=650
+3.651=700
+4.701-750
+5.751-800
+6.>801
+1.NTC
+2.<=650
+3.651=700
+4.701-750
+5.751-800
+6.>801
+All
+7.7%
+14.2%
+7.2%
+14.1%
+6.4%
+1.0%
+2.4%
+7.4%
+4.7%
+13.1%
+7.2%
+2.1%
+37%
+0.7%
+1.4%
+1.9%
+3.7%
+1.3%
+0.2%
+0.2%
+1.2%
+2.3%
+2.7%
+1.7%
+0.3%
+8%
+5.4%
+1.2%
+2.8%
+9.1%
+4.7%
+0.9%
+2.9%
+1.1%
+2.6%
+8.1%
+9.0%
+2.1%
+26%
+4.9%
+0.2%
+0.4%
+2.6%
+4.4%
+1.4%
+1.7%
+0.2%
+0.3%
+5.6%
+12.9%
+4.1%
+25%
+0.5%
+0.0%
+0.0%
+0.1%
+0.7%
+0.9%
+1.1%
+0.0%
+0.0%
+0.6%
+1.7%
+1.4%
+5%
+19%
+17%
+12%
+30%
+18%
+4%
+8%
+10%
+10%
+30%
+32%
+10%
+100%
+4.46-55
+7%
+2%
+6.>55
+4.46-55
+4%
+2%
+6.>55
+
+=== PAGE 22 ===
+Fintechs have also managed to better churn 
+subprime customers helping in increasing credit 
+penetration in that segment 
+*Based on Experian Research
+ Fintech sourcing from Sub-Prime customer (<700 Experian Bureau Score) is higher compared 
+ 
+to the rest of the industry (26% vs 19%) 
+ Sub-prime customers (<700 Bureau scores) sourced by ﬁntech saw an improvement, with 
+ 
+40% of them either moving towards the Prime or Super Prime category. Similarly, 37% of New 
+ 
+to Credit customers moving to Prime score band (>725)
+As on Date
+Fintechs 
+Open Data Source
+01. <=650
+02. 651-700
+03. 701-725
+04. 726-750
+05. 751-775
+06. 776-800
+07. 801-825
+08. 826-900
+00. NTC
+01. <=650
+02. 651-700
+03. 701-725
+04. 726-750
+05. 751-775
+06. 776-800
+07. 801-825
+08. 826-900
+29%
+70%
+31%
+27%
+20%
+18%
+16%
+16%
+16%
+20%
+14%
+29%
+23%
+18%
+13%
+12%
+10%
+11%
+13%
+10%
+22%
+25%
+23%
+18%
+13%
+11%
+7%
+23%
+6%
+14%
+21%
+28%
+32%
+33%
+29%
+25%
+11%
+1%
+4%
+3%
+9%
+14%
+20%
+22%
+21%
+2%
+0.5%
+0.4%
+0.4%
+2%
+3%
+6%
+9%
+14%
+1%
+0.0%
+0.2%
+0.4%
+0.2%
+1%
+0.0%
+2%
+6%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+1%
+1%
+
+=== PAGE 23 ===
+While ﬁntechs have made huge strides in 
+origination portfolio management will be key to 
+a sustainable business
+Early signs indicate book built by ﬁntechs have higher level of stress and this needs to 
+addressed for a sustainable growth
+ 
+Analysis done for a personal loan sourced from FY19 till FY23
+ 
+Higher deep delinquency risk seen in the ﬁntech portfolio
+
+=== PAGE 24 ===
+Fintechs face greater diﬃculties in normalising 
+delinquent accounts and hence they need to 
+invest in collection capacity
+ 
+Customers of ﬁntech lenders have lower rollback as compared to private lenders across all  
+ 
+delinquency buckets. This implies ﬁntechs have lower collection eﬃciency compared to  
+ 
+private lenders.
+ Collections is largely a high touch point process where ﬁntech do not have an inherent  
+ 
+strength
+*Based on sample of data for FY22 (Product: Personal Loan) 
+**DPD: Days past due
+
+=== PAGE 25 ===
+Fintechs have also helped in addressing credit 
+disparities across geographies
+The need for short-term loans in tier 2 and tier 3 
+towns has increased exponentially in recent times. 
+This is evident in the study conducted by Experian 
+with a representative sample from industry. 
+It was found that 32% of the accounts sourced with 
+ticket size less than ten thousand are contributed 
+by tier 4 towns. It shows that ﬁntech created the 
+business opportunity in the untapped market.
+Growth in PL in smaller towns was largely driven by ﬁntechs. Chart given below shows how smaller 
+towns like Solapur, Chittorgarh and Ludhiana witnessed surge in PL disbursals.
+Distribution of Customers Across City Tiers for ﬁntechs
+*Based on Experian study on sourcing for last three years
+* Drop in FY21 might be due to impact of COVID
+50
+-22
+44
+-30
+-20
+-10
+0
+10
+20
+30
+40
+50
+FY20
+FY21
+FY22
+30
+-17
+40
+-30
+-20
+-10
+0
+10
+20
+30
+40
+50
+FY20
+FY21
+FY22
+82
+-27
+64
+-50
+-30
+-10
+10
+30
+50
+70
+90
+FY20
+FY21
+FY22
+
+=== PAGE 26 ===
+Frictionless digital journey is in sharp contrast 
+to multiple handovers in a manual credit 
+journey; this also means customers journey is 
+swifter leading to superior experience
+*Based on Experian study on a sample of disbursal in FY22
+TAT for traditional lenders on mid-sized asset backed products remain high…
+ 
+Fintechs turn-around time is lower even for asset-backed products (seen in co-lending loans)
+ 
+On unsecured small ticket size loans, ﬁntechs are well known to oﬀer instant loans
+0
+Fintech
+0.10
+0.08
+0.06
+0.04
+0.02
+0.00
+-10
+10
+20
+30
+40
+50
+TAT in days
+Private
+
+=== PAGE 27 ===
+Customers tend to shift their loyalty towards 
+ﬁntechs at the expense of private lenders
+*Based on Experian Research
+Fintech’s are net customer gainers and do so at the expense of private lenders
+Sourcing Amount
+Outstanding Amount
+16%
+27%
+57%
+22%
+31%
+48%
+Fintech
+NBF
+Pvt.
+Before sanction amt.
+After sanction amt.
+19%
+30%
+52%
+24%
+31%
+45%
+Fintech
+NBF
+Pvt.
+Before
+After
+Ever 30+ Off Us 
+Ever 30+ 
+On Us 
+0
+1
+0
+84.9%
+7.4%
+1
+4.4%
+3.3%
+Ever 90+ Off Us 
+Ever 90+ 
+On Us 
+0
+1
+0
+89.3%
+6.2%
+1
+2.4%
+2.0%
+Potential Risk
+Opportunity to win back
+60+ Off-Us but <60 On-Us
+<90 Off-Us but >90 On-Us
+1.0%
+2.4%
+ 
+Subsequent product purchases by customers can be a good indicator of their loyalty towards 
+ 
+their lender.
+ 
+We tracked a sample of customers well distributed across diﬀerent lender types over a period 
+ 
+of twelve months.
+ 
+The chart below shows the distribution of loans across diﬀerent lender types taken before and 
+ 
+after the study. We can clearly see ﬁntechs are able to increase their wallet share at the 
+ 
+expense of private lenders.
+ 
+This implies ﬁntechs have been able to create integrations better than private lenders.
+ 
+Customers who shift their loyalty to other lenders perform well on delinquencies. Thus, the 
+ 
+segment of customers migrating is a good acquisition..
+ 
+Further, based on the behaviour of customers, we can identify potential high-risk situations 
+ 
+early and take preventive steps.
+ 
+Likewise, we can identify segments to win back customers who are in the deep delinquency 
+ 
+bucket but have shown a rollback tendency with other lenders.
+
+=== PAGE 28 ===
+Customers tend to shift their loyalty towards 
+ﬁntechs at the expense of private lenders
+*Based on cross-sell study done on a sample of customers acquired by Fintech. 
+Twelve month of performance was observed
+ 
+Nearly 27% of subsequent loans disbursed go to the same ﬁntech lender.
+ 
+Loss in cross-sell is due to ﬁntech having limited products in their portfolio. Customer need 
+ 
+such as home purchase, car loan are largely catered to by lenders outside the ﬁntech
+
+=== PAGE 29 ===
+Qualiﬁcation
+Postgraduates  have 
+very high incidence of 
+application fraud (3.06%)
+Loan amount
+Application fraud incidence 
+is highest for loans less 
+than 50k (5.82%)  
+Age
+Millennials have very high 
+incidence of application 
+fraud  (2.27%)
+The segment ﬁntechs cater to have high 
+incidences of application fraud and hence they 
+need to invest in fraud mitigation more than 
+traditional players
+*Based on Experian Hunter data analysis
+ 
+Fintech and New Age NBFCs have a higher sourcing from millennials, highly educated and in 
+ 
+small ticket segment. These segments pose higher application fraud incidences as per 
+ 
+Experian Hunter analysis. Further, the catchments where ﬁntechs have a greater presence 
+ 
+also have higher reported fraud incidences.
+ 
+Fintechs need to invest in fraud mitigation measures to ensure they provide a frictionless 
+ 
+onboarding journey without really impacting their bottom line.
+
+=== PAGE 30 ===
+Product innovation from ﬁntech have also 
+helped in overcoming credit hesitancy helping 
+increase credit demand e.g. Buy Now Pay Later 
+(BNPL)
+*Based on Experian Analysis on ﬁnance by BNPL lenders in FY22 (Till Oct.)
+Not Just Bite Sized
+29% of BNPL have a sanction amount greater than 20,000. This 
+demonstrates purchase of high value products like branded 
+smartphones, white goods etc. being considered for purchase.
+Popular With Mass Aﬄuent  
+BNPL is gaining traction among mass aﬄuent segment 
+considering the proﬁle of customers and their imputed income
+Well distributed Pan India
+Smaller towns have grabbed BNPL and helped in removing some 
+geographical disparities in credit supply
+ETB Segment crowds out NTC
+Myths that NTC is the ﬂavor of BNPL doesn’t hold true on data. 
+It appears seemingly credit hesitant population is having 
+higher traction. 
+Contrary to popular belief bite sized BNPL products sees more traction among evolved proﬁles 
+like higher income, Existing to Bureau (ETB). BNPL is considered not just because of its 
+aﬀordability but also from an experience standpoint.
+
+=== PAGE 31 ===
+BNPL could be a good teaser loan to build 
+integration hook with the customer
+*Based on Experian Research
+Customers tend to buy more products when they are delighted by the onboarding journey. BNPL 
+proved to be a game changer in deepening credit exposure to customers. 93% of the new loans 
+are taken from ﬁntechs, and this is a testimony to the integration hook built by BNPL.
+
+=== PAGE 32 ===
+*Based on Experian Research
+Fintech Lending 
+Outlook 2030
+
+=== PAGE 33 ===
+Digital lending to surpass traditional lending by making deep penetration into 
+unsecured small ticket size segment and also making inroads into collateral based 
+high ticket size secured lending market.
+Presence of ﬁntech today is largely restricted to small ticket and bite size products. 
+Traditional lenders have dominated lending on asset-backed products. With further 
+inroads into digitisation, this segment too may become accessible to ﬁntechs. With this, 
+it would create a level playing ﬁeld. Fintechs with greater agility would make up a 
+signiﬁcant portion of the lending pie.
+Collaboration between ﬁntechs and banks to reach a high degree of maturity, with 
+co-lending being the dominant operating model.
+Traditional lenders would seek greater collaboration with ﬁntechs, and this would be a 
+win-win for both. Co-lending ensures that both parties are invested in the risks as also 
+the beneﬁts of the amalgamation of core competencies.
+The key players of the future will comprise organisations that can harness the power 
+of analytics and technology to provide a superior experience in an embedded 
+manner.
+Open data is a reality and will progressively become wider in scope. This will create a 
+tremendous opportunity for ﬁntechs, as this can help bring about a level playing ﬁeld 
+with traditional lenders. Fintechs, with the ability to leverage this opportunity through 
+the use of analytics and Artiﬁcial Intelligence (AI), will lead the market. In this respect, 
+big technology organisations will also play a greater role.
+As ﬁntechs become systematically important in catering to credit demand, they 
+would come under greater regulatory supervision, necessitating a signiﬁcantly 
+higher investment in compliance.
+Regulatory oversight will increase as ﬁntechs market share increases over the next 
+decade. Fintech will need to invest in measures to ensure regulatory guidelines are 
+complied with. While this will help increase trust, it will also entail greater compliance 
+investments for measures such as cybersecurity, customer data protection, and more.
+Big Predictions for 2030
+
+=== PAGE 34 ===
+Recommendations
+The Indian credit market has undergone massive changes over the last few years, and this trend is likely 
+to accelerate further in the near future. There has been a shift in preference towards products like 
+consumer loans, small-ticket personal loans, and aﬀordable housing. New product segments like BNPL 
+(Buy Now Pay Later) have ﬁrmly gained traction. The next 100 million customers likely to enter the credit 
+market are likely to be vastly diﬀerent in proﬁle and expectations. Digital lenders have responded well 
+to automating the credit decisioning process and enhancing the onboarding experience. However, given 
+the evolving landscape, it is imperative for ﬁntechs to prepare for the next wave of growth. Here are 
+some of the recommendations for ﬁntechs to help them make the most of the next wave of growth:
+Focus on sustainability
+Fintechs have so far been focused on their quest to gain market share. There needs to be 
+a greater emphasis on risk and fraud mitigation, as the challenges on these fronts are 
+only going to increase with market expansion. In order to get improved margins, the need 
+to focus on customer lifetime value through cross-sell and up-sell is going to be of utmost 
+importance. There is empirical evidence of customer stickiness after the ﬁrst purchase, 
+and this needs to be capitalised. If ﬁntechs have a limited product portfolio, they may take 
+the partnership route, such as co-lending, so as to capitalise on these opportunities. 
+Partnership will also provide an eﬀective collection procedure which will in turn improve 
+the roll back of customers.
+Scale up embedded lending to new products
+Fintechs have pioneered experience or context-based lending as against traditional 
+approach based on products and services. However, this is currently focused on 
+consumption-based ﬁnancing, which has a natural pull. This approach needs to extend to 
+unaddressed needs such as home purchases, vehicle purchases, long-term ﬁnancing, 
+and more. With digitisation being on the top agenda of the government, bottlenecks on this 
+may soon be a thing of the past. With that, new opportunities to cater to customer needs 
+will emerge, and hence ﬁntechs will need to extend a similar frictionless experience to 
+new products as well.
+New data partnerships and use of analytics
+With competition heating up, the ﬁntechs that can collaborate better are the ones likely to 
+demonstrate consistent market share growth. Traditional banks will look for new digital 
+partnerships given the diﬃculties in enabling the digital journey due to legacy systems 
+and processes. Fintechs need to ﬁrm up multiple partnerships through co-lending 
+arrangements. The data ecosystem is likely to explode with the proliferation of open data, 
+but this needs to be harnessed well. Industrialised use of analytics is imperative.
+Invest in cybersecurity and greater regulatory supervision
+Cybersecurity is an area that no player can really aﬀord to ignore. Cyberattacks have 
+grown signiﬁcantly in recent times. Hence, any player with long-term ambitions needs to 
+invest heavily in this area. This is also needed to build trust with customers and the 
+regulator.
+As digital lending takes a big pie of credit demand, regulators are likely to increase 
+supervision. Lenders need to beef up their preparedness to respond to regulatory and 
+compliance requirements.
+
+=== PAGE 35 ===
+Disclaimer
+The White Paper (Fintech-led Digital Lending Coming of Age) released in January 2023 is created by 
+Experian Credit Information Company of India Private Ltd. based on information provided by 
+lenders/credit institutions and publicly available data. 
+Experian does not guarantee any particular outcome and is not liable in any way whatsoever, for any 
+inaccuracies, errors, or omissions caused by the information in this white Paper. This is only for 
+informational and reference purpose and  cannot be used for any commercial purpose or business 
+decision. Interpretation of ﬁelds may vary based on information provided by the lenders/credit 
+institutions which may lead to diﬀerence in some parameters with actuals as per diﬀerent lenders/ credit 
+institutions. Hence, Experian cannot give any guarantee or warranty that any information in this white 
+paper is complete, accurate up-to-date, error-free and/or its suitability for any speciﬁc purpose. This 
+white paper is intended to represent the industry to a large extent and is not speciﬁc to any lender. 
+Experian does not accept any responsibility and/or liability whether direct, indirect, incidental, 
+consequential including error, or discrepancies relating to the white paper.  
+The information contained in this white paper does not constitute any advice and the user should carry 
+out all necessary analysis and seek necessary guidance that is prudent in its opinion before taking any 
+decision based on the information contained in this white paper. By accessing and using this white paper, 
+you acknowledge and accepts that such use  or access is subject to this disclaimer.
+No part of this white paper should be copied, circulated, or published without prior approval of Experian. 
+This white paper is owned by Experian and all intellectual property rights therein vests with Experian. 
+© 2023 Experian Credit Information Company of India Private Limited, Inc. All rights reserve
+
+=== PAGE 36 ===
+About Experian
+Experian is the world’s leading global information services company. During life’s big moments – from 
+buying a home or a car, to sending a child to college, to growing a business by connecting with new 
+customers – we empower consumers and our clients to manage their data with conﬁdence. We help 
+individuals to take ﬁnancial control and access ﬁnancial services, businesses to make smarter 
+decisions and thrive, lenders to lend more responsibly, and organisations to prevent identity fraud and 
+crime.
+We have 21,700 people operating across 30 countries and every day we’re investing in new 
+technologies, talented people, and innovation to help all our clients maximise every opportunity. We 
+are listed on the London Stock Exchange (EXPN) and are a constituent of the FTSE 100 Index.
+Learn more at experianplc.com or visit our global content hub at our global news blog for the latest 
+news and insights from the Group
+https://www.experian.in/
+
+=== PAGE 37 ===
+Experian Credit Information Company of India
+5th Floor, East Wing, Tower 3, Equinox Business Park,
+LBS Marg, Kurla (West), Mumbai - 400070, India
+T: +91 (0) 22 6818 6760 | F: +91 (0) 22 6818 6792
+Email: india.marketing@experian.com
+www.experian.in
+white_bro_24.01

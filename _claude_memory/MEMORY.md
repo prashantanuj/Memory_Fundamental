@@ -110,4 +110,5 @@
 - [Svatantra Microfin IPO](svatantra-microfin-ipo.md) — 16-Dec-2026 all stages done, UNRATED note awaiting review; closes 18-Dec
 - [Social Worth (Fibe) IPO](social-worth-fibe-ipo.md) — 16-Dec-2026 all stages drafted (PAT 477/609/767 cr), UNRATED note awaiting review; NBFC via subsidiary ESPL
 - [Moneyview IPO](moneyview-ipo.md) — 16-Dec-2026 redo as of the offer (already listed); documents done, data workbook next
-- [OnEMI (Kissht) IPO](onemi-ipo.md) — 16-Dec-2026 documents done (listed 8-May-2026); data workbook awaits go-ahead and basis choice
+- [OnEMI (Kissht) IPO](onemi-ipo.md) — 16-Dec-2026 all stages drafted (PAT 282/398/500 cr FY26E-28E), UNRATED note as of the offer, awaiting review
+- [New-age borrowing unsecured loans](new-age-borrowing-unsecured-loans.md) — 17-Dec-2026 age x geography x ticket x tenure workbook; FACE/CRIF data, lender-calibrated tenure, gaps
