@@ -173,32 +173,41 @@ wm = sheet("Chola MS", "INVESTEE 2 - CHOLAMANDALAM MS GENERAL INSURANCE (60% CFH
 yrhdr(wm, 3, "Rs Crore unless stated")
 put(wm, 4, "Gross written premium", [8564, 9110, "=C4*(1+D5)", "=D4*(1+E5)", "=E4*(1+F5)", "=F4*(1+G5)"], note="AR26 p37: GWP 8,564 FY25, 9,110 FY26 (+6.4%).")
 # GWP growth row
-put(wm, 5, "GWP growth (%)", [None, "=C4/B4-1", 0.04, 0.09, 0.11, 0.11], fmt="0.0%", inp_cols=(2, 3, 4, 5),
-    note="FY27E: Q1 GDPI +2.6%, GWP +6.7% (call); H1 gross premium ~Rs 4,5-4,6k Cr (press, unverified).")
+put(wm, 5, "GWP growth (%)", [None, "=C4/B4-1", "=F24/C4-1", 0.09, 0.11, 0.11], fmt="0.0%", inp_cols=(3, 4, 5),
+    note="FY27E = H1FY27 actual GWP Rs 4,618 Cr (+6.1%, Q2 filing) + H2 estimate (rows 24-27).")
 put(wm, 6, "Net earned premium", [None, 6567.86, "=D4*Inputs!$B$25", "=E4*Inputs!$B$25", "=F4*Inputs!$B$25", "=G4*Inputs!$B$25"],
     note="FY26A: consolidated net premium (AR26 p162, Ind AS).")
-put(wm, 7, "Combined ratio (%)", [1.10, 1.152, 1.20, 1.135, 1.11, 1.10], fmt="0.0%", inp_cols=(2, 3, 4, 5),
-    note="FY25 110%, FY26 115.2% (call). Q1FY27 120.4%; H1 ~124% (press). FY27E 120% assumes a ~116% H2. Motor OD loss ratio guided to late-70s.")
+put(wm, 7, "Combined ratio (%)", [1.10, 1.152, "=1-(F27-D11-D12)/D6", 1.15, 1.125, 1.105], fmt="0.0%", inp_cols=(3, 4, 5),
+    note="FY25 110%, FY26 115.2% (call). FY27E is MODEL-IMPLIED so PBT = H1FY27 actual 3.5 + H2 estimate (Ind AS basis; reported Q1 CR 120.4%). Motor OD loss ratio guided to late-70s.")
 put(wm, 8, "Underwriting result", [None] + f("={c}6*(1-{c}7)", cols="CDEFG"))
 put(wm, 9, "Investment book (closing)", [None, 19013.13, "=C9*(1+D10)", "=D9*(1+E10)", "=E9*(1+F10)", "=F9*(1+G10)"], note="AR26 p44: investments Rs 19,013.13 Cr.")
-put(wm, 10, "Investment book growth (%)", [None, None, 0.05, 0.08, 0.10, 0.10], fmt="0.0%", inp_cols=(2, 3, 4, 5))
+put(wm, 10, "Investment book growth (%)", [None, None, 0.025, 0.08, 0.10, 0.10], fmt="0.0%", inp_cols=(2, 3, 4, 5),
+    note="Investment book Rs 19,172 Cr Jun-26, Rs 18,937 Cr Sep-26 (filings): flat in H1, so only +2.5% assumed for FY27E.")
 put(wm, 11, "Investment income (yield x closing book)", [None, "=C9*Inputs!$B$26"] + f("={c}9*Inputs!$B$26", cols="DEFG"),
     note="FY26A implied (~Rs 1,388 Cr) vs Q1FY27 actual ~Rs 380 Cr/qtr.")
 put(wm, 12, "Other / non-technical (calibrated to FY26A PBT)", [None, "=C13-C8-C11", "=C12", "=D12", "=E12", "=F12"],
     note="FY26A residual so that modelled PBT = reported Rs 341.56 Cr; held flat.")
 put(wm, 13, "Profit before tax", [650.0, 341.56] + f("={c}8+{c}11+{c}12", cols="DEFG"), bold=True, note="FY25/FY26 Ind AS PBT: AR26 p37, p44.")
-put(wm, 14, "Tax", [None, 88.35] + f("=MAX({c}13,0)*Inputs!$B$27+MIN({c}13,0)*Inputs!$B$27", cols="DEFG"))
+put(wm, 14, "Tax", [None, 88.35, "=D13-F26"] + f("={c}13*Inputs!$B$27", cols="EFG"), note="FY27E: tax set so PAT = H1 actual 8 + H2E PBT x (1 - tax).")
 put(wm, 15, "PAT", [None, "=C13-C14"] + f("={c}13-{c}14", cols="DEFG"), bold=True, note="FY26A Rs 253.21 Cr ties AOC-1.")
-put(wm, 16, "Net worth (closing; no dividend, OCI ignored)", [None, "=298.81+2935.25", "=C16+D15", "=D16+E15", "=E16+F15", "=F16+G15"], note="AR26 p44: share capital 298.81 + reserves 2,935.25.")
+put(wm, 16, "Net worth (closing; no dividend, OCI ignored)", [None, 3154.50, "=D28+E26", "=D16+E15", "=E16+F15", "=F16+G15"], note="Segment capital employed (Q2FY27 filing, Appendix 1): Rs 3,154.50 Cr Mar-26; Rs 3,031.00 Cr Sep-26 (OCI losses on bonds); FY27E = Sep-26 + H2E PAT. AOC-1 net worth Rs 3,234 Cr uses a slightly different basis.")
 put(wm, 17, "ROE on average net worth (%)", [None, None] + f("={c}15/AVERAGE({p}16,{c}16)", cols="DEFG"), fmt="0.0%")
 put(wm, 18, "CFHL share of PAT (60%)", [None, "=C15*Inputs!$B$10"] + f("={c}15*Inputs!$B$10", cols="DEFG"))
 put(wm, 19, "CFHL share of net worth (60%)", [None, "=C16*Inputs!$B$10"] + f("={c}16*Inputs!$B$10", cols="DEFG"))
 put(wm, 20, "Dividend to CFHL (assumed nil)", [0, 0, 0, 0, 0, 0], note="No dividend from Chola MS in FY25-26 (AOC-1: proposed dividend nil). Capital is being retained for RBC / IFRS-17.")
-wm["A22"] = ("Reported datapoints we could NOT verify from a filing: press shows a Q2FY27 post-tax loss of ~Rs 120 Cr and H1 combined ratio ~124%. "
-             "Only the Q1FY27 call (PBT Rs 116 Cr, CR 120.4%, solvency 1.93x, investments Rs 19,000 Cr) is from a primary transcript. FY27E here (~break-even PAT) is a "
-             "judgement consistent with both. Replace with the CFHL Q2/H1 filing numbers when added to the folder.")
-wm["A22"].alignment = Alignment(wrap_text=True)
-wm.merge_cells("A22:G24")
+sec(wm, 22, "FY27E build: H1 actual (Q2FY27 filing, 6-Nov-2026) + H2 estimate", 7)
+for i, h in enumerate(["", "H1FY26A", "H2FY26A", "H1FY27A", "H2FY27E", "FY27E"]):
+    c = wm.cell(23, 1 + i, h); c.font = WHITE; c.fill = HDR; c.alignment = Alignment(horizontal="center")
+put(wm, 24, "Gross written premium", [4351, "=C4-B24", 4618, "=C24*(1+C25)", "=D24+E24"], fmt="#,##0", inp_cols=(), note="H1FY27 Rs 4,618 Cr (+6%): Q1 2,189 + Q2 2,429 (press release).")
+put(wm, 25, "H2FY27E GWP growth (judgement)", [None, None, None, 0.08, None], fmt="0.0%", inp_cols=(3,))
+wm["C25"] = 0.08; wm["C25"].number_format = "0.0%"; wm["C25"].font = Font(color="0000FF"); wm["C25"].fill = INP; wm["E25"] = None
+put(wm, 26, "PAT", [165, "=C15-B26", 8, "=E27*(1-Inputs!$B$27)", "=D26+E26"], note="H1FY27 PAT Rs 8 Cr = Q1 +128, Q2 -120 (NATCAT + motor OD). H1FY26 165 = 119 + 46.")
+put(wm, 27, "PBT (Ind AS insurance segment)", [222.60, None, 3.50, 60.0, "=D27+E27"], inp_cols=(3,), note="H1FY27 segment PBT 3.50 = Q1 172.59 + Q2 -169.09. H2E Rs 60 Cr is a judgement (H2FY26 PAT was ~Rs 88 Cr).")
+put(wm, 28, "Capital employed (segment)", [None, 3154.50, 3031.00, None, None], note="Mar-26 and Sep-26.")
+wm["A30"] = ("FY27E now rests on two reported halves: H1 PAT Rs 8 Cr and a modest H2 recovery. FY28E+ combined ratios (115.0 / 112.5 / 110.5%) stay judgement inputs: "
+             "recovery needs the motor OD loss ratio back toward the late-70s that management guided to on the Q1FY27 call.")
+wm["A30"].alignment = Alignment(wrap_text=True)
+wm.merge_cells("A30:G32")
 
 # ------------------------------------------------------------------ Parent
 wp = sheet("Parent", "CFHL STANDALONE (PARENT-ONLY) - CIC-ND-SI - income, cash and balance sheet", {"I": 80})
@@ -389,9 +398,54 @@ for r, p in enumerate(peers, start=4):
         if i == 3 and isinstance(v, str) and v.startswith("="):
             c.number_format = "0.0%"
     wk.row_dimensions[r].height = 62
-wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of NAV is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) promoter family already controls CIFC directly, so CFHL minorities do not get a control premium; (4) the second asset (Chola MS) is loss-making in FY27E and unlisted."
+wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of NAV is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) promoter family already controls CIFC directly, so CFHL minorities do not get a control premium; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
 wk["A10"].alignment = Alignment(wrap_text=True, vertical="top")
 wk.merge_cells("A10:E13")
+
+# ------------------------------------------------------------------ Q2FY27 actuals
+wq = sheet("Q2FY27 Actuals", "REPORTED Q1/Q2FY27 RESULTS (BSE filings 14-Aug-2026 and 6-Nov-2026) AND TIE-OUT", {"I": 70})
+for i, h in enumerate(["Rs Crore unless stated", "Q2FY26", "Q1FY27", "Q2FY27", "H1FY27", "H1FY26"]):
+    c = wq.cell(3, 1 + i, h); c.font = WHITE; c.fill = HDR; c.alignment = Alignment(horizontal="center" if i else "left")
+def putq(r, label, vals, fmt="#,##0.00", bold=False, note=None):
+    wq.cell(r, 1, label)
+    if bold: wq.cell(r, 1).font = BOLD
+    for i, v_ in enumerate(vals):
+        if v_ is None: continue
+        c = wq.cell(r, 2 + i, v_); c.number_format = fmt
+        c.font = Font(bold=bold, color=("000000" if isinstance(v_, str) and v_.startswith("=") else "0000FF"))
+    if note: wq.cell(r, 8, note).font = Font(italic=True, color="7F7F7F", size=9)
+sec(wq, 4, "Consolidated (attributable split)", 6)
+putq(5, "Consolidated PAT (total)", [1214.27, 1788.99, 1520.11, 3309.10, 2473.81], note="Q2 filing p6 consolidated results.")
+putq(6, "  Owners of the company", [549.92, 805.96, 642.57, 1448.53, 1128.42], bold=True, note="Press numbers of Rs 642.57 Cr = attributable PAT; Rs 1,520 Cr = total incl. non-controlling interest. Both right.")
+putq(7, "  Non-controlling interest", [664.35, 983.03, 877.54, 1860.57, 1345.39])
+putq(8, "Owners' EPS (Rs)", [29.28, 42.92, 34.22, 77.14, 60.09])
+sec(wq, 10, "Investees (press release pages)", 6)
+putq(11, "CIFC PAT (standalone)", [1155, 1654, 1630, "=C11+D11", "=1136+B11"], fmt="#,##0", note="Q1FY26 Rs 1,136 Cr. H1FY27 3,284 ties the CIFC model.")
+putq(12, "CFHL stake in CIFC per press release", [None, 0.4374, 0.4348, None, None], fmt="0.00%")
+putq(13, "Chola MS PAT", [46, 128, -120, "=C13+D13", 165], fmt="#,##0", bold=True, note="Q2FY27 post-tax loss Rs 120 Cr: NATCAT events + elevated motor OD claims.")
+putq(14, "Chola MS gross written premium", [2278, 2189, 2429, "=C14+D14", 4351], fmt="#,##0")
+putq(15, "Chola MS segment PBT (Ind AS)", [61.94, 172.59, -169.09, "=C15+D15", 222.60], note="Appendix 1 segment results (Insurance).")
+putq(16, "Chola MS investment book (period-end)", [None, 19172, 18937, None, None], fmt="#,##0")
+putq(17, "Chola MS Risk Services PAT (49.5% JV)", [1.45, 0.94, 0.85, "=C17+D17", 2.68], note="Q1FY26 1.23 + Q2FY26 1.45.")
+sec(wq, 19, "Standalone parent", 6)
+putq(20, "Parent PAT", [27.16, 4.38, 27.89, "=C20+D20", "=2.11+B20"])
+putq(21, "Parent dividend income", [26.40, 0, 26.60, "=C21+D21", 26.40], note="Q2 dividend: CIFC final (Rs 0.70 x 37.29 Cr sh = 26.1) plus small others.")
+sec(wq, 23, "Tie-out of owners' PAT: share of CIFC + 60% of Chola MS + parent ex-dividend", 6)
+putq(24, "(a) Stake x CIFC PAT x consolidated factor", [None, "=C12*C11*Inputs!$B$14", "=D12*D11*Inputs!$B$14", "=C24+D24", None])
+putq(25, "(b) 60% x Chola MS PAT", [None, "=Inputs!$B$10*C13", "=Inputs!$B$10*D13", "=C25+D25", None])
+putq(26, "(c) Parent PAT less dividend income", [None, "=C20-C21", "=D20-D21", "=C26+D26", None])
+putq(27, "Modelled owners' PAT", [None, "=C24+C25+C26", "=D24+D25+D26", "=C27+D27", None], bold=True)
+putq(28, "Reported owners' PAT", [None, "=C6", "=D6", "=E6", None])
+putq(29, "Difference (other consolidation items)", [None, "=C28-C27", "=D28-D27", "=E28-E27", None], note="Within ~Rs 1-5 Cr a quarter: the stake arithmetic reproduces the reported attributable profit.")
+sec(wq, 31, "Balance sheet (consolidated)", 6)
+putq(32, "Equity attributable to owners: Mar-26 / Sep-26", [None, 15454.15, "=18.78+17105.57", None, None], note="Q2 filing p7. +Rs 1,670 Cr in H1 (PAT 1,449, plus OCI and CCD conversion at CIFC).")
+putq(33, "Non-controlling interest: Mar-26 / Sep-26", [None, 18425.81, "=37911.87-D32", None, None], note="Sep-26 NCI derived from total equity Rs 37,911.87 Cr.")
+putq(34, "Chola MS capital employed (segment): Mar-26 / Sep-26", [None, 3154.50, 3031.00, None, None])
+sec(wq, 36, "FY27E check against model", 6)
+putq(37, "Model FY27E attributable PAT", [None, None, None, "='Look-through'!D16", None], fmt="#,##0")
+putq(38, "H1FY27 actual", [None, None, None, "=E6", None], fmt="#,##0")
+putq(39, "Implied H2FY27E", [None, None, None, "=E37-E38", None], fmt="#,##0", bold=True)
+putq(40, "H2E as multiple of H1 actual", [None, None, None, "=E39/E38", None], fmt="0.00x" if False else '0.00"x"', note="CIFC H2 run-rate (Q2 PAT Rs 1,630 Cr) supports ~1.1x.")
 
 # ------------------------------------------------------------------ Summary
 wsm = wb.create_sheet("Summary", 0)
@@ -456,14 +510,14 @@ src = [
     ("CIFC (house model)", "D:\\AI Work\\NBFCs Model\\Cholamandalam Investment & Finance Company Ltd\\Financial Model - Executive Summary r19-32, Ratios r91-98."),
     ("CFHL Q1FY27 earnings call (14-Aug-2026)", "D:\\AI Work\\Con Call Transcript\\Q1FY27 Con Call Transcript - Chola MS: GDPI Rs 1,860 Cr (+2.6%), combined ratio 120.4%, PBT Rs 116 Cr, investments Rs 19,000 Cr, yield 7.31%, solvency 1.93x."),
     ("Prices", "Public quote pages (Chola Securities / Kotak Neo): CFHL Rs 1,400.70 (17-Dec-2026), CIFC Rs 1,729.40 (22-Dec-2026). Not same-day."),
-    ("Unverified press items (NOT used as inputs)", "Q2FY27 consolidated PAT 1,520 / 642.57 Cr conflict across sites; Chola MS Q2 loss ~Rs 120 Cr; H1 combined ratio ~124%. Replace with filings when added."),
+    ("CFHL Q1FY27 / Q2FY27 results (BSE)", "Saved in Source Data: Q1 filed 14-Aug-2026, Q2 filed 6-Nov-2026. Consolidated and standalone results, segment note (Appendix 1), press release with CIFC / Chola MS profits and stakes. Q2 consolidated PAT 1,520.11 total / 642.57 owners; Chola MS H1 PAT Rs 8 Cr (Q1 +128, Q2 -120)."),
 ]
 for i, (a, b) in enumerate(src, start=3):
     wsr.cell(i, 1, a).font = BOLD
     wsr.cell(i, 2, b).alignment = Alignment(wrap_text=True, vertical="top")
     wsr.row_dimensions[i].height = 44
 
-order = ["Summary", "Inputs", "Parent", "Chola Fin", "Chola MS", "Look-through", "SOTP", "Holdco Peers", "Sources"]
+order = ["Summary", "Inputs", "Parent", "Chola Fin", "Chola MS", "Q2FY27 Actuals", "Look-through", "SOTP", "Holdco Peers", "Sources"]
 wb._sheets = [wb[n] for n in order]
 for ws in wb:
     ws.freeze_panes = "B4" if ws.title not in ("Inputs", "Holdco Peers", "Sources", "SOTP", "Summary") else None
