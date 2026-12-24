@@ -112,3 +112,5 @@
 - [Moneyview IPO](moneyview-ipo.md) — 16-Dec-2026 redo as of the offer (already listed); documents done, data workbook next
 - [OnEMI (Kissht) IPO](onemi-ipo.md) — 16-Dec-2026 all stages drafted (PAT 282/398/500 cr FY26E-28E), UNRATED note as of the offer, awaiting review
 - [New-age borrowing unsecured loans](new-age-borrowing-unsecured-loans.md) — 17-Dec-2026 age x geography x ticket x tenure workbook; FACE/CRIF data, lender-calibrated tenure, gaps
+- [Chess workbook scan to print](chess-workbook-answers.md) — E:\Aahan\Chess: scan-to-printable method, two-board landscape pages 3A/3B, scripts in chess-tools
+- [CFHL holdco model](cfhl-holdco-model.md) — 24-Dec-2026 holdco SOTP model + report; NAV 4,154/sh, 61% discount, fair value 2,077 base, data gaps

@@ -2,7 +2,7 @@
 
 ## Note on timing
 The issue is already over: bids 30-Apr to 5-May-2026, listed 8-May-2026 (press and search results).
-Basis of the note (as of the offer, or including results since listing): awaiting the user's choice.
+Basis of the note, chosen by the user on 16-Dec: **as of the offer**. Results after listing are not used.
 
 ## NBFC status
 The listed company is the technology and holding company; lending is done by the NBFC subsidiary
@@ -32,6 +32,18 @@ filings under kissht.com/investor-relations, Financials menu.
 | Stage | Status |
 |---|---|
 | Documents | done 16-Dec |
-| Data collection (02) | not started; awaiting go-ahead |
+| Data collection (02) | done 16-Dec; awaiting review |
 | Model (03) | not started |
 | IPO note (04) | not started |
+
+## Data collection (02)
+`OnEMI Technology Solutions - IPO Data Collection.xlsx`, built by `build_data_workbook.py`; 13 tabs, FY23-FY25 and 9M FY26.
+Recalculated in Excel: no formula errors, all Checks rows zero.
+At Rs 171: post-offer value Rs 2,881 cr paid-up (Rs 3,062 cr diluted); P/BV 1.41x (1.49x diluted);
+P/ABV 1.50x diluted; P/E 19.1x FY25, 11.5x annualised 9M FY26 (diluted).
+
+To carry into the model and note:
+- 9M FY26 write-offs in the stage movement table (Rs 1,460.5 cr) do not match the P&L charge (Rs 295.3 cr).
+- The peer table P/B of 0.91x leaves out converted preference shares.
+- No 9M FY25 comparative, so no year-on-year growth for 9M flows.
+- Do not name the industry research firm in the note.
