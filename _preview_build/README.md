@@ -1,7 +1,7 @@
 # Result preview build scripts (first used for Q3FY27E, 4-Dec-2026)
 
 ## Order of work each quarter
-1. Collect banks' business updates into `Result Preview\<QxFYyy>E\Business Updates\`.
+1. Collect banks' business updates into `Result Preview\<QxFYyy>E\Banks\Business Updates\`.
 2. Complete the business update sheet.
 3. Build / revise the preview.
 

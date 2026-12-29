@@ -32,9 +32,9 @@ filings under kissht.com/investor-relations, Financials menu.
 | Stage | Status |
 |---|---|
 | Documents | done 16-Dec |
-| Data collection (02) | done 16-Dec; awaiting review |
-| Model (03) | not started |
-| IPO note (04) | not started |
+| Data collection (02) | done 16-Dec |
+| Model (03) | done 16-Dec |
+| IPO note (04) | drafted 16-Dec, UNRATED; awaiting review |
 
 ## Data collection (02)
 `OnEMI Technology Solutions - IPO Data Collection.xlsx`, built by `build_data_workbook.py`; 13 tabs, FY23-FY25 and 9M FY26.
@@ -47,3 +47,15 @@ To carry into the model and note:
 - The peer table P/B of 0.91x leaves out converted preference shares.
 - No 9M FY25 comparative, so no year-on-year growth for 9M flows.
 - Do not name the industry research firm in the note.
+
+## Model (03)
+`OnEMI Technology Solutions - Financial Model.xlsx`, built by `build_onemi_model.py`; house tabs + Nine Months + IPO Valuation.
+FY24A-FY25A actual, FY26E-FY29E our estimates. No formula errors; balance sheet balances every year.
+PAT Rs cr FY26E/27E/28E/29E: 282 / 398 / 500 / 593. RoE 24.0% / 20.5% / 17.8% / 17.5%.
+At Rs 171: FY27E P/E 7.5x, P/BV 1.20x, P/ABV 1.21x.
+Key judgements: FY26E AUM Rs 6,900 cr; loan yield 42% to 36%; credit cost 12.0% to 10.4% of average AUM;
+FY26E borrowings taken at the disclosed 31-Mar-2026 figure of Rs 2,394 cr.
+
+## IPO note (04)
+`OnEMI Technology (Kissht) IPO Note 16-12-2026.docx` (6 pages), built by `build_ipo_note.py`; UNRATED, no target price,
+written as of the offer. Forecast tables are read from the model. Checked on the rendered pages.
