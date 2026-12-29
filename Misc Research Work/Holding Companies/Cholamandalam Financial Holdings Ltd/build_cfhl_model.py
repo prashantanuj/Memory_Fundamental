@@ -5,7 +5,7 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as L
 
-OUT = r"D:\AI Work\Misc Research Work\Company Work\Cholamandalam Financial Holdings Ltd\Cholamandalam Financial Holdings - Holdco Model.xlsx"
+OUT = r"D:\AI Work\Misc Research Work\Holding Companies\Cholamandalam Financial Holdings Ltd\Cholamandalam Financial Holdings - Holdco Model.xlsx"
 YEARS = ["FY25A", "FY26A", "FY27E", "FY28E", "FY29E", "FY30E"]
 COLS = "BCDEFG"          # FY25A..FY30E
 NAVY = "1F3864"

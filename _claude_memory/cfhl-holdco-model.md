@@ -1,11 +1,11 @@
 ---
 name: cfhl-holdco-model
-description: Cholamandalam Financial Holdings (CFHL) holdco model + report built 24-Dec-2026 in Misc Research Work\Company Work; stakes, SOTP results, data gaps
+description: Cholamandalam Financial Holdings (CFHL) holdco model + report built 24-Dec-2026 in Misc Research Work\Holding Companies; stakes, SOTP results, data gaps
 metadata:
   type: project
 ---
 
-Folder: `D:\AI Work\Misc Research Work\Company Work\Cholamandalam Financial Holdings Ltd\` — `Cholamandalam Financial Holdings - Holdco Model.xlsx` (9 tabs: Summary, Inputs, Parent, Chola Fin, Chola MS, Look-through, SOTP, Holdco Peers, Sources; built by `build_cfhl_model.py`, recalculated/verified via Excel COM `recalc_dump.py`), report `...Holdco Report.docx/.pdf` (`build_report.py`, 4 dense pages, UNRATED, no broker names).
+Folder: `D:\AI Work\Misc Research Work\Holding Companies\Cholamandalam Financial Holdings Ltd\` — `Cholamandalam Financial Holdings - Holdco Model.xlsx` (9 tabs: Summary, Inputs, Parent, Chola Fin, Chola MS, Look-through, SOTP, Holdco Peers, Sources; built by `build_cfhl_model.py`, recalculated/verified via Excel COM `recalc_dump.py`), report `...Holdco Report.docx/.pdf` (`build_report.py`, 4 dense pages, UNRATED, no broker names).
 
 Facts (CFHL AR FY26, NSE PDF): CIC-ND-SI; holds 37.2886 Cr CIFC shares (43.75%, cost 1,009.91; de-facto control so consolidated), 60% Chola MS GI (cost 265.24; Ind AS PAT FY26 253, NW 3,234), 49.5% Chola MS Risk Services. Parent PAT 70.41 Cr, dividend income 74.88 (CIFC flat Rs 2/sh), DPS Rs 1.30, 18.78 Cr shares FV Re 1. Consolidated attributable PAT 2,441.29, EPS 130.01; NCI takes ~55%. The look-through bridge ties FY26A within Rs 4.5 Cr.
 

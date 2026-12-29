@@ -1,5 +1,5 @@
 import win32com.client, sys, os, json
-p=r"D:\AI Work\Misc Research Work\Company Work\Bajaj Finserv Ltd\Bajaj Finserv - Holdco Model.xlsx"
+p=r"D:\AI Work\Misc Research Work\Holding Companies\Bajaj Finserv Ltd\Bajaj Finserv - Holdco Model.xlsx"
 xl=win32com.client.DispatchEx("Excel.Application"); xl.Visible=False; xl.DisplayAlerts=False
 wb=xl.Workbooks.Open(p); xl.CalculateFull()
 errs=[]

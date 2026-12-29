@@ -8,7 +8,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-D = r"D:\AI Work\Misc Research Work\Company Work\Bajaj Finserv Ltd"
+D = r"D:\AI Work\Misc Research Work\Holding Companies\Bajaj Finserv Ltd"
 wb = openpyxl.load_workbook(os.path.join(D, "Bajaj Finserv - Holdco Model.xlsx"), data_only=True)
 S, LT, BF, GI, LI, P, I, Q = (wb[n] for n in ["SOTP", "Look-through", "Bajaj Finance", "Bajaj General", "Bajaj Life", "Parent", "Inputs", "Q2FY27 Actuals"])
 v = lambda ws, a: ws[a].value
