@@ -108,7 +108,7 @@ rows = [
     (14, "CIFC consolidated / standalone PAT factor", 1.0025, "0.0000", "CIFC consol PAT Rs 5,232.61 Cr vs standalone Rs 5,219.59 Cr (FY26A, CIFC house model). Held flat.", True),
     (16, "VALUATION - CIFC target P/ABV on FY28E ABV (x) - Base", 3.8, "0.00", "Base multiple applied to Mar-28E ABV/sh (Rs 524.84). Bear 3.0x / Bull 4.5x on SOTP tab. CMP-implied on same basis = 3.3x.", True),
     (17, "VALUATION - Chola MS target P/B on FY27E net worth (x) - Base", 1.8, "0.00", "Insurer with FY26A ROE ~8% (Ind AS) and a sub-par FY27E: valued near the low end of listed GI peers. Flex 1.0-2.8x.", True),
-    (18, "VALUATION - holding-company discount to NAV - Base", 0.50, "0%", "CFHL is at ~60%+ now (SOTP tab). Base assumes narrowing to 50%; Bajaj Holdings has traded ~25-35% (recent) to ~50% (FY24-25) per public commentary.", True),
+    (18, "VALUATION - holding-company discount to SOTP value - Base", 0.50, "0%", "CFHL is at ~60%+ now (SOTP tab). Base assumes narrowing to 50%; Bajaj Holdings has traded ~25-35% (recent) to ~50% (FY24-25) per public commentary.", True),
     (20, "Parent: deposit yield on cash & bank balances", 0.065, "0.0%", "FY26A: Rs 4.91 Cr interest on avg ~Rs 87 Cr cash & deposits = ~5.6%; 6.5% assumed (cash builds).", True),
     (21, "Parent: service income (Rs Cr p.a.)", 10.0, "#,##0.00", "Flat Rs 10.00 Cr FY25A and FY26A (group service fee).", True),
     (22, "Parent: other dividend income (Rs Cr p.a.)", 0.30, "#,##0.00", "FY26A dividend 74.88 minus CIFC 74.58 (37.29 Cr sh x Rs 2.00) = ~0.30.", True),
@@ -241,7 +241,7 @@ put(wp, 31, "Total assets", f("=SUM({c}27:{c}30)"), bold=True, note="FY25A 1,355
 put(wp, 32, "Liabilities", [4.14, 4.53, 4.53, 4.53, 4.53, 4.53])
 put(wp, 33, "Equity", [1351.31, 1399.68, "=C33+D14-D21", "=D33+E14-E21", "=E33+F14-F21", "=F33+G14-G21"], bold=True)
 put(wp, 34, "Check (assets - liabilities - equity)", f("={c}31-{c}32-{c}33"), note="Must be ~0.00 (FY25A/FY26A reported balance; forecast by construction).")
-put(wp, 35, "Parent equity net of cost of subsidiaries (residual 'standalone' bucket)", f("={c}33-{c}27"), note="Netting rule: investee carrying values are valued in their own SOTP lines, so only this residual enters NAV. FY26A Rs 123.5 Cr.")
+put(wp, 35, "Parent equity net of cost of subsidiaries (residual 'standalone' bucket)", f("={c}33-{c}27"), note="Netting rule: investee carrying values are valued in their own SOTP lines, so only this residual enters SOTP value. FY26A Rs 123.5 Cr.")
 put(wp, 36, "Of which cash & bank", f("={c}30"))
 
 # ------------------------------------------------------------------ Look-through
@@ -286,7 +286,7 @@ put(wl, 42, "CIFC P/B at its own CMP (x)", [None] + f("=Inputs!$B$4/'Chola Fin'!
 put(wl, 43, "CFHL P/E as % of CIFC P/E", [None] + f("={c}39/{c}41", cols="CDEFG"), fmt="0%")
 
 # ------------------------------------------------------------------ SOTP
-wsx = sheet("SOTP", "CFHL SUM-OF-THE-PARTS - NAV, holding-company discount and fair value", {"A": 62, "B": 14, "C": 14, "D": 14, "E": 14, "F": 14, "G": 14, "H": 60})
+wsx = sheet("SOTP", "CFHL SUM-OF-THE-PARTS - SOTP value, holding-company discount and fair value", {"A": 62, "B": 14, "C": 14, "D": 14, "E": 14, "F": 14, "G": 14, "H": 60})
 for i, h in enumerate(["Rs Crore unless stated", "Bear", "Base", "Bull", "At market"]):
     c = wsx.cell(3, 1 + i, h)
     c.font = WHITE; c.fill = HDR; c.alignment = Alignment(horizontal="center" if i else "left")
@@ -312,9 +312,9 @@ put_s(18, "Cholamandalam MS Risk Services (49.5%) at net worth", ["=Inputs!$B$11
 put_s(19, "Strategic FVTOCI investments", ["=Inputs!$B$12"] * 4)
 put_s(20, "Parent cash & bank less liabilities (FY26A)", ["=Parent!C30-Parent!C32"] * 4, note="Rs 110.57 Cr cash/deposits less Rs 4.53 Cr liabilities; subsidiary cost excluded to avoid double count.")
 put_s(21, "Total other", ["=SUM(B18:B20)", "=SUM(C18:C20)", "=SUM(D18:D20)", "=SUM(E18:E20)"], bold=True)
-sec(wsx, 23, "4. NAV, discount and fair value")
-put_s(24, "Gross asset value (NAV)", ["=B9+B15+B21", "=C9+C15+C21", "=D9+D15+D21", "=E9+E15+E21"], bold=True)
-put_s(25, "NAV per CFHL share (Rs)", ["=B24/Inputs!$B$6", "=C24/Inputs!$B$6", "=D24/Inputs!$B$6", "=E24/Inputs!$B$6"], bold=True)
+sec(wsx, 23, "4. SOTP value, discount and fair value")
+put_s(24, "Gross SOTP value", ["=B9+B15+B21", "=C9+C15+C21", "=D9+D15+D21", "=E9+E15+E21"], bold=True)
+put_s(25, "SOTP value per CFHL share (Rs)", ["=B24/Inputs!$B$6", "=C24/Inputs!$B$6", "=D24/Inputs!$B$6", "=E24/Inputs!$B$6"], bold=True)
 put_s(26, "Holding-company discount", [0.60, "=Inputs!B18", 0.40, "=1-Inputs!B5/E25"], fmt="0.0%", note="Market column = discount implied by CMP (CIFC at market, Chola MS at base P/B).")
 put_s(27, "Fair value per CFHL share (Rs)", ["=B25*(1-B26)", "=C25*(1-C26)", "=D25*(1-D26)", "=Inputs!B5"], bold=True)
 put_s(28, "CMP (Rs)", ["=Inputs!$B$5"] * 4)
@@ -326,7 +326,7 @@ put_s(34, "CFHL market capitalisation", ["=Inputs!B5*Inputs!B6"] * 1)
 put_s(35, "Market value of CFHL's CIFC stake (CIFC CMP x shares held)", ["=Inputs!B4*Inputs!B7"])
 put_s(36, "CFHL market cap as % of CIFC stake alone", ["=B34/B35"], fmt="0.0%", note="Market ascribes less than this to ALL of CFHL (incl. Chola MS) than to the CIFC stake alone.")
 put_s(37, "Implied value of everything other than CIFC (mkt cap - CIFC stake)", ["=B34-B35"], note="Negative = the market is paying nothing for Chola MS and charging a discount on CIFC as well.")
-put_s(38, "Discount to NAV at market (CIFC at CMP; Chola MS at base)", ["=1-B34/(B35+C15+C21)"], fmt="0.0%", bold=True)
+put_s(38, "Discount to SOTP value at market (CIFC at CMP; Chola MS at base)", ["=1-B34/(B35+C15+C21)"], fmt="0.0%", bold=True)
 put_s(39, "Discount to CIFC stake alone at market", ["=1-B34/B35"], fmt="0.0%")
 sec(wsx, 41, "6. Sensitivity - fair value per CFHL share (Rs): holding discount (down) x CIFC P/ABV on FY28E (across)")
 mults = [3.0, 3.4, 3.8, 4.2, 4.6]
@@ -351,14 +351,14 @@ for i, pb in enumerate([0.8, 1.2, 1.8, 2.4, 3.0]):
         col = L(2 + j)
         cell = wsx.cell(52 + i, 2 + j, f"=(($C$9+$A{52+i}*$C$12*Inputs!$B$10+$C$21)/Inputs!$B$6)*(1-{col}$51)")
         cell.number_format = "#,##0"
-sec(wsx, 58, "8. NAV per share trajectory at base multiples (CIFC at base P/ABV on each year's ABV; Chola MS at base P/B)")
+sec(wsx, 58, "8. SOTP value per share trajectory at base multiples (CIFC at base P/ABV on each year's ABV; Chola MS at base P/B)")
 for i, y in enumerate(YEARS[1:]):
     c = wsx.cell(59, 2 + i, y); c.font = WHITE; c.fill = HDR; c.alignment = Alignment(horizontal="center")
 wsx.cell(59, 1, "").fill = HDR
 traj = [(60, "CIFC stake value", lambda cc: f"='Chola Fin'!{cc}9*Inputs!$B$16*Inputs!$B$7"),
         (61, "Chola MS stake value", lambda cc: f"='Chola MS'!{cc}16*Inputs!$B$17*Inputs!$B$10"),
         (62, "Other (cash, JV, strategic)", lambda cc: f"=Parent!{cc}30-Parent!{cc}32+Inputs!$B$11+Inputs!$B$12"),
-        (63, "NAV", None), (64, "NAV per share (Rs)", None), (65, "Fair value per share at base discount (Rs)", None)]
+        (63, "SOTP value", None), (64, "SOTP value per share (Rs)", None), (65, "Fair value per share at base discount (Rs)", None)]
 for r, lab, fn in traj:
     wsx.cell(r, 1, lab)
     for i, cc in enumerate("CDEFG"):
@@ -374,18 +374,18 @@ for r, lab, fn in traj:
         cell.number_format = "#,##0"
 for r in (63, 64, 65):
     wsx.cell(r, 1).font = BOLD
-wsx.cell(66, 1, "NAV per share CAGR FY26A-FY30E").font = BOLD
+wsx.cell(66, 1, "SOTP value per share CAGR FY26A-FY30E").font = BOLD
 wsx.cell(66, 6, "=(F64/B64)^(1/4)-1").number_format = "0.0%"
-wsx["A67"] = ("Note: FY26A-FY30E columns reuse each year's ABV, so the trajectory shows how NAV compounds if the multiples hold; "
+wsx["A67"] = ("Note: FY26A-FY30E columns reuse each year's ABV, so the trajectory shows how SOTP value compounds if the multiples hold; "
               "the valuation date for the fair value in section 4 is a 12-month view on FY28E ABV.")
 wsx["A67"].font = Font(italic=True, size=9)
 
 # ------------------------------------------------------------------ Peers
 wk = sheet("Holdco Peers", "HOLDING-COMPANY COMPARISON - structure and discount", {"A": 28, "B": 36, "C": 20, "D": 24, "E": 58})
-for i, h in enumerate(["Holding company", "Main holdings", "Control", "Observed discount to NAV", "Status / comment"]):
+for i, h in enumerate(["Holding company", "Main holdings", "Control", "Observed discount to SOTP value", "Status / comment"]):
     c = wk.cell(3, 1 + i, h); c.font = WHITE; c.fill = HDR
 peers = [
-    ("Cholamandalam Financial Holdings (CFHL)", "CIFC 43.75% (listed, ~97% of NAV); Chola MS 60% (unlisted); small JV/strategic", "De-facto control (Ind AS 110); CIC-ND-SI", "=SOTP!B38", "Computed on SOTP tab at CMPs entered on Inputs (prices not same-day)."),
+    ("Cholamandalam Financial Holdings (CFHL)", "CIFC 43.75% (listed, ~97% of SOTP value); Chola MS 60% (unlisted); small JV/strategic", "De-facto control (Ind AS 110); CIC-ND-SI", "=SOTP!B38", "Computed on SOTP tab at CMPs entered on Inputs (prices not same-day)."),
     ("Bajaj Holdings & Investment", "Bajaj Auto, Bajaj Finserv, Maharashtra Scooters (all listed); plus large investment portfolio", "Promoter-group; stakes ~39-52%", "~25-35% recent; ~49-52% in FY24-25", "From public commentary (blogs/aggregators, not filings) - indicative only; recompute from latest stake values before publishing."),
     ("Tata Investment Corporation", "Listed and unlisted Tata-group and other investments; treasury-style portfolio", "Minority holdings; not controlling", "Not computed", "Peer shown for structure only - discount not verified. Value is a portfolio with realisable (sellable) stakes."),
     ("Jio Financial Services", "Operating NBFC/insurance subs + stakes in JV (BlackRock, Allianz); SOTP model in house", "Controlling holdco and operating", "Not comparable", "Valued on SOTP (see in-house Jio SOTP model); not a pure investment holdco, so a 'holdco discount' is not the right lens."),
@@ -398,7 +398,7 @@ for r, p in enumerate(peers, start=4):
         if i == 3 and isinstance(v, str) and v.startswith("="):
             c.number_format = "0.0%"
     wk.row_dimensions[r].height = 62
-wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of NAV is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) promoter family already controls CIFC directly, so CFHL minorities do not get a control premium; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
+wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of SOTP value is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) promoter family already controls CIFC directly, so CFHL minorities do not get a control premium; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
 wk["A10"].alignment = Alignment(wrap_text=True, vertical="top")
 wk.merge_cells("A10:E13")
 
@@ -484,13 +484,13 @@ for r, lab, tpl, fm in sm:
         cell.number_format = fm
 sec(wsm, 18, "Valuation (SOTP tab)")
 val = [(19, "CFHL CMP (Rs)", "=Inputs!B5", "#,##0.0"),
-       (20, "NAV per share - base (Rs)", "=SOTP!C25", "#,##0"),
-       (21, "Discount to NAV at market", "=SOTP!B38", "0.0%"),
+       (20, "SOTP value per share - base (Rs)", "=SOTP!C25", "#,##0"),
+       (21, "Discount to SOTP value at market", "=SOTP!B38", "0.0%"),
        (22, "Base holding discount assumed", "=Inputs!B18", "0%"),
        (23, "Fair value per share - Bear / Base / Bull (Rs)", "=SOTP!B27", "#,##0"),
        (24, "Upside to CMP - Base", "=SOTP!C29", "0.0%"),
-       (25, "CIFC stake as % of base NAV", "=SOTP!C9/SOTP!C24", "0.0%"),
-       (26, "Chola MS stake as % of base NAV", "=SOTP!C15/SOTP!C24", "0.0%")]
+       (25, "CIFC stake as % of base SOTP value", "=SOTP!C9/SOTP!C24", "0.0%"),
+       (26, "Chola MS stake as % of base SOTP value", "=SOTP!C15/SOTP!C24", "0.0%")]
 for r, lab, fm_, nf in val:
     wsm.cell(r, 1, lab)
     c = wsm.cell(r, 2, fm_); c.number_format = nf
