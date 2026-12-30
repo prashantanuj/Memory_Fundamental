@@ -398,7 +398,7 @@ for r, p in enumerate(peers, start=4):
         if i == 3 and isinstance(v, str) and v.startswith("="):
             c.number_format = "0.0%"
     wk.row_dimensions[r].height = 62
-wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of SOTP value is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) promoter family already controls CIFC directly, so CFHL minorities do not get a control premium; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
+wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of SOTP value is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) the promoter group controls CIFC and CFHL's stake sits inside that control, so CFHL minorities get no control premium and cannot sell or steer the block; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
 wk["A10"].alignment = Alignment(wrap_text=True, vertical="top")
 wk.merge_cells("A10:E13")
 

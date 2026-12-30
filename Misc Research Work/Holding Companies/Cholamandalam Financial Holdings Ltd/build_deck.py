@@ -172,7 +172,7 @@ for x, n, p, d, c, tag in kids:
     text(sl, x + 0.25, 4.3, 3.4, 0.35, p, size=16, bold=True, font=HEAD, color=c if c != GREY else INK)
     text(sl, x + 0.25, 4.7, 3.4, 0.9, d, size=13, color=INK)
     text(sl, x + 0.25, 5.45, 3.4, 0.3, tag, size=12, bold=True, color=GREY)
-text(sl, 0.6, 6.2, 12.1, 0.6, "Promoter family already controls CIFC directly, so CFHL minorities hold a slice of the same asset without a control premium. That is the root of the discount.", size=15, color=NAVY, bold=True)
+text(sl, 0.6, 6.2, 12.1, 0.6, "The promoter group controls CIFC, and CFHL's stake sits inside that control. Minority holders get a slice of the asset without a control premium.", size=15, color=NAVY, bold=True)
 
 # 4 Discount
 sl = slide("At CMP, the CIFC stake alone is worth 2.5x CFHL's entire market cap",
@@ -191,9 +191,24 @@ text(sl, 7.2, 1.55, 5.5, 0.4, "Why the market charges 61%", size=20, bold=True, 
 bullets(sl, 7.2, 2.1, 5.5, 4.7, [
     ("One asset.", "97% of SOTP value is a single listed stock the market can price directly."),
     ("Thin cash return.", "Dividends from subsidiaries are a fixed Rs 74.6 Cr a year. CFHL DPS of Rs 1.30 is a 0.1% yield."),
-    ("No control premium.", "The promoter family holds CIFC directly; CFHL minorities cannot unlock it."),
+    ("No control premium.", "The promoter group controls CIFC; CFHL minorities cannot sell or steer the block."),
     ("Weak second leg.", "Chola MS earned almost nothing in H1FY27 (PAT Rs 8 Cr) and is unlisted."),
 ], size=15, gap=12)
+
+# 4b Mechanisms
+sl = slide("Four mechanisms keep the discount in place, and the promoter group sets all of them",
+           "Elaboration of the discount: (1) no control premium because the control block is not for sale; (2) a cheaper direct route since CIFC is listed; (3) cash leakage, Rs 74.6 Cr against Rs 2,289 Cr share of profit; (4) dilution decided by the promoter group, e.g. the FY28E QIP. Closing the gap needs a merger or swap, or a higher payout; none is announced.")
+mech = [("Nil", "No control premium", "CFHL's CIFC stake is part of the promoter group's control block. It is not for sale, so no takeover premium reaches CFHL minorities, who can neither sell nor steer it."),
+        (f"Rs {SO['B36'].value:.2f}", "A cheaper direct route", "CIFC is listed. Re 1 of CIFC stake costs Rs 0.41 through CFHL; the gap is the price of an extra layer with no vote in CIFC."),
+        (f"{LT['C22'].value*100:.0f}%", "Cash stays inside CIFC", f"CFHL receives a flat Rs 74.6 Cr a year against its Rs {fmt(LT['C8'].value)} Cr share of profit, a yield of about 0.3% on market cap. The promoter group sets the payout."),
+        (f"{LT['C6'].value*100:.1f} to {LT['G6'].value*100:.1f}%", "Dilution is not CFHL's call", "The CIFC forecast includes a Rs 5,000 Cr QIP in FY28E that CFHL does not subscribe to, so its stake falls over FY26A-FY30E.")]
+for i, (big, h, b) in enumerate(mech):
+    x, y = 0.6 + (i % 2) * 6.15, 1.55 + (i // 2) * 2.55
+    box(sl, x, y, 5.95, 2.35, LIGHT, MSO_SHAPE.ROUNDED_RECTANGLE).adjustments[0] = 0.06
+    text(sl, x + 0.3, y + 0.2, 2.3, 0.8, big, size=26, bold=True, font=HEAD, color=TEAL, anchor=MSO_ANCHOR.MIDDLE)
+    text(sl, x + 2.7, y + 0.2, 3.0, 0.8, h, size=17, bold=True, font=HEAD, color=NAVY, anchor=MSO_ANCHOR.MIDDLE)
+    text(sl, x + 0.3, y + 1.15, 5.4, 1.1, b, size=14, color=INK)
+text(sl, 0.6, 6.65, 12.1, 0.3, "What would close the gap: a merger or swap collapsing the holding layer, or a higher CIFC payout. Neither is announced.", size=14, bold=True, color=NAVY)
 
 # 5 Earnings
 sl = slide("CIFC supplies 94-99% of profit, and attributable PAT more than doubles by FY30E",
