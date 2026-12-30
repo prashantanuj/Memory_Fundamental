@@ -382,5 +382,10 @@ bullets(sl, 0.6, 1.5, 12.1, 5.2, [
     ("Status.", "Unrated. This material is for institutional discussion, is not a recommendation to buy or sell, and should be read with the accompanying holdco model and report."),
 ], size=15, gap=14)
 
+import sys; sys.path.insert(0, D)
+import deck_notes
+_n = deck_notes.notes(wb)
+assert len(_n) == len(prs.slides), (len(_n), len(prs.slides))
+for _sl, _t in zip(prs.slides, _n): _sl.notes_slide.notes_text_frame.text = _t
 out = D + r"\Cholamandalam Financial Holdings - Institutional Deck.pptx"
 prs.save(out); print("saved", out)
