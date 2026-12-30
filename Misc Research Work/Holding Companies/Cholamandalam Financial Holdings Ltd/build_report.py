@@ -16,7 +16,7 @@ NAVY = "#1F3864"; TEAL = "#2E75B6"; GREY = "#7F7F7F"; AMB = "#C55A11"
 
 # ---------- charts
 fig, ax = plt.subplots(figsize=(7.2, 3.3), dpi=200)
-labs = ["CFHL market\ncap", "CIFC stake\nat CIFC CMP", "SOTP value (CIFC at CMP,\nChola MS at 1.8x P/B)", "SOTP value (base multiples)", "Fair value\n(50% discount)"]
+labs = ["CFHL market\ncap", "CIFC stake\nat CIFC CMP", "SOTP value (CIFC at CMP,\nChola MS at 1.8x P/B)", "SOTP value (base multiples,\nnet of QIP funding)", "Fair value\n(50% discount)"]
 mc = v(S, "B34"); cifc = v(S, "B35"); nav_mkt = v(S, "E24"); nav_b = v(S, "C24"); fvm = v(S, "C27") * v(I, "B6")
 vals = [mc, cifc, nav_mkt, nav_b, fvm]
 cols = [AMB, TEAL, TEAL, NAVY, "#548235"]
@@ -108,7 +108,7 @@ T([["Key data", "", "", ""],
    ["Base fair value (50% discount)", f"Rs {f0(fv_b)}  ({ups*100:+.0f}%)", "Bear / Bull", f"Rs {f0(fv_bear)} / Rs {f0(fv_bull)}"],
    ["SOTP value per share (base)", f"Rs {f0(nav_ps)}", "Discount to SOTP value at market", pc(disc_mkt)],
    ["FY26A / FY28E attributable EPS", f"Rs {f0(v(LT,'C18'))} / Rs {f0(v(LT,'E18'))}", "P/B on look-through BVPS FY27E", f"{f2(v(LT,'D40'))}x"],
-   ["CIFC share of base SOTP value", pc(v(S,'C9')/v(S,'C24')), "CFHL DPS FY26 (final)", "Rs 1.30 (0.09% yield)"]], widths=[5.2, 4.3, 4.6, 3.4], bold_rows=())
+   ["CIFC share of base SOTP value", pc(v(S,'C9')/(v(S,'C24')+v(I,'B29'))), "CFHL DPS FY26 (final)", "Rs 1.30 (0.09% yield)"]], widths=[5.2, 4.3, 4.6, 3.4], bold_rows=())
 
 H("1. Investment view")
 Pg(f"CFHL is a pass-through for two Murugappa group financial businesses: a 43.75% stake in Cholamandalam Investment & Finance (CIFC, listed, Rs {f0(v(I,'B4')*v(I,'B7'))} Cr at market) and 60% of Cholamandalam MS General Insurance (unlisted, JV with Mitsui Sumitomo). At Rs {cmp_h:,.0f} the company is worth Rs {f0(v(S,'B34'))} Cr in the market, which is {pc(v(S,'B36'))} of the value of the CIFC stake alone. H1FY27 profit attributable to CFHL shareholders was Rs 1,449 Cr, up 28%, even though the insurer made only Rs 8 Cr. After valuing the insurer at 1.8x book and the small holdings at book, the market discount to SOTP value is {pc(disc_mkt)}.", "What we think.")
@@ -123,8 +123,8 @@ T([["Holding", "Stake", "Cost (Rs Cr)", "Value at base (Rs Cr)", "How valued"],
    ["Chola MS General Insurance (unlisted)", "60.0%", "265.2", f0(v(S, "C15")), "1.8x P/B on FY27E net worth"],
    ["Chola MS Risk Services (JV)", "49.5%", "1.0", f1(v(S, "C18")), "Share of net worth"],
    ["Strategic equity (Carborundum, Kartik, Murugappa Mgmt)", "-", "17.3 (FV)", f1(v(S, "C19")), "Fair value"],
-   ["Parent cash & bank less liabilities", "-", "-", f1(v(S, "C20")), "Book"],
-   ["Net asset value", "", "", f0(v(S, "C24")), ""]], widths=[6.4, 1.6, 2.2, 3.0, 4.6], bold_rows=(6,))
+   ["Parent cash & bank less liabilities, less QIP take-up funding", "-", "-", f1(v(S, "C20")), "Book; Rs ~2,190 Cr borrowed"],
+   ["SOTP value", "", "", f0(v(S, "C24")), ""]], widths=[6.4, 1.6, 2.2, 3.0, 4.6], bold_rows=(6,))
 Pg("CIFC is treated as a subsidiary for consolidation because CFHL has de-facto control under Ind AS 110, even though it holds under half of the shares. That is why consolidated profit of Rs 5,485 Cr dwarfs what belongs to CFHL shareholders (Rs 2,441 Cr); non-controlling interests take 55%. For valuation we use the shareholder-attributable numbers, and the stake cost of the subsidiaries is netted out of the parent's own equity so that nothing is counted twice (the parent residual is Rs 123.5 Cr).")
 
 H("3. The parent: a small cheque book")
@@ -136,7 +136,7 @@ T([["Rs Cr", "FY25A", "FY26A", "FY27E", "FY28E", "FY29E", "FY30E"],
    ["Payout, % of parent PAT"] + [pc(v(P, f"{c}22")) for c in "BCDEFG"],
    ["Cash & bank"] + [f0(v(P, f"{c}30")) for c in "BCDEFG"]], widths=[5.2, 2, 2, 2, 2, 2, 2])
 src("Source: CFHL FY26 annual report (p110-113, p120); FY27E-30E our estimates. FY26A PAT Rs 70.41 Cr; EPS Rs 3.75.")
-Pg("The parent's income is 83% dividends from CIFC, which does not move because CIFC has paid Rs 2 per share every year since FY2013. The parent therefore has no operating leverage: the PAT grows from Rs 70 Cr to about Rs 79 Cr by FY30E, only through interest on retained cash. CFHL pays out about a third of that, so cash builds to ~Rs 310 Cr by FY30E. That is small against Rs 64,000 Cr of stake value. A larger CIFC dividend is the quickest way to re-rate the parent; every extra Re 1 per CIFC share is Rs 37 Cr of cash to CFHL (+50% on today's parent income).")
+Pg(f"The parent's income is {pc(v(P,'C17'))} dividends from CIFC, which does not move because CIFC has paid Rs 2 per share every year since FY2013. The parent has no operating leverage, and holding the CIFC stake constant through the QIP changes its profile: CFHL is assumed to borrow about Rs {f0(v(I,'B29'))} Cr at {v(I,'B30')*100:.1f}% for its pro-rata share, a finance cost of about Rs {f0(v(P,'E18'))} Cr a year against Rs 75 Cr of dividends. Parent PAT therefore turns negative from FY28E (Rs {f0(v(P,'E14'))} Cr) and parent cash runs out in FY28E, so the take-up would need further funding or a larger CIFC dividend. Every extra Re 1 per CIFC share is Rs 37 Cr of cash to CFHL.")
 
 H("4. CIFC: the engine (95% of SOTP value)")
 T([["CIFC, Rs Cr", "FY26A", "FY27E", "FY28E", "FY29E", "FY30E"],
@@ -148,7 +148,7 @@ T([["CIFC, Rs Cr", "FY26A", "FY27E", "FY28E", "FY29E", "FY30E"],
    ["CFHL share of PAT"] + [f0(v(CF, f"{c}19")) for c in "CDEFG"]], widths=[5.2, 2.4, 2.4, 2.4, 2.4, 2.4])
 src("Source: in-house CIFC model re-based 25-Nov-2026 to H1FY27 results and the Q2FY27 call.")
 B("Chola (CIFC) guided FY27 AUM growth of 22-23% and credit cost near 1.5%, and delivered H1FY27 PAT of Rs 3,284 Cr (+43%). Our FY27E PAT is Rs 6,991 Cr (+34%).", "Earnings: ")
-B("The model assumes a Rs 5,000 Cr QIP in FY28E and holds CFHL's stake constant at 43.75%, which means CFHL takes its pro-rata share (about Rs 2,190 Cr). CFHL has only Rs 110 Cr of cash, so that outlay is unfunded and is not deducted.", "Stake held constant: ")
+B("CIFC's Rs 5,000 Cr QIP (Rs 3,000 Cr equity plus Rs 2,000 Cr convertible debentures) was approved by shareholders in December 2026 and, per press reports, allotted that month; we have not seen the exchange filing. We hold CFHL's stake constant at 43.75%, so CFHL is assumed to take its pro-rata share of about Rs 2,190 Cr, funded by borrowing at 8.5%. The amount is deducted from SOTP value and its interest is charged to the parent. CFHL's participation is not confirmed; our in-house CIFC forecasts still show an all-equity raise in FY28E.", "QIP and stake: ")
 B("CIFC's capital adequacy was 19.21% at Mar-26 and 20.62% at Sep-26 against a 15% minimum; the stake is only worth what CIFC's growth can fund, so equity raises are a feature of the story rather than a risk.", "Capital: ")
 
 H("5. Chola MS: the drag, and the option")
@@ -159,7 +159,7 @@ T([["Chola MS, Rs Cr", "FY25A", "FY26A", "FY27E", "FY28E", "FY29E", "FY30E"],
    ["PAT"] + ["n.a."] + [f0(v(CM, f"{c}15")) for c in "CDEFG"],
    ["Net worth"] + ["n.a."] + [f0(v(CM, f"{c}16")) for c in "CDEFG"]], widths=[4.6, 2.1, 2.1, 2.1, 2.1, 2.1, 2.1])
 src("Source: FY25-26 from CFHL annual report (Ind AS basis for consolidation); FY27E-30E our estimates. FY25 PAT not disclosed in the filing we hold.")
-Pg(f"FY26 PBT roughly halved to Rs 342 Cr from Rs 650 Cr (PAT Rs 253 Cr) as the combined ratio went from 110.0% to 115.2%, on a motor own-damage loss ratio that moved from 71-73% to over 80%. FY27 has started worse. Q1FY27 PAT was Rs 128 Cr, but Q2 was a post-tax loss of Rs 120 Cr on NATCAT events and elevated motor claims, leaving H1 PAT at Rs 8 Cr against Rs 165 Cr a year ago, on gross premium up 6% to Rs 4,618 Cr. The investment book was flat at Rs 18,937 Cr. We assume a modest H2 (PBT Rs 60 Cr), which gives FY27E PAT of Rs {f0(v(CM,'D15'))} Cr, then a recovery to a 115.0% combined ratio in FY28E and 110.5% by FY30E. The insurer adds about 4-6% of attributable profit in FY28E-30E, and the 60% stake is worth Rs {f0(v(S,'C15'))} Cr, {pc(v(S,'C15')/v(S,'C24'))} of SOTP value. A one-turn change in the P/B multiple moves fair value by only about Rs 50 a share, so this is a small input to the valuation. It matters more to sentiment: IFRS adoption (now due 1-Apr-2027) and the shift to risk-based capital will tell investors whether the insurer needs capital or can start paying out.", "")
+Pg(f"FY26 PBT roughly halved to Rs 342 Cr from Rs 650 Cr (PAT Rs 253 Cr) as the combined ratio went from 110.0% to 115.2%, on a motor own-damage loss ratio that moved from 71-73% to over 80%. FY27 has started worse. Q1FY27 PAT was Rs 128 Cr, but Q2 was a post-tax loss of Rs 120 Cr on NATCAT events and elevated motor claims, leaving H1 PAT at Rs 8 Cr against Rs 165 Cr a year ago, on gross premium up 6% to Rs 4,618 Cr. The investment book was flat at Rs 18,937 Cr. We assume a modest H2 (PBT Rs 60 Cr), which gives FY27E PAT of Rs {f0(v(CM,'D15'))} Cr, then a recovery to a 115.0% combined ratio in FY28E and 110.5% by FY30E. The insurer adds about 4-6% of attributable profit in FY28E-30E, and the 60% stake is worth Rs {f0(v(S,'C15'))} Cr, {pc(v(S,'C15')/(v(S,'C24')+v(I,'B29')))} of SOTP value. A one-turn change in the P/B multiple moves fair value by only about Rs 50 a share, so this is a small input to the valuation. It matters more to sentiment: IFRS adoption (now due 1-Apr-2027) and the shift to risk-based capital will tell investors whether the insurer needs capital or can start paying out.", "")
 
 H("6. Look-through earnings and book")
 doc.add_picture(os.path.join(D, "chart_pat.png"), width=Cm(15.5))
@@ -210,6 +210,6 @@ H("10. Data gaps and assumptions")
 B("Prices are public quotes, five days apart (CFHL 17-Dec, CIFC 22-Dec). Refresh both on one day in Inputs!B4:B5; the model recalculates.")
 B("CFHL's Q1FY27 and Q2FY27 result filings from BSE (14-Aug and 6-Nov-2026) are now in the model and saved in Source Data. The two profit figures seen in the press are the same result: Rs 1,520 Cr is total consolidated PAT and Rs 642.6 Cr is the share attributable to CFHL shareholders (the rest is non-controlling interest).")
 B("Chola MS H2FY27E (PBT Rs 60 Cr) and FY28E-30E, the Chola MS multiple, the 3.8x CIFC multiple and the 50% discount are judgement inputs (yellow cells in the model). The insurer's FY25 PAT is not available from the filings we hold.")
-B("The CIFC forecast comes from the in-house CIFC model and includes a Rs 5,000 Cr FY28E QIP; CFHL's stake is held constant at 43.75%, so its pro-rata take-up (about Rs 2,190 Cr) is assumed but not funded or deducted.")
+B("The CIFC forecast comes from the in-house CIFC model and includes an all-equity Rs 5,000 Cr QIP in FY28E, whereas the announced raise is Rs 3,000 Cr equity plus Rs 2,000 Cr CCDs allotted in December 2026. CFHL's stake is held constant at 43.75%, so its pro-rata take-up (about Rs 2,190 Cr) is assumed to be debt-funded; its participation is not confirmed.")
 doc.save(os.path.join(D, "Cholamandalam Financial Holdings Ltd - Holdco Report.docx"))
 print("ok")

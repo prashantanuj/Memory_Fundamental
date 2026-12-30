@@ -132,9 +132,17 @@ for r, lab, val, fm, note, j in rows:
 wi["A3"] = "Market data"; wi["A3"].font = BOLD
 wi["A15"] = "Valuation judgements"; wi["A15"].font = BOLD
 wi["A19"] = "Parent and Chola MS drivers"; wi["A19"].font = BOLD
-wi["A29"] = ("Prices come from public quote pages and are NOT same-day; the CFHL and CIFC prices are 5 days apart. "
+wi["A32"] = ("Prices come from public quote pages and are NOT same-day; the CFHL and CIFC prices are 5 days apart. "
              "Refresh B4/B5 together before using the discount outputs.")
-wi["A29"].font = Font(italic=True, color="C00000")
+wi["A32"].font = Font(italic=True, color="C00000")
+wi["A27"].value = wi["A27"].value
+for _r, _lab, _val, _fm, _note in [
+    (28, "CIFC QIP announced (Rs Cr): Rs 3,000 Cr equity + Rs 2,000 Cr CCDs", 5000, "#,##0", "Board 28-Oct-2026 (enabling), shareholders approved by postal ballot (e-voting closed 9-Dec-2026), issue 21-24 Dec, allotment reported ~26-Dec-2026 (press reports; exchange filing not yet seen). In-house CIFC forecasts still show an all-equity raise in FY28E - timing and mix differ."),
+    (29, "CFHL pro-rata take-up of the QIP (Rs Cr)", "='Chola Fin'!C16*B28", "#,##0.0", "Stake held constant at 43.75% => CFHL funds its share of Rs 5,000 Cr (about Rs 2,190 Cr). Assumed debt-funded (CFHL has Rs 110 Cr cash); deducted in SOTP value and interest charged in Parent P&L. Whether CFHL actually participates is not confirmed."),
+    (30, "Cost of borrowing to fund the take-up (pre-tax)", 0.085, "0.0%", "Judgement: AAA-rated group NBFC-type funding cost, 8.0-9.0%. Charged for 0.25 year in FY27E (allotment late Dec-2026), full year after.")]:
+    wi.cell(_r, 1, _lab); _c = wi.cell(_r, 2, _val); _c.number_format = _fm
+    if not isinstance(_val, str): _c.font = BLUE; _c.fill = INP
+    wi.cell(_r, 3, _note).font = Font(italic=True, color="595959", size=9)
 
 # ------------------------------------------------------------------ Chola Fin (investee)
 wc = sheet("Chola Fin", "INVESTEE 1 - CHOLAMANDALAM INVESTMENT & FINANCE CO (CIFC) - values from the CIFC house model (25-Nov-2026 re-base)", {"I": 70})
@@ -158,7 +166,7 @@ put(wc, 12, "ROE on average net worth (%)", [None] + f("={c}4/AVERAGE({p}5,{c}5)
 sec(wc, 14, "CFHL's stake")
 put(wc, 15, "CFHL shares held (Cr)", ["=Inputs!$B$7"] * 6)
 put(wc, 16, "CFHL stake in CIFC (%) - period-end", f("={c}15/{c}6")[:2] + ["=$C$16"] * 4, fmt="0.00%",
-    note="43.75% FY26A (43.76% in AOC-1), held CONSTANT in FY27E-FY30E by assumption (pro-rata take-up of the FY28E QIP; the ~Rs 2,190 Cr outlay is not funded or deducted).")
+    note="43.75% FY26A (43.76% in AOC-1), held CONSTANT in FY27E-FY30E: CFHL assumed to take its pro-rata share of the announced Rs 5,000 Cr QIP (Inputs!B29, about Rs 2,190 Cr), debt-funded - see Parent rows 18, 27, 32.")
 put(wc, 21, "CIFC shares attributable at the stake (Cr) - valuation basis", f("={c}16*{c}6"), fmt="#,##0.0000", note="Stake x period-end shares. Used on SOTP for the CIFC stake value; dividend row 17 stays on the 37.29 Cr shares actually held.")
 put(wc, 17, "Dividend received by CFHL", f("={c}15*{c}7"), note="Shares held x DPS. FY26A = Rs 74.58 Cr (ties AR26 dividend income Rs 74.88 Cr incl. ~0.30 other).")
 put(wc, 18, "CFHL share of CIFC net worth", f("={c}16*{c}5"))
@@ -221,8 +229,9 @@ put(wp, 8, "Interest income on bank deposits", [1.32, 4.91, "=C30*Inputs!$B$20",
 put(wp, 9, "Service income", [10.0, 10.0] + ["=Inputs!$B$21"] * 4)
 put(wp, 10, "Total income", f("=SUM({c}5:{c}9)"), bold=True, note="FY25A 86.20 / FY26A 89.79 tie AR26 p111.")
 put(wp, 11, "Operating expenses", [3.63, 3.89, "=C11*(1+Inputs!$B$23)", "=D11*(1+Inputs!$B$23)", "=E11*(1+Inputs!$B$23)", "=F11*(1+Inputs!$B$23)"])
-put(wp, 12, "Profit before tax", f("={c}10-{c}11"), bold=True)
-put(wp, 13, "Tax", [18.17, 15.49] + f("={c}12*Inputs!$B$24", cols="DEFG"))
+put(wp, 12, "Profit before tax", f("={c}10-{c}11")[:2] + f("={c}10-{c}11-{c}18", cols="DEFG"), bold=True)
+put(wp, 18, "Finance cost on QIP take-up funding (deducted in PBT)", [0, 0, "=Inputs!$B$29*Inputs!$B$30*0.25", "=Inputs!$B$29*Inputs!$B$30", "=Inputs!$B$29*Inputs!$B$30", "=Inputs!$B$29*Inputs!$B$30"], note="Debt-funded pro-rata subscription to CIFC QIP (Inputs B28:B30). FY27E = ~3 months. No tax shield assumed when PBT is negative.")
+put(wp, 13, "Tax", [18.17, 15.49] + f("=MAX(0,{c}12)*Inputs!$B$24", cols="DEFG"))
 put(wp, 14, "PAT", f("={c}12-{c}13"), bold=True, note="FY25A 64.40 / FY26A 70.41 tie AR26.")
 put(wp, 15, "EPS (Rs, 18.78 Cr sh)", f("={c}14/Inputs!$B$6"), note="FY26A 3.75 as reported.")
 put(wp, 16, "Parent PAT excluding subsidiary dividends (contribution to consolidation)", f("={c}14-{c}5-{c}6"))
@@ -234,12 +243,12 @@ put(wp, 22, "Payout (% of parent PAT)", f("={c}20*Inputs!$B$6/{c}14"), fmt="0.0%
 put(wp, 23, "Payout (% of look-through attributable PAT)", [None, "=C20*Inputs!$B$6/'Look-through'!C16"] + f("={c}20*Inputs!$B$6/'Look-through'!{c}16", cols="DEFG"), fmt="0.00%")
 put(wp, 24, "Dividend yield on CMP", f("={c}20/Inputs!$B$5"), fmt="0.00%")
 sec(wp, 26, "Balance sheet (cost basis for subsidiaries)")
-put(wp, 27, "Investments in subsidiaries / JV at cost", [1276.14] * 6, note="Note 5 (p120): 1,009.91 + 265.24 + 0.99.")
+put(wp, 27, "Investments in subsidiaries / JV at cost", [1276.14, 1276.14] + ["=1276.14+Inputs!$B$29"] * 4, note="Note 5 (p120): 1,009.91 + 265.24 + 0.99.")
 put(wp, 28, "Strategic FVTOCI investments", [14.58, 17.32, 17.32, 17.32, 17.32, 17.32], note="FY25A: 1,290.72 - 1,276.14 = 14.58.")
 put(wp, 29, "Other assets / intangibles", [0.18] * 6)
 put(wp, 30, "Cash & bank balances (incl. deposits)", [64.55, 110.57] + ["=C30+D14-D21", "=D30+E14-E21", "=E30+F14-F21", "=F30+G14-G21"], note="Balancing: cash builds by PAT less dividends paid.")
 put(wp, 31, "Total assets", f("=SUM({c}27:{c}30)"), bold=True, note="FY25A 1,355.45 / FY26A 1,404.21 tie AR26 p110.")
-put(wp, 32, "Liabilities", [4.14, 4.53, 4.53, 4.53, 4.53, 4.53])
+put(wp, 32, "Liabilities (incl. borrowing for QIP take-up from FY27E)", [4.14, 4.53] + ["=4.53+Inputs!$B$29"] * 4)
 put(wp, 33, "Equity", [1351.31, 1399.68, "=C33+D14-D21", "=D33+E14-E21", "=E33+F14-F21", "=F33+G14-G21"], bold=True)
 put(wp, 34, "Check (assets - liabilities - equity)", f("={c}31-{c}32-{c}33"), note="Must be ~0.00 (FY25A/FY26A reported balance; forecast by construction).")
 put(wp, 35, "Parent equity net of cost of subsidiaries (residual 'standalone' bucket)", f("={c}33-{c}27"), note="Netting rule: investee carrying values are valued in their own SOTP lines, so only this residual enters SOTP value. FY26A Rs 123.5 Cr.")
@@ -311,10 +320,10 @@ put_s(15, "CFHL share (60%)", ["=B14*Inputs!$B$10", "=C14*Inputs!$B$10", "=D14*I
 sec(wsx, 17, "3. Other holdings and parent residual (netted for investee carrying cost)")
 put_s(18, "Cholamandalam MS Risk Services (49.5%) at net worth", ["=Inputs!$B$11"] * 4)
 put_s(19, "Strategic FVTOCI investments", ["=Inputs!$B$12"] * 4)
-put_s(20, "Parent cash & bank less liabilities (FY26A)", ["=Parent!C30-Parent!C32"] * 4, note="Rs 110.57 Cr cash/deposits less Rs 4.53 Cr liabilities; subsidiary cost excluded to avoid double count.")
+put_s(20, "Parent cash & bank less liabilities (FY26A), less QIP take-up funding", ["=Parent!C30-Parent!C32-Inputs!$B$29"] * 3 + ["=Parent!C30-Parent!C32"], note="Rs 110.57 Cr cash less Rs 4.53 Cr liabilities, less Rs ~2,190 Cr borrowed for the pro-rata QIP take-up (bear/base/bull). Market column excludes it (current shares only).")
 put_s(21, "Total other", ["=SUM(B18:B20)", "=SUM(C18:C20)", "=SUM(D18:D20)", "=SUM(E18:E20)"], bold=True)
 sec(wsx, 23, "4. SOTP value, discount and fair value")
-put_s(24, "Gross SOTP value", ["=B9+B15+B21", "=C9+C15+C21", "=D9+D15+D21", "=E9+E15+E21"], bold=True)
+put_s(24, "SOTP value (net of QIP take-up funding)", ["=B9+B15+B21", "=C9+C15+C21", "=D9+D15+D21", "=E9+E15+E21"], bold=True)
 put_s(25, "SOTP value per CFHL share (Rs)", ["=B24/Inputs!$B$6", "=C24/Inputs!$B$6", "=D24/Inputs!$B$6", "=E24/Inputs!$B$6"], bold=True)
 put_s(26, "Holding-company discount", [0.60, "=Inputs!B18", 0.40, "=1-Inputs!B5/E25"], fmt="0.0%", note="Market column = discount implied by CMP (CIFC at market, Chola MS at base P/B).")
 put_s(27, "Fair value per CFHL share (Rs)", ["=B25*(1-B26)", "=C25*(1-C26)", "=D25*(1-D26)", "=Inputs!B5"], bold=True)
@@ -490,8 +499,8 @@ val = [(19, "CFHL CMP (Rs)", "=Inputs!B5", "#,##0.0"),
        (22, "Base holding discount assumed", "=Inputs!B18", "0%"),
        (23, "Fair value per share - Bear / Base / Bull (Rs)", "=SOTP!B27", "#,##0"),
        (24, "Upside to CMP - Base", "=SOTP!C29", "0.0%"),
-       (25, "CIFC stake as % of base SOTP value", "=SOTP!C9/SOTP!C24", "0.0%"),
-       (26, "Chola MS stake as % of base SOTP value", "=SOTP!C15/SOTP!C24", "0.0%")]
+       (25, "CIFC stake as % of base SOTP value", "=SOTP!C9/(SOTP!C24+Inputs!B29)", "0.0%"),
+       (26, "Chola MS stake as % of base SOTP value", "=SOTP!C15/(SOTP!C24+Inputs!B29)", "0.0%")]
 for r, lab, fm_, nf in val:
     wsm.cell(r, 1, lab)
     c = wsm.cell(r, 2, fm_); c.number_format = nf

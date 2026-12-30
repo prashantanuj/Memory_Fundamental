@@ -151,7 +151,7 @@ for i, (b, l) in enumerate([(f"{disc_mkt*100:.0f}%", "Discount to SOTP value at 
 bullets(sl, 0.6, 3.45, 12.1, 3.4, [
     ("Pure-play access.", "96% of SOTP value is the 43.75% stake in Cholamandalam Investment & Finance (CIFC), consolidated under Ind AS 110. The other 4% is Chola MS General Insurance (60%)."),
     ("Earnings compound fast.", f"Look-through attributable PAT rises from Rs {fmt(lt(16)[0])} Cr (FY26A) to Rs {fmt(lt(16)[2])} Cr (FY28E), a {((lt(16)[2]/lt(16)[0])**0.5-1)*100:.0f}% two-year CAGR. EPS reaches Rs {lt(18)[2]:.0f} in FY28E."),
-    ("The discount is the idea.", "Even a 50% holding discount, wider than most Indian holdcos, gives Rs 2,148. Each 5 points of discount moves value by about Rs 215 per share."),
+    ("The discount is the idea.", "Even a 50% holding discount, wider than most Indian holdcos, gives Rs 2,090. Each 5 points of discount moves value by about Rs 209 per share. That deducts about Rs 2,190 Cr borrowed to keep the 43.75% stake through CIFC's Rs 5,000 Cr QIP."),
     ("Risk is asymmetric.", f"Bear case (3.0x P/ABV on CIFC, 60% discount) is Rs {fmt(fv_bear)}, only {abs(fv_bear/cmp_-1)*100:.0f}% below CMP. Bull is Rs {fmt(fv_bull)}."),
 ], size=16, gap=12)
 
@@ -211,7 +211,7 @@ for i, (big, h, b) in enumerate(mech):
 text(sl, 0.6, 6.65, 12.1, 0.3, "What would close the gap: a merger or swap collapsing the holding layer, or a higher CIFC payout. Neither is announced.", size=14, bold=True, color=NAVY)
 
 # 5 Earnings
-sl = slide("CIFC supplies 94-99% of profit, and attributable PAT more than doubles by FY30E",
+sl = slide("CIFC supplies nearly all of the profit, and attributable PAT more than doubles by FY30E",
            "Attributable PAT bridge: CFHL share of CIFC profit, plus 60% of Chola MS, plus parent contribution net of eliminated dividends. FY26A ties to reported Rs 2,441.29 Cr.")
 cd = CategoryChartData(); cd.categories = yrs
 cd.add_series("Share of CIFC profit", [round(v) for v in lt(8)])
@@ -223,7 +223,7 @@ for s, c in zip(ch.plots[0].series, [TEAL, AMBER, GREY]): s.format.fill.solid();
 s0 = ch.plots[0].series[0]; s0.data_labels.show_value = True; s0.data_labels.number_format = '#,##0'
 s0.data_labels.number_format_is_linked = False; s0.data_labels.font.color.rgb = rgb(WHITE); s0.data_labels.font.size = Pt(12)
 s0.data_labels.position = XL_LABEL_POSITION.CENTER
-ch.value_axis.tick_labels.number_format = '#,##0'; ch.value_axis.tick_labels.number_format_is_linked = False; ch.value_axis.minimum_scale = 0
+ch.value_axis.tick_labels.number_format = '#,##0'; ch.value_axis.tick_labels.number_format_is_linked = False
 ch.has_title = True; ch.chart_title.text_frame.text = "Attributable PAT, Rs Crore"; ch.chart_title.text_frame.paragraphs[0].runs[0].font.size = Pt(12)
 rows = [["Rs Crore", "FY26A", "FY27E", "FY28E", "FY30E"],
         ["Attributable PAT"] + [fmt(lt(16)[i]) for i in (0, 1, 2, 4)],
@@ -236,7 +236,7 @@ text(sl, 8.5, 4.5, 4.25, 2.3, [[("FY27E dip in Chola MS: ", {"bold": True, "colo
 # 6 CIFC engine
 cifc = lt(5)
 sl = slide("CIFC's profit is the engine: Rs 5,220 Cr in FY26A to Rs 12,887 Cr in FY30E",
-           "CIFC forecasts come from the in-house CIFC model re-based on 25-Nov-2026. CFHL's stake is held constant at 43.75% through the FY28E QIP, so look-through growth tracks CIFC growth.")
+           "CIFC forecasts come from the in-house CIFC model re-based on 25-Nov-2026. CFHL's stake is held constant at 43.75% through CIFC's QIP (about Rs 2,190 Cr pro-rata, debt-funded, deducted in SOTP value).")
 cd = CategoryChartData(); cd.categories = yrs; cd.add_series("CIFC standalone PAT", [round(v) for v in cifc])
 gf = sl.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.5), Inches(7.4), Inches(5.3), cd); ch = gf.chart
 style_chart(ch); p = ch.plots[0]; p.gap_width = 55; p.has_data_labels = True
@@ -272,7 +272,7 @@ bullets(sl, 7.8, 1.6, 4.9, 5.2, [
 ], size=15, gap=11)
 
 # 8 SOTP table
-sl = slide("Sum-of-the-parts gives SOTP value of Rs 4,296 per share; a 50% discount yields Rs 2,148",
+sl = slide("Sum-of-the-parts gives SOTP value of Rs 4,180 per share; a 50% discount yields Rs 2,090",
            "SOTP: CIFC stake on FY28E ABV at 3.0x/3.8x/4.5x; Chola MS 60% at 1.0x/1.8x/2.8x FY27E net worth; other holdings at book; holding discount 60/50/40%. Investee carrying cost is netted from the parent to avoid double counting.")
 g = lambda r, c: SO[f"{c}{r}"].value
 rows = [["Rs Crore unless stated", "Bear", "Base", "Bull"],
@@ -280,7 +280,7 @@ rows = [["Rs Crore unless stated", "Bear", "Base", "Bull"],
         ["Value of CIFC stake"] + [fmt(g(9, c)) for c in "BCD"],
         ["Chola MS P/B on FY27E net worth (x)"] + [f"{g(13,c):.1f}x" for c in "BCD"],
         ["Value of 60% Chola MS stake"] + [fmt(g(15, c)) for c in "BCD"],
-        ["Other holdings and parent cash"] + [fmt(g(21, c)) for c in "BCD"],
+        ["Other holdings, less QIP take-up funding"] + [fmt(g(21, c)) for c in "BCD"],
         ["SOTP value"] + [fmt(g(24, c)) for c in "BCD"],
         ["SOTP value per share (Rs)"] + [fmt(g(25, c)) for c in "BCD"],
         ["Holding-company discount"] + [f"{g(26,c)*100:.0f}%" for c in "BCD"],
@@ -306,16 +306,16 @@ for i, r in enumerate(range(43, 49), start=1):
         elif v >= cmp_ * 1.5: hl[(i, j)] = ("CFE8E5", INK)
 table(sl, 0.6, 1.6, 7.9, rows, [2.4, 1.1, 1.1, 1.1, 1.1, 1.1], rowh=0.55, size=15, hl_cells=hl)
 bullets(sl, 9.0, 1.6, 3.7, 5, [
-    ("Navy cell:", "base case, Rs 2,148."),
+    ("Navy cell:", "base case, Rs 2,090."),
     ("Teal cells:", "50% or more above CMP."),
     ("Red cells:", "below CMP of Rs 1,401, only at a 60% discount with CIFC at 3.0x."),
-    ("Rule of thumb:", "5 points of discount is about Rs 215; 0.4x of CIFC P/ABV is about Rs 216."),
+    ("Rule of thumb:", "5 points of discount is about Rs 209; 0.4x of CIFC P/ABV is about Rs 216."),
 ], size=15, gap=12)
 
 # 10 Trajectory
 nt = [SO[f"{c}64"].value for c in "BCDEF"]; fvt = [SO[f"{c}65"].value for c in "BCDEF"]
-sl = slide("SOTP value per share compounds at 25% a year, so the fair value moves up even if the discount stays",
-           "SOTP value per share at base multiples applied to each year's ABV. Fair value at base 50% discount. SOTP value CAGR FY26A-FY30E is 25%. Illustrates compounding, not a price target for each year.")
+sl = slide("SOTP value per share compounds at 24% a year, so the fair value moves up even if the discount stays",
+           "SOTP value per share at base multiples applied to each year's ABV. Fair value at base 50% discount. SOTP value CAGR FY26A-FY30E is 24%. Illustrates compounding, not a price target for each year.")
 cd = CategoryChartData(); cd.categories = yrs
 cd.add_series("SOTP value per share", [round(v) for v in nt]); cd.add_series("Fair value at 50% discount", [round(v) for v in fvt])
 gf = sl.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.5), Inches(8.0), Inches(5.3), cd); ch = gf.chart
@@ -324,7 +324,7 @@ p.data_labels.number_format = '#,##0'; p.data_labels.number_format_is_linked = F
 p.data_labels.font.size = Pt(12)
 for s, c in zip(p.series, [NAVY, TEAL]): s.format.fill.solid(); s.format.fill.fore_color.rgb = rgb(c)
 ch.value_axis.visible = False; ch.value_axis.has_major_gridlines = False
-stat(sl, 9.0, 1.55, 3.7, 1.4, "25%", "SOTP value per share CAGR, FY26A-FY30E")
+stat(sl, 9.0, 1.55, 3.7, 1.4, "24%", "SOTP value per share CAGR, FY26A-FY30E")
 stat(sl, 9.0, 3.15, 3.7, 1.4, "Rs 1,401", "CMP is only 9% above FY26A fair value of Rs 1,286", bigc=RED, bigsize=32)
 text(sl, 9.0, 4.85, 3.7, 1.9, "At today's price, buyers pay roughly FY26A fair value for a business whose SOTP value is expected to be 2.4x larger by FY30E.", size=14, color=INK)
 
@@ -345,11 +345,11 @@ bullets(sl, 0.6, 5.1, 12.1, 1.8, [
 
 # 12 Risks
 sl = slide("Risks: the discount can persist, and Chola MS can disappoint",
-           "Key risks and what we do about them. The bear case of Rs 1,341 combines a 3.0x CIFC multiple with a 60% discount.")
-risks = [("Discount persists or widens", "Cash return is only Rs 74.6 Cr a year. At a 60% discount the base case value falls to Rs 1,719.", "Bear case Rs 1,341"),
+           "Key risks and what we do about them. The bear case of Rs 1,294 combines a 3.0x CIFC multiple with a 60% discount.")
+risks = [("Discount persists or widens", "Cash return is only Rs 74.6 Cr a year. At a 60% discount the base case value falls to Rs 1,672.", f"Bear case Rs {fmt(fv_bear)}"),
          ("CIFC de-rating", "SOTP value is 96% CIFC. Each 0.4x of P/ABV moves fair value by about Rs 216.", "Track CIFC asset quality and RoA"),
          ("Chola MS recovery slips", "FY27E PAT Rs 52 Cr rests on H2 PBT of Rs 60 Cr. A slower fix lowers FY28E-30E estimates.", "Stake is 4% of SOTP value"),
-         ("Stake and governance", "The model holds CFHL at 43.75% through the FY28E QIP. That needs about Rs 2,190 Cr of CFHL funding, against Rs 110 Cr of cash. Promoter control limits minority leverage.", "Not funded or deducted in the model")]
+         ("Stake and governance", "CIFC's Rs 5,000 Cr QIP is matched pro-rata: about Rs 2,190 Cr of CFHL borrowing at 8.5%, costing about Rs 186 Cr a year and turning parent PAT negative from FY28E.", "Participation not confirmed; deducted in SOTP")]
 for i, (h, b, mit) in enumerate(risks):
     x, y = 0.6 + (i % 2) * 6.15, 1.55 + (i // 2) * 2.6
     box(sl, x, y, 5.95, 2.4, LIGHT, MSO_SHAPE.ROUNDED_RECTANGLE).adjustments[0] = 0.06
@@ -361,7 +361,7 @@ for i, (h, b, mit) in enumerate(risks):
 
 # 13 Conclusion (dark)
 sl = slide("Investment case in brief", "Close: three points and the next steps. Rating is left open: the model assigns none.", dark=True)
-pts = [("1", "Quality at a discount", "CFHL gives look-through exposure to CIFC's earnings, growing at 22-27% a year, at 41% of the stake's value."),
+pts = [("1", "Quality at a discount", "CFHL gives look-through exposure to CIFC's earnings, growing at 23-26% a year, at 41% of the stake's value."),
        ("2", "Skewed outcomes", f"Base Rs {fmt(fv_b)} (+{(fv_b/cmp_-1)*100:.0f}%), bull Rs {fmt(fv_bull)}, bear Rs {fmt(fv_bear)} ({(fv_bear/cmp_-1)*100:.0f}%)."),
        ("3", "Patience required", "Returns come from SOTP value growth and discount narrowing, not dividends. Suited to a 12-24 month horizon.")]
 for i, (n, h, b) in enumerate(pts):
