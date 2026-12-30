@@ -157,8 +157,9 @@ put(wc, 11, "Book value per share (Rs)", f("={c}5/{c}6"))
 put(wc, 12, "ROE on average net worth (%)", [None] + f("={c}4/AVERAGE({p}5,{c}5)", skip=1)[1:], fmt="0.0%")
 sec(wc, 14, "CFHL's stake")
 put(wc, 15, "CFHL shares held (Cr)", ["=Inputs!$B$7"] * 6)
-put(wc, 16, "CFHL stake in CIFC (%) - period-end", f("={c}15/{c}6"), fmt="0.00%",
-    note="43.75% FY26A vs 43.76% in AOC-1. Dilutes to ~42.1% after the assumed FY28E QIP (CFHL assumed not to subscribe).")
+put(wc, 16, "CFHL stake in CIFC (%) - period-end", f("={c}15/{c}6")[:2] + ["=$C$16"] * 4, fmt="0.00%",
+    note="43.75% FY26A (43.76% in AOC-1), held CONSTANT in FY27E-FY30E by assumption (pro-rata take-up of the FY28E QIP; the ~Rs 2,190 Cr outlay is not funded or deducted).")
+put(wc, 21, "CIFC shares attributable at the stake (Cr) - valuation basis", f("={c}16*{c}6"), fmt="#,##0.0000", note="Stake x period-end shares. Used on SOTP for the CIFC stake value; dividend row 17 stays on the 37.29 Cr shares actually held.")
 put(wc, 17, "Dividend received by CFHL", f("={c}15*{c}7"), note="Shares held x DPS. FY26A = Rs 74.58 Cr (ties AR26 dividend income Rs 74.88 Cr incl. ~0.30 other).")
 put(wc, 18, "CFHL share of CIFC net worth", f("={c}16*{c}5"))
 put(wc, 19, "CFHL share of CIFC PAT (consolidated basis)", f("={c}16*{c}4*Inputs!$B$14"))
@@ -300,7 +301,7 @@ put_s = lambda r, lab, vals, fmt="#,##0.00", bold=False, note=None: (
 put_s(5, "CIFC FY28E adjusted book value per share (Rs)", ["='Chola Fin'!E9"] * 4)
 put_s(6, "Target P/ABV on FY28E ABV (x)", [3.0, "=Inputs!B16", 4.5, "=Inputs!B4/'Chola Fin'!E9"], fmt="0.00", note="Base links to Inputs!B16. Market column = CMP / FY28E ABV (3.3x), i.e. CIFC valued at CMP.")
 put_s(7, "CIFC value per share (Rs)", ["=B5*B6", "=C5*C6", "=D5*D6", "=E5*E6"])
-put_s(8, "CFHL shares held (Cr)", ["=Inputs!$B$7"] * 4, fmt="#,##0.0000")
+put_s(8, "CFHL shares held (Cr)", ["='Chola Fin'!$E$21"] * 3 + ["=Inputs!$B$7"], fmt="#,##0.0000", note="Bear/base/bull: constant 43.75% stake x FY28E shares (incl. QIP). Market column: shares held today.")
 put_s(9, "Value of CIFC stake", ["=B7*B8", "=C7*C8", "=D7*D8", "=E7*E8"], bold=True)
 sec(wsx, 11, "2. Cholamandalam MS General Insurance (60%) - unlisted")
 put_s(12, "Chola MS FY27E net worth", ["='Chola MS'!D16"] * 4)
@@ -338,7 +339,7 @@ for i, d in enumerate(discs):
     c = wsx.cell(43 + i, 1, d); c.number_format = "0%"; c.font = BOLD; c.alignment = Alignment(horizontal="right")
     for j, m in enumerate(mults):
         col = L(2 + j)
-        cell = wsx.cell(43 + i, 2 + j, f"=(('Chola Fin'!$E$9*{col}$42*Inputs!$B$7+$C$15+$C$21)/Inputs!$B$6)*(1-$A{43+i})")
+        cell = wsx.cell(43 + i, 2 + j, f"=(('Chola Fin'!$E$9*{col}$42*$C$8+$C$15+$C$21)/Inputs!$B$6)*(1-$A{43+i})")
         cell.number_format = "#,##0"
 sec(wsx, 50, "7. Sensitivity - fair value per share (Rs): Chola MS P/B (down) x discount (across), CIFC at base multiple")
 wsx.cell(51, 1, "Chola MS P/B \\ Discount").font = BOLD
@@ -355,7 +356,7 @@ sec(wsx, 58, "8. SOTP value per share trajectory at base multiples (CIFC at base
 for i, y in enumerate(YEARS[1:]):
     c = wsx.cell(59, 2 + i, y); c.font = WHITE; c.fill = HDR; c.alignment = Alignment(horizontal="center")
 wsx.cell(59, 1, "").fill = HDR
-traj = [(60, "CIFC stake value", lambda cc: f"='Chola Fin'!{cc}9*Inputs!$B$16*Inputs!$B$7"),
+traj = [(60, "CIFC stake value", lambda cc: f"='Chola Fin'!{cc}9*Inputs!$B$16*'Chola Fin'!{cc}21"),
         (61, "Chola MS stake value", lambda cc: f"='Chola MS'!{cc}16*Inputs!$B$17*Inputs!$B$10"),
         (62, "Other (cash, JV, strategic)", lambda cc: f"=Parent!{cc}30-Parent!{cc}32+Inputs!$B$11+Inputs!$B$12"),
         (63, "SOTP value", None), (64, "SOTP value per share (Rs)", None), (65, "Fair value per share at base discount (Rs)", None)]
@@ -385,7 +386,7 @@ wk = sheet("Holdco Peers", "HOLDING-COMPANY COMPARISON - structure and discount"
 for i, h in enumerate(["Holding company", "Main holdings", "Control", "Observed discount to SOTP value", "Status / comment"]):
     c = wk.cell(3, 1 + i, h); c.font = WHITE; c.fill = HDR
 peers = [
-    ("Cholamandalam Financial Holdings (CFHL)", "CIFC 43.75% (listed, ~97% of SOTP value); Chola MS 60% (unlisted); small JV/strategic", "De-facto control (Ind AS 110); CIC-ND-SI", "=SOTP!B38", "Computed on SOTP tab at CMPs entered on Inputs (prices not same-day)."),
+    ("Cholamandalam Financial Holdings (CFHL)", "CIFC 43.75% (listed, ~96% of SOTP value); Chola MS 60% (unlisted); small JV/strategic", "De-facto control (Ind AS 110); CIC-ND-SI", "=SOTP!B38", "Computed on SOTP tab at CMPs entered on Inputs (prices not same-day)."),
     ("Bajaj Holdings & Investment", "Bajaj Auto, Bajaj Finserv, Maharashtra Scooters (all listed); plus large investment portfolio", "Promoter-group; stakes ~39-52%", "~25-35% recent; ~49-52% in FY24-25", "From public commentary (blogs/aggregators, not filings) - indicative only; recompute from latest stake values before publishing."),
     ("Tata Investment Corporation", "Listed and unlisted Tata-group and other investments; treasury-style portfolio", "Minority holdings; not controlling", "Not computed", "Peer shown for structure only - discount not verified. Value is a portfolio with realisable (sellable) stakes."),
     ("Jio Financial Services", "Operating NBFC/insurance subs + stakes in JV (BlackRock, Allianz); SOTP model in house", "Controlling holdco and operating", "Not comparable", "Valued on SOTP (see in-house Jio SOTP model); not a pure investment holdco, so a 'holdco discount' is not the right lens."),
@@ -398,7 +399,7 @@ for r, p in enumerate(peers, start=4):
         if i == 3 and isinstance(v, str) and v.startswith("="):
             c.number_format = "0.0%"
     wk.row_dimensions[r].height = 62
-wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~97% of SOTP value is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) the promoter group controls CIFC and CFHL's stake sits inside that control, so CFHL minorities get no control premium and cannot sell or steer the block; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
+wk["A10"] = "Why CFHL's discount is wider than a typical holdco: (1) ~96% of SOTP value is one listed stock the market can value directly; (2) cash returned is a fixed Rs 74.6 Cr a year (payout ~3% at CIFC, ~35% at CFHL) - an 0.3% yield on market value of the CIFC stake; (3) the promoter group controls CIFC and CFHL's stake sits inside that control, so CFHL minorities get no control premium and cannot sell or steer the block; (4) the second asset (Chola MS) earns almost nothing in FY27E (H1 PAT Rs 8 Cr) and is unlisted."
 wk["A10"].alignment = Alignment(wrap_text=True, vertical="top")
 wk.merge_cells("A10:E13")
 

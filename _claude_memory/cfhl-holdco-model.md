@@ -18,3 +18,6 @@ Results before the update (CMPs CFHL 1,400.7 on 17-Dec, CIFC 1,729.4 on 22-Dec-2
 CFHL annual reports FY18-FY26 downloaded 24-Dec-2026 into `D:\AI Work\Annual Report Banks & NBFCs\FYxx\Cholamandalam Financial Holdings Ltd AR <year>.pdf` (FY18 file named TI Financial Holdings Ltd AR 2018).
 Related: [[cholamandalam-finance-model-notes]], [[sotp-double-counting-methodology]].
 
+
+**30-Dec-2026 change:** CIFC stake held CONSTANT at 43.75% FY27E-FY30E (user instruction; implies unfunded ~Rs 2,190 Cr pro-rata QIP take-up, not deducted). Results: attributable PAT 3,095/3,935/4,909/6,009 Cr FY27E-30E, EPS 165/210, SOTP value 4,296/share, fair value 2,148 base (+53
+**30-Dec-2026 change:** CIFC stake held CONSTANT at 43.75% FY27E-FY30E (user instruction; implies unfunded ~Rs 2,190 Cr pro-rata QIP take-up, not deducted). Results: attributable PAT 3,095/3,935/4,909/6,009 Cr FY27E-30E, EPS 165/210, SOTP value 4,296/share, fair value 2,148 base (+53%), bear 1,341, bull 3,091. Institutional deck (15 slides) in the same folder.
